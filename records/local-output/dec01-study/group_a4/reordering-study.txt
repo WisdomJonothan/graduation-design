@@ -1,0 +1,28 @@
+Grouping/reordering evidence and prior art —2026-12-01
+
+ActualCPU audit: mapping252 modules,838656 total input channels. File33,903,083 bytes; tensor payload33,546,240 includes three int64 permutations and two FP64 energy arrays. Runtime shared permutation+inverse13,418,496 bytes (12.796875MiB); modality pair+inverses26,836,992 bytes (25.59375MiB), excluding allocator/transient gather. Dynamic scale count per token252→13,104 (52x); BF16 scale storage logical26,208bytes vs504, not necessarily simultaneous residency. Quantizer zero-points additional same group count if retained. Weight/CMC budgets unchanged, activation scaling budget is NOT unchanged.
+
+All36 down_proj never saw image branch: image_samples=0, fallback=text, so their identical text/image rankings are not evidence of modality alignment. Excluding down, text/image Spearman median.30304,top64 overlap.15625,same64-group fraction.05420. Shared/text Spearman.79850,shared/image.76761. Metrics use channel-rank inverse permutations, not correlation of raw permutation IDs.
+
+Excluding down, average group energy range (each module mean overgroups, then median overmodules): text contiguous13.7757→shared3.7660; image9.7823→2.4639. Own modality sort text2.6710/image1.4899. These are summaries of calibration energy, NOT actual token-wise quantization error; sorted scalar energy trivially reduces this proxy, so need held-out task/error validation. Perprojection data in results/group-mapping-audit-20261201/rows.json. No new parameter chosen from these results.
+
+Primary prior art:
+RPTQ paper https://arxiv.org/abs/2304.01089 ; official code https://github.com/hahnyuan/RPTQ4LLM . Actual clone commit96190691f02be6b27ba24d5a73574dbf9a8336c6. quantize/reorder_utils.py:87–121 concatenates perchannel xmax/xmin features then KMeans(n_clusters,n_init10,random_state0), sorts labels and returns variable cluster counts; per-head handling supported. opt_reorder_quantize.py R1–R5 propagate reorder into norms/projections/matmuls. Thus 'reorder channels then group quantize' is established, not our novelty. A simple absmax descending sort is a useful baseline, not faithful full RPTQ reproduction.
+
+TAGQuant primary publication https://aclanthology.org/2026.eacl-industry.18/ criticizes scalar channel proxies and clusters token-wise activation distributions. Our scheme normalizes each token energy but collapses it to one scalar/channel; it does NOT preserve the complete token distribution like TAGQuant. Modal-aware averaging or ranking choice alone should not be called a proven novel algorithm. SplitQ also separates modality-related channel subsets; distinguish equal-size64 groups/inverse-gather from its separated branches and extra quantization precisions.
+
+Current method fixed statistic: e_c=mean_samples mean_nonzero_tokens[z_c^2/mean_channels(z^2)]. Shared=(text e+image e)/2, stable descending sort. MainW4/CMC same A8-calibrated source. Difference from RPTQ: normalized energy proxy vs min/max clustering, fixed64 counts vs variable clusters, image/text calibration aggregation, current explicit gather/inverse overhead. These are implementation distinctions, not novelty proof.
+
+Minimum controls ready:
+1 contiguous64 already establishes grouping benefit.
+2 random-shared: CPU Generator seed2, sorted module-name order, fixed permutation per projection used for ALL modalities; controls arbitrary rearrangement.
+3 text-shared: use saved text ranking as shared mapping for ALL modalities including images; isolates whether image calibration helps beyond text energy.
+Independent group_ablation_eval.py reuses current group_a4.install/run_group_a4, transforms mapping IN MEMORY, never overwrites mapping.pt/runner. CPU tests deterministic bijection, exact group quantization, noquant inverse, source immutability passed. Uploaded serverroot. NoGPU launched.
+Commands:
+CUDA_VISIBLE_DEVICES=<free> .venv-fa312/bin/python group_ablation_eval.py --kind random-shared --output /ABS/new-random32
+CUDA_VISIBLE_DEVICES=<free> .venv-fa312/bin/python group_ablation_eval.py --kind text-shared --output /ABS/new-text32
+Add --plan /ABS/frozen128.json to use tested textvqa_by_manifest interface. AllnativeEOS,max128. Outputs group_manifest says underlying shared engine; ablation.json gives actual kind/permutation hashes. Compare exact same question IDs and scores; do not choose random seed by outcome.
+
+Futureabsmax requires fresh128 calibration pass, no GPU requested now: collect rawscaled activation perchannel absmax across allvalid calibration tokens separately per modality; shared statistic=max(text_absmax,image_absmax), stable descending sort, samegroup64. Define beforehand; report that aggregation also differs from normalized-energy shared mean. Alternative KMeans(min,max) would be separate RPTQ-inspired control with group-size-budget complication. Cannot infer absmax from saved mean normalized energy. Do not collect on evaluation set or tune cutoffs.
+
+Publication status: 32development questions and direction-only gain do not establish robustness; shared/modal vs text-only/random, independent holdout, second task/model, calibration cost and real latency still needed before substantive method claims.

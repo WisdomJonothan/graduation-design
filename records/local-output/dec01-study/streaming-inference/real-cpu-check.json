@@ -1,0 +1,32 @@
+{
+  "layer": 3,
+  "projection": "self_attn.k_proj",
+  "original_weight_shape": [
+    256,
+    2048
+  ],
+  "cmc_rank": 51,
+  "mapping": "frozen A8-scale shared group64 at W4A4",
+  "input": "native-sdpa block input, sample 0",
+  "qweight_hash": "04ab04b69250cb8fd2522baf75d96776c9abe424247afdc58795e9fd531bd5e5",
+  "outputs": {
+    "prefill": {
+      "shape": [
+        1,
+        927,
+        256
+      ],
+      "hash": "920f23849c95166deb0b4d7b1f4ac9dcd2e0ef44bfd0c13d3d0506318bef0921",
+      "equal": true
+    },
+    "decode_fixture": {
+      "shape": [
+        1,
+        1,
+        256
+      ],
+      "hash": "1636e74f60ff89c3758789791731476ee7063b5c911798afa23cba07b4c401f0",
+      "equal": true
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "model": "Qwen2.5-VL-3B-Instruct",
+  "weight_bits": 4,
+  "activation_bits": 8,
+  "checkpoint": "existing W4A8 calibration with matched CMC, rank ratio0.2",
+  "conditions": [
+    {
+      "eos_bias": 0
+    },
+    {
+      "eos_bias": 2,
+      "starts_after_first_generated_token": true
+    }
+  ],
+  "dataset": "complete TextVQA validation5000 per condition",
+  "max_new_tokens": 128,
+  "gpu_schedule": {
+    "0": "original questions0..2499",
+    "2": "original questions2500..4999",
+    "3": "biased questions0..2499 then2500..4999"
+  },
+  "scope": "fixed decoding-rule cross-bit-width validation; complete validation set includes previously inspected questions",
+  "sha256": {
+    "eval_full_a8_eos.py": "f4840b0316a86fabdb6305d8bbdafa359daf15622497c551156b3ef7fd87ae79",
+    "run_full_a8_eos.sh": "74129e962169f686db4885136b94e1c89f3ca1ececf58e0aa4e8cee4f0486def",
+    "run_full_a8_eos_all.sh": "0f673a82e5cd9334ea2c50af71e29b144dadf9e9bcb8066794cacf3795f940d8",
+    "audit_full_a8_eos.py": "62f3ea74afcaa21cca500fc6a455ba52d6a8020a232fa6fa9600bc2a7532d486"
+  }
+}

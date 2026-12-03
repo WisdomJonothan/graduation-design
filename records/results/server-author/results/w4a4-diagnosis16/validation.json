@@ -1,0 +1,11 @@
+{
+  "status": "all 80 sample reports validated",
+  "layers_per_quant_sample": 72,
+  "local_replays_per_quant_sample": 56,
+  "all_finite": true,
+  "queue_exit_note": "Shell postamble failed after all model runs completed because launcher edited during execution; all outputs independently validated.",
+  "initial_attempt_notes": [
+    "Hook module-name bounds fixed before BF16 collection.",
+    "BF16 SDPA mask signature adapted before successful control run."
+  ]
+}

@@ -1,0 +1,141 @@
+import argparse
+import json
+import pdb
+import runpy
+import shutil
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from types import SimpleNamespace
+
+import lmms_eval
+import torch
+
+from author_eval import ROOT, evaluator, TaskManager
+from models import LMMClass as adapter
+from models.modeling_qwen2_5_vl import Qwen2_5_VLForConditionalGeneration
+
+TASK = "textvqa_val"
+
+
+class NonFiniteHiddenStates(FloatingPointError):
+    pass
+
+
+def abort_sample():
+    raise NonFiniteHiddenStates("Author decoder detected NaN hidden states")
+
+
+def evaluate_model(model_path, model, output, limit):
+    original = adapter.LMMClass.generate_until
+    progress = adapter.tqdm
+
+    def quiet_progress(*args, **kwargs):
+        kwargs["disable"] = True
+        return progress(*args, **kwargs)
+
+    def generate_until(self, requests):
+        responses = []
+        with (output / "predictions.jsonl").open("x", encoding="utf-8") as predictions:
+            with (output / "failures.jsonl").open("x", encoding="utf-8") as failures:
+                for number, request in enumerate(requests, 1):
+                    _, _, _, doc_id, _, _ = request.args
+                    failure = None
+                    try:
+                        response, = original(self, [request])
+                    except (NonFiniteHiddenStates, torch.OutOfMemoryError) as error:
+                        failure = {"doc_id": doc_id, "error": type(error).__name__, "detail": str(error)}
+                        response = ""
+                    if failure:
+                        failures.write(json.dumps(failure) + "\n")
+                        failures.flush()
+                        if failure["error"] == "OutOfMemoryError":
+                            torch.cuda.empty_cache()
+                    predictions.write(json.dumps({"doc_id": doc_id, "prediction": response, "failure": failure},
+                                                 ensure_ascii=False) + "\n")
+                    predictions.flush()
+                    responses.append(response)
+                    if number % 25 == 0:
+                        print(f"TextVQA evaluated {number}/{len(requests)}", flush=True)
+        if limit and not all(response.strip() for response in responses):
+            raise RuntimeError("TextVQA pilot has missing predictions")
+        return responses
+
+    adapter.LMMClass.generate_until = generate_until
+    adapter.tqdm = quiet_progress
+    pdb.set_trace = abort_sample
+
+    source = Path(lmms_eval.__file__).resolve().parent / "tasks" / "textvqa"
+    files = sorted((ROOT / "data/textvqa-val").glob("validation-*-of-00003.parquet"))
+    if len(files) != 3:
+        raise RuntimeError("Expected all three TextVQA validation shards")
+    wrapper = adapter.LMMClass(str(model_path), model)
+    dtype = str(wrapper.model.dtype)
+    attention = wrapper.model.config._attn_implementation
+    if dtype != "torch.bfloat16" or attention != "flash_attention_2":
+        raise RuntimeError(f"Unexpected TextVQA model configuration: {dtype}, {attention}")
+    with TemporaryDirectory(dir=output) as directory:
+        tasks = Path(directory)
+        template = "_default_template_textvqa_yaml"
+        yaml = (source / template).read_text()
+        dataset_path = "dataset_path: lmms-lab/textvqa"
+        assert dataset_path in yaml
+        local = "dataset_path: parquet\ndataset_kwargs:\n  data_files:\n    validation: "
+        local += json.dumps([str(file) for file in files])
+        (tasks / template).write_text(yaml.replace(dataset_path, local, 1))
+        for name in ("textvqa_val.yaml", "utils.py"):
+            shutil.copyfile(source / name, tasks / name)
+        result = evaluator.simple_evaluate(
+            model=wrapper, tasks=[TASK], num_fewshot=0, batch_size=1, limit=limit,
+            gen_kwargs="max_new_tokens=128", log_samples=True,
+            task_manager=TaskManager(include_path=str(tasks), include_defaults=False),
+            cli_args=SimpleNamespace(output_path=str(output), process_with_media=False),
+        )
+    samples = result.pop("samples")
+    assert len(samples[TASK]) == (limit or 5000)
+    result["execution"] = {"dtype": dtype, "attention": attention, "model": str(model_path),
+                           "dataset_revision": "9c0699cd19768ac5ab97568f6b3cbac4c0062884"}
+    for name, value in (("samples", samples), ("summary", result)):
+        (output / f"{name}.json").write_text(json.dumps(value, ensure_ascii=False, indent=2, default=str))
+    print(result["results"], flush=True)
+    return result
+
+
+def run():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--variant", choices=("bf16", "w4a8"), required=True)
+    parser.add_argument("--limit", type=int)
+    args, author_args = parser.parse_known_args()
+    output = ROOT / "results" / f"author-textvqa-eq1-{args.variant}-{args.limit or 'full'}"
+    output.mkdir(exist_ok=False)
+    if args.variant == "bf16":
+        path = ROOT / "models/Qwen2.5-VL-3B-Instruct"
+        model = Qwen2_5_VLForConditionalGeneration.from_pretrained(
+            path, torch_dtype=torch.bfloat16, device_map={"": 0},
+            attn_implementation="flash_attention_2", local_files_only=True,
+        ).eval()
+        evaluate_model(path, model, output, args.limit)
+    else:
+        import sys
+        import main
+
+        def evaluate(llm, config, logger):
+            return evaluate_model(config.model, llm.model, output, args.limit)
+
+        main.evaluate = evaluate
+        sys.argv[1:] = author_args
+        runpy.run_path(str(ROOT / "author/masquant/infer_mas.py"), run_name="__main__")
+
+
+if __name__ == "__main__":
+    import fcntl
+    import os
+    location = Path(__file__).parent
+    with (location / "textvqa.lock").open("a+") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        complete = location / "textvqa.done"
+        if complete.exists():
+            print("TextVQA already complete")
+        else:
+            run()
+            complete.write_text(os.environ["CUDA_VISIBLE_DEVICES"] + "\n")
+

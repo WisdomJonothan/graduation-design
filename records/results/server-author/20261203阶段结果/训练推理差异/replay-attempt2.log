@@ -1,0 +1,49 @@
+/homeC/wujiaheng/masquant-repro/.venv-fa312/lib/python3.12/site-packages/torch/__init__.py:1617: UserWarning: Please use the new API settings to control TF32 behavior, such as torch.backends.cudnn.conv.fp32_precision = 'tf32' or torch.backends.cuda.matmul.fp32_precision = 'ieee'. Old settings, e.g, torch.backends.cuda.matmul.allow_tf32 = True, torch.backends.cudnn.allow_tf32 = True, allowTF32CuDNN() and allowTF32CuBLAS() will be deprecated after Pytorch 2.9. Please see https://pytorch.org/docs/main/notes/cuda.html#tensorfloat-32-tf32-on-ampere-and-later-devices (Triggered internally at /pytorch/aten/src/ATen/Context.cpp:80.)
+  _C._set_float32_matmul_precision(precision)
+Loaded 1024 selected image tokens across 128 traces
+[1/6] model.language_model.layers.4.self_attn.q_proj start
+[1/6] model.language_model.layers.4.self_attn.q_proj saved
+[2/6] model.language_model.layers.4.mlp.gate_proj start
+[2/6] model.language_model.layers.4.mlp.gate_proj saved
+[3/6] model.language_model.layers.16.self_attn.q_proj start
+[3/6] model.language_model.layers.16.self_attn.q_proj saved
+[4/6] model.language_model.layers.16.mlp.gate_proj start
+[4/6] model.language_model.layers.16.mlp.gate_proj saved
+[5/6] model.language_model.layers.30.self_attn.q_proj start
+[5/6] model.language_model.layers.30.self_attn.q_proj saved
+[6/6] model.language_model.layers.30.mlp.gate_proj start
+[6/6] model.language_model.layers.30.mlp.gate_proj saved
+{
+  "cal4_act4": {
+    "y_train_actual": 0.060424141857067445,
+    "y_inf_full": 0.03132240931971542,
+    "y_inf_trunc": 0.03607753762264255,
+    "full_minus_train_noeps": 0.0317985852369809,
+    "activation_coupling_term": 0.007048653744629972,
+    "visual_weight_quant_term": 0.025875335484070228
+  },
+  "cal4_act8": {
+    "y_train_actual": 0.024225499079766823,
+    "y_inf_full": 0.00010308447498513222,
+    "y_inf_trunc": 0.005610672403221038,
+    "full_minus_train_noeps": 0.024130985964021082,
+    "activation_coupling_term": 2.2530531840998565e-05,
+    "visual_weight_quant_term": 0.024111208324048422
+  },
+  "cal8_act4": {
+    "y_train_actual": 0.08823734347699398,
+    "y_inf_full": 0.04817801118697571,
+    "y_inf_trunc": 0.05430495054721255,
+    "full_minus_train_noeps": 0.02473584755518769,
+    "activation_coupling_term": 0.010261436008344248,
+    "visual_weight_quant_term": 0.014806132195088507
+  },
+  "cal8_act8": {
+    "y_train_actual": 0.01327570292208903,
+    "y_inf_full": 0.00015666138450170104,
+    "y_inf_trunc": 0.004791402635557947,
+    "full_minus_train_noeps": 0.013065358264902977,
+    "activation_coupling_term": 3.2610600424118235e-05,
+    "visual_weight_quant_term": 0.013033157147701289
+  }
+}

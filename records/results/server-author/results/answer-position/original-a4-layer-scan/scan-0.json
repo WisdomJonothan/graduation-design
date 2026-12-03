@@ -1,0 +1,263 @@
+{
+  "doc_id": 0,
+  "scope": "one block A4 at a time, all other blocks activation quantization disabled; W4+originalA4scales+CMC fixed; development diagnostic, interactions not additive",
+  "base_noact": {
+    "kl_to_bf16": 0.49260684847831726,
+    "bf16_token_prob": 0.769411027431488,
+    "first_token_match": true
+  },
+  "layers": [
+    {
+      "layer": 0,
+      "kl_to_bf16": 0.9858035445213318,
+      "bf16_token_prob": 0.7012713551521301,
+      "first_token_match": true,
+      "kl_change_vs_noact": 0.4931966960430145
+    },
+    {
+      "layer": 1,
+      "kl_to_bf16": 12.367545127868652,
+      "bf16_token_prob": 5.8216241995978635e-06,
+      "first_token_match": false,
+      "kl_change_vs_noact": 11.874938279390335
+    },
+    {
+      "layer": 2,
+      "kl_to_bf16": 0.39340832829475403,
+      "bf16_token_prob": 0.6849073767662048,
+      "first_token_match": true,
+      "kl_change_vs_noact": -0.09919852018356323
+    },
+    {
+      "layer": 3,
+      "kl_to_bf16": 0.5388998985290527,
+      "bf16_token_prob": 0.7783144116401672,
+      "first_token_match": true,
+      "kl_change_vs_noact": 0.046293050050735474
+    },
+    {
+      "layer": 4,
+      "kl_to_bf16": 0.7124779224395752,
+      "bf16_token_prob": 0.7370859384536743,
+      "first_token_match": true,
+      "kl_change_vs_noact": 0.21987107396125793
+    },
+    {
+      "layer": 5,
+      "kl_to_bf16": 0.33395859599113464,
+      "bf16_token_prob": 0.8063936233520508,
+      "first_token_match": true,
+      "kl_change_vs_noact": -0.15864825248718262
+    },
+    {
+      "layer": 6,
+      "kl_to_bf16": 0.5416407585144043,
+      "bf16_token_prob": 0.66582190990448,
+      "first_token_match": true,
+      "kl_change_vs_noact": 0.049033910036087036
+    },
+    {
+      "layer": 7,
+      "kl_to_bf16": 0.3714640736579895,
+      "bf16_token_prob": 0.805537223815918,
+      "first_token_match": true,
+      "kl_change_vs_noact": -0.12114277482032776
+    },
+    {
+      "layer": 8,
+      "kl_to_bf16": 0.5831732749938965,
+      "bf16_token_prob": 0.23830123245716095,
+      "first_token_match": false,
+      "kl_change_vs_noact": 0.09056642651557922
+    },
+    {
+      "layer": 9,
+      "kl_to_bf16": 0.4421553611755371,
+      "bf16_token_prob": 0.7002802491188049,
+      "first_token_match": true,
+      "kl_change_vs_noact": -0.05045148730278015
+    },
+    {
+      "layer": 10,
+      "kl_to_bf16": 0.3008568584918976,
+      "bf16_token_prob": 0.4756213426589966,
+      "first_token_match": true,
+      "kl_change_vs_noact": -0.19174998998641968
+    },
+    {
+      "layer": 11,
+      "kl_to_bf16": 0.10589587688446045,
+      "bf16_token_prob": 0.6738250255584717,
+      "first_token_match": true,
+      "kl_change_vs_noact": -0.3867109715938568
+    },
+    {
+      "layer": 12,
+      "kl_to_bf16": 0.8762353658676147,
+      "bf16_token_prob": 0.8180088400840759,
+      "first_token_match": true,
+      "kl_change_vs_noact": 0.3836285173892975
+    },
+    {
+      "layer": 13,
+      "kl_to_bf16": 0.7036961913108826,
+      "bf16_token_prob": 0.24622079730033875,
+      "first_token_match": false,
+      "kl_change_vs_noact": 0.2110893428325653
+    },
+    {
+      "layer": 14,
+      "kl_to_bf16": 0.2643605172634125,
+      "bf16_token_prob": 0.6613744497299194,
+      "first_token_match": true,
+      "kl_change_vs_noact": -0.22824633121490479
+    },
+    {
+      "layer": 15,
+      "kl_to_bf16": 0.7312626242637634,
+      "bf16_token_prob": 0.6869678497314453,
+      "first_token_match": true,
+      "kl_change_vs_noact": 0.23865577578544617
+    },
+    {
+      "layer": 16,
+      "kl_to_bf16": 0.5288426280021667,
+      "bf16_token_prob": 0.8708282113075256,
+      "first_token_match": true,
+      "kl_change_vs_noact": 0.03623577952384949
+    },
+    {
+      "layer": 17,
+      "kl_to_bf16": 0.7940112948417664,
+      "bf16_token_prob": 0.7348347902297974,
+      "first_token_match": true,
+      "kl_change_vs_noact": 0.3014044463634491
+    },
+    {
+      "layer": 18,
+      "kl_to_bf16": 0.4892159700393677,
+      "bf16_token_prob": 0.791803777217865,
+      "first_token_match": true,
+      "kl_change_vs_noact": -0.003390878438949585
+    },
+    {
+      "layer": 19,
+      "kl_to_bf16": 1.4534401893615723,
+      "bf16_token_prob": 0.19958049058914185,
+      "first_token_match": true,
+      "kl_change_vs_noact": 0.960833340883255
+    },
+    {
+      "layer": 20,
+      "kl_to_bf16": 1.017477035522461,
+      "bf16_token_prob": 0.6617732048034668,
+      "first_token_match": true,
+      "kl_change_vs_noact": 0.5248701870441437
+    },
+    {
+      "layer": 21,
+      "kl_to_bf16": 1.2967298030853271,
+      "bf16_token_prob": 0.5852627754211426,
+      "first_token_match": true,
+      "kl_change_vs_noact": 0.8041229546070099
+    },
+    {
+      "layer": 22,
+      "kl_to_bf16": 0.8078141808509827,
+      "bf16_token_prob": 0.5264562964439392,
+      "first_token_match": true,
+      "kl_change_vs_noact": 0.3152073323726654
+    },
+    {
+      "layer": 23,
+      "kl_to_bf16": 0.8515366911888123,
+      "bf16_token_prob": 0.3934253454208374,
+      "first_token_match": true,
+      "kl_change_vs_noact": 0.358929842710495
+    },
+    {
+      "layer": 24,
+      "kl_to_bf16": 0.4970807433128357,
+      "bf16_token_prob": 0.6889488101005554,
+      "first_token_match": true,
+      "kl_change_vs_noact": 0.004473894834518433
+    },
+    {
+      "layer": 25,
+      "kl_to_bf16": 0.5685157179832458,
+      "bf16_token_prob": 0.5657423734664917,
+      "first_token_match": true,
+      "kl_change_vs_noact": 0.07590886950492859
+    },
+    {
+      "layer": 26,
+      "kl_to_bf16": 0.41357123851776123,
+      "bf16_token_prob": 0.5630533695220947,
+      "first_token_match": true,
+      "kl_change_vs_noact": -0.07903560996055603
+    },
+    {
+      "layer": 27,
+      "kl_to_bf16": 0.31041884422302246,
+      "bf16_token_prob": 0.7510083317756653,
+      "first_token_match": true,
+      "kl_change_vs_noact": -0.1821880042552948
+    },
+    {
+      "layer": 28,
+      "kl_to_bf16": 0.6850570440292358,
+      "bf16_token_prob": 0.732485294342041,
+      "first_token_match": true,
+      "kl_change_vs_noact": 0.19245019555091858
+    },
+    {
+      "layer": 29,
+      "kl_to_bf16": 0.3886004090309143,
+      "bf16_token_prob": 0.6596260666847229,
+      "first_token_match": true,
+      "kl_change_vs_noact": -0.10400643944740295
+    },
+    {
+      "layer": 30,
+      "kl_to_bf16": 0.5787193179130554,
+      "bf16_token_prob": 0.7114111185073853,
+      "first_token_match": true,
+      "kl_change_vs_noact": 0.08611246943473816
+    },
+    {
+      "layer": 31,
+      "kl_to_bf16": 0.2769569754600525,
+      "bf16_token_prob": 0.6640337705612183,
+      "first_token_match": true,
+      "kl_change_vs_noact": -0.21564987301826477
+    },
+    {
+      "layer": 32,
+      "kl_to_bf16": 0.3527598977088928,
+      "bf16_token_prob": 0.7530149221420288,
+      "first_token_match": true,
+      "kl_change_vs_noact": -0.13984695076942444
+    },
+    {
+      "layer": 33,
+      "kl_to_bf16": 0.41481494903564453,
+      "bf16_token_prob": 0.7679274678230286,
+      "first_token_match": true,
+      "kl_change_vs_noact": -0.07779189944267273
+    },
+    {
+      "layer": 34,
+      "kl_to_bf16": 0.7534517645835876,
+      "bf16_token_prob": 0.8063318133354187,
+      "first_token_match": true,
+      "kl_change_vs_noact": 0.2608449161052704
+    },
+    {
+      "layer": 35,
+      "kl_to_bf16": 0.9382757544517517,
+      "bf16_token_prob": 0.9170774221420288,
+      "first_token_match": true,
+      "kl_change_vs_noact": 0.44566890597343445
+    }
+  ]
+}

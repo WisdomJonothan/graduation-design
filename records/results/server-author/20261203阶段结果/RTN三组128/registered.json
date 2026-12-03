@@ -1,0 +1,22 @@
+{
+  "scope": "Exploratory matched group64 RTN controls on the existing 128 development images",
+  "arms": [
+    "w4a16",
+    "contiguous64",
+    "modal64"
+  ],
+  "weight_quantization": "Same author symmetric W4 per-output-channel in all arms",
+  "learned_smoothing": false,
+  "cmc_bf16_bytes": 0,
+  "eos_bias": 0,
+  "max_new_tokens": 128,
+  "A4_dynamic_scales_per_token": 13104,
+  "A16_dynamic_scales_per_token": 0,
+  "source_sha256": {
+    "/homeB/wujiaheng/masquant-replication128-20261201/plan.json": "acdf31416f8793f27d305423e211731d96bb9c0daabb645f2b76f7f0f38e717a",
+    "/homeB/wujiaheng/masquant-rtn-group64-20261203/rtn-assets/manifest.json": "72ab61a3a42a4d76770004b9345bfaf595a62e0086818a8120b38c4bcad6d763",
+    "/homeB/wujiaheng/masquant-rtn-group64-20261203/rtn_group64.py": "511ae0f8565a1e740e91f90bc31fd97c78f6322a8a9e1ee866eace6070caf3db",
+    "/homeB/wujiaheng/masquant-rtn-group64-20261203/eval_budget.py": "eeed720b3c68b59a5818f30fd7f2aa9ae7c27b77cdba3b67fe161c82b9c02c26",
+    "/homeB/wujiaheng/masquant-rtn-group64-20261203/prepare_matching_order.py": "479b84444763f9f5b2c6bc294496e430248c64974efc971746278ec659c1992a"
+  }
+}

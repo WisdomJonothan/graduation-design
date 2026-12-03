@@ -1,0 +1,106 @@
+{
+  "scope": "Full matched W4A4 group64 comparisons at the same BF16 CMC storage and same author A8 calibration",
+  "cmc_bytes_each": 262545408,
+  "tasks": {
+    "textvqa": {
+      "n": 5000,
+      "images": 3166,
+      "scores": {
+        "uniform05": 59.852,
+        "fitted": 61.06399999999999,
+        "shuffled": 60.150000000000006
+      },
+      "paired": {
+        "fitted minus uniform05": {
+          "gain_pp": 1.212,
+          "wins": 618,
+          "losses": 554,
+          "image_bootstrap_95ci_pp": [
+            0.08557237509861865,
+            2.355159296881711
+          ],
+          "within_task_three_comparisons_98_333ci_pp": [
+            -0.18622254457338502,
+            2.6101571552268377
+          ]
+        },
+        "fitted minus shuffled": {
+          "gain_pp": 0.9139999999999997,
+          "wins": 575,
+          "losses": 528,
+          "image_bootstrap_95ci_pp": [
+            -0.21033973003540518,
+            2.042964331582518
+          ],
+          "within_task_three_comparisons_98_333ci_pp": [
+            -0.46689806854997573,
+            2.280072485971563
+          ]
+        },
+        "shuffled minus uniform05": {
+          "gain_pp": 0.29799999999999993,
+          "wins": 570,
+          "losses": 547,
+          "image_bootstrap_95ci_pp": [
+            -0.8321719721023912,
+            1.4609124423427644
+          ],
+          "within_task_three_comparisons_98_333ci_pp": [
+            -1.0990492199569164,
+            1.7072723996267354
+          ]
+        }
+      }
+    },
+    "ocrbench": {
+      "n": 1000,
+      "images": 930,
+      "scores": {
+        "uniform05": 63.9,
+        "fitted": 66.10000000000001,
+        "shuffled": 66.60000000000001
+      },
+      "paired": {
+        "fitted minus uniform05": {
+          "gain_pp": 2.1999999999999997,
+          "wins": 86,
+          "losses": 64,
+          "image_bootstrap_95ci_pp": [
+            -0.10214765703495282,
+            4.536290322580645
+          ],
+          "within_task_three_comparisons_98_333ci_pp": [
+            -0.6892082993936103,
+            5.019820094024392
+          ]
+        },
+        "fitted minus shuffled": {
+          "gain_pp": -0.5,
+          "wins": 70,
+          "losses": 75,
+          "image_bootstrap_95ci_pp": [
+            -2.8225806451612905,
+            1.7982017982017982
+          ],
+          "within_task_three_comparisons_98_333ci_pp": [
+            -3.3412371969202876,
+            2.375494927453122
+          ]
+        },
+        "shuffled minus uniform05": {
+          "gain_pp": 2.7,
+          "wins": 83,
+          "losses": 56,
+          "image_bootstrap_95ci_pp": [
+            0.4040302112955998,
+            4.949519951995198
+          ],
+          "within_task_three_comparisons_98_333ci_pp": [
+            -0.1000342008675342,
+            5.415860735009671
+          ]
+        }
+      }
+    }
+  }
+}

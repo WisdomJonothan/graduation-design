@@ -1,0 +1,78 @@
+{
+  "questions": 32,
+  "images": 32,
+  "group_width": 64,
+  "cmc_rank_ratio": 0.2,
+  "calibration_labels": "first 4 + last 32 layers, frozen BF16 author calibration checkpoints; inference W4A4",
+  "scores": {
+    "A4+A4": 0.0,
+    "A8+A4": 0.0,
+    "A4+A8": 38.75,
+    "A8+A8": 26.25
+  },
+  "generated_tokens": {
+    "A4+A4": {
+      "median": 128.0,
+      "capped_128": 17
+    },
+    "A8+A4": {
+      "median": 128.0,
+      "capped_128": 26
+    },
+    "A4+A8": {
+      "median": 7.5,
+      "capped_128": 3
+    },
+    "A8+A8": {
+      "median": 6.0,
+      "capped_128": 4
+    }
+  },
+  "paired": {
+    "A8 head effect with A4 tail": {
+      "gain_pp": 0.0,
+      "wins": 0,
+      "losses": 0,
+      "image_bootstrap_95ci_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "A8 head effect with A8 tail": {
+      "gain_pp": -12.499999999999998,
+      "wins": 5,
+      "losses": 7,
+      "image_bootstrap_95ci_pp": [
+        -28.132812499999993,
+        1.8750000000000002
+      ]
+    },
+    "A8 tail effect with A4 head": {
+      "gain_pp": 38.75,
+      "wins": 14,
+      "losses": 0,
+      "image_bootstrap_95ci_pp": [
+        23.4375,
+        55.00000000000001
+      ]
+    },
+    "A8 tail effect with A8 head": {
+      "gain_pp": 26.25,
+      "wins": 11,
+      "losses": 0,
+      "image_bootstrap_95ci_pp": [
+        13.124999999999998,
+        40.93749999999999
+      ]
+    },
+    "head_by_tail_interaction": {
+      "gain_pp": -12.499999999999998,
+      "wins": 5,
+      "losses": 7,
+      "image_bootstrap_95ci_pp": [
+        -28.132812499999993,
+        1.8750000000000002
+      ]
+    }
+  }
+}

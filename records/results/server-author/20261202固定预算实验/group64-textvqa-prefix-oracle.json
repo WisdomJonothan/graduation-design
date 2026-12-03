@@ -1,0 +1,58 @@
+{
+  "scope": "Diagnostic on full TextVQA with reference-aware selection of a normalized word prefix.",
+  "questions": 5000,
+  "images": 3166,
+  "results": {
+    "contiguous": {
+      "official_score": 47.838,
+      "best_prefix_score": 63.690000000000005,
+      "gain_from_oracle_prefix_pp": 15.852000000000002,
+      "questions_helped_by_prefix_oracle": 947
+    },
+    "shared_averaged_order": {
+      "official_score": 56.63399999999999,
+      "best_prefix_score": 65.104,
+      "gain_from_oracle_prefix_pp": 8.469999999999999,
+      "questions_helped_by_prefix_oracle": 527
+    },
+    "shared_text_order": {
+      "official_score": 60.50800000000001,
+      "best_prefix_score": 68.968,
+      "gain_from_oracle_prefix_pp": 8.459999999999999,
+      "questions_helped_by_prefix_oracle": 533
+    },
+    "modality_specific_orders": {
+      "official_score": 61.65199999999999,
+      "best_prefix_score": 69.494,
+      "gain_from_oracle_prefix_pp": 7.841999999999999,
+      "questions_helped_by_prefix_oracle": 498
+    }
+  },
+  "best_prefix_modality_specific_minus_contiguous": {
+    "gain_pp": 5.804000000000001,
+    "wins": 692,
+    "losses": 367,
+    "image_bootstrap_95ci_pp": [
+      4.716161457645038,
+      6.888153998629208
+    ],
+    "within_task_three_comparisons_98_333ci_pp": [
+      4.481504203638763,
+      7.129515070733175
+    ]
+  },
+  "best_prefix_modality_specific_minus_text_order": {
+    "gain_pp": 0.5259999999999999,
+    "wins": 417,
+    "losses": 385,
+    "image_bootstrap_95ci_pp": [
+      -0.4299604704994493,
+      1.4927548473074679
+    ],
+    "within_task_three_comparisons_98_333ci_pp": [
+      -0.6219518030140517,
+      1.7057842985587732
+    ]
+  },
+  "evaluation_role": "Oracle uses the annotator answers. Scores describe already-produced strings and do not represent an inference policy."
+}

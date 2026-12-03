@@ -1,0 +1,82 @@
+auto_gptq is required for real quantization
+auto_gptq is required for real quantization
+['/homeC/wujiaheng/masquant-repro/author/masquant/main.py', '--model', '/homeC/wujiaheng/masquant-repro/models/Qwen2.5-VL-3B-Instruct', '--mode', 'train', '--epochs', '1', '--wbits', '4', '--abits', '4', '--let', '--loss_multi_modal_mae_alpha', '--dataset-type', 'text-vision', '--nsamples', '128', '--seed', '2', '--batch_size', '1', '--let_lr', '0.05', '--symmetric', '--group_size', '0', '--resume', '/homeC/wujiaheng/masquant-repro/results/w4a4-work/training/Qwen2.5-VL-3B-Instruct-2epochs-w4a4--1116-013735.654106-split_scales/mas_parameters.pth', '--act-scales', '/homeC/wujiaheng/masquant-repro/results/w4a8-work/Qwen2.5-VL-3B-Instruct-text-vision-128.pt', '--output_dir', '/homeC/wujiaheng/masquant-repro/results/a4-gradient-strict-runtime-20261118']
+->>>>> output_dir is: /homeC/wujiaheng/masquant-repro/results/a4-gradient-strict-runtime-20261118/Qwen2.5-VL-3B-Instruct-1epochs-w4a4--1118-034939.902723-split_scales/mas_parameters.pth 
+[2026-11-18 03:49:39 root](main.py 632): INFO Namespace(model='/homeC/wujiaheng/masquant-repro/models/Qwen2.5-VL-3B-Instruct', mode='train', cache_dir='./cache', output_dir='/homeC/wujiaheng/masquant-repro/results/a4-gradient-strict-runtime-20261118/Qwen2.5-VL-3B-Instruct-1epochs-w4a4--1118-034939.902723-split_scales', output_dir_postfix='', save_dir=None, resume='/homeC/wujiaheng/masquant-repro/results/w4a4-work/training/Qwen2.5-VL-3B-Instruct-2epochs-w4a4--1116-013735.654106-split_scales/mas_parameters.pth', calib_dataset='omnibench', nsamples=128, batch_size=1, seed=2, tasks='', tasks_multimodal='', eval_ppl=False, auto_scale=False, auto_alpha=False, auto_epochs=False, loss_multi_modal=False, loss_multi_modal_mae=False, loss_multi_modal_mae_alpha=True, ppl_result='ppl_result.csv', eval_sqnr=False, sqnr_result='sqnr_result.csv', num_fewshot=0, wbits=4, abits=4, group_size=0, alpha=0.5, let_lr=0.05, lwc_lr=0.01, wd=0, epochs=1, let=True, lwc=False, aug_loss=False, symmetric=True, disable_zero_point=False, a_dynamic_method='per_token', w_dynamic_method='per_channel', limit=-1, limit_multimodal=1.0, multigpu=False, deactive_amp=True, attn_implementation='eager', net='Qwen2.5-VL-3B-Instruct', act_scales='/homeC/wujiaheng/masquant-repro/results/w4a8-work/Qwen2.5-VL-3B-Instruct-text-vision-128.pt', act_shifts=None, input_file='', output_file='', grad_info_path='', eval_omni_task=False, dataset_type='text-vision')
+[2026-11-18 03:49:39 root](main.py 633): INFO inference_mode:  split_scales
+🚨 `multi_modal_mask` is part of Qwen2_5_VLTextModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in /homeC/wujiaheng/masquant-repro/author/masquant/models/modeling_qwen2_5_vl.py.
+You are attempting to use Flash Attention 2.0 with a model not initialized on GPU. Make sure to move the model to GPU after initializing it on CPU with `model.to('cuda')`.
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 27.35it/s]
+vocab size:  151643
+[2026-11-18 03:49:40 root](main.py 696): INFO === start quantization ===
+try to load cache from: ./cache/dataloader_Qwen2.5-VL-3B-Instruct_text-vision_128.cache
+load calibration from ./cache/dataloader_Qwen2.5-VL-3B-Instruct_text-vision_128.cache
+[2026-11-18 03:49:40 root](instrumented_masquant.py 121): INFO Starting ...
+[2026-11-18 03:49:57 root](instrumented_masquant.py 357): INFO === Start quantize layer 0 ===
+[2026-11-18 03:50:01 root](instrumented_masquant.py 357): INFO === Start quantize layer 1 ===
+Traceback (most recent call last):
+  File "/homeC/wujiaheng/masquant-repro/probe_a4_gradients_strict.py", line 49, in <module>
+    try:runpy.run_path(str(ROOT/'author/masquant/main.py'),run_name='__main__')
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/homeC/wujiaheng/masquant-repro/author/masquant/main.py", line 759, in <module>
+    main_entry()
+  File "/homeC/wujiaheng/masquant-repro/author/masquant/main.py", line 729, in main_entry
+    masquant(
+  File "/homeC/wujiaheng/masquant-repro/results/a4-gradient-strict-20261118/instrumented_masquant.py", line 543, in masquant
+    quant_out = qlayer(quant_inps[j].unsqueeze(0) if quant_inps[j].dim() == 2 else quant_inps[j], attention_mask=attention_mask_cache[j], position_embeddings=position_embeddings_cache[j], multi_modal_mask=multi_modal_mask_cache[j])[0]
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/homeC/wujiaheng/masquant-repro/.venv-fa312/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/homeC/wujiaheng/masquant-repro/.venv-fa312/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/homeC/wujiaheng/masquant-repro/author/masquant/models/int_qwen_vl_layer.py", line 444, in forward
+    hidden_states, self_attn_weights, present_key_value = self.self_attn(
+                                                          ^^^^^^^^^^^^^^^
+  File "/homeC/wujiaheng/masquant-repro/.venv-fa312/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/homeC/wujiaheng/masquant-repro/.venv-fa312/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/homeC/wujiaheng/masquant-repro/author/masquant/models/int_qwen_vl_layer.py", line 356, in forward
+    return self.forward_sdpa(
+           ^^^^^^^^^^^^^^^^^^
+  File "/homeC/wujiaheng/masquant-repro/author/masquant/models/int_qwen_vl_layer.py", line 334, in forward_sdpa
+    attn_output = self.o_proj(attn_output, multi_modal_mask)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/homeC/wujiaheng/masquant-repro/.venv-fa312/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/homeC/wujiaheng/masquant-repro/.venv-fa312/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1881, in _call_impl
+    return inner()
+           ^^^^^^^
+  File "/homeC/wujiaheng/masquant-repro/.venv-fa312/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1842, in inner
+    hook_result = hook(self, args, result)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/homeC/wujiaheng/masquant-repro/probe_a4_gradients_strict.py", line 22, in observe
+    xq=copy.deepcopy(module.act_quantizer)(x[image]/(s+1e-5))
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/homeC/wujiaheng/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/copy.py", line 162, in deepcopy
+    y = _reconstruct(x, memo, *rv)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/homeC/wujiaheng/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/copy.py", line 259, in _reconstruct
+    state = deepcopy(state, memo)
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "/homeC/wujiaheng/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/copy.py", line 136, in deepcopy
+    y = copier(x, memo)
+        ^^^^^^^^^^^^^^^
+  File "/homeC/wujiaheng/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/copy.py", line 221, in _deepcopy_dict
+    y[deepcopy(key, memo)] = deepcopy(value, memo)
+                             ^^^^^^^^^^^^^^^^^^^^^
+  File "/homeC/wujiaheng/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/copy.py", line 143, in deepcopy
+    y = copier(memo)
+        ^^^^^^^^^^^^
+  File "/homeC/wujiaheng/masquant-repro/.venv-fa312/lib/python3.12/site-packages/torch/_tensor.py", line 142, in __deepcopy__
+    raise RuntimeError(
+RuntimeError: Only Tensors created explicitly by the user (graph leaves) support the deepcopy protocol at the moment.  If you were attempting to deepcopy a module, this may be because of a torch.nn.utils.weight_norm usage, see https://github.com/pytorch/pytorch/pull/103001
+[W1118 03:50:03.857428103 AllocatorConfig.cpp:28] Warning: PYTORCH_CUDA_ALLOC_CONF is deprecated, use PYTORCH_ALLOC_CONF instead (function operator())

@@ -1,0 +1,31 @@
+{
+  "task": "textvqa_val",
+  "part": "textvqa-long",
+  "original_doc_ids": [
+    787,
+    1681,
+    2145,
+    2157,
+    2158
+  ],
+  "count": 5,
+  "failures": 0,
+  "official_metric_fraction": 0.9,
+  "checkpoint_sha256": "7ac0e08dde041cc770d43ad8baff4ee4e8dc88642c69c7914bb581687e77abb5",
+  "fusion_sha256": "d61b08fcf8f22ae4f38010b19657b1fadf7b8e173c79b5dfa6a00c60853d192f",
+  "main_WA_bits": [
+    4,
+    4
+  ],
+  "isolated_WA_bits": [
+    4,
+    4
+  ],
+  "runtime_weights_sha256": "1ce99cb516c5fea7198d3dc6552d756bc30f0ff7225e1073363841e0a98dc8af",
+  "floating_auxiliaries": "Original CWS and MAC with 16-bit quantizer bypass",
+  "logical_decoder_weight_bits": 11098128384,
+  "seconds_including_load_and_fusion": 180.20743830595165,
+  "peak_allocated_mib": 15067.59765625,
+  "cap_mib": 23042,
+  "gpu_model": "NVIDIA GeForce RTX 3090"
+}

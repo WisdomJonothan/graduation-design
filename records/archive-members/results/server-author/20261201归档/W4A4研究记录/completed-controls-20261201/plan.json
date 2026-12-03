@@ -1,0 +1,52 @@
+{
+  "original_doc_ids": [
+    1359,
+    1486,
+    1562,
+    1612,
+    1794,
+    1800,
+    1831,
+    1896,
+    1899,
+    1939,
+    2017,
+    2176,
+    2192,
+    2256,
+    2493,
+    2570,
+    2599,
+    3122,
+    3476,
+    3534,
+    3551,
+    3723,
+    3758,
+    3841,
+    3941,
+    3997,
+    4510,
+    4706,
+    4763,
+    4849,
+    4959,
+    4978
+  ],
+  "exclude": "first1200 and previous random128",
+  "data": "TextVQA validation subset; previously included in A6/A8 full evaluation. Not used for clipping selection.",
+  "max_new_tokens": 128,
+  "eos_bias": 0,
+  "groups": [
+    "native",
+    "shared",
+    "split"
+  ],
+  "primary": "paired official complete-answer score",
+  "secondary": [
+    "first-token agreement versus BF16",
+    "cap hits",
+    "output length"
+  ],
+  "gate": "Full evaluations only after a candidate generates correct answers and improves paired score beyond native. Frozen baseline first."
+}

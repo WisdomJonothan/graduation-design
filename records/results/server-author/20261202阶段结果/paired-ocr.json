@@ -1,0 +1,33 @@
+{
+  "n": 1000,
+  "default_score": 72.0,
+  "equal_score": 72.2,
+  "delta_pp": 0.2,
+  "better": 62,
+  "worse": 60,
+  "equal": 878,
+  "question_paired_ci95_pp": [
+    -2.0,
+    2.4
+  ],
+  "bootstrap_draws": 20000,
+  "bootstrap_seed": 20261201,
+  "default_generation": {
+    "mean_words": 42.778,
+    "median_words": 27.0,
+    "blank": 0,
+    "above_30_words": 486,
+    "repeated_four_word_sequence": 215
+  },
+  "equal_generation": {
+    "mean_words": 20.459,
+    "median_words": 8.0,
+    "blank": 0,
+    "above_30_words": 247,
+    "repeated_four_word_sequence": 88
+  },
+  "failures": [
+    0,
+    0
+  ]
+}

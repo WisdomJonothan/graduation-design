@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-03",
+  "model": "Qwen2.5-VL-3B",
+  "scope": "W4A4 simulation with BF16 floating components",
+  "current_candidate": {
+    "cmc_bytes": 262545408,
+    "textvqa_n": 5000,
+    "textvqa": 61.064,
+    "uniform_cmc_textvqa": 59.852,
+    "gain_pp": 1.212,
+    "paired_ci95": [
+      0.08557237509861865,
+      2.355159296881711
+    ],
+    "ocrbench_n": 1000,
+    "ocrbench": 66.1,
+    "uniform_cmc_ocrbench": 63.9,
+    "ocrbench_gain_pp": 2.2,
+    "ocrbench_ci95": [
+      -0.10214765703495282,
+      4.536290322580645
+    ]
+  },
+  "splitq_native": {
+    "textvqa": 77.08,
+    "ocrbench": 78.5,
+    "textvqa_n": 5000,
+    "ocrbench_n": 1000,
+    "failures": 0
+  },
+  "pending": [
+    "Full fixed-seed same-family rank shuffle control",
+    "Independent 256-page DocVQA confirmation with uniform and fitted CMC"
+  ]
+}

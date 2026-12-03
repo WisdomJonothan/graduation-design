@@ -1,0 +1,43 @@
+{
+  "scope": "First 16 pages in the completed sorting development cohort; exploratory factorial diagnostic",
+  "questions": 16,
+  "cmc_bytes_each": 262545408,
+  "dynamic_scales_per_token_each": 13104,
+  "arms": {
+    "uniform-a4": [
+      "uniform",
+      4
+    ],
+    "fitted-a4": [
+      "fitted",
+      4
+    ],
+    "uniform-image-a8": [
+      "uniform",
+      8
+    ],
+    "fitted-image-a8": [
+      "fitted",
+      8
+    ]
+  },
+  "image_precision_scope": "216 masked image-prefill branches; all weights W4, text/decode/down A4",
+  "primary_diagnostics": [
+    "Mean answer-content token NLL",
+    "Interaction of precision and CMC allocation"
+  ],
+  "generation": {
+    "max_new_tokens": 32,
+    "greedy": true,
+    "eos_bias": 0
+  },
+  "negative_control": "Exact last-token logits across four pure-text smoke decoding steps",
+  "sha256": {
+    "image-precision-stage/data/plan.json": "3811551cd81b94598e67946fd32c94be1d4a70dbcf0a570cd4e56e76ed963a65",
+    "image-precision-stage/data/page-sample.parquet": "8cba3e79d18b0d588feac092951486c74a3aa932169cca768604a81dd3103b95",
+    "rank-fast-stage/adaptive-rank-replay.json": "9982738ffa4ffe8e24e8e7d83559d5658d16e8d4a188fe2e4e560817f33d8620",
+    "image-precision-stage/eval_image_precision.py": "87b3c3ea083242816e37d4a099c7601857caad3d6a53757a1ba69b1a8c33674e",
+    "image-precision-stage/eval_budget.py": "eeed720b3c68b59a5818f30fd7f2aa9ae7c27b77cdba3b67fe161c82b9c02c26",
+    "image-precision-stage/docvqa_eval.py": "85e435644c33fc568afdbe77f74b680f22c63fcda1f2a467669a7b108935f3e9"
+  }
+}

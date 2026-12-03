@@ -1,0 +1,231 @@
+{
+  "n_images": 3166,
+  "nan_images": 88,
+  "metadata_size_mismatch_questions": 0,
+  "grid_factor": 28,
+  "preprocessor_config": {
+    "min_pixels": 3136,
+    "max_pixels": 12845056,
+    "patch_size": 14,
+    "temporal_patch_size": 2,
+    "merge_size": 2,
+    "image_mean": [
+      0.48145466,
+      0.4578275,
+      0.40821073
+    ],
+    "image_std": [
+      0.26862954,
+      0.26130258,
+      0.27577711
+    ],
+    "image_processor_type": "Qwen2VLImageProcessor",
+    "processor_class": "Qwen2_5_VLProcessor"
+  },
+  "server_check": {
+    "qwen_vl_utils": "0.0.14",
+    "matching_smart_resize_questions": 5000,
+    "actual_Qwen2VLImageProcessor_confirmed_grid_samples": 7,
+    "hash_join_keys": "sorted question_id and integer merged visual token count"
+  },
+  "question_token_sha256": "9e216d4cabe928e81674529dc415c1215c53a4026dea3b50d6603d66e616ad6d",
+  "token_distribution": {
+    "failed": [
+      729.0,
+      952.75,
+      999.0,
+      1369.0,
+      16170.0
+    ],
+    "success": [
+      333.0,
+      888.0,
+      999.0,
+      999.0,
+      16170.0
+    ]
+  },
+  "token_quartiles": [
+    {
+      "group": "(332.999, 888.0]",
+      "n": 1336,
+      "failed": 20,
+      "rate_pct": 1.497,
+      "token_range": [
+        333,
+        888
+      ]
+    },
+    {
+      "group": "(888.0, 999.0]",
+      "n": 1315,
+      "failed": 35,
+      "rate_pct": 2.662,
+      "token_range": [
+        891,
+        999
+      ]
+    },
+    {
+      "group": "(999.0, 16170.0]",
+      "n": 515,
+      "failed": 33,
+      "rate_pct": 6.408,
+      "token_range": [
+        1036,
+        16170
+      ]
+    }
+  ],
+  "raw_area_mp": [
+    {
+      "group": "(0.25, 0.5]",
+      "n": 46,
+      "failed": 0,
+      "rate_pct": 0.0,
+      "token_range": [
+        333,
+        629
+      ]
+    },
+    {
+      "group": "(0.5, 0.75]",
+      "n": 1457,
+      "failed": 23,
+      "rate_pct": 1.579,
+      "token_range": [
+        666,
+        962
+      ]
+    },
+    {
+      "group": "(0.75, 1.0]",
+      "n": 1369,
+      "failed": 40,
+      "rate_pct": 2.922,
+      "token_range": [
+        945,
+        1295
+      ]
+    },
+    {
+      "group": "(1.0, 2.0]",
+      "n": 290,
+      "failed": 22,
+      "rate_pct": 7.586,
+      "token_range": [
+        1295,
+        1369
+      ]
+    },
+    {
+      "group": "(2.0, inf]",
+      "n": 4,
+      "failed": 3,
+      "rate_pct": 75.0,
+      "token_range": [
+        6279,
+        16170
+      ]
+    }
+  ],
+  "aspect": [
+    {
+      "group": "(0.99, 1.25]",
+      "n": 452,
+      "failed": 28,
+      "rate_pct": 6.195,
+      "token_range": [
+        729,
+        1369
+      ]
+    },
+    {
+      "group": "(1.25, 1.5]",
+      "n": 2009,
+      "failed": 50,
+      "rate_pct": 2.489,
+      "token_range": [
+        888,
+        16170
+      ]
+    },
+    {
+      "group": "(1.5, 2.0]",
+      "n": 652,
+      "failed": 10,
+      "rate_pct": 1.534,
+      "token_range": [
+        666,
+        7597
+      ]
+    },
+    {
+      "group": "(2.0, 3.0]",
+      "n": 49,
+      "failed": 0,
+      "rate_pct": 0.0,
+      "token_range": [
+        444,
+        666
+      ]
+    },
+    {
+      "group": "(3.0, inf]",
+      "n": 4,
+      "failed": 0,
+      "rate_pct": 0.0,
+      "token_range": [
+        333,
+        444
+      ]
+    }
+  ],
+  "orientation": [
+    {
+      "group": "landscape",
+      "n": 2143,
+      "failed": 54,
+      "rate_pct": 2.52,
+      "token_range": [
+        407,
+        16170
+      ]
+    },
+    {
+      "group": "portrait",
+      "n": 743,
+      "failed": 13,
+      "rate_pct": 1.75,
+      "token_range": [
+        333,
+        7597
+      ]
+    },
+    {
+      "group": "square",
+      "n": 280,
+      "failed": 21,
+      "rate_pct": 7.5,
+      "token_range": [
+        729,
+        1369
+      ]
+    }
+  ],
+  "auc_larger_tokens_predict_nan": 0.6675637958532695,
+  "auc_stratified_bootstrap_95ci": [
+    0.6076794073778723,
+    0.7261773897601748
+  ],
+  "min_cost_matching": {
+    "pairs": 88,
+    "exact_grid": 86,
+    "max_distance": 1.713672886214773,
+    "metric": "sum_abs_log_width_height_ratio"
+  },
+  "exceptions": {
+    "failed_with_fewer_tokens_than_success_median": 23,
+    "success_with_more_tokens_than_failed_max": 0
+  }
+}

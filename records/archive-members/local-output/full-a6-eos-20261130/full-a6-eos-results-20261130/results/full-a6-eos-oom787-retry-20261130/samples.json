@@ -1,0 +1,67 @@
+{
+  "textvqa_val": [
+    {
+      "doc_id": 0,
+      "doc": {
+        "question_id": 35389,
+        "question": "what is written is red bold letters?",
+        "question_tokens": [
+          "what",
+          "is",
+          "written",
+          "is",
+          "red",
+          "bold",
+          "letters"
+        ],
+        "flickr_original_url": "https://c7.staticflickr.com/6/5574/14730160267_4e3765d2e3_o.jpg",
+        "flickr_300k_url": "https://c6.staticflickr.com/6/5574/14730160267_5e73322c08_z.jpg",
+        "answers": [
+          "massif",
+          "massif",
+          "massif",
+          "massif",
+          "massif",
+          "massif",
+          "massif",
+          "heinz",
+          "real digimedia corp",
+          "massif"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "M",
+          "MASSIF",
+          "A"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is written is red bold letters?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        0,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "MASSIF"
+        ]
+      ],
+      "filtered_resps": [
+        "MASSIF"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 35389,
+        "answer": "massif"
+      }
+    }
+  ]
+}

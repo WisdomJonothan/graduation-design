@@ -1,0 +1,66 @@
+{
+  "reference": {
+    "k_relative_rmse": 0.0,
+    "k_cosine": 1.0,
+    "attention_output_relative_rmse": 0.0,
+    "image_logit_mean_error": 0.0,
+    "image_logit_rms_error": 0.0,
+    "image_attention_mass": 0.04078065603971481
+  },
+  "main_only": {
+    "k_relative_rmse": 2.432604432106018,
+    "k_cosine": 0.2122649848461151,
+    "attention_output_relative_rmse": 3.6606099605560303,
+    "image_logit_mean_error": 7.153397560119629,
+    "image_logit_rms_error": 8.127631664276123,
+    "image_attention_mass": 0.9979948401451111
+  },
+  "main_plus_cmc": {
+    "k_relative_rmse": 0.9766320586204529,
+    "k_cosine": 0.5002890676259995,
+    "attention_output_relative_rmse": 2.5525026321411133,
+    "image_logit_mean_error": 5.320486783981323,
+    "image_logit_rms_error": 5.731767892837524,
+    "image_attention_mass": 0.8916950225830078
+  },
+  "no_activation_quant_plus_cmc": {
+    "k_relative_rmse": 0.4289037585258484,
+    "k_cosine": 0.9147535562515259,
+    "attention_output_relative_rmse": 0.11401334404945374,
+    "image_logit_mean_error": 0.09382184594869614,
+    "image_logit_rms_error": 0.704756110906601,
+    "image_attention_mass": 0.05523289926350117
+  },
+  "main_plus_dense_delta": {
+    "k_relative_rmse": 0.9025392234325409,
+    "k_cosine": 0.5522995591163635,
+    "attention_output_relative_rmse": 2.4720723628997803,
+    "image_logit_mean_error": 5.325042724609375,
+    "image_logit_rms_error": 5.724987268447876,
+    "image_attention_mass": 0.8769575655460358
+  },
+  "no_activation_quant_plus_dense_delta": {
+    "k_relative_rmse": 0.00826318608596921,
+    "k_cosine": 0.9999658763408661,
+    "attention_output_relative_rmse": 0.0025333648081868887,
+    "image_logit_mean_error": -0.0015155671280808747,
+    "image_logit_rms_error": 0.022987484000623226,
+    "image_attention_mass": 0.0407946202903986
+  },
+  "quantized_input_cmc": {
+    "k_relative_rmse": 0.8949711322784424,
+    "k_cosine": 0.5307921767234802,
+    "attention_output_relative_rmse": 2.4668198823928833,
+    "image_logit_mean_error": 5.576685428619385,
+    "image_logit_rms_error": 5.952863693237305,
+    "image_attention_mass": 0.8855780363082886
+  },
+  "quantized_input_dense_delta": {
+    "k_relative_rmse": 0.8157037198543549,
+    "k_cosine": 0.5796374976634979,
+    "attention_output_relative_rmse": 2.443883538246155,
+    "image_logit_mean_error": 5.7654807567596436,
+    "image_logit_rms_error": 6.1817028522491455,
+    "image_attention_mass": 0.8782303035259247
+  }
+}

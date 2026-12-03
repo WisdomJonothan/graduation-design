@@ -1,0 +1,879 @@
+{"active_scale_stats": {"text": {"elements": 442368, "nonfinite": 0, "zeros": 0, "negatives": 319, "nonzero_abs_le_1e-5": 0, "min_abs": 0.00457763671875}, "vision": {"elements": 442368, "nonfinite": 0, "zeros": 0, "negatives": 110, "nonzero_abs_le_1e-5": 0, "min_abs": 0.00124359130859375}}}
+auto_gptq is required for real quantization
+/homeB/wujiaheng/masquant-train-group64-20261203/cmc-attempts/20261203T033452137744Z/cmc.pt
+🚨 `multi_modal_mask` is part of Qwen2_5_VLTextModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in /homeC/wujiaheng/masquant-repro/author/masquant/models/modeling_qwen2_5_vl.py.
+You are attempting to use Flash Attention 2.0 with a model not initialized on GPU. Make sure to move the model to GPU after initializing it on CPU with `model.to('cuda')`.
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 22.17it/s]
+vocab size:  151643
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+You have video processor config saved in `preprocessor.json` file which is deprecated. Video processor configs should be saved in their own `video_preprocessor.json` file. You can rename the file or load and save the processor back which renames it automatically. Loading from `preprocessor.json` will be removed in v5.0.
+output_dir is: /homeB/wujiaheng/masquant-train-group64-20261203/cmc-attempts/20261203T033452137744Z/loader/qwen2.5-vl-3b-w4a4--1203-113508.009800-split_scales
+[2026-12-03 11:35:08 root](infer_mas.py 173): INFO Namespace(input_file=None, output_file=None, mode='infer', cache_dir='/homeC/wujiaheng/masquant-repro/author/masquant/cache', output_dir='/homeB/wujiaheng/masquant-train-group64-20261203/cmc-attempts/20261203T033452137744Z/loader/qwen2.5-vl-3b-w4a4--1203-113508.009800-split_scales', output_dir_postfix='', batch_size=1, model='/homeC/wujiaheng/masquant-repro/models/Qwen2.5-VL-3B-Instruct', scales_path='/homeB/wujiaheng/masquant-train-group64-20261203/attempts/full-20261203T023506578399Z/training/Qwen2.5-VL-3B-Instruct-2epochs-w4a4--1203-103513.888969-split_scales/mas_parameters.pth', attn_implementation='eager', net='qwen2.5-vl-3b', limit=-1, n_cali_samples=128, cali_data_type='vision-audio-only', n_samples=None, rank=0.2, quant_cmc=0, save_white_matrix_path='/homeB/wujiaheng/masquant-train-group64-20261203/cmc-attempts/20261203T033452137744Z/white.pt', save_low_rank_adapters='/homeB/wujiaheng/masquant-train-group64-20261203/cmc-attempts/20261203T033452137744Z/cmc.pt', abits=4, wbits=4, LR=True, quantize=False, eval_ppl=False, eval_sqnr=False, eval_omni_task=False, limit_multimodal=0.1, num_fewshot=0, tasks='', seed=2, tasks_multimodal='', multigpu=False, sqnr_result='outputs/sqnr_result.csv', ppl_result='outputs/ppl_result.csv', weight_quant_params={'n_bits': 4, 'per_channel_axes': [0], 'symmetric': True, 'dynamic_method': 'per_channel', 'group_size': 0, 'lwc': False, 'disable_zero_point': False}, act_quant_params={'n_bits': 4, 'per_channel_axes': [], 'symmetric': True, 'dynamic_method': 'per_token'}, q_quant_params={'n_bits': 4, 'per_channel_axes': [], 'symmetric': False, 'dynamic_method': 'per_token'}, k_quant_params={'n_bits': 4, 'per_channel_axes': [], 'symmetric': False, 'dynamic_method': 'per_token'}, v_quant_params={'n_bits': 4, 'per_channel_axes': [], 'symmetric': False, 'dynamic_method': 'per_token'}, p_quant_params={'n_bits': 16, 'metric': 'fix0to1'}, model_family='qwen2.5')
+act_scales_path:  /homeB/wujiaheng/masquant-train-group64-20261203/attempts/full-20261203T023506578399Z/training/Qwen2.5-VL-3B-Instruct-2epochs-w4a4--1203-103513.888969-split_scales/mas_parameters.pth, a_bit: 4, w_bit: 4
+load calibration from /homeC/wujiaheng/masquant-repro/author/masquant/cache/dataloader_qwen2.5_vision-only_128.cache
+Collecting activation stats:   0%|          | 0/128 [00:00<?, ?it/s]Collecting activation stats:   1%|          | 1/128 [00:06<13:53,  6.56s/it]Collecting activation stats:   2%|▏         | 2/128 [00:06<06:04,  2.89s/it]Collecting activation stats:   2%|▏         | 3/128 [00:07<03:32,  1.70s/it]Collecting activation stats:   3%|▎         | 4/128 [00:07<02:43,  1.32s/it]Collecting activation stats:   4%|▍         | 5/128 [00:08<01:56,  1.06it/s]Collecting activation stats:   5%|▍         | 6/128 [00:08<01:29,  1.36it/s]Collecting activation stats:   5%|▌         | 7/128 [00:08<01:11,  1.68it/s]Collecting activation stats:   6%|▋         | 8/128 [00:09<01:01,  1.96it/s]Collecting activation stats:   7%|▋         | 9/128 [00:09<00:56,  2.12it/s]Collecting activation stats:   8%|▊         | 10/128 [00:09<00:50,  2.35it/s]Collecting activation stats:   9%|▊         | 11/128 [00:10<00:46,  2.52it/s]Collecting activation stats:   9%|▉         | 12/128 [00:10<00:43,  2.67it/s]Collecting activation stats:  10%|█         | 13/128 [00:10<00:38,  2.97it/s]Collecting activation stats:  11%|█         | 14/128 [00:11<00:35,  3.20it/s]Collecting activation stats:  12%|█▏        | 15/128 [00:11<00:36,  3.10it/s]Collecting activation stats:  12%|█▎        | 16/128 [00:11<00:36,  3.10it/s]Collecting activation stats:  13%|█▎        | 17/128 [00:11<00:33,  3.35it/s]Collecting activation stats:  14%|█▍        | 18/128 [00:12<00:31,  3.52it/s]Collecting activation stats:  15%|█▍        | 19/128 [00:12<00:32,  3.38it/s]Collecting activation stats:  16%|█▌        | 20/128 [00:12<00:33,  3.27it/s]Collecting activation stats:  16%|█▋        | 21/128 [00:13<00:33,  3.15it/s]Collecting activation stats:  17%|█▋        | 22/128 [00:13<00:33,  3.18it/s]Collecting activation stats:  18%|█▊        | 23/128 [00:13<00:34,  3.04it/s]Collecting activation stats:  19%|█▉        | 24/128 [00:14<00:32,  3.24it/s]Collecting activation stats:  20%|█▉        | 25/128 [00:14<00:31,  3.32it/s]Collecting activation stats:  20%|██        | 26/128 [00:14<00:31,  3.28it/s]Collecting activation stats:  21%|██        | 27/128 [00:15<00:31,  3.18it/s]Collecting activation stats:  22%|██▏       | 28/128 [00:15<00:29,  3.36it/s]Collecting activation stats:  23%|██▎       | 29/128 [00:15<00:29,  3.36it/s]Collecting activation stats:  23%|██▎       | 30/128 [00:15<00:29,  3.36it/s]Collecting activation stats:  24%|██▍       | 31/128 [00:16<00:29,  3.34it/s]Collecting activation stats:  25%|██▌       | 32/128 [00:16<00:30,  3.13it/s]Collecting activation stats:  26%|██▌       | 33/128 [00:16<00:28,  3.37it/s]Collecting activation stats:  27%|██▋       | 34/128 [00:17<00:26,  3.57it/s]Collecting activation stats:  27%|██▋       | 35/128 [00:17<00:27,  3.41it/s]Collecting activation stats:  28%|██▊       | 36/128 [00:17<00:27,  3.29it/s]Collecting activation stats:  29%|██▉       | 37/128 [00:17<00:26,  3.40it/s]Collecting activation stats:  30%|██▉       | 38/128 [00:18<00:26,  3.34it/s]Collecting activation stats:  30%|███       | 39/128 [00:18<00:25,  3.50it/s]Collecting activation stats:  31%|███▏      | 40/128 [00:18<00:27,  3.22it/s]Collecting activation stats:  32%|███▏      | 41/128 [00:19<00:27,  3.15it/s]Collecting activation stats:  33%|███▎      | 42/128 [00:19<00:27,  3.13it/s]Collecting activation stats:  34%|███▎      | 43/128 [00:19<00:26,  3.23it/s]Collecting activation stats:  34%|███▍      | 44/128 [00:20<00:24,  3.47it/s]Collecting activation stats:  35%|███▌      | 45/128 [00:20<00:24,  3.35it/s]Collecting activation stats:  36%|███▌      | 46/128 [00:20<00:25,  3.25it/s]Collecting activation stats:  37%|███▋      | 47/128 [00:21<00:25,  3.22it/s]Collecting activation stats:  38%|███▊      | 48/128 [00:21<00:23,  3.37it/s]Collecting activation stats:  38%|███▊      | 49/128 [00:21<00:23,  3.33it/s]Collecting activation stats:  39%|███▉      | 50/128 [00:21<00:24,  3.20it/s]Collecting activation stats:  40%|███▉      | 51/128 [00:22<00:25,  3.06it/s]Collecting activation stats:  41%|████      | 52/128 [00:22<00:25,  3.02it/s]Collecting activation stats:  41%|████▏     | 53/128 [00:22<00:24,  3.06it/s]Collecting activation stats:  42%|████▏     | 54/128 [00:23<00:23,  3.17it/s]Collecting activation stats:  43%|████▎     | 55/128 [00:23<00:22,  3.24it/s]Collecting activation stats:  44%|████▍     | 56/128 [00:23<00:20,  3.49it/s]Collecting activation stats:  45%|████▍     | 57/128 [00:24<00:20,  3.38it/s]Collecting activation stats:  45%|████▌     | 58/128 [00:24<00:20,  3.38it/s]Collecting activation stats:  46%|████▌     | 59/128 [00:24<00:19,  3.47it/s]Collecting activation stats:  47%|████▋     | 60/128 [00:24<00:19,  3.46it/s]Collecting activation stats:  48%|████▊     | 61/128 [00:25<00:19,  3.42it/s]Collecting activation stats:  48%|████▊     | 62/128 [00:25<00:19,  3.41it/s]Collecting activation stats:  49%|████▉     | 63/128 [00:25<00:19,  3.30it/s]Collecting activation stats:  50%|█████     | 64/128 [00:26<00:19,  3.22it/s]Collecting activation stats:  51%|█████     | 65/128 [00:26<00:20,  3.06it/s]Collecting activation stats:  52%|█████▏    | 66/128 [00:26<00:19,  3.17it/s]Collecting activation stats:  52%|█████▏    | 67/128 [00:27<00:19,  3.18it/s]Collecting activation stats:  53%|█████▎    | 68/128 [00:27<00:18,  3.26it/s]Collecting activation stats:  54%|█████▍    | 69/128 [00:27<00:16,  3.50it/s]Collecting activation stats:  55%|█████▍    | 70/128 [00:28<00:16,  3.46it/s]Collecting activation stats:  55%|█████▌    | 71/128 [00:28<00:16,  3.44it/s]Collecting activation stats:  56%|█████▋    | 72/128 [00:28<00:15,  3.68it/s]Collecting activation stats:  57%|█████▋    | 73/128 [00:28<00:15,  3.46it/s]Collecting activation stats:  58%|█████▊    | 74/128 [00:29<00:15,  3.38it/s]Collecting activation stats:  59%|█████▊    | 75/128 [00:29<00:15,  3.32it/s]Collecting activation stats:  59%|█████▉    | 76/128 [00:29<00:16,  3.19it/s]Collecting activation stats:  60%|██████    | 77/128 [00:30<00:16,  3.17it/s]Collecting activation stats:  61%|██████    | 78/128 [00:30<00:14,  3.42it/s]Collecting activation stats:  62%|██████▏   | 79/128 [00:30<00:15,  3.14it/s]Collecting activation stats:  62%|██████▎   | 80/128 [00:31<00:14,  3.32it/s]Collecting activation stats:  63%|██████▎   | 81/128 [00:31<00:14,  3.33it/s]Collecting activation stats:  64%|██████▍   | 82/128 [00:31<00:13,  3.37it/s]Collecting activation stats:  65%|██████▍   | 83/128 [00:31<00:13,  3.35it/s]Collecting activation stats:  66%|██████▌   | 84/128 [00:32<00:12,  3.57it/s]Collecting activation stats:  66%|██████▋   | 85/128 [00:32<00:12,  3.45it/s]Collecting activation stats:  67%|██████▋   | 86/128 [00:32<00:12,  3.34it/s]Collecting activation stats:  68%|██████▊   | 87/128 [00:33<00:12,  3.22it/s]Collecting activation stats:  69%|██████▉   | 88/128 [00:33<00:12,  3.15it/s]Collecting activation stats:  70%|██████▉   | 89/128 [00:33<00:12,  3.18it/s]Collecting activation stats:  70%|███████   | 90/128 [00:34<00:11,  3.21it/s]Collecting activation stats:  71%|███████   | 91/128 [00:34<00:11,  3.10it/s]Collecting activation stats:  72%|███████▏  | 92/128 [00:34<00:10,  3.35it/s]Collecting activation stats:  73%|███████▎  | 93/128 [00:35<00:10,  3.24it/s]Collecting activation stats:  73%|███████▎  | 94/128 [00:35<00:10,  3.16it/s]Collecting activation stats:  74%|███████▍  | 95/128 [00:35<00:09,  3.32it/s]Collecting activation stats:  75%|███████▌  | 96/128 [00:36<00:10,  2.93it/s]Collecting activation stats:  76%|███████▌  | 97/128 [00:36<00:10,  3.01it/s]Collecting activation stats:  77%|███████▋  | 98/128 [00:36<00:09,  3.07it/s]Collecting activation stats:  77%|███████▋  | 99/128 [00:36<00:09,  3.11it/s]Collecting activation stats:  78%|███████▊  | 100/128 [00:37<00:08,  3.14it/s]Collecting activation stats:  79%|███████▉  | 101/128 [00:37<00:08,  3.20it/s]Collecting activation stats:  80%|███████▉  | 102/128 [00:37<00:08,  3.24it/s]Collecting activation stats:  80%|████████  | 103/128 [00:38<00:07,  3.21it/s]Collecting activation stats:  81%|████████▏ | 104/128 [00:38<00:07,  3.17it/s]Collecting activation stats:  82%|████████▏ | 105/128 [00:38<00:07,  3.17it/s]Collecting activation stats:  83%|████████▎ | 106/128 [00:39<00:06,  3.24it/s]Collecting activation stats:  84%|████████▎ | 107/128 [00:39<00:06,  3.49it/s]Collecting activation stats:  84%|████████▍ | 108/128 [00:39<00:05,  3.45it/s]Collecting activation stats:  85%|████████▌ | 109/128 [00:39<00:05,  3.39it/s]Collecting activation stats:  86%|████████▌ | 110/128 [00:40<00:05,  3.24it/s]Collecting activation stats:  87%|████████▋ | 111/128 [00:40<00:05,  3.27it/s]Collecting activation stats:  88%|████████▊ | 112/128 [00:40<00:04,  3.22it/s]Collecting activation stats:  88%|████████▊ | 113/128 [00:41<00:04,  3.17it/s]Collecting activation stats:  89%|████████▉ | 114/128 [00:41<00:04,  3.23it/s]Collecting activation stats:  90%|████████▉ | 115/128 [00:41<00:04,  3.21it/s]Collecting activation stats:  91%|█████████ | 116/128 [00:42<00:03,  3.41it/s]Collecting activation stats:  91%|█████████▏| 117/128 [00:42<00:03,  3.39it/s]Collecting activation stats:  92%|█████████▏| 118/128 [00:42<00:03,  3.29it/s]Collecting activation stats:  93%|█████████▎| 119/128 [00:43<00:02,  3.36it/s]Collecting activation stats:  94%|█████████▍| 120/128 [00:43<00:02,  3.71it/s]Collecting activation stats:  95%|█████████▍| 121/128 [00:43<00:01,  3.60it/s]Collecting activation stats:  95%|█████████▌| 122/128 [00:43<00:01,  3.51it/s]Collecting activation stats:  96%|█████████▌| 123/128 [00:44<00:01,  3.69it/s]Collecting activation stats:  97%|█████████▋| 124/128 [00:44<00:01,  3.46it/s]Collecting activation stats:  98%|█████████▊| 125/128 [00:44<00:00,  3.40it/s]Collecting activation stats:  98%|█████████▊| 126/128 [00:45<00:00,  3.40it/s]Collecting activation stats:  99%|█████████▉| 127/128 [00:45<00:00,  3.37it/s]Collecting activation stats: 100%|██████████| 128/128 [00:45<00:00,  3.59it/s]Collecting activation stats: 100%|██████████| 128/128 [00:45<00:00,  2.81it/s]
+gen whtie matrix:  model.language_model.layers.0.self_attn.q_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.0.self_attn.k_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.0.self_attn.v_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.0.self_attn.o_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.0.mlp.gate_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.0.mlp.up_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.1.self_attn.q_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.1.self_attn.k_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.1.self_attn.v_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.1.self_attn.o_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.1.mlp.gate_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.1.mlp.up_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.2.self_attn.q_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.2.self_attn.k_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.2.self_attn.v_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.2.self_attn.o_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.2.mlp.gate_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.2.mlp.up_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.3.self_attn.q_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.3.self_attn.k_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.3.self_attn.v_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.3.self_attn.o_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.3.mlp.gate_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.3.mlp.up_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.4.self_attn.q_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.4.self_attn.k_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.4.self_attn.v_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.4.self_attn.o_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.4.mlp.gate_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.4.mlp.up_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.5.self_attn.q_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.5.self_attn.k_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.5.self_attn.v_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.5.self_attn.o_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.5.mlp.gate_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.5.mlp.up_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.6.self_attn.q_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.6.self_attn.k_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.6.self_attn.v_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.6.self_attn.o_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.6.mlp.gate_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.6.mlp.up_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.7.self_attn.q_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.7.self_attn.k_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.7.self_attn.v_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.7.self_attn.o_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.7.mlp.gate_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.7.mlp.up_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.8.self_attn.q_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.8.self_attn.k_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.8.self_attn.v_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.8.self_attn.o_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.8.mlp.gate_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.8.mlp.up_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.9.self_attn.q_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.9.self_attn.k_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.9.self_attn.v_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.9.self_attn.o_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.9.mlp.gate_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.9.mlp.up_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.10.self_attn.q_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.10.self_attn.k_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.10.self_attn.v_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.10.self_attn.o_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.10.mlp.gate_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.10.mlp.up_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.11.self_attn.q_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.11.self_attn.k_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.11.self_attn.v_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.11.self_attn.o_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.11.mlp.gate_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.11.mlp.up_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.12.self_attn.q_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.12.self_attn.k_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.12.self_attn.v_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.12.self_attn.o_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.12.mlp.gate_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.12.mlp.up_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.13.self_attn.q_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.13.self_attn.k_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.13.self_attn.v_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.13.self_attn.o_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.13.mlp.gate_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.13.mlp.up_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.14.self_attn.q_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.14.self_attn.k_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.14.self_attn.v_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.14.self_attn.o_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.14.mlp.gate_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.14.mlp.up_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.15.self_attn.q_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.15.self_attn.k_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.15.self_attn.v_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.15.self_attn.o_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.15.mlp.gate_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.15.mlp.up_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.16.self_attn.q_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.16.self_attn.k_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.16.self_attn.v_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.16.self_attn.o_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.16.mlp.gate_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.16.mlp.up_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.17.self_attn.q_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.17.self_attn.k_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.17.self_attn.v_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.17.self_attn.o_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.17.mlp.gate_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.17.mlp.up_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.18.self_attn.q_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.18.self_attn.k_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.18.self_attn.v_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.18.self_attn.o_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.18.mlp.gate_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.18.mlp.up_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.19.self_attn.q_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.19.self_attn.k_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.19.self_attn.v_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.19.self_attn.o_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.19.mlp.gate_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.19.mlp.up_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.20.self_attn.q_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.20.self_attn.k_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.20.self_attn.v_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.20.self_attn.o_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.20.mlp.gate_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.20.mlp.up_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.21.self_attn.q_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.21.self_attn.k_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.21.self_attn.v_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.21.self_attn.o_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.21.mlp.gate_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.21.mlp.up_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.22.self_attn.q_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.22.self_attn.k_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.22.self_attn.v_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.22.self_attn.o_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.22.mlp.gate_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.22.mlp.up_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.23.self_attn.q_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.23.self_attn.k_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.23.self_attn.v_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.23.self_attn.o_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.23.mlp.gate_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.23.mlp.up_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.24.self_attn.q_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.24.self_attn.k_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.24.self_attn.v_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.24.self_attn.o_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.24.mlp.gate_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.24.mlp.up_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.25.self_attn.q_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.25.self_attn.k_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.25.self_attn.v_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.25.self_attn.o_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.25.mlp.gate_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.25.mlp.up_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.26.self_attn.q_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.26.self_attn.k_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.26.self_attn.v_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.26.self_attn.o_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.26.mlp.gate_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.26.mlp.up_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.27.self_attn.q_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.27.self_attn.k_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.27.self_attn.v_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.27.self_attn.o_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.27.mlp.gate_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.27.mlp.up_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.28.self_attn.q_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.28.self_attn.k_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.28.self_attn.v_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.28.self_attn.o_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.28.mlp.gate_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.28.mlp.up_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.29.self_attn.q_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.29.self_attn.k_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.29.self_attn.v_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.29.self_attn.o_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.29.mlp.gate_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.29.mlp.up_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.30.self_attn.q_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.30.self_attn.k_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.30.self_attn.v_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.30.self_attn.o_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.30.mlp.gate_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.30.mlp.up_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.31.self_attn.q_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.31.self_attn.k_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.31.self_attn.v_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.31.self_attn.o_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.31.mlp.gate_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.31.mlp.up_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.32.self_attn.q_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.32.self_attn.k_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.32.self_attn.v_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.32.self_attn.o_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.32.mlp.gate_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.32.mlp.up_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.33.self_attn.q_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.33.self_attn.k_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.33.self_attn.v_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.33.self_attn.o_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.33.mlp.gate_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.33.mlp.up_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.34.self_attn.q_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.34.self_attn.k_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.34.self_attn.v_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.34.self_attn.o_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.34.mlp.gate_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.34.mlp.up_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.35.self_attn.q_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.35.self_attn.k_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.35.self_attn.v_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.35.self_attn.o_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.35.mlp.gate_proj torch.Size([2048, 2048])
+gen whtie matrix:  model.language_model.layers.35.mlp.up_proj torch.Size([2048, 2048])
+low rank decomposition:  model.language_model.layers.0.self_attn.q_proj
+[model.language_model.layers.0.self_attn.q_proj] Effective Rank: 0.30806591057460886
+矩阵重构误差:  1.1772150956240328e-05
+low rank decomposition:  model.language_model.layers.0.self_attn.k_proj
+[model.language_model.layers.0.self_attn.k_proj] Effective Rank: 0.6831594996152983
+矩阵重构误差:  4.8048139556865316e-05
+low rank decomposition:  model.language_model.layers.0.self_attn.v_proj
+[model.language_model.layers.0.self_attn.v_proj] Effective Rank: 0.699128732809548
+矩阵重构误差:  -1.4034064893539388e-05
+low rank decomposition:  model.language_model.layers.0.self_attn.o_proj
+[model.language_model.layers.0.self_attn.o_proj] Effective Rank: 0.4236580675669259
+矩阵重构误差:  -3.7310512643032467e-06
+low rank decomposition:  model.language_model.layers.0.mlp.gate_proj
+[model.language_model.layers.0.mlp.gate_proj] Effective Rank: 0.44581226525013307
+矩阵重构误差:  5.232639461677876e-06
+low rank decomposition:  model.language_model.layers.0.mlp.up_proj
+[model.language_model.layers.0.mlp.up_proj] Effective Rank: 0.4586703369050402
+矩阵重构误差:  2.541338143878255e-06
+low rank decomposition:  model.language_model.layers.1.self_attn.q_proj
+[model.language_model.layers.1.self_attn.q_proj] Effective Rank: 0.26613369681676424
+矩阵重构误差:  -1.7286116979936026e-05
+low rank decomposition:  model.language_model.layers.1.self_attn.k_proj
+[model.language_model.layers.1.self_attn.k_proj] Effective Rank: 0.5509403872616011
+矩阵重构误差:  -7.933077872297563e-05
+low rank decomposition:  model.language_model.layers.1.self_attn.v_proj
+[model.language_model.layers.1.self_attn.v_proj] Effective Rank: 0.7387974810912835
+矩阵重构误差:  1.674981322034802e-05
+low rank decomposition:  model.language_model.layers.1.self_attn.o_proj
+[model.language_model.layers.1.self_attn.o_proj] Effective Rank: 0.3709503534233511
+矩阵重构误差:  4.249058063985489e-06
+low rank decomposition:  model.language_model.layers.1.mlp.gate_proj
+[model.language_model.layers.1.mlp.gate_proj] Effective Rank: 0.22445654406577656
+矩阵重构误差:  -9.515349800009055e-07
+low rank decomposition:  model.language_model.layers.1.mlp.up_proj
+[model.language_model.layers.1.mlp.up_proj] Effective Rank: 0.2039860366486613
+矩阵重构误差:  3.6607718473726367e-06
+low rank decomposition:  model.language_model.layers.2.self_attn.q_proj
+[model.language_model.layers.2.self_attn.q_proj] Effective Rank: 0.3144207597526199
+矩阵重构误差:  -5.228956462389914e-07
+low rank decomposition:  model.language_model.layers.2.self_attn.k_proj
+[model.language_model.layers.2.self_attn.k_proj] Effective Rank: 0.6092877656554593
+矩阵重构误差:  -8.25084989930883e-05
+low rank decomposition:  model.language_model.layers.2.self_attn.v_proj
+[model.language_model.layers.2.self_attn.v_proj] Effective Rank: 0.7718942796670906
+矩阵重构误差:  -1.606905564231546e-05
+low rank decomposition:  model.language_model.layers.2.self_attn.o_proj
+[model.language_model.layers.2.self_attn.o_proj] Effective Rank: 0.4112915717044359
+矩阵重构误差:  -6.295739771637154e-07
+low rank decomposition:  model.language_model.layers.2.mlp.gate_proj
+[model.language_model.layers.2.mlp.gate_proj] Effective Rank: 0.30656142626661964
+矩阵重构误差:  1.9754496634784982e-07
+low rank decomposition:  model.language_model.layers.2.mlp.up_proj
+[model.language_model.layers.2.mlp.up_proj] Effective Rank: 0.36659518222025705
+矩阵重构误差:  1.4474081417905836e-06
+low rank decomposition:  model.language_model.layers.3.self_attn.q_proj
+[model.language_model.layers.3.self_attn.q_proj] Effective Rank: 0.3646981335070225
+矩阵重构误差:  1.140020243743017e-05
+low rank decomposition:  model.language_model.layers.3.self_attn.k_proj
+[model.language_model.layers.3.self_attn.k_proj] Effective Rank: 0.3557295502692017
+矩阵重构误差:  2.309004886721342e-05
+low rank decomposition:  model.language_model.layers.3.self_attn.v_proj
+[model.language_model.layers.3.self_attn.v_proj] Effective Rank: 0.7457712186867279
+矩阵重构误差:  1.6254935635710067e-05
+low rank decomposition:  model.language_model.layers.3.self_attn.o_proj
+[model.language_model.layers.3.self_attn.o_proj] Effective Rank: 0.3637949939502812
+矩阵重构误差:  8.51227080550464e-06
+low rank decomposition:  model.language_model.layers.3.mlp.gate_proj
+[model.language_model.layers.3.mlp.gate_proj] Effective Rank: 0.3999437394216461
+矩阵重构误差:  -4.757526826376681e-06
+low rank decomposition:  model.language_model.layers.3.mlp.up_proj
+[model.language_model.layers.3.mlp.up_proj] Effective Rank: 0.4566762848934814
+矩阵重构误差:  -3.557204832967357e-07
+low rank decomposition:  model.language_model.layers.4.self_attn.q_proj
+[model.language_model.layers.4.self_attn.q_proj] Effective Rank: 0.33644786983883745
+矩阵重构误差:  1.037963685504937e-05
+low rank decomposition:  model.language_model.layers.4.self_attn.k_proj
+[model.language_model.layers.4.self_attn.k_proj] Effective Rank: 0.5814505739736453
+矩阵重构误差:  1.0945294351984076e-05
+low rank decomposition:  model.language_model.layers.4.self_attn.v_proj
+[model.language_model.layers.4.self_attn.v_proj] Effective Rank: 0.7761030347298808
+矩阵重构误差:  2.1392012585820266e-05
+low rank decomposition:  model.language_model.layers.4.self_attn.o_proj
+[model.language_model.layers.4.self_attn.o_proj] Effective Rank: 0.33953524921334866
+矩阵重构误差:  8.43273693236117e-06
+low rank decomposition:  model.language_model.layers.4.mlp.gate_proj
+[model.language_model.layers.4.mlp.gate_proj] Effective Rank: 0.38766039289592097
+矩阵重构误差:  -2.4010622005529493e-06
+low rank decomposition:  model.language_model.layers.4.mlp.up_proj
+[model.language_model.layers.4.mlp.up_proj] Effective Rank: 0.4396044910165852
+矩阵重构误差:  -3.4502144583675015e-06
+low rank decomposition:  model.language_model.layers.5.self_attn.q_proj
+[model.language_model.layers.5.self_attn.q_proj] Effective Rank: 0.25604488512683377
+矩阵重构误差:  1.1191415066632843e-05
+low rank decomposition:  model.language_model.layers.5.self_attn.k_proj
+[model.language_model.layers.5.self_attn.k_proj] Effective Rank: 0.5694659517704351
+矩阵重构误差:  -2.3521841557697288e-05
+low rank decomposition:  model.language_model.layers.5.self_attn.v_proj
+[model.language_model.layers.5.self_attn.v_proj] Effective Rank: 0.7464473635149842
+矩阵重构误差:  -1.3572785912577033e-05
+low rank decomposition:  model.language_model.layers.5.self_attn.o_proj
+[model.language_model.layers.5.self_attn.o_proj] Effective Rank: 0.029225348220642197
+矩阵重构误差:  -2.13403555872359e-06
+low rank decomposition:  model.language_model.layers.5.mlp.gate_proj
+[model.language_model.layers.5.mlp.gate_proj] Effective Rank: 0.3861529698325758
+矩阵重构误差:  3.4047307785055794e-06
+low rank decomposition:  model.language_model.layers.5.mlp.up_proj
+[model.language_model.layers.5.mlp.up_proj] Effective Rank: 0.5075287079633201
+矩阵重构误差:  3.3677808441993523e-06
+low rank decomposition:  model.language_model.layers.6.self_attn.q_proj
+[model.language_model.layers.6.self_attn.q_proj] Effective Rank: 0.35116757721858693
+矩阵重构误差:  3.7129463905619483e-06
+low rank decomposition:  model.language_model.layers.6.self_attn.k_proj
+[model.language_model.layers.6.self_attn.k_proj] Effective Rank: 0.6533106741192907
+矩阵重构误差:  -0.00017508614125871642
+low rank decomposition:  model.language_model.layers.6.self_attn.v_proj
+[model.language_model.layers.6.self_attn.v_proj] Effective Rank: 0.7932968566465989
+矩阵重构误差:  -5.333711363546308e-05
+low rank decomposition:  model.language_model.layers.6.self_attn.o_proj
+[model.language_model.layers.6.self_attn.o_proj] Effective Rank: 0.26405046444430447
+矩阵重构误差:  -1.788484509272901e-05
+low rank decomposition:  model.language_model.layers.6.mlp.gate_proj
+[model.language_model.layers.6.mlp.gate_proj] Effective Rank: 0.48697428536078674
+矩阵重构误差:  7.87616603258053e-06
+low rank decomposition:  model.language_model.layers.6.mlp.up_proj
+[model.language_model.layers.6.mlp.up_proj] Effective Rank: 0.5265775760618409
+矩阵重构误差:  -4.30192709036812e-06
+low rank decomposition:  model.language_model.layers.7.self_attn.q_proj
+[model.language_model.layers.7.self_attn.q_proj] Effective Rank: 0.38405626479854704
+矩阵重构误差:  -2.8975599438052018e-05
+low rank decomposition:  model.language_model.layers.7.self_attn.k_proj
+[model.language_model.layers.7.self_attn.k_proj] Effective Rank: 0.6141501975980788
+矩阵重构误差:  6.738277383953607e-05
+low rank decomposition:  model.language_model.layers.7.self_attn.v_proj
+[model.language_model.layers.7.self_attn.v_proj] Effective Rank: 0.7905421430767512
+矩阵重构误差:  6.330035061589021e-05
+low rank decomposition:  model.language_model.layers.7.self_attn.o_proj
+[model.language_model.layers.7.self_attn.o_proj] Effective Rank: 0.2794726274096466
+矩阵重构误差:  1.2598505984092748e-05
+low rank decomposition:  model.language_model.layers.7.mlp.gate_proj
+[model.language_model.layers.7.mlp.gate_proj] Effective Rank: 0.5171016161261917
+矩阵重构误差:  -7.414010956327883e-07
+low rank decomposition:  model.language_model.layers.7.mlp.up_proj
+[model.language_model.layers.7.mlp.up_proj] Effective Rank: 0.5312168171734948
+矩阵重构误差:  -8.601675050588984e-06
+low rank decomposition:  model.language_model.layers.8.self_attn.q_proj
+[model.language_model.layers.8.self_attn.q_proj] Effective Rank: 0.41160930214234365
+矩阵重构误差:  -1.6589181197253016e-05
+low rank decomposition:  model.language_model.layers.8.self_attn.k_proj
+[model.language_model.layers.8.self_attn.k_proj] Effective Rank: 0.7325003539273227
+矩阵重构误差:  -1.3663919855063817e-05
+low rank decomposition:  model.language_model.layers.8.self_attn.v_proj
+[model.language_model.layers.8.self_attn.v_proj] Effective Rank: 0.8056652415727911
+矩阵重构误差:  3.860624555747416e-06
+low rank decomposition:  model.language_model.layers.8.self_attn.o_proj
+[model.language_model.layers.8.self_attn.o_proj] Effective Rank: 0.3314736677357401
+矩阵重构误差:  1.1924171964099757e-06
+low rank decomposition:  model.language_model.layers.8.mlp.gate_proj
+[model.language_model.layers.8.mlp.gate_proj] Effective Rank: 0.47409909104431763
+矩阵重构误差:  3.495480493395492e-07
+low rank decomposition:  model.language_model.layers.8.mlp.up_proj
+[model.language_model.layers.8.mlp.up_proj] Effective Rank: 0.5530766256008488
+矩阵重构误差:  -3.3925439380650962e-06
+low rank decomposition:  model.language_model.layers.9.self_attn.q_proj
+[model.language_model.layers.9.self_attn.q_proj] Effective Rank: 0.41945331772720756
+矩阵重构误差:  -2.564637953249921e-05
+low rank decomposition:  model.language_model.layers.9.self_attn.k_proj
+[model.language_model.layers.9.self_attn.k_proj] Effective Rank: 0.7310174259633283
+矩阵重构误差:  0.0001179435970552759
+low rank decomposition:  model.language_model.layers.9.self_attn.v_proj
+[model.language_model.layers.9.self_attn.v_proj] Effective Rank: 0.8155524845032859
+矩阵重构误差:  7.973334987915925e-05
+low rank decomposition:  model.language_model.layers.9.self_attn.o_proj
+[model.language_model.layers.9.self_attn.o_proj] Effective Rank: 0.34038501431185325
+矩阵重构误差:  1.3435187538768736e-07
+low rank decomposition:  model.language_model.layers.9.mlp.gate_proj
+[model.language_model.layers.9.mlp.gate_proj] Effective Rank: 0.4735502757201692
+矩阵重构误差:  7.020636615176193e-06
+low rank decomposition:  model.language_model.layers.9.mlp.up_proj
+[model.language_model.layers.9.mlp.up_proj] Effective Rank: 0.5567838667428745
+矩阵重构误差:  3.5544148891724033e-06
+low rank decomposition:  model.language_model.layers.10.self_attn.q_proj
+[model.language_model.layers.10.self_attn.q_proj] Effective Rank: 0.3957808401410586
+矩阵重构误差:  7.13487437140952e-06
+low rank decomposition:  model.language_model.layers.10.self_attn.k_proj
+[model.language_model.layers.10.self_attn.k_proj] Effective Rank: 0.7372098911727598
+矩阵重构误差:  -7.269678168054974e-05
+low rank decomposition:  model.language_model.layers.10.self_attn.v_proj
+[model.language_model.layers.10.self_attn.v_proj] Effective Rank: 0.8033529613643843
+矩阵重构误差:  -6.90333850342098e-05
+low rank decomposition:  model.language_model.layers.10.self_attn.o_proj
+[model.language_model.layers.10.self_attn.o_proj] Effective Rank: 0.3748112171274486
+矩阵重构误差:  -7.636536416686807e-06
+low rank decomposition:  model.language_model.layers.10.mlp.gate_proj
+[model.language_model.layers.10.mlp.gate_proj] Effective Rank: 0.5043710059891418
+矩阵重构误差:  7.068504815403614e-06
+low rank decomposition:  model.language_model.layers.10.mlp.up_proj
+[model.language_model.layers.10.mlp.up_proj] Effective Rank: 0.6013201349498887
+矩阵重构误差:  7.157578882372648e-08
+low rank decomposition:  model.language_model.layers.11.self_attn.q_proj
+[model.language_model.layers.11.self_attn.q_proj] Effective Rank: 0.39412427429825736
+矩阵重构误差:  4.481023987405449e-06
+low rank decomposition:  model.language_model.layers.11.self_attn.k_proj
+[model.language_model.layers.11.self_attn.k_proj] Effective Rank: 0.7179799276175814
+矩阵重构误差:  7.147152581758759e-05
+low rank decomposition:  model.language_model.layers.11.self_attn.v_proj
+[model.language_model.layers.11.self_attn.v_proj] Effective Rank: 0.8141691694719869
+矩阵重构误差:  -3.952054750905922e-05
+low rank decomposition:  model.language_model.layers.11.self_attn.o_proj
+[model.language_model.layers.11.self_attn.o_proj] Effective Rank: 0.36091297996057825
+矩阵重构误差:  7.559508350082451e-06
+low rank decomposition:  model.language_model.layers.11.mlp.gate_proj
+[model.language_model.layers.11.mlp.gate_proj] Effective Rank: 0.5209108916931023
+矩阵重构误差:  -1.8355852495924218e-07
+low rank decomposition:  model.language_model.layers.11.mlp.up_proj
+[model.language_model.layers.11.mlp.up_proj] Effective Rank: 0.6242025959990988
+矩阵重构误差:  -1.1574914324894868e-06
+low rank decomposition:  model.language_model.layers.12.self_attn.q_proj
+[model.language_model.layers.12.self_attn.q_proj] Effective Rank: 0.4130675485137421
+矩阵重构误差:  1.5674819335751995e-05
+low rank decomposition:  model.language_model.layers.12.self_attn.k_proj
+[model.language_model.layers.12.self_attn.k_proj] Effective Rank: 0.7055463821028889
+矩阵重构误差:  -8.982223865425481e-05
+low rank decomposition:  model.language_model.layers.12.self_attn.v_proj
+[model.language_model.layers.12.self_attn.v_proj] Effective Rank: 0.8165176912758398
+矩阵重构误差:  -3.866575527358338e-05
+low rank decomposition:  model.language_model.layers.12.self_attn.o_proj
+[model.language_model.layers.12.self_attn.o_proj] Effective Rank: 0.38408874358943285
+矩阵重构误差:  7.363909903442572e-06
+low rank decomposition:  model.language_model.layers.12.mlp.gate_proj
+[model.language_model.layers.12.mlp.gate_proj] Effective Rank: 0.5360805774021509
+矩阵重构误差:  1.053571132015667e-05
+low rank decomposition:  model.language_model.layers.12.mlp.up_proj
+[model.language_model.layers.12.mlp.up_proj] Effective Rank: 0.612675650267122
+矩阵重构误差:  -2.2147185509239337e-06
+low rank decomposition:  model.language_model.layers.13.self_attn.q_proj
+[model.language_model.layers.13.self_attn.q_proj] Effective Rank: 0.4023598827700482
+矩阵重构误差:  -1.3641262250737375e-05
+low rank decomposition:  model.language_model.layers.13.self_attn.k_proj
+[model.language_model.layers.13.self_attn.k_proj] Effective Rank: 0.7391818329314578
+矩阵重构误差:  -2.5080557031932906e-05
+low rank decomposition:  model.language_model.layers.13.self_attn.v_proj
+[model.language_model.layers.13.self_attn.v_proj] Effective Rank: 0.780155215170235
+矩阵重构误差:  -8.19625369932666e-05
+low rank decomposition:  model.language_model.layers.13.self_attn.o_proj
+[model.language_model.layers.13.self_attn.o_proj] Effective Rank: 0.3365024077368769
+矩阵重构误差:  4.757218851008569e-06
+low rank decomposition:  model.language_model.layers.13.mlp.gate_proj
+[model.language_model.layers.13.mlp.gate_proj] Effective Rank: 0.6079805249674838
+矩阵重构误差:  -6.2954196678684275e-06
+low rank decomposition:  model.language_model.layers.13.mlp.up_proj
+[model.language_model.layers.13.mlp.up_proj] Effective Rank: 0.6258247702009037
+矩阵重构误差:  -3.274238131161571e-07
+low rank decomposition:  model.language_model.layers.14.self_attn.q_proj
+[model.language_model.layers.14.self_attn.q_proj] Effective Rank: 0.41207630740307294
+矩阵重构误差:  4.3067328096172165e-06
+low rank decomposition:  model.language_model.layers.14.self_attn.k_proj
+[model.language_model.layers.14.self_attn.k_proj] Effective Rank: 0.7488124129464214
+矩阵重构误差:  -3.105800414946994e-07
+low rank decomposition:  model.language_model.layers.14.self_attn.v_proj
+[model.language_model.layers.14.self_attn.v_proj] Effective Rank: 0.8295072773705289
+矩阵重构误差:  -6.584470452045935e-05
+low rank decomposition:  model.language_model.layers.14.self_attn.o_proj
+[model.language_model.layers.14.self_attn.o_proj] Effective Rank: 0.3156463910006138
+矩阵重构误差:  -9.128445899461206e-06
+low rank decomposition:  model.language_model.layers.14.mlp.gate_proj
+[model.language_model.layers.14.mlp.gate_proj] Effective Rank: 0.5802109964097498
+矩阵重构误差:  -2.1727329138990537e-06
+low rank decomposition:  model.language_model.layers.14.mlp.up_proj
+[model.language_model.layers.14.mlp.up_proj] Effective Rank: 0.6332988473197654
+矩阵重构误差:  4.102160068289874e-06
+low rank decomposition:  model.language_model.layers.15.self_attn.q_proj
+[model.language_model.layers.15.self_attn.q_proj] Effective Rank: 0.386539409296162
+矩阵重构误差:  6.666884387784028e-06
+low rank decomposition:  model.language_model.layers.15.self_attn.k_proj
+[model.language_model.layers.15.self_attn.k_proj] Effective Rank: 0.7160549412384059
+矩阵重构误差:  8.138426354793778e-05
+low rank decomposition:  model.language_model.layers.15.self_attn.v_proj
+[model.language_model.layers.15.self_attn.v_proj] Effective Rank: 0.7905800191207927
+矩阵重构误差:  8.797186585952322e-05
+low rank decomposition:  model.language_model.layers.15.self_attn.o_proj
+[model.language_model.layers.15.self_attn.o_proj] Effective Rank: 0.38496583970758624
+矩阵重构误差:  -1.3220846305862286e-05
+low rank decomposition:  model.language_model.layers.15.mlp.gate_proj
+[model.language_model.layers.15.mlp.gate_proj] Effective Rank: 0.6260718894816321
+矩阵重构误差:  4.190461120588486e-06
+low rank decomposition:  model.language_model.layers.15.mlp.up_proj
+[model.language_model.layers.15.mlp.up_proj] Effective Rank: 0.6289986007105779
+矩阵重构误差:  2.1105166622292844e-07
+low rank decomposition:  model.language_model.layers.16.self_attn.q_proj
+[model.language_model.layers.16.self_attn.q_proj] Effective Rank: 0.41732837919402643
+矩阵重构误差:  1.516651106799648e-06
+low rank decomposition:  model.language_model.layers.16.self_attn.k_proj
+[model.language_model.layers.16.self_attn.k_proj] Effective Rank: 0.7168326145101349
+矩阵重构误差:  -4.560901281691135e-06
+low rank decomposition:  model.language_model.layers.16.self_attn.v_proj
+[model.language_model.layers.16.self_attn.v_proj] Effective Rank: 0.8190136927595895
+矩阵重构误差:  -8.745061303084318e-06
+low rank decomposition:  model.language_model.layers.16.self_attn.o_proj
+[model.language_model.layers.16.self_attn.o_proj] Effective Rank: 0.38581523179868044
+矩阵重构误差:  5.457322855237565e-06
+low rank decomposition:  model.language_model.layers.16.mlp.gate_proj
+[model.language_model.layers.16.mlp.gate_proj] Effective Rank: 0.5899352856525957
+矩阵重构误差:  6.2629016623943295e-06
+low rank decomposition:  model.language_model.layers.16.mlp.up_proj
+[model.language_model.layers.16.mlp.up_proj] Effective Rank: 0.6432669358754378
+矩阵重构误差:  -2.248408384015434e-06
+low rank decomposition:  model.language_model.layers.17.self_attn.q_proj
+[model.language_model.layers.17.self_attn.q_proj] Effective Rank: 0.3950657085185098
+矩阵重构误差:  -2.0537343035457587e-05
+low rank decomposition:  model.language_model.layers.17.self_attn.k_proj
+[model.language_model.layers.17.self_attn.k_proj] Effective Rank: 0.6910604091783229
+矩阵重构误差:  -2.0020783846233927e-06
+low rank decomposition:  model.language_model.layers.17.self_attn.v_proj
+[model.language_model.layers.17.self_attn.v_proj] Effective Rank: 0.7884170324165607
+矩阵重构误差:  -0.00011302436476275843
+low rank decomposition:  model.language_model.layers.17.self_attn.o_proj
+[model.language_model.layers.17.self_attn.o_proj] Effective Rank: 0.38770391608369115
+矩阵重构误差:  -4.941363803165827e-06
+low rank decomposition:  model.language_model.layers.17.mlp.gate_proj
+[model.language_model.layers.17.mlp.gate_proj] Effective Rank: 0.6295522420044384
+矩阵重构误差:  -2.132595140068472e-06
+low rank decomposition:  model.language_model.layers.17.mlp.up_proj
+[model.language_model.layers.17.mlp.up_proj] Effective Rank: 0.6366294293123601
+矩阵重构误差:  -6.167176968685544e-06
+low rank decomposition:  model.language_model.layers.18.self_attn.q_proj
+[model.language_model.layers.18.self_attn.q_proj] Effective Rank: 0.4154235250208662
+矩阵重构误差:  1.597567590506441e-05
+low rank decomposition:  model.language_model.layers.18.self_attn.k_proj
+[model.language_model.layers.18.self_attn.k_proj] Effective Rank: 0.7051278967929201
+矩阵重构误差:  8.317341744944106e-06
+low rank decomposition:  model.language_model.layers.18.self_attn.v_proj
+[model.language_model.layers.18.self_attn.v_proj] Effective Rank: 0.8132883027111568
+矩阵重构误差:  -7.112728076813247e-05
+low rank decomposition:  model.language_model.layers.18.self_attn.o_proj
+[model.language_model.layers.18.self_attn.o_proj] Effective Rank: 0.3922256471189865
+矩阵重构误差:  -4.50668004571737e-06
+low rank decomposition:  model.language_model.layers.18.mlp.gate_proj
+[model.language_model.layers.18.mlp.gate_proj] Effective Rank: 0.6202604979279712
+矩阵重构误差:  -2.1520386848873856e-06
+low rank decomposition:  model.language_model.layers.18.mlp.up_proj
+[model.language_model.layers.18.mlp.up_proj] Effective Rank: 0.6395259316596774
+矩阵重构误差:  -3.3157731533546307e-06
+low rank decomposition:  model.language_model.layers.19.self_attn.q_proj
+[model.language_model.layers.19.self_attn.q_proj] Effective Rank: 0.3611444614373919
+矩阵重构误差:  -4.952424704381583e-07
+low rank decomposition:  model.language_model.layers.19.self_attn.k_proj
+[model.language_model.layers.19.self_attn.k_proj] Effective Rank: 0.6477516346215092
+矩阵重构误差:  3.656574633726906e-05
+low rank decomposition:  model.language_model.layers.19.self_attn.v_proj
+[model.language_model.layers.19.self_attn.v_proj] Effective Rank: 0.7523957766911795
+矩阵重构误差:  4.6356996295203856e-05
+low rank decomposition:  model.language_model.layers.19.self_attn.o_proj
+[model.language_model.layers.19.self_attn.o_proj] Effective Rank: 0.39694192870561407
+矩阵重构误差:  -1.0857576276093805e-06
+low rank decomposition:  model.language_model.layers.19.mlp.gate_proj
+[model.language_model.layers.19.mlp.gate_proj] Effective Rank: 0.624792406933088
+矩阵重构误差:  1.0041316638960385e-06
+low rank decomposition:  model.language_model.layers.19.mlp.up_proj
+[model.language_model.layers.19.mlp.up_proj] Effective Rank: 0.6399620980047876
+矩阵重构误差:  2.040877952919404e-06
+low rank decomposition:  model.language_model.layers.20.self_attn.q_proj
+[model.language_model.layers.20.self_attn.q_proj] Effective Rank: 0.3907543638642131
+矩阵重构误差:  -4.2374559788201065e-06
+low rank decomposition:  model.language_model.layers.20.self_attn.k_proj
+[model.language_model.layers.20.self_attn.k_proj] Effective Rank: 0.6325180000273705
+矩阵重构误差:  -3.673891393078623e-05
+low rank decomposition:  model.language_model.layers.20.self_attn.v_proj
+[model.language_model.layers.20.self_attn.v_proj] Effective Rank: 0.8182685977062074
+矩阵重构误差:  -8.194158080512977e-05
+low rank decomposition:  model.language_model.layers.20.self_attn.o_proj
+[model.language_model.layers.20.self_attn.o_proj] Effective Rank: 0.4113912178914469
+矩阵重构误差:  -2.3913764674994538e-06
+low rank decomposition:  model.language_model.layers.20.mlp.gate_proj
+[model.language_model.layers.20.mlp.gate_proj] Effective Rank: 0.6366382402705443
+矩阵重构误差:  -3.156267237786595e-06
+low rank decomposition:  model.language_model.layers.20.mlp.up_proj
+[model.language_model.layers.20.mlp.up_proj] Effective Rank: 0.6553290008791773
+矩阵重构误差:  6.812896254720038e-07
+low rank decomposition:  model.language_model.layers.21.self_attn.q_proj
+[model.language_model.layers.21.self_attn.q_proj] Effective Rank: 0.38455697060580163
+矩阵重构误差:  -9.727532462180706e-06
+low rank decomposition:  model.language_model.layers.21.self_attn.k_proj
+[model.language_model.layers.21.self_attn.k_proj] Effective Rank: 0.6132389392488994
+矩阵重构误差:  -2.730410006721305e-05
+low rank decomposition:  model.language_model.layers.21.self_attn.v_proj
+[model.language_model.layers.21.self_attn.v_proj] Effective Rank: 0.7944274969009026
+矩阵重构误差:  -1.7936506961466668e-05
+low rank decomposition:  model.language_model.layers.21.self_attn.o_proj
+[model.language_model.layers.21.self_attn.o_proj] Effective Rank: 0.4333647241966464
+矩阵重构误差:  -6.323296379928451e-06
+low rank decomposition:  model.language_model.layers.21.mlp.gate_proj
+[model.language_model.layers.21.mlp.gate_proj] Effective Rank: 0.6377050779451345
+矩阵重构误差:  -1.0364603935948724e-05
+low rank decomposition:  model.language_model.layers.21.mlp.up_proj
+[model.language_model.layers.21.mlp.up_proj] Effective Rank: 0.6539437959505418
+矩阵重构误差:  2.486948177826464e-06
+low rank decomposition:  model.language_model.layers.22.self_attn.q_proj
+[model.language_model.layers.22.self_attn.q_proj] Effective Rank: 0.4088849106316584
+矩阵重构误差:  -2.6846048681099825e-05
+low rank decomposition:  model.language_model.layers.22.self_attn.k_proj
+[model.language_model.layers.22.self_attn.k_proj] Effective Rank: 0.659871768682019
+矩阵重构误差:  -6.670373649248924e-05
+low rank decomposition:  model.language_model.layers.22.self_attn.v_proj
+[model.language_model.layers.22.self_attn.v_proj] Effective Rank: 0.8220180911643347
+矩阵重构误差:  -2.342961579372898e-05
+low rank decomposition:  model.language_model.layers.22.self_attn.o_proj
+[model.language_model.layers.22.self_attn.o_proj] Effective Rank: 0.4403586806931387
+矩阵重构误差:  1.2857054123020121e-05
+low rank decomposition:  model.language_model.layers.22.mlp.gate_proj
+[model.language_model.layers.22.mlp.gate_proj] Effective Rank: 0.6318053843935675
+矩阵重构误差:  3.2714846253681827e-06
+low rank decomposition:  model.language_model.layers.22.mlp.up_proj
+[model.language_model.layers.22.mlp.up_proj] Effective Rank: 0.656517248617683
+矩阵重构误差:  -1.9991120426302797e-06
+low rank decomposition:  model.language_model.layers.23.self_attn.q_proj
+[model.language_model.layers.23.self_attn.q_proj] Effective Rank: 0.4274885173444591
+矩阵重构误差:  -1.0525312862694294e-05
+low rank decomposition:  model.language_model.layers.23.self_attn.k_proj
+[model.language_model.layers.23.self_attn.k_proj] Effective Rank: 0.7340037858912494
+矩阵重构误差:  1.973781162050947e-05
+low rank decomposition:  model.language_model.layers.23.self_attn.v_proj
+[model.language_model.layers.23.self_attn.v_proj] Effective Rank: 0.8083456659276327
+矩阵重构误差:  7.853079060341797e-06
+low rank decomposition:  model.language_model.layers.23.self_attn.o_proj
+[model.language_model.layers.23.self_attn.o_proj] Effective Rank: 0.39476472812469904
+矩阵重构误差:  1.8971891647445516e-06
+low rank decomposition:  model.language_model.layers.23.mlp.gate_proj
+[model.language_model.layers.23.mlp.gate_proj] Effective Rank: 0.6400970193181476
+矩阵重构误差:  -5.55549465451286e-06
+low rank decomposition:  model.language_model.layers.23.mlp.up_proj
+[model.language_model.layers.23.mlp.up_proj] Effective Rank: 0.6537279909971563
+矩阵重构误差:  -1.0996280740874039e-06
+low rank decomposition:  model.language_model.layers.24.self_attn.q_proj
+[model.language_model.layers.24.self_attn.q_proj] Effective Rank: 0.42170122719601255
+矩阵重构误差:  3.586346035778071e-06
+low rank decomposition:  model.language_model.layers.24.self_attn.k_proj
+[model.language_model.layers.24.self_attn.k_proj] Effective Rank: 0.683872229488544
+矩阵重构误差:  -2.2479305504454606e-05
+low rank decomposition:  model.language_model.layers.24.self_attn.v_proj
+[model.language_model.layers.24.self_attn.v_proj] Effective Rank: 0.8251730510580877
+矩阵重构误差:  2.271944348731901e-05
+low rank decomposition:  model.language_model.layers.24.self_attn.o_proj
+[model.language_model.layers.24.self_attn.o_proj] Effective Rank: 0.34739282375821795
+矩阵重构误差:  3.3400533858205473e-06
+low rank decomposition:  model.language_model.layers.24.mlp.gate_proj
+[model.language_model.layers.24.mlp.gate_proj] Effective Rank: 0.6375161977202648
+矩阵重构误差:  -9.635858275256245e-06
+low rank decomposition:  model.language_model.layers.24.mlp.up_proj
+[model.language_model.layers.24.mlp.up_proj] Effective Rank: 0.6553806279254251
+矩阵重构误差:  -5.167133928944441e-06
+low rank decomposition:  model.language_model.layers.25.self_attn.q_proj
+[model.language_model.layers.25.self_attn.q_proj] Effective Rank: 0.402274795409977
+矩阵重构误差:  -3.600186304202381e-05
+low rank decomposition:  model.language_model.layers.25.self_attn.k_proj
+[model.language_model.layers.25.self_attn.k_proj] Effective Rank: 0.6746023048634976
+矩阵重构误差:  6.545128748353754e-05
+low rank decomposition:  model.language_model.layers.25.self_attn.v_proj
+[model.language_model.layers.25.self_attn.v_proj] Effective Rank: 0.7773031854104652
+矩阵重构误差:  5.793985198445229e-05
+low rank decomposition:  model.language_model.layers.25.self_attn.o_proj
+[model.language_model.layers.25.self_attn.o_proj] Effective Rank: 0.36166104046139047
+矩阵重构误差:  1.4533354404394576e-06
+low rank decomposition:  model.language_model.layers.25.mlp.gate_proj
+[model.language_model.layers.25.mlp.gate_proj] Effective Rank: 0.6321280425738555
+矩阵重构误差:  -2.547822722713952e-06
+low rank decomposition:  model.language_model.layers.25.mlp.up_proj
+[model.language_model.layers.25.mlp.up_proj] Effective Rank: 0.6406509006795934
+矩阵重构误差:  9.749104007919887e-06
+low rank decomposition:  model.language_model.layers.26.self_attn.q_proj
+[model.language_model.layers.26.self_attn.q_proj] Effective Rank: 0.4181052121605152
+矩阵重构误差:  1.0946087488476092e-05
+low rank decomposition:  model.language_model.layers.26.self_attn.k_proj
+[model.language_model.layers.26.self_attn.k_proj] Effective Rank: 0.7130686416160759
+矩阵重构误差:  0.0002217612824601334
+low rank decomposition:  model.language_model.layers.26.self_attn.v_proj
+[model.language_model.layers.26.self_attn.v_proj] Effective Rank: 0.7533076032951914
+矩阵重构误差:  -8.284459144302889e-05
+low rank decomposition:  model.language_model.layers.26.self_attn.o_proj
+[model.language_model.layers.26.self_attn.o_proj] Effective Rank: 0.3684849540426773
+矩阵重构误差:  -3.957263921949485e-06
+low rank decomposition:  model.language_model.layers.26.mlp.gate_proj
+[model.language_model.layers.26.mlp.gate_proj] Effective Rank: 0.6290951280483177
+矩阵重构误差:  2.9525004245167087e-06
+low rank decomposition:  model.language_model.layers.26.mlp.up_proj
+[model.language_model.layers.26.mlp.up_proj] Effective Rank: 0.6485150815414918
+矩阵重构误差:  7.339887096125392e-06
+low rank decomposition:  model.language_model.layers.27.self_attn.q_proj
+[model.language_model.layers.27.self_attn.q_proj] Effective Rank: 0.3380336041334867
+矩阵重构误差:  9.934018521869656e-06
+low rank decomposition:  model.language_model.layers.27.self_attn.k_proj
+[model.language_model.layers.27.self_attn.k_proj] Effective Rank: 0.5824373565333067
+矩阵重构误差:  0.00011986653533735492
+low rank decomposition:  model.language_model.layers.27.self_attn.v_proj
+[model.language_model.layers.27.self_attn.v_proj] Effective Rank: 0.7927552206146917
+矩阵重构误差:  9.19950815703724e-06
+low rank decomposition:  model.language_model.layers.27.self_attn.o_proj
+[model.language_model.layers.27.self_attn.o_proj] Effective Rank: 0.36574561968670655
+矩阵重构误差:  9.342608415354182e-06
+low rank decomposition:  model.language_model.layers.27.mlp.gate_proj
+[model.language_model.layers.27.mlp.gate_proj] Effective Rank: 0.6241928324486823
+矩阵重构误差:  5.964181871073006e-07
+low rank decomposition:  model.language_model.layers.27.mlp.up_proj
+[model.language_model.layers.27.mlp.up_proj] Effective Rank: 0.6456352619635544
+矩阵重构误差:  7.3792904842498286e-06
+low rank decomposition:  model.language_model.layers.28.self_attn.q_proj
+[model.language_model.layers.28.self_attn.q_proj] Effective Rank: 0.41619256603373367
+矩阵重构误差:  -8.42052663505752e-06
+low rank decomposition:  model.language_model.layers.28.self_attn.k_proj
+[model.language_model.layers.28.self_attn.k_proj] Effective Rank: 0.7019746646505272
+矩阵重构误差:  -1.413663292462638e-05
+low rank decomposition:  model.language_model.layers.28.self_attn.v_proj
+[model.language_model.layers.28.self_attn.v_proj] Effective Rank: 0.8110133826768633
+矩阵重构误差:  2.6313924692812847e-05
+low rank decomposition:  model.language_model.layers.28.self_attn.o_proj
+[model.language_model.layers.28.self_attn.o_proj] Effective Rank: 0.35921592300899996
+矩阵重构误差:  1.9609184637621996e-05
+low rank decomposition:  model.language_model.layers.28.mlp.gate_proj
+[model.language_model.layers.28.mlp.gate_proj] Effective Rank: 0.6405380351196095
+矩阵重构误差:  -2.0195908077183063e-06
+low rank decomposition:  model.language_model.layers.28.mlp.up_proj
+[model.language_model.layers.28.mlp.up_proj] Effective Rank: 0.6354800765074768
+矩阵重构误差:  9.467816837277736e-06
+low rank decomposition:  model.language_model.layers.29.self_attn.q_proj
+[model.language_model.layers.29.self_attn.q_proj] Effective Rank: 0.4433028631021012
+矩阵重构误差:  -2.225863701151363e-05
+low rank decomposition:  model.language_model.layers.29.self_attn.k_proj
+[model.language_model.layers.29.self_attn.k_proj] Effective Rank: 0.7090943984631074
+矩阵重构误差:  5.6718020975506306e-05
+low rank decomposition:  model.language_model.layers.29.self_attn.v_proj
+[model.language_model.layers.29.self_attn.v_proj] Effective Rank: 0.7352797675452977
+矩阵重构误差:  4.379811576125601e-05
+low rank decomposition:  model.language_model.layers.29.self_attn.o_proj
+[model.language_model.layers.29.self_attn.o_proj] Effective Rank: 0.3773291506873797
+矩阵重构误差:  1.041717107340257e-05
+low rank decomposition:  model.language_model.layers.29.mlp.gate_proj
+[model.language_model.layers.29.mlp.gate_proj] Effective Rank: 0.6007181031443488
+矩阵重构误差:  4.849667209193584e-07
+low rank decomposition:  model.language_model.layers.29.mlp.up_proj
+[model.language_model.layers.29.mlp.up_proj] Effective Rank: 0.6481771627863385
+矩阵重构误差:  2.071329306391412e-06
+low rank decomposition:  model.language_model.layers.30.self_attn.q_proj
+[model.language_model.layers.30.self_attn.q_proj] Effective Rank: 0.43497270821638084
+矩阵重构误差:  -1.8184955781980254e-05
+low rank decomposition:  model.language_model.layers.30.self_attn.k_proj
+[model.language_model.layers.30.self_attn.k_proj] Effective Rank: 0.6737601531473044
+矩阵重构误差:  1.2616522929158745e-05
+low rank decomposition:  model.language_model.layers.30.self_attn.v_proj
+[model.language_model.layers.30.self_attn.v_proj] Effective Rank: 0.8209712672894993
+矩阵重构误差:  9.922918123729081e-05
+low rank decomposition:  model.language_model.layers.30.self_attn.o_proj
+[model.language_model.layers.30.self_attn.o_proj] Effective Rank: 0.3820730327309531
+矩阵重构误差:  -1.0377780657415938e-05
+low rank decomposition:  model.language_model.layers.30.mlp.gate_proj
+[model.language_model.layers.30.mlp.gate_proj] Effective Rank: 0.6393976411690461
+矩阵重构误差:  6.321564032827496e-07
+low rank decomposition:  model.language_model.layers.30.mlp.up_proj
+[model.language_model.layers.30.mlp.up_proj] Effective Rank: 0.6595022871079111
+矩阵重构误差:  8.81288308575768e-06
+low rank decomposition:  model.language_model.layers.31.self_attn.q_proj
+[model.language_model.layers.31.self_attn.q_proj] Effective Rank: 0.4049930427275344
+矩阵重构误差:  2.1171055570396938e-07
+low rank decomposition:  model.language_model.layers.31.self_attn.k_proj
+[model.language_model.layers.31.self_attn.k_proj] Effective Rank: 0.6268585868481382
+矩阵重构误差:  1.7313842609526354e-05
+low rank decomposition:  model.language_model.layers.31.self_attn.v_proj
+[model.language_model.layers.31.self_attn.v_proj] Effective Rank: 0.7983900898832416
+矩阵重构误差:  0.0001339248031114808
+low rank decomposition:  model.language_model.layers.31.self_attn.o_proj
+[model.language_model.layers.31.self_attn.o_proj] Effective Rank: 0.38305788211588554
+矩阵重构误差:  4.074843856608495e-06
+low rank decomposition:  model.language_model.layers.31.mlp.gate_proj
+[model.language_model.layers.31.mlp.gate_proj] Effective Rank: 0.6185209793733192
+矩阵重构误差:  -5.7858711532751254e-06
+low rank decomposition:  model.language_model.layers.31.mlp.up_proj
+[model.language_model.layers.31.mlp.up_proj] Effective Rank: 0.6543992489109253
+矩阵重构误差:  2.9648777520214447e-06
+low rank decomposition:  model.language_model.layers.32.self_attn.q_proj
+[model.language_model.layers.32.self_attn.q_proj] Effective Rank: 0.42386373392879184
+矩阵重构误差:  -1.5391987160115082e-07
+low rank decomposition:  model.language_model.layers.32.self_attn.k_proj
+[model.language_model.layers.32.self_attn.k_proj] Effective Rank: 0.6344807429701259
+矩阵重构误差:  -4.982540495638214e-05
+low rank decomposition:  model.language_model.layers.32.self_attn.v_proj
+[model.language_model.layers.32.self_attn.v_proj] Effective Rank: 0.7339554171243159
+矩阵重构误差:  -0.00016776112591839062
+low rank decomposition:  model.language_model.layers.32.self_attn.o_proj
+[model.language_model.layers.32.self_attn.o_proj] Effective Rank: 0.4153753798966846
+矩阵重构误差:  -1.1247184678939512e-05
+low rank decomposition:  model.language_model.layers.32.mlp.gate_proj
+[model.language_model.layers.32.mlp.gate_proj] Effective Rank: 0.6259284327496336
+矩阵重构误差:  -1.099240361091763e-05
+low rank decomposition:  model.language_model.layers.32.mlp.up_proj
+[model.language_model.layers.32.mlp.up_proj] Effective Rank: 0.6598597302801689
+矩阵重构误差:  -2.2793601501995222e-06
+low rank decomposition:  model.language_model.layers.33.self_attn.q_proj
+[model.language_model.layers.33.self_attn.q_proj] Effective Rank: 0.3788448522559678
+矩阵重构误差:  1.6591303884524587e-05
+low rank decomposition:  model.language_model.layers.33.self_attn.k_proj
+[model.language_model.layers.33.self_attn.k_proj] Effective Rank: 0.5899302141417774
+矩阵重构误差:  -4.649614670724534e-05
+low rank decomposition:  model.language_model.layers.33.self_attn.v_proj
+[model.language_model.layers.33.self_attn.v_proj] Effective Rank: 0.7647249334818634
+矩阵重构误差:  0.0001508196938332669
+low rank decomposition:  model.language_model.layers.33.self_attn.o_proj
+[model.language_model.layers.33.self_attn.o_proj] Effective Rank: 0.4177668788385159
+矩阵重构误差:  -2.0215925769336396e-05
+low rank decomposition:  model.language_model.layers.33.mlp.gate_proj
+[model.language_model.layers.33.mlp.gate_proj] Effective Rank: 0.6375413884547373
+矩阵重构误差:  -2.1574781834968008e-06
+low rank decomposition:  model.language_model.layers.33.mlp.up_proj
+[model.language_model.layers.33.mlp.up_proj] Effective Rank: 0.6489688889696389
+矩阵重构误差:  1.0234440367190581e-05
+low rank decomposition:  model.language_model.layers.34.self_attn.q_proj
+[model.language_model.layers.34.self_attn.q_proj] Effective Rank: 0.50889207312956
+矩阵重构误差:  1.8947614284708898e-05
+low rank decomposition:  model.language_model.layers.34.self_attn.k_proj
+[model.language_model.layers.34.self_attn.k_proj] Effective Rank: 0.7590607800521187
+矩阵重构误差:  4.245564340814641e-05
+low rank decomposition:  model.language_model.layers.34.self_attn.v_proj
+[model.language_model.layers.34.self_attn.v_proj] Effective Rank: 0.8230295132808163
+矩阵重构误差:  3.978080057395998e-05
+low rank decomposition:  model.language_model.layers.34.self_attn.o_proj
+[model.language_model.layers.34.self_attn.o_proj] Effective Rank: 0.36688111948149754
+矩阵重构误差:  -1.232777355927001e-05
+low rank decomposition:  model.language_model.layers.34.mlp.gate_proj
+[model.language_model.layers.34.mlp.gate_proj] Effective Rank: 0.6208912465132076
+矩阵重构误差:  -1.9322016276080726e-06
+low rank decomposition:  model.language_model.layers.34.mlp.up_proj
+[model.language_model.layers.34.mlp.up_proj] Effective Rank: 0.6436657239861828
+矩阵重构误差:  -2.1284198409491214e-06
+low rank decomposition:  model.language_model.layers.35.self_attn.q_proj
+[model.language_model.layers.35.self_attn.q_proj] Effective Rank: 0.5232366591953009
+矩阵重构误差:  -3.116524581142758e-06
+low rank decomposition:  model.language_model.layers.35.self_attn.k_proj
+[model.language_model.layers.35.self_attn.k_proj] Effective Rank: 0.7944351481359183
+矩阵重构误差:  0.00016453600112516814
+low rank decomposition:  model.language_model.layers.35.self_attn.v_proj
+[model.language_model.layers.35.self_attn.v_proj] Effective Rank: 0.866683012265984
+矩阵重构误差:  -0.00015010647214377924
+low rank decomposition:  model.language_model.layers.35.self_attn.o_proj
+[model.language_model.layers.35.self_attn.o_proj] Effective Rank: 0.38533474469732926
+矩阵重构误差:  -1.0640357506481141e-05
+low rank decomposition:  model.language_model.layers.35.mlp.gate_proj
+[model.language_model.layers.35.mlp.gate_proj] Effective Rank: 0.6183809626949014
+矩阵重构误差:  1.5814982031937496e-06
+low rank decomposition:  model.language_model.layers.35.mlp.up_proj
+[model.language_model.layers.35.mlp.up_proj] Effective Rank: 0.6501369672612363
+矩阵重构误差:  1.3166982479456254e-05
+/homeB/wujiaheng/masquant-train-group64-20261203/contiguous64-cmc-done.json

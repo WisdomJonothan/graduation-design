@@ -1,0 +1,51 @@
+{
+  "dataset": "ocrbench",
+  "n": 1000,
+  "images": 930,
+  "scores": {
+    "pooled": 60.699999999999996,
+    "modality_equal": 62.4
+  },
+  "modality_equal_minus_pooled": {
+    "gain_pp": 1.7000000000000002,
+    "wins": 102,
+    "losses": 85,
+    "image_bootstrap_95ci_pp": [
+      -1.0010260761763767,
+      4.39223697650664
+    ],
+    "within_task_three_comparisons_98_333ci_pp": [
+      -1.597351417710699,
+      4.95680658820949
+    ]
+  },
+  "protocol": {
+    "scales_per_token": 6552,
+    "cmc_rank": 0.2,
+    "fit_dir": "fit-population"
+  },
+  "execution": {
+    "pooled": [
+      {
+        "folder": "/homeB/wujiaheng/masquant-budget-20261202/ocr-tail-stage/merged",
+        "rows": 1000,
+        "seconds": 7955.73797249794,
+        "max_new_token_caps": 181,
+        "median_generated_tokens": 35.0,
+        "peak_mib": null,
+        "exact_fast_decode_fixture": true
+      }
+    ],
+    "modality_equal": [
+      {
+        "folder": "/homeB/wujiaheng/masquant-budget-20261202/full-modality_equal-ocrbench.try1",
+        "rows": 1000,
+        "seconds": 6633.579293704126,
+        "max_new_token_caps": 126,
+        "median_generated_tokens": 26.5,
+        "peak_mib": 20312.0,
+        "exact_fast_decode_fixture": true
+      }
+    ]
+  }
+}

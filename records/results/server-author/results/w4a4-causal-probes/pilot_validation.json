@@ -1,0 +1,54 @@
+{
+  "w4a4-oproj-a8-probe": {
+    "samples": 16,
+    "doc_and_request_match_bf16": true,
+    "generated_token_counts": null,
+    "cap128_count": null
+  },
+  "w4a4-oproj-a16-probe": {
+    "samples": 16,
+    "doc_and_request_match_bf16": true,
+    "generated_token_counts": [
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128
+    ],
+    "cap128_count": 16
+  },
+  "w4a4-a8cal-probe": {
+    "samples": 16,
+    "doc_and_request_match_bf16": true,
+    "generated_token_counts": [
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128
+    ],
+    "cap128_count": 16
+  }
+}

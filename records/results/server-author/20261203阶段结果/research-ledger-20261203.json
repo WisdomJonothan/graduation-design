@@ -1,0 +1,174 @@
+{
+  "purpose": "复现MASQuant视觉语言结果，研究W4A4性能改善；尚未达到期刊投稿所需的方法与验证完整度",
+  "completed": {
+    "independent_docvqa": {
+      "n": 256,
+      "documents": 240,
+      "uniform_anls": 68.9647174873142,
+      "fitted_anls": 68.92422537085139,
+      "delta_pp": -0.040492116462819555,
+      "ci95_pp": [
+        -5.148705356894112,
+        5.084812616432799
+      ],
+      "answer_nll_delta_nats": -0.034113112760223885,
+      "answer_nll_ci95": [
+        -0.0963998472669252,
+        0.02662077423601486
+      ],
+      "failures": 0
+    },
+    "visual_precision_factorial16": {
+      "pages": 16,
+      "documents": 14,
+      "pure_text_smoke_logits_exact": true,
+      "nll_interaction": 0.15729745042335708,
+      "ci95": [
+        -0.1621831727076954,
+        0.4601096227612287
+      ],
+      "conclusion": "没有支持自适应秩的额外收益专门来自视觉A4误差；样本小"
+    },
+    "splitq_isolation16": {
+      "native_endpoint_exact": true,
+      "all_main_and_auxiliary_weights_matched": true,
+      "all_inputs_and_generation_matched": true,
+      "scores": {
+        "w8a8": 61.25,
+        "w4a8": 67.5,
+        "w8a4": 67.5,
+        "w4a4": 73.75
+      },
+      "conclusion": "16题仅1–2题差异，不能推广为降位提升；现有证据不支持把原生强基线的全部优势归因到8位隔离支路"
+    },
+    "spectral_pilot128": {
+      "spectral": 65.9375,
+      "uniform": 65.78125,
+      "a4_replay_fitted": 67.109375,
+      "full_followup": "running"
+    },
+    "common_scoring_audit": {
+      "questions_per_method": 6000,
+      "methods": 3,
+      "total_scores": 18000,
+      "score_mismatches": 0,
+      "all_question_prompt_strings_match": true,
+      "input_tensors_full_comparison": "not recorded in original native full run",
+      "logical_weight_plus_aux_bytes": {
+        "fitted": 1649811456,
+        "high_rank": 2414370816,
+        "splitq_native": 1975432176
+      },
+      "deployed_memory": "not measured"
+    },
+    "seven_calibration": {
+      "layers": 28,
+      "parameter_tensors": 672,
+      "seconds": 1720.5656416416168,
+      "sha256": "6aa05aee4360e59ce46693876c8dd7ecf9e90eab0966a859130d229f2bbe3894"
+    },
+    "equal_loss_a4_128": {
+      "scope": "Exploratory loss-coefficient by CMC-size control; distinct from the default author-code calibration",
+      "questions": 128,
+      "scores": {
+        "default-rank02": 64.375,
+        "default-rank005": 65.78125,
+        "equal-rank02": 60.15625,
+        "equal-rank005": 61.79687499999999
+      },
+      "paired": {
+        "rank02": {
+          "gain_pp": -4.21875,
+          "wins": 13,
+          "losses": 19,
+          "image_bootstrap_95ci_pp": [
+            -11.249999999999998,
+            2.578125
+          ]
+        },
+        "rank005": {
+          "gain_pp": -3.9843749999999996,
+          "wins": 9,
+          "losses": 16,
+          "image_bootstrap_95ci_pp": [
+            -10.078124999999998,
+            1.953125
+          ]
+        }
+      },
+      "comparison": "Each loss version uses its own matching smoothing, CMC mother and newly collected ordering"
+    },
+    "single_packed_weight_int4_gpu": {
+      "cases": 12,
+      "real_integer_groups_raw_and_centered_exact": 671744,
+      "edge_integer_groups_raw_and_centered_exact": 3393,
+      "same_device_weight_pointer_and_bytes_text_image_text": true,
+      "real_packed_weight_bytes": 262144,
+      "remap_bytes": 4096,
+      "two_group_sum_tables_bytes": 32768,
+      "shared_weight_scale_bytes": 1024,
+      "tracked_explicit_allocation_peak_including_debug_bytes": 2469120,
+      "rel_l2_to_canonical_bf16_cpu_about": 0.00228,
+      "scope": "Layer18 Q projection, 256 output channels, real U4 Tensor Core; full-model acceleration not measured"
+    }
+  },
+  "current_priority": [
+    "保留作者代码0.5版本主线，单列论文指定1.0系数的A4两秩对照；本次128题没有观察到等权收益",
+    "完成谱秩全量Text5000/OCR1000",
+    "继续7B匹配CMC/排序/激活与三组迁移pilot",
+    "完成排队的独立128图SplitQ隔离精度四格，排除原开发128图并明确5个超大题硬件范围",
+    "据结果决定是否实施已准备的答案损失离散秩方向性验证"
+  ],
+  "prepared_only": {
+    "answer_probe": {
+      "path": "/homeB/wujiaheng/masquant-answer-rank-probe-20261203",
+      "labels": "真实ShareGPT assistant答案，缓存只有用户prompt，128例前缀及BPE边界已核对",
+      "split": {
+        "fit": 32,
+        "validation": 32,
+        "reserved": 64
+      },
+      "maximum_tokens": 730,
+      "candidates": 6,
+      "budget_bytes_each": 262545408,
+      "cross_family": "13 Q each +/-51, 13 gate each opposite16; 4096*51=13056*16",
+      "late_active_layer": 30,
+      "null_controls": "last block35 image Q/O/gate/up",
+      "cpu_probe": "baseline、hard endpoints、direction gradient、puretext使用作者真实投影CPU检查通过",
+      "gpu_probe": "尚未实现并启动完整GPU梯度/验证runner；等权A4基线优先"
+    }
+  },
+  "research": {
+    "prior_work": "按任务损失梯度、Fisher、可微rank门或全局预算选秩均已有先例；不能单独视为期刊核心创新",
+    "sources": [
+      "https://arxiv.org/html/2606.00573v2#S3.SS3",
+      "https://ijcai.org/proceedings/2026/475",
+      "https://aclanthology.org/2024.naacl-long.13/",
+      "https://arxiv.org/abs/2512.13733",
+      "https://openaccess.thecvf.com/content/CVPR2025/html/Li_MBQ_Modality-Balanced_Quantization_for_Large_Vision-Language_Models_CVPR_2025_paper.html"
+    ],
+    "next_question": "局部视觉重构与最终文字回答的误差为何不一致；在真实W4A4和固定额外存储下，什么改变能够缩小相对强基线的差距"
+  },
+  "storage": {
+    "local_large_sync": "空间恢复约6GB后已恢复小批量结果与日志归档，完整模型及高精度CMC母库保留服务器",
+    "authoritative_new_results": "server /homeB",
+    "deletions": "No D-drive files deleted",
+    "own_temporary_archive": "42MB workspace temporary tar moved from C to D with SHA256 verification",
+    "cpu_audit_backups": "three files verified equal local/server SHA256"
+  },
+  "recorded_at_server": "2026-12-03 08:09:15",
+  "queued_independent128_bridge": {
+    "path": "/homeB/wujiaheng/masquant-splitq-bridge128-20261203",
+    "images": 128,
+    "disjoint_from_original_development_images": true,
+    "eligible_image_urls": 3034,
+    "hardware_long_exclusions": [
+      787,
+      1681,
+      2145,
+      2157,
+      2158
+    ],
+    "native_endpoint_and_all_four_arms": "running"
+  }
+}

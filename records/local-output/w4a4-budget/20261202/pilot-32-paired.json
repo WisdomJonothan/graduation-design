@@ -1,0 +1,35 @@
+{
+  "questions": 32,
+  "scores": {
+    "uniform128": {
+      "score": 45.3125,
+      "median_tokens": 5.0,
+      "max_length_hits": 0,
+      "peak_reserved_mib": 10230.0,
+      "seconds": 116.84117662766948
+    },
+    "shuffle": {
+      "score": 43.125,
+      "median_tokens": 5.0,
+      "max_length_hits": 2,
+      "peak_reserved_mib": 10254.0,
+      "seconds": 210.86722551099956
+    },
+    "pooled": {
+      "score": 48.12499999999999,
+      "median_tokens": 5.0,
+      "max_length_hits": 1,
+      "peak_reserved_mib": 10250.0,
+      "seconds": 173.82283138064668
+    },
+    "modality_equal": {
+      "score": 41.25,
+      "median_tokens": 5.5,
+      "max_length_hits": 1,
+      "peak_reserved_mib": 10250.0,
+      "seconds": 168.97778712399304
+    }
+  },
+  "paired": null,
+  "scope": "Development questions at equal dynamic scale count. All evaluations use text permutations."
+}

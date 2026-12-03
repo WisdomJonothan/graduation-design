@@ -1,0 +1,30 @@
+{
+  "scores": {
+    "bf16": {
+      "first_500": 79.22,
+      "full_5000": 77.788
+    },
+    "w4a8": {
+      "first_500": 54.42,
+      "full_5000": 53.834
+    },
+    "w4a6": {
+      "first_500": 46.8,
+      "full_5000": 47.672
+    }
+  },
+  "questions_verified": 5000,
+  "prompt_example": [
+    "What is the brand of this camera?\nAnswer the question using a single word or phrase.",
+    {
+      "max_new_tokens": 128,
+      "temperature": 0,
+      "top_p": null,
+      "num_beams": 1
+    },
+    0,
+    "textvqa_val",
+    "validation"
+  ],
+  "scope": "Report a validation-prefix diagnostic. The published table does not identify its exact question IDs."
+}

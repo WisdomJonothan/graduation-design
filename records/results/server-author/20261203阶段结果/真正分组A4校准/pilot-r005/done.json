@@ -1,0 +1,98 @@
+{
+  "method": "MASQuant",
+  "fit": "fixed width 64, identity in both modalities",
+  "dataset": "textvqa",
+  "mode": "W4A4 simulated",
+  "scales_per_token": 13104,
+  "width_map_sha256": "5f3885b8b51593aa2b873a0fc99cda1c00c8a4809397b7fd17d353a4eeeb91af",
+  "smoothing_sha256": "016ad05a908dfb8f57b08aaeb9a42a1f4b34b3fbd82d834257e7aff2a2f835f7",
+  "mapping_sha256": "031df06d3003d8e2b8db8df47c5700e53764f49c7db517a085775172f016b2a8",
+  "cmc": "/homeB/wujiaheng/masquant-train-group64-20261203/cmc-attempts/20261203T033452137744Z/cmc.pt",
+  "rank_ratio": 0.05,
+  "cmc_bf16_bytes": 262545408,
+  "dtype": "torch.bfloat16",
+  "eos_bias": 0,
+  "max_new_tokens": 128,
+  "weight_loader": "validated streaming conversion",
+  "smoke": {
+    "image_text": {
+      "prefix_tokens": 378,
+      "decode_steps": 3,
+      "projections": 252,
+      "generated_ids": [
+        641,
+        279,
+        2168,
+        11
+      ]
+    },
+    "text_only": {
+      "prefix_tokens": 7,
+      "decode_steps": 3,
+      "projections": 252,
+      "generated_ids": [
+        576,
+        1156,
+        374,
+        264
+      ]
+    }
+  },
+  "fast_decode": {
+    "group": null,
+    "samples": [
+      {
+        "index": 0,
+        "exact": true,
+        "decode_positions": 4,
+        "generated_tokens": 5
+      },
+      {
+        "index": 1,
+        "exact": true,
+        "decode_positions": 4,
+        "generated_tokens": 5
+      },
+      {
+        "index": 2,
+        "exact": true,
+        "decode_positions": 4,
+        "generated_tokens": 5
+      },
+      {
+        "index": 3,
+        "exact": true,
+        "decode_positions": 4,
+        "generated_tokens": 5
+      }
+    ],
+    "gate": "exact projections and full last-position logits",
+    "timings_scope": "paired generate incl prefill; CUDA synchronization, no hooks during timed repeats",
+    "passed": true,
+    "projection_shadow_checks": 4032,
+    "mismatches": [],
+    "seconds_per_generate": {
+      "False": 1.9607522105798125,
+      "True": 1.0427371272817254
+    }
+  },
+  "seconds": 344.3494366751984,
+  "peak_allocated_mib": 8121.44580078125,
+  "peak_reserved_mib": 9364.0,
+  "failures": 0,
+  "decoder_quantized_linear_layers": 252,
+  "cmc_projections": 216,
+  "variant": "A4-trained contiguous64",
+  "training_weight_bits": 4,
+  "training_activation_bits": 4,
+  "activation_group_width": 64,
+  "activation_order": "identity",
+  "cmc_rank_strategy": "uniform",
+  "cmc_mother_rank_ratio": 0.2,
+  "cmc_sha256": "8cd560fd5613cc0f23a3d9ec5196f1cfa6fa46e406c423f8510a5828c173094a",
+  "cmc_manifest_sha256": "f224bec0094e3c99761dd641a83842444fe16121dda41f0532776c17433a4510",
+  "white_sha256": "300b962ea37591b5d42482edf275f0e72ea27718862ce1019ff65671a628a529",
+  "training_registration_sha256": "b4b39e49a237a1f0765fa5efa6f807172998234f51b60f0e55e87117b3157b3c",
+  "plan_sha256": "acdf31416f8793f27d305423e211731d96bb9c0daabb645f2b76f7f0f38e717a",
+  "eval_wrapper_sha256": "94e7ca52d26fd04561237ff4a614c2ecb2a6cfd2ef830984a2ac37a05bbc6c1e"
+}

@@ -1,0 +1,63 @@
+{
+  "scope": "A4 calibration scales and A4 CMC versus previously measured A8 calibration scales and A8 CMC. These change together. All resulting models use W4A4.",
+  "inputs": {
+    "scales": "/homeC/wujiaheng/masquant-repro/results/w4a4-work/training/Qwen2.5-VL-3B-Instruct-2epochs-w4a4--1116-013735.654106-split_scales/mas_parameters.pth",
+    "cmc": "/homeC/wujiaheng/masquant-repro/results/w4a4-work/cmc-rank02.pt",
+    "scales_sha256": "ecdbb6c53b8604ee0ba5933f55eb663032d93c073c854c3bff3ef148833a8829",
+    "cmc_sha256": "0cfe924383432406e6e53b3192bd329f67fb8186b092189a6b9e81452cd1630b"
+  },
+  "comparison_group_code_sha256": "8bb4ef959065c5644b0db9afb22e64addfd7e7f57dc239a4f644ab61d1463b74",
+  "runner_sha256": "ae6a1ee90cd4e3dcf1e59709d57183a0f5258777bea5a7c94bd46e237b0b18c6",
+  "plans": {
+    "32": {
+      "path": "/homeC/wujiaheng/masquant-repro/results/w4a4-clip-20261201/plan.json",
+      "sha256": "a05b9d47b6d66ef18ed56b9ea52ca027e232164e18fe5665c3d0e89eba03b987"
+    },
+    "128": {
+      "path": "/homeB/wujiaheng/masquant-replication128-20261201/plan.json",
+      "sha256": "acdf31416f8793f27d305423e211731d96bb9c0daabb645f2b76f7f0f38e717a"
+    }
+  },
+  "comparators": {
+    "32-native": {
+      "path": "/homeC/wujiaheng/masquant-repro/results/w4a4-clip-20261201/native/summary.json",
+      "score": 0.0
+    },
+    "32-calA8-per-token": {
+      "path": "/homeC/wujiaheng/masquant-repro/results/w4a4-clip-20261201/calA8-per-token/summary.json",
+      "score": 0.0
+    },
+    "32-calA8-group64": {
+      "path": "/homeC/wujiaheng/masquant-repro/results/w4a4-clip-20261201/calA8-group64/summary.json",
+      "score": 0.2625
+    },
+    "32-calA8-shared": {
+      "path": "/homeC/wujiaheng/masquant-repro/results/w4a4-clip-20261201/calA8-shared/summary.json",
+      "score": 0.45937500000000003
+    },
+    "32-calA8-modal": {
+      "path": "/homeC/wujiaheng/masquant-repro/results/w4a4-clip-20261201/calA8-modal/summary.json",
+      "score": 0.5531250000000001
+    },
+    "128-native": {
+      "path": "/homeB/wujiaheng/masquant-replication128-20261201/native/summary.json",
+      "score": 0.0
+    },
+    "128-calA8-per-token": {
+      "path": "/homeB/wujiaheng/masquant-replication128-20261201/calA8-per-token/summary.json",
+      "score": 0.0
+    },
+    "128-calA8-group64": {
+      "path": "/homeB/wujiaheng/masquant-replication128-20261201/calA8-group64/summary.json",
+      "score": 0.51953125
+    },
+    "128-calA8-shared": {
+      "path": "/homeB/wujiaheng/masquant-replication128-20261201/calA8-shared/summary.json",
+      "score": 0.5960937499999999
+    },
+    "128-calA8-modal": {
+      "path": "/homeB/wujiaheng/masquant-replication128-20261201/calA8-modal/summary.json",
+      "score": 0.6437499999999999
+    }
+  }
+}

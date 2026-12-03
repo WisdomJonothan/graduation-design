@@ -1,0 +1,1712 @@
+{
+  "dataset": "TextVQA validation",
+  "n": 128,
+  "unique_images": 128,
+  "plan_sha256": "5a6504a957808b7df26bdd40f33ff470425e5fcc3ebad4bd4a0c0f917633ae7b",
+  "source_plan_sha256": "2b85baddc5a2f6bc849cc595cf67bf8fb448e96550567319e632ac34d1ed1a95",
+  "scores_pp": {
+    "isolated-w4a4": 73.75,
+    "uniform02": 65.625,
+    "fitted05": 64.0625,
+    "uniform05": 61.95312500000001
+  },
+  "splitq44_minus_mas": {
+    "uniform02": {
+      "delta_pp": 8.125,
+      "image_paired_bootstrap_95ci_pp": [
+        0.8593749999999999,
+        15.546874999999998
+      ],
+      "bonferroni_image_paired_percentile_ci_pp": [
+        -0.7812500000000003,
+        17.265625
+      ],
+      "wins_ties_losses": [
+        21,
+        97,
+        10
+      ]
+    },
+    "fitted05": {
+      "delta_pp": 9.6875,
+      "image_paired_bootstrap_95ci_pp": [
+        3.0468750000000004,
+        16.40625
+      ],
+      "bonferroni_image_paired_percentile_ci_pp": [
+        1.5625,
+        18.07356770833337
+      ],
+      "wins_ties_losses": [
+        22,
+        98,
+        8
+      ]
+    },
+    "uniform05": {
+      "delta_pp": 11.796875,
+      "image_paired_bootstrap_95ci_pp": [
+        5.78125,
+        18.046875
+      ],
+      "bonferroni_image_paired_percentile_ci_pp": [
+        4.453125,
+        19.375000000000004
+      ],
+      "wins_ties_losses": [
+        24,
+        99,
+        5
+      ]
+    }
+  },
+  "alignment": {
+    "uniform02": {
+      "unique_original_ids": 128,
+      "matching_gold_question_ids_questions_and_references": 128,
+      "identical_prompt_strings": 128,
+      "matching_MAS_request_and_SplitQ_actual_temperature_top_p_beams_max_new_tokens": 128,
+      "MAS_token_trace_available": 128,
+      "matching_input_ids_tensor_digests": 128,
+      "matching_eos_ids": 128,
+      "matching_use_cache": 128,
+      "matching_response_after_common_decode_and_ASSISTANT_cut": 128,
+      "all_input_hash_mismatch_original_doc_ids": [],
+      "source_samples": [
+        "D:\\MASQuant复现\\results\\server-author\\20261203阶段结果\\group64高秩原始\\calA8-modal-text-part0.try1\\samples.json",
+        "D:\\MASQuant复现\\results\\server-author\\20261203阶段结果\\group64高秩原始\\calA8-modal-text-part1.try1\\samples.json",
+        "D:\\MASQuant复现\\results\\server-author\\20261203阶段结果\\group64高秩原始\\calA8-modal-text-part2.try1\\samples.json",
+        "D:\\MASQuant复现\\results\\server-author\\20261203阶段结果\\group64高秩原始\\calA8-modal-text-part3.try1\\samples.json"
+      ],
+      "sparse_trace_source": {
+        "trace_file": "D:\\MASQuant复现\\results\\server-author\\20261203阶段结果\\SplitQ独立128\\mas-highrank-matched128-token-trace.jsonl",
+        "rows": 128,
+        "sha256": "5f9024341551a084d27ab35f79131f9e61fbd6ca12206988f0a3f5ac8e83e16f",
+        "original_partition_provenance": [
+          {
+            "trace": "/homeB/wujiaheng/masquant-full-groups-20261201/calA8-modal-text-part0.try1/token_trace.jsonl",
+            "trace_sha256": "7fedabb4b62e2a45faf3257f9987b582c248abcbdf0c486046c42ff48d09e37d",
+            "plan": "/homeB/wujiaheng/masquant-full-groups-20261201/calA8-modal-text-part0.try1/evaluation-plan.json",
+            "plan_sha256": "f8cb69ebbf22bdf65ef48553374ae0c8c913e3d573d9df0452b3efcff31613a5"
+          },
+          {
+            "trace": "/homeB/wujiaheng/masquant-full-groups-20261201/calA8-modal-text-part1.try1/token_trace.jsonl",
+            "trace_sha256": "eb261fcc94fc3a344472a255bd113bf43546f7b6245e3350f576a4161eecd629",
+            "plan": "/homeB/wujiaheng/masquant-full-groups-20261201/calA8-modal-text-part1.try1/evaluation-plan.json",
+            "plan_sha256": "5deb9beb8aea6873a560c95d6113b3612b29c9a1b5c238adb74a5ae8a730a9cb"
+          },
+          {
+            "trace": "/homeB/wujiaheng/masquant-full-groups-20261201/calA8-modal-text-part2.try1/token_trace.jsonl",
+            "trace_sha256": "c76a272d3b6f3f6b04c2c1b6e03881f5b2a1408fe7de0fe05bbe24e2a1e4b3b2",
+            "plan": "/homeB/wujiaheng/masquant-full-groups-20261201/calA8-modal-text-part2.try1/evaluation-plan.json",
+            "plan_sha256": "d35cae36128ec948298cfa5432ea7d7e84bd52b7fac7df9703e7fa19c4786901"
+          },
+          {
+            "trace": "/homeB/wujiaheng/masquant-full-groups-20261201/calA8-modal-text-part3.try1/token_trace.jsonl",
+            "trace_sha256": "5821a362da1ab09478d32855919af705d046e52ca12b99bcaeb9facad98f7dae",
+            "plan": "/homeB/wujiaheng/masquant-full-groups-20261201/calA8-modal-text-part3.try1/evaluation-plan.json",
+            "plan_sha256": "3df340523b7831b9b1212f28a9e94a00db4723b361ee301614583d8d359cd8f8"
+          }
+        ]
+      }
+    },
+    "fitted05": {
+      "unique_original_ids": 128,
+      "matching_gold_question_ids_questions_and_references": 128,
+      "identical_prompt_strings": 128,
+      "matching_MAS_request_and_SplitQ_actual_temperature_top_p_beams_max_new_tokens": 128,
+      "MAS_token_trace_available": 128,
+      "matching_input_ids_tensor_digests": 128,
+      "matching_eos_ids": 128,
+      "matching_use_cache": 128,
+      "matching_response_after_common_decode_and_ASSISTANT_cut": 128,
+      "all_input_hash_mismatch_original_doc_ids": [],
+      "source_samples": [
+        "D:\\MASQuant复现\\results\\server-author\\20261203阶段结果\\自适应CMC全量\\part0-samples.json",
+        "D:\\MASQuant复现\\results\\server-author\\20261203阶段结果\\自适应CMC全量\\part1-samples.json",
+        "D:\\MASQuant复现\\results\\server-author\\20261203阶段结果\\自适应CMC全量\\part2-samples.json",
+        "D:\\MASQuant复现\\results\\server-author\\20261203阶段结果\\自适应CMC全量\\part3-samples.json"
+      ],
+      "sparse_trace_source": null
+    },
+    "uniform05": {
+      "unique_original_ids": 128,
+      "matching_gold_question_ids_questions_and_references": 128,
+      "identical_prompt_strings": 128,
+      "matching_MAS_request_and_SplitQ_actual_temperature_top_p_beams_max_new_tokens": 128,
+      "MAS_token_trace_available": 128,
+      "matching_input_ids_tensor_digests": 128,
+      "matching_eos_ids": 128,
+      "matching_use_cache": 128,
+      "matching_response_after_common_decode_and_ASSISTANT_cut": 128,
+      "all_input_hash_mismatch_original_doc_ids": [],
+      "source_samples": [
+        "D:\\MASQuant复现\\results\\server-author\\20261202固定预算实验\\CMC-rank05-part0\\samples.json",
+        "D:\\MASQuant复现\\results\\server-author\\20261202固定预算实验\\CMC-rank05-part1\\samples.json",
+        "D:\\MASQuant复现\\results\\server-author\\20261202固定预算实验\\CMC-rank05-part2\\samples.json",
+        "D:\\MASQuant复现\\results\\server-author\\20261203阶段结果\\CMC低秩全量\\part3\\samples.json"
+      ],
+      "sparse_trace_source": null
+    }
+  },
+  "per_question": [
+    {
+      "original_doc_id": 100,
+      "question_id": 34702,
+      "image_id": "8e9100c1c31dabfb4b89438c3eb84035a8921e99294c09866fa44f1c00676626",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 0.0,
+        "fitted05": 0.0,
+        "uniform05": 0.0
+      }
+    },
+    {
+      "original_doc_id": 127,
+      "question_id": 34729,
+      "image_id": "aef7d22e9380d6e1d842a50ddda793b592fb725e760cf46b44bdfb1576079e2e",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 136,
+      "question_id": 34738,
+      "image_id": "34aaaf3fc56f1bdb53fcd7d465cd01bd3d7335124e2a6586090a8ff3ef5888d7",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 170,
+      "question_id": 34772,
+      "image_id": "794fbe8c6b2fc6eb45887f9132d0b897e5a13464b5ed275920e89d477ad1abb8",
+      "scores": {
+        "isolated-w4a4": 0.0,
+        "uniform02": 0.9,
+        "fitted05": 0.9,
+        "uniform05": 0.0
+      }
+    },
+    {
+      "original_doc_id": 214,
+      "question_id": 34816,
+      "image_id": "95f4cf342f1cc706870271406ae63fedf3f97f0a42c40bbfe8f5373d54e3a277",
+      "scores": {
+        "isolated-w4a4": 0.0,
+        "uniform02": 0.0,
+        "fitted05": 1.0,
+        "uniform05": 0.0
+      }
+    },
+    {
+      "original_doc_id": 251,
+      "question_id": 34853,
+      "image_id": "1b39bea3275d37d719d5e12d64fcf92ff66d218d255fb5bcd1d805756d65fd3f",
+      "scores": {
+        "isolated-w4a4": 0.0,
+        "uniform02": 0.9,
+        "fitted05": 0.9,
+        "uniform05": 0.9
+      }
+    },
+    {
+      "original_doc_id": 301,
+      "question_id": 34903,
+      "image_id": "2beacb3a5a9cd66c3df90f3c03888666db621660aa865e3ceba97da9b00da354",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 0.0,
+        "fitted05": 0.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 305,
+      "question_id": 34907,
+      "image_id": "0dd30265c13f61a699e6e1b03242588775ffdfd61eb6401dd8fa5a5a10029983",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 421,
+      "question_id": 35023,
+      "image_id": "ebac2a65a31e7022fd5ebd2a8f1c0b62df467d8232b4d217931808347b98796d",
+      "scores": {
+        "isolated-w4a4": 0.9,
+        "uniform02": 0.9,
+        "fitted05": 0.9,
+        "uniform05": 0.0
+      }
+    },
+    {
+      "original_doc_id": 502,
+      "question_id": 35104,
+      "image_id": "c653b643558ee331c521800bfc37b8f33678a1e517b02d28b150eafd0a561dde",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 528,
+      "question_id": 35130,
+      "image_id": "9d3cc0ec88fa04a4576e06c35d72b71a77fbad8ea2df91961f5c8d71bc9b1cb7",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 567,
+      "question_id": 35169,
+      "image_id": "6414b37f94a7401b5efa6e6c64349961629fbbd93ac4ca837aa8f81e93fa50c7",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 0.9,
+        "uniform05": 0.9
+      }
+    },
+    {
+      "original_doc_id": 590,
+      "question_id": 35192,
+      "image_id": "c3ead8de0ad0613981721c4fae6d574937fe8740b3d05b873c624ec537c6d1d7",
+      "scores": {
+        "isolated-w4a4": 0.0,
+        "uniform02": 0.3,
+        "fitted05": 0.3,
+        "uniform05": 0.0
+      }
+    },
+    {
+      "original_doc_id": 600,
+      "question_id": 35202,
+      "image_id": "6a391bdc98e4c631d172f749467c022d0c0eaa425403999c2295fa5b78a03c81",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 636,
+      "question_id": 35238,
+      "image_id": "7ade717550770b8f24b886e64682a8e49ffa2e6fdf59b86f87aa78785557ba50",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 687,
+      "question_id": 35289,
+      "image_id": "39f781e451dfc8d2a31630c45ac0f94be92bb1a1078fb34be8e7f5a85177e340",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 0.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 716,
+      "question_id": 35318,
+      "image_id": "2286e209d1e4eb79faad733d4943310c353a7706c7b44ea14004958b36089286",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 744,
+      "question_id": 35346,
+      "image_id": "3c0a6afda8595df91693f157ce83a6c7790a29e621fa37458cc51371fb9e6560",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 831,
+      "question_id": 35433,
+      "image_id": "292324210d385aa1a14333d335fbcb447ff1249a8eccca71655d213ca2a5068a",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 0.0
+      }
+    },
+    {
+      "original_doc_id": 845,
+      "question_id": 35447,
+      "image_id": "1528356a42229ce64e1d88d0756aa75d18117f85249929a4ebcae1b3d5d236c7",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 0.0,
+        "fitted05": 0.0,
+        "uniform05": 0.0
+      }
+    },
+    {
+      "original_doc_id": 848,
+      "question_id": 35450,
+      "image_id": "40f80f6a29fba7751f06853a880fbc332ad6631a042fe875c3430afe67713c9c",
+      "scores": {
+        "isolated-w4a4": 0.0,
+        "uniform02": 0.0,
+        "fitted05": 0.0,
+        "uniform05": 0.0
+      }
+    },
+    {
+      "original_doc_id": 893,
+      "question_id": 35495,
+      "image_id": "78d98f6f9e5ec32bbd7e5649a50164be2f56b22542aa2f6baf890874aaf2bfc8",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 0.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 906,
+      "question_id": 35508,
+      "image_id": "a7b4fdf6a00b80930fbc2b1d7d051351f8ff245e43263ae42a60308a99726a0f",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 917,
+      "question_id": 35519,
+      "image_id": "b960bd3e229d31d48eedef432cda816f55af163a983bd2d55a4346e57ae324f7",
+      "scores": {
+        "isolated-w4a4": 0.9,
+        "uniform02": 0.9,
+        "fitted05": 0.9,
+        "uniform05": 0.9
+      }
+    },
+    {
+      "original_doc_id": 937,
+      "question_id": 35539,
+      "image_id": "0f026c763ae8e0389e6587dc2c66ffdeac63170f990cc0eb3a961b4263e93246",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 0.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 993,
+      "question_id": 35595,
+      "image_id": "7e6f89a3857ecf474970ed086104283294f5b45d420c0d6a27ecd4a18c4fdba9",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 1015,
+      "question_id": 35617,
+      "image_id": "6a017b9c2edb4b5929f8f66bf1668311151d4b03c1ff4834ceb12bd6c3217a86",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 1053,
+      "question_id": 35655,
+      "image_id": "9f5bc5f040983571d287d46171a716796c41940a5badfc0c79c1870a2b3dabab",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 1091,
+      "question_id": 35693,
+      "image_id": "fc74c4f2135af7cbc870cbe436963acaf9081c3926b67c9d9fa62904206dfd2a",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 1104,
+      "question_id": 35706,
+      "image_id": "011288db300a4abbd174d4ad489b0dfd4fa50bde4b97939240e9f70f1acfe52c",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 1206,
+      "question_id": 35808,
+      "image_id": "97c071b74bbdde39f4013b6ef124f2c45aff6c5a37e26c5aca2306a95af55af0",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 1215,
+      "question_id": 35817,
+      "image_id": "8de53541d678c003c6e4e73fbdd0a50ee20eec6f339a1c2ebe099e7d7f15e4e2",
+      "scores": {
+        "isolated-w4a4": 0.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 1218,
+      "question_id": 35820,
+      "image_id": "20b90b337ee864961611bb198d7840c1150ab6013da475e8712a1b1549a23072",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 1222,
+      "question_id": 35824,
+      "image_id": "73a8299b3a6ebf9f9fde4470c976de18bf920c3e641ba74cf291c16b5c03fb05",
+      "scores": {
+        "isolated-w4a4": 0.0,
+        "uniform02": 0.0,
+        "fitted05": 0.0,
+        "uniform05": 0.0
+      }
+    },
+    {
+      "original_doc_id": 1252,
+      "question_id": 35854,
+      "image_id": "51e92216adedd0d5f32d47582e3662500ecc6d35f3e279565ba24bdf5a327a20",
+      "scores": {
+        "isolated-w4a4": 0.3,
+        "uniform02": 0.0,
+        "fitted05": 0.0,
+        "uniform05": 0.3
+      }
+    },
+    {
+      "original_doc_id": 1282,
+      "question_id": 35884,
+      "image_id": "45aab02d95461ca82754063363da27222da31718e0bc48405ff54bb3bdc49907",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 0.0,
+        "fitted05": 0.0,
+        "uniform05": 0.6
+      }
+    },
+    {
+      "original_doc_id": 1387,
+      "question_id": 35989,
+      "image_id": "67af240d170ab8e942a606df8ac1d4ed96569b57ba2a79d5128ec98df395e234",
+      "scores": {
+        "isolated-w4a4": 0.3,
+        "uniform02": 0.3,
+        "fitted05": 0.3,
+        "uniform05": 0.0
+      }
+    },
+    {
+      "original_doc_id": 1416,
+      "question_id": 36018,
+      "image_id": "c1bb0109951f3999c39f53598188e834043a5b202c05927d583081d486a06b58",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 1541,
+      "question_id": 36143,
+      "image_id": "aa6199dace28d0fa6075c8047995d85c819704be30650ba2a5f2e314d85b92b1",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 1582,
+      "question_id": 36184,
+      "image_id": "599a751ec7ababdf8c006392c6a59a930a0b3dfc7e4f0ddfb388426bbf7b9c8a",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 0.0,
+        "fitted05": 0.0,
+        "uniform05": 0.0
+      }
+    },
+    {
+      "original_doc_id": 1674,
+      "question_id": 36276,
+      "image_id": "ab9356cc9501b0e830849b4d8167d67909cd3ec46c5ea14f7be4f741ba096003",
+      "scores": {
+        "isolated-w4a4": 0.6,
+        "uniform02": 0.0,
+        "fitted05": 0.6,
+        "uniform05": 0.6
+      }
+    },
+    {
+      "original_doc_id": 1680,
+      "question_id": 36282,
+      "image_id": "ed5b6817d55e824b10a941ee231bc3a342d59238630e0c83c5db640ee9955acd",
+      "scores": {
+        "isolated-w4a4": 0.3,
+        "uniform02": 0.0,
+        "fitted05": 0.0,
+        "uniform05": 0.0
+      }
+    },
+    {
+      "original_doc_id": 1722,
+      "question_id": 36324,
+      "image_id": "da18187a21ebc103ec1f26ef27873364893c49184e3ac942cda933d512695cf4",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 1752,
+      "question_id": 36354,
+      "image_id": "36b75dc4470d5fc829f945ac15172305461071d4516c3dd93a85eaefc91af2b5",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 1778,
+      "question_id": 36380,
+      "image_id": "dec6a64fce34c5d140874e76c887345ce159cec91cdeb437df7bec83d1b734c3",
+      "scores": {
+        "isolated-w4a4": 0.9,
+        "uniform02": 0.0,
+        "fitted05": 1.0,
+        "uniform05": 0.0
+      }
+    },
+    {
+      "original_doc_id": 1779,
+      "question_id": 36381,
+      "image_id": "512711f6899d59de6059807560d2f6e22f931c2d92f24b166be87aa09247d71c",
+      "scores": {
+        "isolated-w4a4": 0.0,
+        "uniform02": 0.0,
+        "fitted05": 0.0,
+        "uniform05": 0.0
+      }
+    },
+    {
+      "original_doc_id": 1867,
+      "question_id": 36469,
+      "image_id": "131082670588f64e4fdcbba54110c506eabaf4bb3d2024f295352778947e4d40",
+      "scores": {
+        "isolated-w4a4": 0.0,
+        "uniform02": 0.0,
+        "fitted05": 0.0,
+        "uniform05": 0.0
+      }
+    },
+    {
+      "original_doc_id": 1970,
+      "question_id": 36572,
+      "image_id": "f23104ab323f46632de70b6afc2d85b609b3883517557503402f240c5880a9d4",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 2003,
+      "question_id": 36605,
+      "image_id": "9a6b05e56783ec47309f041f34babaa3eae832569772fbb6cb24b1f7d7ae5297",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 2051,
+      "question_id": 36653,
+      "image_id": "74958f3d0ea453876a3d25a84928b41f1b0906844985420127fd94e038189e88",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 2056,
+      "question_id": 36658,
+      "image_id": "3f4063af6028f47df696d0371f202baec4940423862414c6844ff00d7ce7a178",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 2136,
+      "question_id": 36738,
+      "image_id": "958624b7791da6cb5bb86bd15a428c2daa9968ae72bd5fe3e454f5830f3dc209",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 2153,
+      "question_id": 36755,
+      "image_id": "25b2db85df6dfb37ac7039cca7c55dbe4d18d82274c1fcc62b26bb05c9824df1",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 0.0,
+        "fitted05": 0.0,
+        "uniform05": 0.0
+      }
+    },
+    {
+      "original_doc_id": 2162,
+      "question_id": 36764,
+      "image_id": "99d742f96e314a1f6c325e76f1c2e39b96ace56b114755b3cace4fd6b6de0632",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 0.3
+      }
+    },
+    {
+      "original_doc_id": 2189,
+      "question_id": 36791,
+      "image_id": "da21e54a0cf8b8d57acc31ecd53c62243b4957fd0e7c816033e357b16ddfe4c1",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 2211,
+      "question_id": 36813,
+      "image_id": "230eb1f3e1083b0bc093cfcb6f9eba938beba671b6bea489c7a71abb987643d5",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 2243,
+      "question_id": 36845,
+      "image_id": "a033ab6e419d5452423961812feda5dda518bd15ce00b74267871b92bfc508c3",
+      "scores": {
+        "isolated-w4a4": 0.9,
+        "uniform02": 0.9,
+        "fitted05": 1.0,
+        "uniform05": 0.9
+      }
+    },
+    {
+      "original_doc_id": 2301,
+      "question_id": 36903,
+      "image_id": "26d7602877c1fd06350b5c4c49aeacde24565ec30e5d41f2684a022c4138162b",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 2328,
+      "question_id": 36930,
+      "image_id": "312b4bed3d3a95a5799942947551a0e836dfd82536e8e5a7c42ce23b0c7e1b5c",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 2335,
+      "question_id": 36937,
+      "image_id": "6b39af13fcfc4bfe15703a8d6016ef8411d811352add95a4fba9c483a89162f9",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 0.3,
+        "uniform05": 0.3
+      }
+    },
+    {
+      "original_doc_id": 2421,
+      "question_id": 37023,
+      "image_id": "a660603d26c6ffa7d973fa9c47ad5a4d17cbb1fa60515dd656e8208e661fb30f",
+      "scores": {
+        "isolated-w4a4": 0.0,
+        "uniform02": 0.0,
+        "fitted05": 0.0,
+        "uniform05": 0.0
+      }
+    },
+    {
+      "original_doc_id": 2515,
+      "question_id": 37117,
+      "image_id": "d2025a6fbf68fa427d63ff69cb585f61ef7dfa003490c44cb3a50740b81b5d50",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 2532,
+      "question_id": 37134,
+      "image_id": "c1c467ff8151f33319690b0155486e1b9f465dac100755a799ca4f72211a13d7",
+      "scores": {
+        "isolated-w4a4": 0.0,
+        "uniform02": 0.0,
+        "fitted05": 0.0,
+        "uniform05": 0.0
+      }
+    },
+    {
+      "original_doc_id": 2558,
+      "question_id": 37160,
+      "image_id": "10f18b61983eb2de83747d50395506b46f5addcf5d4df4c302a0d01bf81ac195",
+      "scores": {
+        "isolated-w4a4": 0.0,
+        "uniform02": 0.0,
+        "fitted05": 0.0,
+        "uniform05": 0.0
+      }
+    },
+    {
+      "original_doc_id": 2613,
+      "question_id": 37215,
+      "image_id": "51ee7c513b495b53ff61512586e374703193f9fef2303743010aa034adc0df75",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 2618,
+      "question_id": 37220,
+      "image_id": "266db07eb27f1a7f9fcc1ca99acda5692dcd00b3018ba7789282cb6236d7cd68",
+      "scores": {
+        "isolated-w4a4": 0.3,
+        "uniform02": 0.3,
+        "fitted05": 0.3,
+        "uniform05": 0.3
+      }
+    },
+    {
+      "original_doc_id": 2625,
+      "question_id": 37227,
+      "image_id": "6e9266e1d473d59ef1e33e057c8d77e9efb5a340ea180dd8428f8f916cbb806a",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 2649,
+      "question_id": 37251,
+      "image_id": "d72dfcb70c5837f000e8aa440bf78c8b746d36871f5dfbd2b79fe5999dd510f8",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 0.3,
+        "fitted05": 0.0,
+        "uniform05": 0.0
+      }
+    },
+    {
+      "original_doc_id": 2724,
+      "question_id": 37326,
+      "image_id": "12e9f31467bf228b0df46a4a7398d920e91e13c02736f9fabf9b88d7696c0b7f",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 2730,
+      "question_id": 37332,
+      "image_id": "94cf5879d60cf2116474bad126a1cac7fe32a7123e46ee9f15b2a937ae8456c3",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 0.0,
+        "fitted05": 1.0,
+        "uniform05": 0.0
+      }
+    },
+    {
+      "original_doc_id": 2776,
+      "question_id": 37378,
+      "image_id": "d630c65348a4e797c805f5898c049a1f6df1d3c027cc10f92ddb8b983f7c00f4",
+      "scores": {
+        "isolated-w4a4": 0.0,
+        "uniform02": 0.0,
+        "fitted05": 0.0,
+        "uniform05": 0.0
+      }
+    },
+    {
+      "original_doc_id": 2792,
+      "question_id": 37394,
+      "image_id": "f256681d65344c3a74d293fa4b19865c9288e7c2bd3dbfd9de9bd28f1b535aeb",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 0.0,
+        "fitted05": 0.0,
+        "uniform05": 0.0
+      }
+    },
+    {
+      "original_doc_id": 2867,
+      "question_id": 37469,
+      "image_id": "ad99e41c70ac59b45b05365624a75903e9bcfe14a7840b0c68347038e39d188a",
+      "scores": {
+        "isolated-w4a4": 0.0,
+        "uniform02": 0.0,
+        "fitted05": 0.0,
+        "uniform05": 0.0
+      }
+    },
+    {
+      "original_doc_id": 2877,
+      "question_id": 37479,
+      "image_id": "634b1a10c97ea4ed516e1037c80d4f69ca9fdddedca2b3cf821d612c78e2591e",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 2885,
+      "question_id": 37487,
+      "image_id": "d56cf75b861fb000e94e333391189f8f402c9e8d53e92ec9a86a916eaca6503b",
+      "scores": {
+        "isolated-w4a4": 0.0,
+        "uniform02": 1.0,
+        "fitted05": 0.0,
+        "uniform05": 0.0
+      }
+    },
+    {
+      "original_doc_id": 2913,
+      "question_id": 37515,
+      "image_id": "6ed9d6a56eafca855742aae1b7bc9fbca82effa29fe013841a4a3c25bf9e18f4",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 3035,
+      "question_id": 37637,
+      "image_id": "cc7fc59b471ace639238bb7dde975211ce8bc6cf53b29f3e896aee385b10077b",
+      "scores": {
+        "isolated-w4a4": 0.3,
+        "uniform02": 0.3,
+        "fitted05": 0.3,
+        "uniform05": 0.3
+      }
+    },
+    {
+      "original_doc_id": 3059,
+      "question_id": 37661,
+      "image_id": "e0928034a9dc45717f517a31761f664f706ac4aacc7e87260be2fba6edd6d7b8",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 0.0,
+        "uniform05": 0.0
+      }
+    },
+    {
+      "original_doc_id": 3069,
+      "question_id": 37671,
+      "image_id": "27d9a3a70384e20fbabb832d99189840b0c3f8f77c02a402378a1270e6baed86",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 3073,
+      "question_id": 37675,
+      "image_id": "c82f81382bbf2980ee9fcca52dbcc39d3e69393da07c1f02eedb1b2bb4a63868",
+      "scores": {
+        "isolated-w4a4": 0.6,
+        "uniform02": 0.6,
+        "fitted05": 0.0,
+        "uniform05": 0.6
+      }
+    },
+    {
+      "original_doc_id": 3194,
+      "question_id": 37796,
+      "image_id": "8bb8e51541d690f16ba6e9dc1ed3713fdff893aeb3d86d61fa41470523187842",
+      "scores": {
+        "isolated-w4a4": 0.3,
+        "uniform02": 0.3,
+        "fitted05": 0.3,
+        "uniform05": 0.0
+      }
+    },
+    {
+      "original_doc_id": 3202,
+      "question_id": 37804,
+      "image_id": "53ed22dff321fbfa5d3ed5be4c89d9f88d9b9225b057ce954561774e3a19d5ea",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 3208,
+      "question_id": 37810,
+      "image_id": "11b9c2ab5ef036c357ba7fdafafb577d90ecab2902950d169f0807d677d736f2",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 3217,
+      "question_id": 37819,
+      "image_id": "c3fc845957bf1038614e180369cbbcbcb9a8d3d8c18f733fd9ab23663b36dfa2",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 3225,
+      "question_id": 37827,
+      "image_id": "fc205e32178a930c17c75f77b0d46ebcd5f47069a4ebef2e38a62137dae253ff",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 3286,
+      "question_id": 37888,
+      "image_id": "b7b102c8747abc60b8c2267e0edd850e35ba027bf48b32706ef110cd8b82c9e7",
+      "scores": {
+        "isolated-w4a4": 0.9,
+        "uniform02": 0.9,
+        "fitted05": 0.9,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 3320,
+      "question_id": 37922,
+      "image_id": "4750ea0f3331a78b085ec8c9ab74c5c407191ff1e43efeb290a181ed48a9bf72",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 3344,
+      "question_id": 37946,
+      "image_id": "318147524585a13b4c576756dd6df2ddf406684fc51f63f42d841c01d318266a",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 3361,
+      "question_id": 37963,
+      "image_id": "7a42d6293e9fa04315feebb9d606800f583bf88e8233ce111cba3f9c002fbb5d",
+      "scores": {
+        "isolated-w4a4": 0.3,
+        "uniform02": 0.3,
+        "fitted05": 0.3,
+        "uniform05": 0.3
+      }
+    },
+    {
+      "original_doc_id": 3398,
+      "question_id": 38000,
+      "image_id": "63c19de5549c463d8bcdd2f61525310d86e733ce7b2748c8f46b12423c914185",
+      "scores": {
+        "isolated-w4a4": 0.0,
+        "uniform02": 0.9,
+        "fitted05": 0.0,
+        "uniform05": 0.0
+      }
+    },
+    {
+      "original_doc_id": 3472,
+      "question_id": 38074,
+      "image_id": "46d9877305297991b272bfa1e5132342a766e1d4a09528f8b87798b88031ce62",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 3516,
+      "question_id": 38118,
+      "image_id": "2c0c7e6e4ae72aa8678893e880d1d96a31994473291ee03b85d8ed58331234f5",
+      "scores": {
+        "isolated-w4a4": 0.0,
+        "uniform02": 1.0,
+        "fitted05": 0.0,
+        "uniform05": 0.0
+      }
+    },
+    {
+      "original_doc_id": 3527,
+      "question_id": 38129,
+      "image_id": "e512a6e3e2a2a6321a52170f3a5ad758d8b529e8613b0bd3ac2391aefa34d9f4",
+      "scores": {
+        "isolated-w4a4": 0.0,
+        "uniform02": 0.0,
+        "fitted05": 0.0,
+        "uniform05": 0.0
+      }
+    },
+    {
+      "original_doc_id": 3528,
+      "question_id": 38130,
+      "image_id": "afff221c2cce579fac48c30a0b3f80df27af8263e41ed40ca2c62e4d015fa6ed",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 3660,
+      "question_id": 38262,
+      "image_id": "2bebd2c5fb646264dcb844614e4add103709be65cf80b68e1eb9d042bc1c2411",
+      "scores": {
+        "isolated-w4a4": 0.9,
+        "uniform02": 0.3,
+        "fitted05": 0.3,
+        "uniform05": 0.3
+      }
+    },
+    {
+      "original_doc_id": 3746,
+      "question_id": 38348,
+      "image_id": "d58edd4657fe111aa4869558f5b45a17aef251d8464c432a7f110e7f516959c8",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 3788,
+      "question_id": 38390,
+      "image_id": "3a653593cc29f774e7b056047cf57d4a4dd6da61b1e73866a266bf637da0460a",
+      "scores": {
+        "isolated-w4a4": 0.0,
+        "uniform02": 0.0,
+        "fitted05": 0.0,
+        "uniform05": 0.0
+      }
+    },
+    {
+      "original_doc_id": 3825,
+      "question_id": 38427,
+      "image_id": "cf12e5d4a9a844ad17a10306dfdcbb68ca6d0336b9eb8b13157695b8c3155eea",
+      "scores": {
+        "isolated-w4a4": 0.3,
+        "uniform02": 0.3,
+        "fitted05": 0.3,
+        "uniform05": 0.3
+      }
+    },
+    {
+      "original_doc_id": 4012,
+      "question_id": 38614,
+      "image_id": "231aa8c20d95008ed18a0395c259fafbe481de2236430dcee8c06e87b6ba655b",
+      "scores": {
+        "isolated-w4a4": 0.0,
+        "uniform02": 0.0,
+        "fitted05": 0.0,
+        "uniform05": 0.0
+      }
+    },
+    {
+      "original_doc_id": 4103,
+      "question_id": 38705,
+      "image_id": "8282030bf06b6c0d429e2ec186c3ce9126f4d5249f4c7641f688a138d106aac0",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 4111,
+      "question_id": 38713,
+      "image_id": "5fb22cffd51ba28b331d2b9949bd2dea4eab68fcaaf4d40a1a926092b6bf7a64",
+      "scores": {
+        "isolated-w4a4": 0.0,
+        "uniform02": 0.0,
+        "fitted05": 0.0,
+        "uniform05": 0.0
+      }
+    },
+    {
+      "original_doc_id": 4115,
+      "question_id": 38717,
+      "image_id": "a28893294d6ecc10b8b37d89460e1936904692506123ef399ad4bff71361836d",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 0.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 4201,
+      "question_id": 38803,
+      "image_id": "0925f5c9095502d81dc2c31319d239de486288ebe0390b794ed6c406a087ea30",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 0.9,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 4206,
+      "question_id": 38808,
+      "image_id": "2d15179e6308375b7d9c9e5f8c99f6ba6ab6ab771b68a9cfa21034e88b1f0820",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 4219,
+      "question_id": 38821,
+      "image_id": "0eeee02de522d9b08bd0fdeac37c2b259aa145ef42fdfd1560461281317e2410",
+      "scores": {
+        "isolated-w4a4": 0.3,
+        "uniform02": 1.0,
+        "fitted05": 0.3,
+        "uniform05": 0.0
+      }
+    },
+    {
+      "original_doc_id": 4260,
+      "question_id": 38862,
+      "image_id": "b9f8cc4c03c208df984ed7544c6e3f37239288f2abd578d533ff5ccea60d89a3",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 4323,
+      "question_id": 38925,
+      "image_id": "c723a422966346651e6f9b53fdcc2a6a649c37130416b77eabdebfee797a718b",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 0.0,
+        "fitted05": 0.0,
+        "uniform05": 0.0
+      }
+    },
+    {
+      "original_doc_id": 4423,
+      "question_id": 39025,
+      "image_id": "560f7054877079ac0a7761c919276404d40466c78f87129e42904e28501a98af",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 4431,
+      "question_id": 39033,
+      "image_id": "7ac2675e8a940f7579b236ac2f1dcfff0f723fc4d6ce6048a5f8205db839171f",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 0.0,
+        "fitted05": 1.0,
+        "uniform05": 0.0
+      }
+    },
+    {
+      "original_doc_id": 4492,
+      "question_id": 39094,
+      "image_id": "d6a566644ca745ffdae8add0ae0112443e6f240305d193ab094e8e76857e72f1",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 4513,
+      "question_id": 39115,
+      "image_id": "2c8b4b2b1176900eeb51e60f9b64bb648ac0de542fcad44074765bd233adc2ad",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 0.0,
+        "fitted05": 0.0,
+        "uniform05": 0.0
+      }
+    },
+    {
+      "original_doc_id": 4563,
+      "question_id": 39165,
+      "image_id": "8690d819d3c0d42acd2b4f2ead95f7c54d6ce22b0b00698b76c9099d50b7cb32",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 4607,
+      "question_id": 39209,
+      "image_id": "3fcb7b1539e0ee39034a27bcd287e4f7f016f77c01bbe665e26636f1b87a7e10",
+      "scores": {
+        "isolated-w4a4": 0.9,
+        "uniform02": 0.9,
+        "fitted05": 0.9,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 4614,
+      "question_id": 39216,
+      "image_id": "9e25142ae79ff47c71134c9f65ef61f1fddca371861db15de27c25283f076f4a",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 4634,
+      "question_id": 39236,
+      "image_id": "0182fde7c4162a8dfa5a4e7dbb241a60396bdcc530d360f9e7e55ca838d27a17",
+      "scores": {
+        "isolated-w4a4": 0.0,
+        "uniform02": 0.0,
+        "fitted05": 0.0,
+        "uniform05": 0.0
+      }
+    },
+    {
+      "original_doc_id": 4647,
+      "question_id": 39249,
+      "image_id": "f22ca0b75ffca3137fb9716ea2cacf03b26e6cf6e1bd6c1719a4d0652730cd46",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 0.6
+      }
+    },
+    {
+      "original_doc_id": 4657,
+      "question_id": 39259,
+      "image_id": "89a46757c9edb6c4f4758ae2b2bd1afd0c152bc7e23180146e5bd90ca9b34544",
+      "scores": {
+        "isolated-w4a4": 0.3,
+        "uniform02": 0.9,
+        "fitted05": 0.3,
+        "uniform05": 0.3
+      }
+    },
+    {
+      "original_doc_id": 4667,
+      "question_id": 39269,
+      "image_id": "4865a2a7f9a2ac789d8791ba67ded8958598df794f57289d8de30fd855acc1ea",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 4675,
+      "question_id": 39277,
+      "image_id": "483c29c4a35416647de918a3a48f2eb5d38d5c097492130b87fb5ffb98fe9914",
+      "scores": {
+        "isolated-w4a4": 0.0,
+        "uniform02": 0.0,
+        "fitted05": 0.0,
+        "uniform05": 0.0
+      }
+    },
+    {
+      "original_doc_id": 4694,
+      "question_id": 39296,
+      "image_id": "7b28374fd7bcdb508d27855498979fdf684599ec365ff96fea36731372cb29f4",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 0.0,
+        "fitted05": 0.3,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 4710,
+      "question_id": 39312,
+      "image_id": "fef0c0b68e9d5b27cf9f49d2abb0a8ecccd0cfe0deca9164796f05c2b2835fc0",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 4729,
+      "question_id": 39331,
+      "image_id": "c1119656da18fe7e81ff5cd35cdae76fa4813c690202835187b49f56a472935c",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 0.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 4738,
+      "question_id": 39340,
+      "image_id": "0e2d898e0a7333056d0b26ed53fe423403968c8f7edeb9f7f81369e8d0b91abf",
+      "scores": {
+        "isolated-w4a4": 0.0,
+        "uniform02": 0.0,
+        "fitted05": 0.0,
+        "uniform05": 0.0
+      }
+    },
+    {
+      "original_doc_id": 4826,
+      "question_id": 39428,
+      "image_id": "35b7b280ac9f058d42eed3ba6b768eb93aac3d698d81302c9835f198bdee9044",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 0.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 4836,
+      "question_id": 39438,
+      "image_id": "65fcb80e4c6fd8197d297471a7fb5f950ad57d5d1dcfb136e02293e4d8b8f05f",
+      "scores": {
+        "isolated-w4a4": 0.6,
+        "uniform02": 0.6,
+        "fitted05": 0.6,
+        "uniform05": 0.6
+      }
+    },
+    {
+      "original_doc_id": 4838,
+      "question_id": 39440,
+      "image_id": "ac1e144ef4acac7e3097b23f20a212f6c9234f776c7c7c3bf4d15af24363b0e7",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 4843,
+      "question_id": 39445,
+      "image_id": "e9e58b4f4da8db09f3fc17ccee649e038234498a754e90f05476785995f67e56",
+      "scores": {
+        "isolated-w4a4": 1.0,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    },
+    {
+      "original_doc_id": 4983,
+      "question_id": 39585,
+      "image_id": "bc49ee52165b643e081130a31dcefbcde63ee94098f16a68aa02447264251b05",
+      "scores": {
+        "isolated-w4a4": 0.3,
+        "uniform02": 1.0,
+        "fitted05": 1.0,
+        "uniform05": 1.0
+      }
+    }
+  ],
+  "scope": "Scores are archived lmms_eval exact_match on matched original validation question IDs and identical reference answers. SplitQ keeps its trained CWS/MAC branches.",
+  "uncertainty": {
+    "method": "Paired image cluster percentile bootstrap with identical resamples across methods",
+    "replicates": 20000,
+    "generator": "numpy.default_rng",
+    "seed": 2,
+    "family_size": 3,
+    "bonferroni_marginal_confidence": 0.9833333333333333,
+    "nominal_familywise_confidence": 0.95
+  },
+  "sampling": {
+    "seed": 20261203,
+    "eligible_image_urls": 3034,
+    "sampling_uses_predictions_or_scores": false,
+    "excluded_hardware_long_question_ids_as_recorded": [
+      787,
+      1681,
+      2145,
+      2157,
+      2158
+    ],
+    "scope": "Independent 128-image isolated-branch precision confirmation, excludes all original development images"
+  },
+  "tensor_provenance": "Only input_ids can be rehashed from MAS saved token IDs. MAS traces lack pixel_values, image_grid_thw, and attention_mask hashes; equality across implementations for these tensors remains unverified. MAS generation_config snapshots may omit task overrides.",
+  "common_rescore": {
+    "parquets": [
+      "D:\\MASQuant复现\\data\\textvqa-val\\validation-00000-of-00003.parquet",
+      "D:\\MASQuant复现\\data\\textvqa-val\\validation-00001-of-00003.parquet",
+      "D:\\MASQuant复现\\data\\textvqa-val\\validation-00002-of-00003.parquet"
+    ],
+    "scorers": {
+      "EvalAIAnswerProcessor": {
+        "source": "D:\\MASQuant复现\\.deps\\lmms_eval\\tasks\\_task_utils\\vqa_eval_metric.py",
+        "sha256": "4e4154c6c7e4657e6c44aa08e184ce5ae0e872665744c6cb684cf645e4647ce0"
+      },
+      "textvqa_process_results": {
+        "source": "D:\\MASQuant复现\\.deps\\lmms_eval\\tasks\\textvqa\\utils.py",
+        "sha256": "66e8b0284707c9e0e275858b46959f384724a84f08dfa3f6f4759b60f3f5f273"
+      }
+    },
+    "unique_parquet_image_ids": 128,
+    "original_question_image_pairs_verified": 128,
+    "tokenizer_sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "splitq_matching_common_decode_and_ASSISTANT_cut": 128,
+    "exact_matches_with_archived_scores_by_method": {
+      "isolated-w4a4": 128,
+      "uniform02": 128,
+      "fitted05": 128,
+      "uniform05": 128
+    }
+  },
+  "decoder_bytes": {
+    "arms": {
+      "SplitQ post-calibration isolated 4/4": {
+        "main_logical_bytes": 1387266048,
+        "CWS_BF16_bytes": 142237584,
+        "MAC_BF16_bytes": 361454688,
+        "CMC_BF16_bytes": 0,
+        "main_and_factors_bytes": 1890958320,
+        "isolated_distinct_parameter_count": 168947712,
+        "isolated_additional_bits_over_W4": 0,
+        "effective_W_bits_before_factors": 4.0,
+        "inherited_calibration": {
+          "nsamples": 256,
+          "epochs": 15,
+          "cali_bsz": 4,
+          "flat_lr": 0.005,
+          "seed": 42
+        }
+      },
+      "MAS uniform .2": {
+        "main_logical_bytes": 1387266048,
+        "CMC_BF16_bytes": 1027104768,
+        "CWS_BF16_bytes": 0,
+        "MAC_BF16_bytes": 0,
+        "main_and_factors_bytes": 2414370816,
+        "extra_permutation_and_inverse_bytes": 26836992,
+        "dynamic_scales_per_token": 13104,
+        "inherited_calibration": {
+          "smoothing_WA_bits": [
+            4,
+            8
+          ],
+          "samples": 128,
+          "epochs": 2,
+          "batch": 1,
+          "lr": 0.05,
+          "seed": 2,
+          "original_smoothing_quantization_seconds_only": 1052.8896470069885,
+          "total_seconds_including_whitening_CMC_ordering_and_replay": null
+        }
+      },
+      "MAS fitted .05": {
+        "main_logical_bytes": 1387266048,
+        "CMC_BF16_bytes": 262545408,
+        "CWS_BF16_bytes": 0,
+        "MAC_BF16_bytes": 0,
+        "main_and_factors_bytes": 1649811456,
+        "extra_permutation_and_inverse_bytes": 26836992,
+        "dynamic_scales_per_token": 13104,
+        "inherited_calibration": {
+          "smoothing_WA_bits": [
+            4,
+            8
+          ],
+          "samples": 128,
+          "epochs": 2,
+          "batch": 1,
+          "lr": 0.05,
+          "seed": 2,
+          "original_smoothing_quantization_seconds_only": 1052.8896470069885,
+          "total_seconds_including_whitening_CMC_ordering_and_replay": null
+        }
+      },
+      "MAS uniform .05": {
+        "main_logical_bytes": 1387266048,
+        "CMC_BF16_bytes": 262545408,
+        "CWS_BF16_bytes": 0,
+        "MAC_BF16_bytes": 0,
+        "main_and_factors_bytes": 1649811456,
+        "extra_permutation_and_inverse_bytes": 26836992,
+        "dynamic_scales_per_token": 13104,
+        "inherited_calibration": {
+          "smoothing_WA_bits": [
+            4,
+            8
+          ],
+          "samples": 128,
+          "epochs": 2,
+          "batch": 1,
+          "lr": 0.05,
+          "seed": 2,
+          "original_smoothing_quantization_seconds_only": 1052.8896470069885,
+          "total_seconds_including_whitening_CMC_ordering_and_replay": null
+        }
+      }
+    },
+    "sources": [
+      "C:\\Users\\Lenovo\\Documents\\ChatGPT\\贤兄之毕设\\output\\dec01-study\\results\\group-mapping-audit-20261201\\summary.json",
+      "D:\\MASQuant复现\\results\\server-author\\20261202固定预算实验\\SplitQ\\评测\\logical-decoder-budget.json",
+      "D:\\MASQuant复现\\results\\server-author\\20261202固定预算实验\\SplitQ\\作者训练\\manifest.json",
+      "D:\\MASQuant复现\\results\\server-author\\w4a8-work\\training\\Qwen2.5-VL-3B-Instruct-2epochs-w4a8--1113-164215.661877-split_scales\\log_rank0_1794559335.txt",
+      "D:\\MASQuant复现\\results\\server-author\\20261202固定预算实验\\cmc-rank-replay.json",
+      "D:\\MASQuant复现\\results\\server-author\\20261203阶段结果\\自适应CMC全量\\part0-budget-run.json",
+      "D:\\MASQuant复现\\results\\server-author\\20261202固定预算实验\\CMC-rank05-part0\\budget-run.json",
+      "D:\\MASQuant复现\\results\\server-author\\20261203阶段结果\\SplitQ独立128\\isolated-w4a4\\intervention-done.json"
+    ],
+    "exclusions": "Logical weights of seven decoder projections per layer with listed extras. No measured packed implementation size or end-to-end memory. Excludes unquantized modules, quantizer scales/clips, calibration-only tensors, KV cache, activations and kernels. Runtime perm bytes assume audited int64 perm+inverse for both modalities; SplitQ transforms/indices excluded. Costing scopes must be stated.",
+    "measurement": "Theoretical common decoder width and original BF16 factors. No actual packed model or measured matched runtime."
+  }
+}

@@ -1,0 +1,16 @@
+Qwen2.5-VL-7B-Instruct / MASQuant 单张 RTX 3090 可行性，2026-12-01
+
+原作者模拟量化推理的静态张量至少占 29.861 GiB，超过单张 RTX 3090 的 24 GiB。单独计算解码器主投影原权重与模拟量化权重，二者合计已达 24.309 GiB。缩短生成长度或减小图像分辨率无法消除这项静态超额。
+
+7B 的官方配置为 28 层、隐藏维度 3584、MLP 维度 18944、28 个注意力头和 4 个 KV 头。核验官方索引中的 196 个主投影矩阵后，得到 6,525,288,448 个主权重。CMC 排除 down_proj，剩余 168 个视觉分支共 1,214,087,168 个参数。rank ratio 0.2 下，q/o/up/gate 的秩为 716，k/v 为 102。模型全量 BF16 权重 15.445 GiB，额外 q_weight 为 12.154 GiB，CMC 的 BF16 因子为 2.261 GiB。单份 FP64 CMC 文件的张量数据还占 9.046 GiB 磁盘。
+
+3B 对应 36 层、252 个主投影、216 个 CMC 分支。其稳态权重下界为 13.118 GiB。服务器 2026-12-01 21:24 CST 的 nvidia-smi 进程快照显示，3B A4 截断实验使用 14328 MiB，另一个 3B run_quant_control 实验使用 18516 MiB。两项都是瞬时用量，未测峰值。训练、白化、SVD 构建、CUDA 临时张量、KV 缓存和视觉激活均未纳入静态下界。
+
+最小实现调整只用于推理。先在 CPU 读取 FP64 CMC，按模块转成 BF16 后传到对应 GPU。每个主投影生成 q_weight 后，立即释放其原 weight 的 GPU 存储，同时排除旧层、自动求导图及其他外部引用。作者 forward_mas_infer 在投影运算中读取 q_weight。此改动保持已生成的 q_weight、CMC 数值、校准参数与运算顺序。单卡常驻下界可降至 17.707 GiB，能否覆盖最长输入及构建阶段仍需实测。若保留两套权重，应采用显式模块分卡并处理普通张量属性 q_weight 和源码中的 cuda 固定设备。直接启用命令行 multigpu 参数不保证量化构建阶段能够跨卡。
+
+验证次序。先在 3B 比对调整前后同一检查点的 q_weight 与 CMC 因子，再对固定的短图、长图及失败图比较分层输出、prefill/逐步解码 logits、贪心输出 token 和每题分数。记录原方法与改动方法的构建、推理峰值，检查 CPU 及磁盘空间。若逐层结果保持一致，再用 7B 建模和跑短样本，单独测量校准、白化和 CMC 构建的峰值。多卡或释放原权重不应解释为 INT4 内核加速。
+
+资料
+官方配置 https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct/raw/main/config.json
+官方索引 https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct/raw/main/model.safetensors.index.json
+代码版本 3d32ae427eec57166ea67f3018cd4568be84496f。quantize/int_linear.py 保存 weight，quantize/infer_quant.py 生成 q_weight 及转换 CMC，quantize/svd_utils.py 计算秩和排除 down_proj，infer_mas.py 将模型整体放入 CUDA。

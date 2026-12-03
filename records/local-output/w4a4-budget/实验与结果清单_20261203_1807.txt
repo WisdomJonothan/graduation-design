@@ -1,0 +1,129 @@
+MASQuant复现与W4A4改进：实验与结果清单
+更新时间：2026-12-03 18:07（北京时间）
+
+主模型Qwen2.5-VL-3B，扩展模型7B。下列问答分数均按百分制列出。
+全量TextVQA为5000题，OCRBench为1000题；128题/256题实验另列，不能与全量分数混排。
+主要量化精度实验使用BF16浮点运行的量化模拟；单独的真实INT4内核验证另列。
+
+一、3B浮点与作者方法复现
+配置                                      TextVQA       OCRBench
+Dense FP16                                75.796        77.6
+Dense BF16                                77.788        78.9
+MASQuant W4A8，公开代码视觉损失系数0.5      53.834        72.0
+MASQuant W4A8，单独将视觉系数改为1          66.382        72.2
+MASQuant W4A6，公开代码视觉损失系数0.5      47.672        62.9
+
+FP16路径出现过NaN，BF16用于稳定数值对照。已完成正式图像处理、提示、答案提取和评分链路。
+论文Table1的VL-3B W4A8为TextVQA69.2、OCRBench67.2；公开代码复现结果尚未与论文数值完全对齐。
+视觉系数1的实验只改变联合损失中的系数，不等于图文各自先取均值。
+此前EOS偏置+2是单独解码干预，A8 TextVQA65.722、A6 TextVQA57.838；不与等权损失结果叠加。
+早期结果、校准参数与训练日志位于：
+D:/MASQuant复现/results/server-author/author-fp16-continuation-full
+D:/MASQuant复现/results/server-author/author-bf16-continuation-full
+D:/MASQuant复现/results/server-author/author-textvqa-bf16-full
+D:/MASQuant复现/results/server-author/author-mas-w4a8-full
+D:/MASQuant复现/results/server-author/author-textvqa-w4a8-full
+D:/MASQuant复现/results/server-author/author-w4a6-cmc-full
+D:/MASQuant复现/results/server-author/w4a8-work
+D:/MASQuant复现/results/server-author/w4a6-work
+D:/MASQuant复现/results/server-author/training-logs
+
+二、3B W4A4：已经完成的主线全量实验
+以下五项沿用A8校准平滑参数，在推理中使用A4、group64与图文分别排序。
+配置                                      TextVQA       OCRBench
+统一高秩CMC，rank ratio .20                61.652        67.8
+统一低秩CMC，rank ratio .05                59.852        63.9
+局部激活误差拟合秩，同低预算               61.064        66.1
+同家族/形状内打乱秩分配，同低预算          60.150        66.6
+谱秩分配，同低预算                        60.758        66.7
+
+三种分配方案与统一低秩均使用262,545,408字节BF16 CMC；高秩为1,027,104,768字节。
+都使用每token 13,104个动态激活尺度，主干252个量化投影、216个CMC投影。
+拟合秩相对统一低秩的TextVQA原主对照有改善；相对打乱与谱秩尚无稳定优势。
+因此目前还不能把拟合秩作为已经充分验证的创新方法。
+原始输出、逐题分数、运行参数与日志在阶段目录下：
+group64高秩原始 / CMC低秩全量 / 自适应CMC全量 / 随机秩全量 / 谱秩全量
+汇总：谱秩全量/cmc-four-methods-full-paired.json
+图：图表/CMC等预算全量对照_20261203.png（另有SVG和数据来源JSON）
+
+三、SplitQ强对照：已完成全量
+配置                                      TextVQA       OCRBench
+原生SplitQ，主W4A4、隔离支路W8A8           77.080        78.5
+同一校准检查点，隔离支路改W4A4             73.542        74.9
+
+隔离支路4/4相对8/8下降3.538/3.600点；相对上述MAS高秩提高11.890/7.100点。
+全部6000题已完成，逐题复评分数一致；128题独立回归的输入、输出和分数完全一致。
+两方法的校准样本/轮数与补偿结构不同；SplitQ为256条15轮，MAS为128条2轮。
+SplitQ的浮点CWS/MAC因子仍保留，不能把这个实验称为全模型所有组件都是4bit。
+目录：SplitQ全量（原生），SplitQ隔离4位全量（降位宽）
+配对统计：splitq-isolated-all4-full-paired.txt / .json
+降位宽全量原始归档93文件、22,173,630字节，SHA全部一致。
+
+四、真正A4分组校准：刚完成的128题控制
+从作者原初始化训练，W4A4连续group64贯穿校准，128条2轮、seed2、lr0.05、视觉系数0.5。
+9216次优化更新全部有限，独立重建该检查点的白化与CMC。
+高/低秩为.20/.05；同一128题TextVQA开发集：
+配置                                      高秩          低秩
+A4连续分组校准 → 连续分组推理              57.734        50.703
+同一检查点 → 推理时换模态排序              51.484        44.922
+历史A8全局校准 → 模态排序A4推理            64.375        65.781
+
+同检查点换排序分别降低6.25/5.781点，单项95%区间仍跨0；比历史A8校准模态排序配置更差。
+没有把新排序版本扩大到5000题。下一项控制是让校准和推理从头使用相同固定排序。
+目录：真正分组A4校准（含新训练参数/日志/CMC清单/连续分组128题）
+目录：真正A4校准模态排序（含排序映射/两个128题结果）
+核心报告：真正A4校准模态排序/modal-matched128-paired.json
+排序阶段54文件、37,342,157字节，SHA全部一致。
+白化及CMC的大型完整母库保留服务器，不在本地重复下载；本地有其路径与校验清单。
+
+五、迁移与独立任务
+7B同128题：统一低秩75.547，拟合79.141，打乱77.578；拟合-统一差3.594点，95%区间[-2.188,9.453]。
+7B仅是小样本迁移检查，未完成5000/1000全量。
+目录：7B迁移准备；核心：transfer-pilot/paired.json。
+独立DocVQA256题/240文档：统一低秩ANLS68.9647，拟合68.9242，差-0.0405，95%区间[-5.149,5.085]。
+目录：独立文档确认；核心：cmc-docvqa-paired.json。
+RTN三个128题控制（W4A16、W4A4连续64、W4A4模态64）均零分，未出现执行失败。
+目录：RTN三组128；66文件、5,580,448字节，SHA全部一致。
+已有ScienceQA全量4241题：BF16 82.6456，旧旋转A4版本42.3485；旧A4不是当前group64版本。
+这组不能当作当前改进方法的第三任务验证；审计脚本/服务器报告保留。
+
+六、机制诊断和当前候选
+1. 训练/推理CMC输入差异：直接改用量化输入，当前六投影未显示普遍收益。
+2. 实际残差重新拟合：拟合误差下降，但现有留出误差恶化；不扩展这套配置。
+3. 输出子空间反馈：沿用原CMC输出方向，真实六投影A4的64图特征留出检查均降低误差。
+   各投影MSE降幅4.30%至52.67%；等因子字节、补偿多一次矩阵乘法。
+   等MAC削秩版本多数投影变差，PCA重新拟合未优于固定原R方向。
+   局部误差改善尚未等于问答分数改善；该投影反馈思想有既有AAC研究先例。
+4. 真INT4内核：已验证单份共享4bit权重打包及整数矩阵乘结果；尚非端到端部署/提速结论。
+目录：训练推理差异 / 实际残差重拟合 / 输出反馈候选 / 单权重INT4
+反馈核心：输出反馈候选/cmc-output-feedback-six-audit.txt与.json。
+
+七、18:07实时状态
+输出反馈与原CMC的两个128题对照，分别在GPU1和GPU2启动，尚无正式问答分数。
+首次预检发现脚本误绑定了另一份fit清单；已改为历史对照实际使用的清单，保留失败记录后重启。
+服务器目录：/homeB/wujiaheng/masquant-output-feedback128-20261203
+核心状态status.json；两臂original/feedback；日志original.log/feedback.log。
+固定排序贯穿A4校准的控制处于准备阶段，尚未启动训练。
+损失归一化的CPU审计已完成，第0块8样本梯度诊断脚本已准备、尚未启动GPU运行。
+
+八、保存位置与文件含义
+本地实验总目录：D:/MASQuant复现/results/server-author
+最近的完整阶段目录：D:/MASQuant复现/results/server-author/20261203阶段结果
+本地研究/运行脚本：C:/Users/Lenovo/Documents/ChatGPT/贤兄之毕设/output/w4a4-budget
+服务器原始项目：/homeC/wujiaheng/masquant-repro
+服务器新实验根目录：/homeB/wujiaheng
+服务器预算/秩主线：/homeB/wujiaheng/masquant-budget-20261202
+服务器真正分组A4校准：/homeB/wujiaheng/masquant-train-group64-20261203
+服务器该检查点模态排序：/homeB/wujiaheng/masquant-groupcal-modal-20261203
+服务器SplitQ降位宽全量：/homeB/wujiaheng/masquant-splitq-all4-full-20261203
+
+summary.json或metrics.json：总分；samples*.json、per_question_scores*.jsonl：逐题答案和分数。
+token_trace.jsonl：生成token与长度；input_tensor_trace.jsonl：实际输入张量哈希。
+done.json及各专用done标记：完成验证信息；budget-run.json/run.json：配置与运行信息。
+*.log：训练、构建、评测日志；mas_parameters.pth：校准学到的MAS参数。
+mapping.pt：排序映射，包含能量时其磁盘文件大于纯索引运行开销。
+archive-manifest.json：归档文件路径、字节数与SHA，不是实验得分文件。
+
+当前结论：已建立浮点、作者量化、A4改动与强对照的实验链路；论文数字尚未完全对齐。
+已证实的A4提升主要来自分组/排序及补偿配置；新的秩分配还没有形成稳健优于强对照的结果。
+当前优先检验输出反馈的实际问答收益，并补齐训练/推理分组一致的控制。

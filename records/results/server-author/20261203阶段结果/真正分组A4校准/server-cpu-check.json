@@ -1,0 +1,22 @@
+{
+  "device": "cpu",
+  "group64_vs_separate_64_channel_blocks_output_input_and_scale_grads_exact": true,
+  "full_width_vs_original_author_output_input_and_scale_grads_exact": true,
+  "rng_preserved": true,
+  "state_dict_keys_and_initial_values_unchanged": true,
+  "bf16_training_epsilon_and_inference_without_epsilon_verified": true,
+  "audio_vision_text_routing_and_single_token_fallback_verified": true,
+  "analytic_ste_float64_max_abs_error": 6.661338147750939e-16,
+  "group64_vs_full_width_max_output_diff": {
+    "train/mixed": 0.681640625,
+    "train/vl": 0.681640625,
+    "train/unmasked": 1.05859375,
+    "train/single_token": 0.23828125,
+    "infer/mixed": 0.7177734375,
+    "infer/vl": 0.7177734375,
+    "infer/unmasked": 0.939453125,
+    "infer/single_token": 0.21875
+  },
+  "author_tree_sha256": "7e3452551c2614c6c0de177437806d677f2671e0a21764afb09fa62cec7c5c03",
+  "overlay_tree_sha256": "73c06127570c399897714954ced43d1fb6447fdaff52e8c662424a96dde37bf7"
+}

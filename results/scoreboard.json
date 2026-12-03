@@ -1,0 +1,150 @@
+{
+  "snapshot_date": "2026-12-03",
+  "units": "percent; OCRBench 74.9 = 749/1000",
+  "full_3b": [
+    {
+      "id": "dense-fp16",
+      "configuration": "Dense FP16",
+      "textvqa": 75.796,
+      "textvqa_questions": 5000,
+      "ocrbench": 77.6,
+      "ocrbench_questions": 1000,
+      "notes": "浮点基线；出现过NaN"
+    },
+    {
+      "id": "dense-bf16",
+      "configuration": "Dense BF16",
+      "textvqa": 77.788,
+      "textvqa_questions": 5000,
+      "ocrbench": 78.9,
+      "ocrbench_questions": 1000,
+      "notes": "浮点稳定对照"
+    },
+    {
+      "id": "mas-a8-original",
+      "configuration": "MASQuant W4A8，视觉损失系数0.5",
+      "textvqa": 53.834,
+      "textvqa_questions": 5000,
+      "ocrbench": 72.0,
+      "ocrbench_questions": 1000,
+      "notes": "公开作者代码配置"
+    },
+    {
+      "id": "mas-a8-loss1",
+      "configuration": "MASQuant W4A8，视觉损失系数1",
+      "textvqa": 66.382,
+      "textvqa_questions": 5000,
+      "ocrbench": 72.2,
+      "ocrbench_questions": 1000,
+      "notes": "单独损失系数对照"
+    },
+    {
+      "id": "mas-a6-original",
+      "configuration": "MASQuant W4A6，视觉损失系数0.5",
+      "textvqa": 47.672,
+      "textvqa_questions": 5000,
+      "ocrbench": 62.9,
+      "ocrbench_questions": 1000,
+      "notes": "公开作者代码配置"
+    },
+    {
+      "id": "mas-a4-modal-r02",
+      "configuration": "MAS A4，模态排序group64，高秩.20",
+      "textvqa": 61.652,
+      "textvqa_questions": 5000,
+      "ocrbench": 67.8,
+      "ocrbench_questions": 1000,
+      "notes": "A8校准参数；CMC 1,027,104,768 B"
+    },
+    {
+      "id": "mas-a4-modal-r005",
+      "configuration": "MAS A4，模态排序group64，低秩.05",
+      "textvqa": 59.852,
+      "textvqa_questions": 5000,
+      "ocrbench": 63.9,
+      "ocrbench_questions": 1000,
+      "notes": "A8校准参数；CMC 262,545,408 B"
+    },
+    {
+      "id": "mas-a4-fitted",
+      "configuration": "MAS A4，误差拟合秩，同低预算",
+      "textvqa": 61.064,
+      "textvqa_questions": 5000,
+      "ocrbench": 66.1,
+      "ocrbench_questions": 1000,
+      "notes": "相同CMC字节预算"
+    },
+    {
+      "id": "mas-a4-shuffled",
+      "configuration": "MAS A4，打乱秩，同低预算",
+      "textvqa": 60.15,
+      "textvqa_questions": 5000,
+      "ocrbench": 66.6,
+      "ocrbench_questions": 1000,
+      "notes": "同家族/形状内打乱"
+    },
+    {
+      "id": "mas-a4-spectral",
+      "configuration": "MAS A4，谱秩，同低预算",
+      "textvqa": 60.758,
+      "textvqa_questions": 5000,
+      "ocrbench": 66.7,
+      "ocrbench_questions": 1000,
+      "notes": "相同CMC字节预算"
+    },
+    {
+      "id": "splitq-native",
+      "configuration": "SplitQ，主W4A4/隔离W8A8",
+      "textvqa": 77.08,
+      "textvqa_questions": 5000,
+      "ocrbench": 78.5,
+      "ocrbench_questions": 1000,
+      "notes": "256条15轮；原生配置"
+    },
+    {
+      "id": "splitq-isolated-all4",
+      "configuration": "SplitQ，主W4A4/隔离W4A4",
+      "textvqa": 73.542,
+      "textvqa_questions": 5000,
+      "ocrbench": 74.9,
+      "ocrbench_questions": 1000,
+      "notes": "同一原生检查点降隔离位宽；浮点因子保留"
+    }
+  ],
+  "feedback128": {
+    "original": 65.78125,
+    "feedback": 62.265625,
+    "delta_pp": -3.515625,
+    "paired_image_95ci_pp": [
+      -9.296875,
+      2.265625
+    ],
+    "questions": 128,
+    "status": "complete; no expansion of unchanged candidate"
+  },
+  "native_a4_groupcal128": {
+    "contiguous_high": 57.734375,
+    "contiguous_low": 50.703125,
+    "modal_inference_high": 51.484375,
+    "modal_inference_low": 44.921875,
+    "questions": 128
+  },
+  "seven_b128": {
+    "uniform": 75.546875,
+    "fitted": 79.140625,
+    "shuffled": 77.578125,
+    "questions": 128
+  },
+  "docvqa256": {
+    "uniform_anls": 68.9647174873142,
+    "fitted_anls": 68.92422537085139,
+    "questions": 256,
+    "documents": 240
+  },
+  "notes": [
+    "Full results and fixed development pilots are separate.",
+    "Author W4A8 paper numbers remain unmatched.",
+    "W4A4 rank experiments use A8 smoothing, unlike new A4 grouped calibration.",
+    "SplitQ and MAS calibration and correction structures differ."
+  ]
+}

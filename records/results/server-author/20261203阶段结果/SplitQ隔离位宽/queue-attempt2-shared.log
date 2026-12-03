@@ -1,0 +1,54 @@
+2026-12-03 07:23:11 isolated-w8a8 GPU 1 cap 11500 shared True
+2026-12-03 07:28:25 isolated-w4a8 GPU 1 cap 11500 shared True
+2026-12-03 07:31:35 isolated-w8a4 GPU 1 cap 11500 shared True
+2026-12-03 07:35:17 isolated-w4a4 GPU 1 cap 11500 shared True
+{
+  "scope": "Exploratory isolated-branch precision diagnostic, first 16 images of the existing development plan",
+  "questions": 16,
+  "images": 16,
+  "scores": {
+    "isolated-w8a8": 61.25000000000001,
+    "isolated-w4a8": 67.5,
+    "isolated-w8a4": 67.5,
+    "isolated-w4a4": 73.75
+  },
+  "versus_native": {
+    "isolated-w4a8": {
+      "gain_pp": 6.25,
+      "wins": 1,
+      "losses": 0,
+      "image_bootstrap_95ci_pp": [
+        0.0,
+        18.75
+      ]
+    },
+    "isolated-w8a4": {
+      "gain_pp": 6.25,
+      "wins": 1,
+      "losses": 0,
+      "image_bootstrap_95ci_pp": [
+        0.0,
+        18.75
+      ]
+    },
+    "isolated-w4a4": {
+      "gain_pp": 12.5,
+      "wins": 2,
+      "losses": 0,
+      "image_bootstrap_95ci_pp": [
+        0.0,
+        31.25
+      ]
+    }
+  },
+  "native_endpoint_exact": true,
+  "main_and_auxiliary_weights_exact_across_arms": true,
+  "input_tensors_and_generation_exact_across_arms": true,
+  "effective_decoder_weight_bits": {
+    "isolated-w8a8": 4.243569302721088,
+    "isolated-w4a8": 4.0,
+    "isolated-w8a4": 4.243569302721088,
+    "isolated-w4a4": 4.0
+  },
+  "notes": "Diagnostic of a frozen trained checkpoint; original floating CWS/MAC remain in every arm."
+}

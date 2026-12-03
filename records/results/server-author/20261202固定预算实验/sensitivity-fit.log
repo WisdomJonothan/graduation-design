@@ -1,0 +1,31 @@
+sensitivity replay 28 252
+sensitivity replay 56 252
+sensitivity replay 84 252
+sensitivity replay 112 252
+sensitivity replay 140 252
+sensitivity replay 168 252
+sensitivity replay 196 252
+sensitivity replay 224 252
+sensitivity replay 252 252
+{
+  "uniform128": {
+    "pooled_mse": 5.656482085237849,
+    "direction": 0.052301432801434455,
+    "norm_only": 0.04120094150635619
+  },
+  "pooled_mse": {
+    "pooled_mse": 5.092070554061064,
+    "direction": 0.04810777810923018,
+    "norm_only": 0.04110264273103521
+  },
+  "direction": {
+    "pooled_mse": 6.424543760655107,
+    "direction": 0.05491736430673357,
+    "norm_only": 0.04506519720209639
+  },
+  "norm_only": {
+    "pooled_mse": 6.7522244200377814,
+    "direction": 0.0705746833032272,
+    "norm_only": 0.0504063677151413
+  }
+}

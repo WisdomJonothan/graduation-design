@@ -1,0 +1,786 @@
+[
+  {
+    "doc_id": 0,
+    "doc": {
+      "dataset": "IIIT5K",
+      "question": "what is written in the image?",
+      "question_type": "Regular Text Recognition",
+      "answer": [
+        "CENTRE"
+      ]
+    },
+    "target": [
+      "CENTRE"
+    ],
+    "arguments": [
+      "what is written in the image?",
+      {
+        "max_new_tokens": 128,
+        "temperature": 0.0,
+        "top_p": 1.0,
+        "num_beams": 1,
+        "do_sample": false,
+        "until": [
+          "\n\n"
+        ]
+      },
+      0,
+      "ocrbench",
+      "test"
+    ],
+    "resps": [
+      [
+        "centie"
+      ]
+    ],
+    "filtered_resps": [
+      "centie"
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "0f8bbe1aa43e05dcfea7fb887544a3b01bed686d1b0163216b6f554ea2cb0f9e",
+    "target_hash": "24ad21430740a240487808f108bed6e21fdce2875357543e67ca65e3a5e04fc0",
+    "ocrbench_accuracy": {
+      "question_type": "Regular Text Recognition",
+      "score": 0,
+      "prediction": "centie",
+      "ground_truth": [
+        "CENTRE"
+      ]
+    }
+  },
+  {
+    "doc_id": 1,
+    "doc": {
+      "dataset": "IIIT5K",
+      "question": "what is written in the image?",
+      "question_type": "Regular Text Recognition",
+      "answer": [
+        "FRIEND"
+      ]
+    },
+    "target": [
+      "FRIEND"
+    ],
+    "arguments": [
+      "what is written in the image?",
+      {
+        "max_new_tokens": 128,
+        "temperature": 0.0,
+        "top_p": 1.0,
+        "num_beams": 1,
+        "do_sample": false,
+        "until": [
+          "\n\n"
+        ]
+      },
+      1,
+      "ocrbench",
+      "test"
+    ],
+    "resps": [
+      [
+        "friend"
+      ]
+    ],
+    "filtered_resps": [
+      "friend"
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "0f8bbe1aa43e05dcfea7fb887544a3b01bed686d1b0163216b6f554ea2cb0f9e",
+    "target_hash": "3668666d08bc8886bf89ac1b0c2412ef30e9aab86443c582b59995d6081a5ff5",
+    "ocrbench_accuracy": {
+      "question_type": "Regular Text Recognition",
+      "score": 1,
+      "prediction": "friend",
+      "ground_truth": [
+        "FRIEND"
+      ]
+    }
+  },
+  {
+    "doc_id": 2,
+    "doc": {
+      "dataset": "IIIT5K",
+      "question": "what is written in the image?",
+      "question_type": "Regular Text Recognition",
+      "answer": [
+        "CHAIN"
+      ]
+    },
+    "target": [
+      "CHAIN"
+    ],
+    "arguments": [
+      "what is written in the image?",
+      {
+        "max_new_tokens": 128,
+        "temperature": 0.0,
+        "top_p": 1.0,
+        "num_beams": 1,
+        "do_sample": false,
+        "until": [
+          "\n\n"
+        ]
+      },
+      2,
+      "ocrbench",
+      "test"
+    ],
+    "resps": [
+      [
+        "The image contains the word \"Chain\" written in black text on a white background."
+      ]
+    ],
+    "filtered_resps": [
+      "The image contains the word \"Chain\" written in black text on a white background."
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "0f8bbe1aa43e05dcfea7fb887544a3b01bed686d1b0163216b6f554ea2cb0f9e",
+    "target_hash": "448749224d04039ad2f8c1cd3aa035f77e8932d19c412ae1392b6fdcbc865c04",
+    "ocrbench_accuracy": {
+      "question_type": "Regular Text Recognition",
+      "score": 1,
+      "prediction": "the image contains the word \"chain\" written in black text on a white background.",
+      "ground_truth": [
+        "CHAIN"
+      ]
+    }
+  },
+  {
+    "doc_id": 3,
+    "doc": {
+      "dataset": "IIIT5K",
+      "question": "what is written in the image?",
+      "question_type": "Regular Text Recognition",
+      "answer": [
+        "CLOSE"
+      ]
+    },
+    "target": [
+      "CLOSE"
+    ],
+    "arguments": [
+      "what is written in the image?",
+      {
+        "max_new_tokens": 128,
+        "temperature": 0.0,
+        "top_p": 1.0,
+        "num_beams": 1,
+        "do_sample": false,
+        "until": [
+          "\n\n"
+        ]
+      },
+      3,
+      "ocrbench",
+      "test"
+    ],
+    "resps": [
+      [
+        "CLOSE"
+      ]
+    ],
+    "filtered_resps": [
+      "CLOSE"
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "0f8bbe1aa43e05dcfea7fb887544a3b01bed686d1b0163216b6f554ea2cb0f9e",
+    "target_hash": "8b83276ffa34abcbc6eb8085ff1ddc88b57dadce0ef26862e0b569dec1d5ff96",
+    "ocrbench_accuracy": {
+      "question_type": "Regular Text Recognition",
+      "score": 1,
+      "prediction": "close",
+      "ground_truth": [
+        "CLOSE"
+      ]
+    }
+  },
+  {
+    "doc_id": 4,
+    "doc": {
+      "dataset": "IIIT5K",
+      "question": "what is written in the image?",
+      "question_type": "Regular Text Recognition",
+      "answer": [
+        "MARKET"
+      ]
+    },
+    "target": [
+      "MARKET"
+    ],
+    "arguments": [
+      "what is written in the image?",
+      {
+        "max_new_tokens": 128,
+        "temperature": 0.0,
+        "top_p": 1.0,
+        "num_beams": 1,
+        "do_sample": false,
+        "until": [
+          "\n\n"
+        ]
+      },
+      4,
+      "ocrbench",
+      "test"
+    ],
+    "resps": [
+      [
+        "The text in the image reads \"MARKET.\""
+      ]
+    ],
+    "filtered_resps": [
+      "The text in the image reads \"MARKET.\""
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "0f8bbe1aa43e05dcfea7fb887544a3b01bed686d1b0163216b6f554ea2cb0f9e",
+    "target_hash": "0a3613bbc301a102a663a251f0e8111682c9df55bff4d54fe95a7bc602d5663c",
+    "ocrbench_accuracy": {
+      "question_type": "Regular Text Recognition",
+      "score": 1,
+      "prediction": "the text in the image reads \"market.\"",
+      "ground_truth": [
+        "MARKET"
+      ]
+    }
+  },
+  {
+    "doc_id": 5,
+    "doc": {
+      "dataset": "IIIT5K",
+      "question": "what is written in the image?",
+      "question_type": "Regular Text Recognition",
+      "answer": [
+        "EXTRA"
+      ]
+    },
+    "target": [
+      "EXTRA"
+    ],
+    "arguments": [
+      "what is written in the image?",
+      {
+        "max_new_tokens": 128,
+        "temperature": 0.0,
+        "top_p": 1.0,
+        "num_beams": 1,
+        "do_sample": false,
+        "until": [
+          "\n\n"
+        ]
+      },
+      5,
+      "ocrbench",
+      "test"
+    ],
+    "resps": [
+      [
+        "The word \"EXTRA\" is written in the image."
+      ]
+    ],
+    "filtered_resps": [
+      "The word \"EXTRA\" is written in the image."
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "0f8bbe1aa43e05dcfea7fb887544a3b01bed686d1b0163216b6f554ea2cb0f9e",
+    "target_hash": "3443d1495f2e88a727c965ca58f8a49180193b4bd0cea5ab464bf69d162b8cfa",
+    "ocrbench_accuracy": {
+      "question_type": "Regular Text Recognition",
+      "score": 1,
+      "prediction": "the word \"extra\" is written in the image.",
+      "ground_truth": [
+        "EXTRA"
+      ]
+    }
+  },
+  {
+    "doc_id": 6,
+    "doc": {
+      "dataset": "IIIT5K",
+      "question": "what is written in the image?",
+      "question_type": "Regular Text Recognition",
+      "answer": [
+        "MOBI"
+      ]
+    },
+    "target": [
+      "MOBI"
+    ],
+    "arguments": [
+      "what is written in the image?",
+      {
+        "max_new_tokens": 128,
+        "temperature": 0.0,
+        "top_p": 1.0,
+        "num_beams": 1,
+        "do_sample": false,
+        "until": [
+          "\n\n"
+        ]
+      },
+      6,
+      "ocrbench",
+      "test"
+    ],
+    "resps": [
+      [
+        "The image contains the word \"mobi\" written in lowercase letters."
+      ]
+    ],
+    "filtered_resps": [
+      "The image contains the word \"mobi\" written in lowercase letters."
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "0f8bbe1aa43e05dcfea7fb887544a3b01bed686d1b0163216b6f554ea2cb0f9e",
+    "target_hash": "5c8af9ca96aba0300f7c5a49693d161d13c5ce194d87c5245edc696bb7bf05b4",
+    "ocrbench_accuracy": {
+      "question_type": "Regular Text Recognition",
+      "score": 1,
+      "prediction": "the image contains the word \"mobi\" written in lowercase letters.",
+      "ground_truth": [
+        "MOBI"
+      ]
+    }
+  },
+  {
+    "doc_id": 7,
+    "doc": {
+      "dataset": "IIIT5K",
+      "question": "what is written in the image?",
+      "question_type": "Regular Text Recognition",
+      "answer": [
+        "COTTAGE"
+      ]
+    },
+    "target": [
+      "COTTAGE"
+    ],
+    "arguments": [
+      "what is written in the image?",
+      {
+        "max_new_tokens": 128,
+        "temperature": 0.0,
+        "top_p": 1.0,
+        "num_beams": 1,
+        "do_sample": false,
+        "until": [
+          "\n\n"
+        ]
+      },
+      7,
+      "ocrbench",
+      "test"
+    ],
+    "resps": [
+      [
+        "COTTAGE"
+      ]
+    ],
+    "filtered_resps": [
+      "COTTAGE"
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "0f8bbe1aa43e05dcfea7fb887544a3b01bed686d1b0163216b6f554ea2cb0f9e",
+    "target_hash": "2fa9656f5ce8f6e12a8e2266eadc936249671a75687b7ab2192255ceae0e0b22",
+    "ocrbench_accuracy": {
+      "question_type": "Regular Text Recognition",
+      "score": 1,
+      "prediction": "cottage",
+      "ground_truth": [
+        "COTTAGE"
+      ]
+    }
+  },
+  {
+    "doc_id": 8,
+    "doc": {
+      "dataset": "IIIT5K",
+      "question": "what is written in the image?",
+      "question_type": "Regular Text Recognition",
+      "answer": [
+        "AHEAD"
+      ]
+    },
+    "target": [
+      "AHEAD"
+    ],
+    "arguments": [
+      "what is written in the image?",
+      {
+        "max_new_tokens": 128,
+        "temperature": 0.0,
+        "top_p": 1.0,
+        "num_beams": 1,
+        "do_sample": false,
+        "until": [
+          "\n\n"
+        ]
+      },
+      8,
+      "ocrbench",
+      "test"
+    ],
+    "resps": [
+      [
+        "AHEAD"
+      ]
+    ],
+    "filtered_resps": [
+      "AHEAD"
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "0f8bbe1aa43e05dcfea7fb887544a3b01bed686d1b0163216b6f554ea2cb0f9e",
+    "target_hash": "3fce1448864bb0e5763a2707a0589a4740c71fb88105ae86f50eb1db57e4b436",
+    "ocrbench_accuracy": {
+      "question_type": "Regular Text Recognition",
+      "score": 1,
+      "prediction": "ahead",
+      "ground_truth": [
+        "AHEAD"
+      ]
+    }
+  },
+  {
+    "doc_id": 9,
+    "doc": {
+      "dataset": "IIIT5K",
+      "question": "what is written in the image?",
+      "question_type": "Regular Text Recognition",
+      "answer": [
+        "TIMES"
+      ]
+    },
+    "target": [
+      "TIMES"
+    ],
+    "arguments": [
+      "what is written in the image?",
+      {
+        "max_new_tokens": 128,
+        "temperature": 0.0,
+        "top_p": 1.0,
+        "num_beams": 1,
+        "do_sample": false,
+        "until": [
+          "\n\n"
+        ]
+      },
+      9,
+      "ocrbench",
+      "test"
+    ],
+    "resps": [
+      [
+        "times"
+      ]
+    ],
+    "filtered_resps": [
+      "times"
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "0f8bbe1aa43e05dcfea7fb887544a3b01bed686d1b0163216b6f554ea2cb0f9e",
+    "target_hash": "2548e95972a8d49aea2e431246691fc77e1cd1e34387ba1befac51f158a6ac8e",
+    "ocrbench_accuracy": {
+      "question_type": "Regular Text Recognition",
+      "score": 1,
+      "prediction": "times",
+      "ground_truth": [
+        "TIMES"
+      ]
+    }
+  },
+  {
+    "doc_id": 10,
+    "doc": {
+      "dataset": "IIIT5K",
+      "question": "what is written in the image?",
+      "question_type": "Regular Text Recognition",
+      "answer": [
+        "AIRES"
+      ]
+    },
+    "target": [
+      "AIRES"
+    ],
+    "arguments": [
+      "what is written in the image?",
+      {
+        "max_new_tokens": 128,
+        "temperature": 0.0,
+        "top_p": 1.0,
+        "num_beams": 1,
+        "do_sample": false,
+        "until": [
+          "\n\n"
+        ]
+      },
+      10,
+      "ocrbench",
+      "test"
+    ],
+    "resps": [
+      [
+        "aires"
+      ]
+    ],
+    "filtered_resps": [
+      "aires"
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "0f8bbe1aa43e05dcfea7fb887544a3b01bed686d1b0163216b6f554ea2cb0f9e",
+    "target_hash": "18fed1b98ac69871f93542974b84c70779b956525c30026cbeb04ab953ad0155",
+    "ocrbench_accuracy": {
+      "question_type": "Regular Text Recognition",
+      "score": 1,
+      "prediction": "aires",
+      "ground_truth": [
+        "AIRES"
+      ]
+    }
+  },
+  {
+    "doc_id": 11,
+    "doc": {
+      "dataset": "IIIT5K",
+      "question": "what is written in the image?",
+      "question_type": "Regular Text Recognition",
+      "answer": [
+        "KARI"
+      ]
+    },
+    "target": [
+      "KARI"
+    ],
+    "arguments": [
+      "what is written in the image?",
+      {
+        "max_new_tokens": 128,
+        "temperature": 0.0,
+        "top_p": 1.0,
+        "num_beams": 1,
+        "do_sample": false,
+        "until": [
+          "\n\n"
+        ]
+      },
+      11,
+      "ocrbench",
+      "test"
+    ],
+    "resps": [
+      [
+        "Kari"
+      ]
+    ],
+    "filtered_resps": [
+      "Kari"
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "0f8bbe1aa43e05dcfea7fb887544a3b01bed686d1b0163216b6f554ea2cb0f9e",
+    "target_hash": "3c5168699e14c1bbe772c6dca38f71517b673dfdec98b24a2d3988bc72166496",
+    "ocrbench_accuracy": {
+      "question_type": "Regular Text Recognition",
+      "score": 1,
+      "prediction": "kari",
+      "ground_truth": [
+        "KARI"
+      ]
+    }
+  },
+  {
+    "doc_id": 12,
+    "doc": {
+      "dataset": "IIIT5K",
+      "question": "what is written in the image?",
+      "question_type": "Regular Text Recognition",
+      "answer": [
+        "VOTE"
+      ]
+    },
+    "target": [
+      "VOTE"
+    ],
+    "arguments": [
+      "what is written in the image?",
+      {
+        "max_new_tokens": 128,
+        "temperature": 0.0,
+        "top_p": 1.0,
+        "num_beams": 1,
+        "do_sample": false,
+        "until": [
+          "\n\n"
+        ]
+      },
+      12,
+      "ocrbench",
+      "test"
+    ],
+    "resps": [
+      [
+        "The image contains the text \"VOTE\" with a stylized \"O\" that appears to be a stylized letter 'O' or possibly a stylized number '0'."
+      ]
+    ],
+    "filtered_resps": [
+      "The image contains the text \"VOTE\" with a stylized \"O\" that appears to be a stylized letter 'O' or possibly a stylized number '0'."
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "0f8bbe1aa43e05dcfea7fb887544a3b01bed686d1b0163216b6f554ea2cb0f9e",
+    "target_hash": "8c2e145756480db4056b5f58a62383a7f52ab0c5db8d2fa07a8669e018112a28",
+    "ocrbench_accuracy": {
+      "question_type": "Regular Text Recognition",
+      "score": 1,
+      "prediction": "the image contains the text \"vote\" with a stylized \"o\" that appears to be a stylized letter 'o' or possibly a stylized number '0'.",
+      "ground_truth": [
+        "VOTE"
+      ]
+    }
+  },
+  {
+    "doc_id": 13,
+    "doc": {
+      "dataset": "IIIT5K",
+      "question": "what is written in the image?",
+      "question_type": "Regular Text Recognition",
+      "answer": [
+        "WONDERS"
+      ]
+    },
+    "target": [
+      "WONDERS"
+    ],
+    "arguments": [
+      "what is written in the image?",
+      {
+        "max_new_tokens": 128,
+        "temperature": 0.0,
+        "top_p": 1.0,
+        "num_beams": 1,
+        "do_sample": false,
+        "until": [
+          "\n\n"
+        ]
+      },
+      13,
+      "ocrbench",
+      "test"
+    ],
+    "resps": [
+      [
+        "WONDERS."
+      ]
+    ],
+    "filtered_resps": [
+      "WONDERS."
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "0f8bbe1aa43e05dcfea7fb887544a3b01bed686d1b0163216b6f554ea2cb0f9e",
+    "target_hash": "0db2b03f7effaf6713fb748c160fa36d88380b7a3a6002f7f4cbaf4d56d27971",
+    "ocrbench_accuracy": {
+      "question_type": "Regular Text Recognition",
+      "score": 1,
+      "prediction": "wonders.",
+      "ground_truth": [
+        "WONDERS"
+      ]
+    }
+  },
+  {
+    "doc_id": 14,
+    "doc": {
+      "dataset": "IIIT5K",
+      "question": "what is written in the image?",
+      "question_type": "Regular Text Recognition",
+      "answer": [
+        "GROUP"
+      ]
+    },
+    "target": [
+      "GROUP"
+    ],
+    "arguments": [
+      "what is written in the image?",
+      {
+        "max_new_tokens": 128,
+        "temperature": 0.0,
+        "top_p": 1.0,
+        "num_beams": 1,
+        "do_sample": false,
+        "until": [
+          "\n\n"
+        ]
+      },
+      14,
+      "ocrbench",
+      "test"
+    ],
+    "resps": [
+      [
+        "GROUP"
+      ]
+    ],
+    "filtered_resps": [
+      "GROUP"
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "0f8bbe1aa43e05dcfea7fb887544a3b01bed686d1b0163216b6f554ea2cb0f9e",
+    "target_hash": "17449034d7c874ccf7cee91e0da2f8b9b272014093551cf931c1e951876606b0",
+    "ocrbench_accuracy": {
+      "question_type": "Regular Text Recognition",
+      "score": 1,
+      "prediction": "group",
+      "ground_truth": [
+        "GROUP"
+      ]
+    }
+  },
+  {
+    "doc_id": 15,
+    "doc": {
+      "dataset": "svt",
+      "question": "what is written in the image?",
+      "question_type": "Regular Text Recognition",
+      "answer": [
+        "under"
+      ]
+    },
+    "target": [
+      "under"
+    ],
+    "arguments": [
+      "what is written in the image?",
+      {
+        "max_new_tokens": 128,
+        "temperature": 0.0,
+        "top_p": 1.0,
+        "num_beams": 1,
+        "do_sample": false,
+        "until": [
+          "\n\n"
+        ]
+      },
+      15,
+      "ocrbench",
+      "test"
+    ],
+    "resps": [
+      [
+        "The word \"UNDER\" is written in the image."
+      ]
+    ],
+    "filtered_resps": [
+      "The word \"UNDER\" is written in the image."
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "0f8bbe1aa43e05dcfea7fb887544a3b01bed686d1b0163216b6f554ea2cb0f9e",
+    "target_hash": "db9efbe7b8f28715e6b874d0e6e81d33ceabe505e95708fbffd0ab8bea74bb74",
+    "ocrbench_accuracy": {
+      "question_type": "Regular Text Recognition",
+      "score": 1,
+      "prediction": "the word \"under\" is written in the image.",
+      "ground_truth": [
+        "under"
+      ]
+    }
+  }
+]

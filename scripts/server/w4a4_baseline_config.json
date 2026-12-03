@@ -1,0 +1,22 @@
+{
+  "status": "launched",
+  "scope": "public VL recipe extended to W4A4 accuracy",
+  "model": "Qwen2.5-VL-3B-Instruct",
+  "wbits": 4,
+  "abits": 4,
+  "nsamples": 128,
+  "epochs": 2,
+  "batch_size": 1,
+  "let_lr": 0.05,
+  "seed": 2,
+  "cmc_rank_ratio": 0.2,
+  "quant_cmc": 0,
+  "loss": "loss_multi_modal_mae_alpha",
+  "grad_info_path": "",
+  "text_error_coefficient": 1.0,
+  "vision_error_coefficient": 0.5,
+  "floating_dtype": "bfloat16",
+  "gpu_index": 1,
+  "server_run_dir": "/homeC/wujiaheng/masquant-repro/results/w4a4-work",
+  "queue_pid": 1790225
+}

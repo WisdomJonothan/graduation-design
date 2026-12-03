@@ -1,0 +1,64 @@
+Starting full OCRBench at 2026-11-11T04:13:43.5485922+08:00, free GPU 5595 MiB
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:08<00:08,  8.36s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:15<00:00,  7.94s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:16<00:00,  8.01s/it]
+Some parameters are on the meta device because they were offloaded to the cpu.
+[32m2026-11-11 04:14:53[0m | [33m[1mWARNING [0m | [36mlmms_eval.evaluator[0m:[36msimple_evaluate[0m:[36m169[0m - [33m[1mgeneration_kwargs specified through cli, these settings will be used over set parameters in yaml tasks.[0m
+[32m2026-11-11 04:14:55[0m | [33m[1mWARNING [0m | [36mlmms_eval.evaluator[0m:[36m_adjust_config[0m:[36m235[0m - [33m[1mOverwriting default num_fewshot of ocrbench from None to 0[0m
+
+  0%|          | 0/1000 [00:00<?, ?it/s]
+ 42%|████▏     | 422/1000 [00:00<00:00, 4195.45it/s]
+ 87%|████████▋ | 872/1000 [00:00<00:00, 4366.99it/s]
+100%|██████████| 1000/1000 [00:00<00:00, 4312.87it/s]
+OCRBench processed 25 image questions
+OCRBench processed 50 image questions
+OCRBench processed 75 image questions
+OCRBench processed 100 image questions
+OCRBench processed 125 image questions
+OCRBench processed 150 image questions
+OCRBench processed 175 image questions
+OCRBench processed 200 image questions
+OCRBench processed 225 image questions
+OCRBench processed 250 image questions
+OCRBench processed 275 image questions
+OCRBench processed 300 image questions
+OCRBench processed 325 image questions
+OCRBench processed 350 image questions
+OCRBench processed 375 image questions
+OCRBench processed 400 image questions
+OCRBench processed 425 image questions
+OCRBench processed 450 image questions
+OCRBench processed 475 image questions
+OCRBench processed 500 image questions
+OCRBench processed 525 image questions
+OCRBench processed 550 image questions
+OCRBench processed 575 image questions
+OCRBench processed 600 image questions
+OCRBench processed 625 image questions
+OCRBench processed 650 image questions
+OCRBench processed 675 image questions
+OCRBench processed 700 image questions
+OCRBench processed 725 image questions
+OCRBench processed 750 image questions
+OCRBench processed 775 image questions
+OCRBench processed 800 image questions
+OCRBench processed 825 image questions
+OCRBench processed 850 image questions
+OCRBench processed 875 image questions
+OCRBench processed 900 image questions
+OCRBench processed 925 image questions
+OCRBench processed 950 image questions
+OCRBench processed 975 image questions
+OCRBench processed 1000 image questions
+
+Postprocessing:   0%|          | 0/1000 [00:00<?, ?it/s]
+Postprocessing:  22%|██▏       | 222/1000 [00:00<00:00, 2205.15it/s]
+Postprocessing:  45%|████▍     | 447/1000 [00:00<00:00, 2227.41it/s]
+Postprocessing:  68%|██████▊   | 681/1000 [00:00<00:00, 2274.74it/s]
+Postprocessing:  91%|█████████ | 909/1000 [00:00<00:00, 1321.04it/s]
+Postprocessing: 100%|██████████| 1000/1000 [00:00<00:00, 1241.92it/s]
+----------------------------------------------------------------
+fatal: not a git repository (or any of the parent directories): .git
+{'ocrbench': {'alias': 'ocrbench', 'ocrbench_accuracy,none': 0.779, 'ocrbench_accuracy_stderr,none': 'N/A'}}

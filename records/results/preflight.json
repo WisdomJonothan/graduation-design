@@ -1,0 +1,24 @@
+{
+  "mode": "processor_and_scorer_only",
+  "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>What animal is on the candy?<|im_end|>\n<|im_start|>assistant\n",
+  "image_grid_thw": [
+    [
+      1,
+      60,
+      82
+    ]
+  ],
+  "input_tokens": 1258,
+  "scorer_fixture": "passed",
+  "ocrbench_first_sample": {
+    "question": "what is written in the image?",
+    "image_grid_thw": [
+      [
+        1,
+        2,
+        8
+      ]
+    ],
+    "scorer_fixture": "passed"
+  }
+}

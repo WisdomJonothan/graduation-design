@@ -1,0 +1,72 @@
+{
+  "overall": {
+    "n": 1000,
+    "strict": 46.5,
+    "native": 0.1,
+    "bf16": 78.9
+  },
+  "categories": {
+    "Regular Text Recognition": {
+      "n": 50,
+      "strict": 78.0,
+      "native": 0.0,
+      "bf16": 96.0
+    },
+    "Irregular Text Recognition": {
+      "n": 50,
+      "strict": 80.0,
+      "native": 2.0,
+      "bf16": 92.0
+    },
+    "Artistic Text Recognition": {
+      "n": 50,
+      "strict": 86.0,
+      "native": 0.0,
+      "bf16": 90.0
+    },
+    "Handwriting Recognition": {
+      "n": 50,
+      "strict": 57.99999999999999,
+      "native": 0.0,
+      "bf16": 74.0
+    },
+    "Digit String Recognition": {
+      "n": 50,
+      "strict": 42.0,
+      "native": 0.0,
+      "bf16": 78.0
+    },
+    "Non-Semantic Text Recognition": {
+      "n": 50,
+      "strict": 48.0,
+      "native": 0.0,
+      "bf16": 88.0
+    },
+    "Scene Text-centric VQA": {
+      "n": 200,
+      "strict": 63.5,
+      "native": 0.0,
+      "bf16": 85.5
+    },
+    "Doc-oriented VQA": {
+      "n": 200,
+      "strict": 30.5,
+      "native": 0.0,
+      "bf16": 75.5
+    },
+    "Key Information Extraction": {
+      "n": 200,
+      "strict": 38.0,
+      "native": 0.0,
+      "bf16": 88.5
+    },
+    "Handwritten Mathematical Expression Recognition": {
+      "n": 100,
+      "strict": 5.0,
+      "native": 0.0,
+      "bf16": 31.0
+    }
+  },
+  "strict_failures": 0,
+  "strict_at_cap": 41
+}

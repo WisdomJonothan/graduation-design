@@ -1,0 +1,34 @@
+{
+  "n": 1000,
+  "scores": {
+    "fitted_same_budget": 66.10000000000001,
+    "uniform_rank05": 63.9,
+    "uniform_rank02": 67.80000000000001
+  },
+  "fitted_minus_uniform_rank05": {
+    "gain_pp": 2.1999999999999997,
+    "wins": 86,
+    "losses": 64,
+    "image_bootstrap_95ci_pp": [
+      -0.10214765703495282,
+      4.536290322580645
+    ],
+    "within_task_three_comparisons_98_333ci_pp": [
+      -0.6892082993936103,
+      5.019820094024392
+    ]
+  },
+  "fitted_minus_uniform_rank02": {
+    "gain_pp": -1.7000000000000002,
+    "wins": 58,
+    "losses": 75,
+    "image_bootstrap_95ci_pp": [
+      -3.9394935196249654,
+      0.5020206453956518
+    ],
+    "within_task_three_comparisons_98_333ci_pp": [
+      -4.432543259807902,
+      1.0013436950644705
+    ]
+  }
+}

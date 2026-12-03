@@ -1,0 +1,157 @@
+{
+  "arm": "feedback",
+  "projection_count": 252,
+  "compensated_projection_count": 216,
+  "retained_bf16_bytes": 262545408,
+  "correction_gemms_per_vision_row": 3,
+  "correction_macs_per_vision_row": 227745792,
+  "feedback_coordinates": "physical unquantized x and original physical BF16 W",
+  "basis": "BF16-cast retained author R, CPU FP64 sign-canonical QR, BF16 A=W.T@V and R=V.T",
+  "backend_check": {
+    "model.language_model.layers.0.self_attn.k_proj": {
+      "bias": true,
+      "reference_input": "synthetic mixed native-shape rows",
+      "original_cpu": {
+        "mixed": {
+          "exact": true,
+          "text_rows": 3,
+          "image_rows": 3
+        },
+        "text": {
+          "exact": true,
+          "text_rows": 6,
+          "image_rows": 0
+        },
+        "decode": {
+          "exact": true,
+          "text_rows": 1,
+          "image_rows": 0
+        }
+      },
+      "original_gpu": {
+        "mixed": {
+          "exact": true,
+          "text_rows": 3,
+          "image_rows": 3
+        },
+        "text": {
+          "exact": true,
+          "text_rows": 6,
+          "image_rows": 0
+        },
+        "decode": {
+          "exact": true,
+          "text_rows": 1,
+          "image_rows": 0
+        }
+      },
+      "feedback_cpu": {
+        "mixed": {
+          "exact": true,
+          "text_rows": 3,
+          "image_rows": 3
+        },
+        "text": {
+          "exact": true,
+          "text_rows": 6,
+          "image_rows": 0
+        },
+        "decode": {
+          "exact": true,
+          "text_rows": 1,
+          "image_rows": 0
+        }
+      },
+      "feedback_gpu": {
+        "mixed": {
+          "exact": true,
+          "text_rows": 3,
+          "image_rows": 3
+        },
+        "text": {
+          "exact": true,
+          "text_rows": 6,
+          "image_rows": 0
+        },
+        "decode": {
+          "exact": true,
+          "text_rows": 1,
+          "image_rows": 0
+        }
+      }
+    },
+    "model.language_model.layers.4.mlp.gate_proj": {
+      "bias": false,
+      "reference_input": "synthetic mixed native-shape rows",
+      "original_cpu": {
+        "mixed": {
+          "exact": true,
+          "text_rows": 3,
+          "image_rows": 3
+        },
+        "text": {
+          "exact": true,
+          "text_rows": 6,
+          "image_rows": 0
+        },
+        "decode": {
+          "exact": true,
+          "text_rows": 1,
+          "image_rows": 0
+        }
+      },
+      "original_gpu": {
+        "mixed": {
+          "exact": true,
+          "text_rows": 3,
+          "image_rows": 3
+        },
+        "text": {
+          "exact": true,
+          "text_rows": 6,
+          "image_rows": 0
+        },
+        "decode": {
+          "exact": true,
+          "text_rows": 1,
+          "image_rows": 0
+        }
+      },
+      "feedback_cpu": {
+        "mixed": {
+          "exact": true,
+          "text_rows": 3,
+          "image_rows": 3
+        },
+        "text": {
+          "exact": true,
+          "text_rows": 6,
+          "image_rows": 0
+        },
+        "decode": {
+          "exact": true,
+          "text_rows": 1,
+          "image_rows": 0
+        }
+      },
+      "feedback_gpu": {
+        "mixed": {
+          "exact": true,
+          "text_rows": 3,
+          "image_rows": 3
+        },
+        "text": {
+          "exact": true,
+          "text_rows": 6,
+          "image_rows": 0
+        },
+        "decode": {
+          "exact": true,
+          "text_rows": 1,
+          "image_rows": 0
+        }
+      }
+    }
+  },
+  "source_sha256": "4a9f0e0ab2245feda01c78f25b56540c6cdfa23e86b85250e0e24fc344130818"
+}

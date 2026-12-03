@@ -1,0 +1,18 @@
+{
+  "gpu": 2,
+  "free_mib": 24242,
+  "cap_mib": 23042,
+  "compute_pids_at_admission": [],
+  "time": "2026-12-03 11:31:18",
+  "command": [
+    "/homeB/wujiaheng/masquant-splitq-stage-20261202/.eval-venv/bin/python",
+    "-u",
+    "/homeB/wujiaheng/masquant-splitq-all4-full-20261203/eval_splitq_all4_full.py",
+    "--part",
+    "textvqa-long",
+    "--cap-mib",
+    "23042",
+    "--output",
+    "/homeB/wujiaheng/masquant-splitq-all4-full-20261203/textvqa-long.try001/results"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "n": 1250,
+  "images": 788,
+  "scope": "Only TextVQA shard 2 (indices 2500\u20133749), independent of main 5,000-question result.",
+  "scores": {
+    "modality_equal_half_scales": 54.48,
+    "modal_sort_g64": 61.64799999999999,
+    "text_order_g64": 60.272000000000006
+  },
+  "paired_against_64": {
+    "modal_sort_g64": {
+      "gain_pp": -7.167999999999999,
+      "wins": 113,
+      "losses": 216,
+      "image_bootstrap_95ci_pp": [
+        -9.657131333822315,
+        -4.712080186351267
+      ]
+    },
+    "text_order_g64": {
+      "gain_pp": -5.791999999999999,
+      "wins": 106,
+      "losses": 197,
+      "image_bootstrap_95ci_pp": [
+        -8.161648177496039,
+        -3.3996409467565427
+      ]
+    }
+  }
+}

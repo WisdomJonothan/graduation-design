@@ -1,0 +1,23 @@
+{
+  "plan_sha256": "083e70131f4bdfaea2ab7b73adaf6271e1997221cc8fcb2790303c8b1b71feda",
+  "images": 2114,
+  "questions": 3324,
+  "scores": {
+    "calA8-group64": 47.951263537906144,
+    "calA8-shared": 57.01564380264741,
+    "calA8-modal": 61.94945848375452
+  },
+  "modal_vs_shared": {
+    "gain_pp": 4.9338146811071,
+    "wins": 507,
+    "losses": 326,
+    "image_bootstrap_95ci_pp": [
+      3.4684070935601863,
+      6.399886111026689
+    ],
+    "within_task_three_comparisons_98_333ci_pp": [
+      3.157355209205131,
+      6.735518860973089
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "device": "cpu",
+  "layer": "model.language_model.layers.0.self_attn.k_proj",
+  "frozen_real_checkpoint_weights_scales_orders_cmc": true,
+  "minimal_fixture_sha256": "73e89492a028a6e47ad252fde7159b674c900e06d4afcf82579348ac409043d8",
+  "real_bias": true,
+  "real_rank": 32,
+  "old_R_min_over_max_singular_value": 0.10324375069824569,
+  "physical_weight_times_reference_QR_coefficients_bitwise_equal": true,
+  "main_weight_bitwise_unchanged": true,
+  "original": {
+    "mixed": {
+      "exact": true,
+      "text_rows": 3,
+      "image_rows": 3
+    },
+    "text": {
+      "exact": true,
+      "text_rows": 6,
+      "image_rows": 0
+    },
+    "decode": {
+      "exact": true,
+      "text_rows": 1,
+      "image_rows": 0
+    }
+  },
+  "feedback": {
+    "mixed": {
+      "exact": true,
+      "text_rows": 3,
+      "image_rows": 3
+    },
+    "text": {
+      "exact": true,
+      "text_rows": 6,
+      "image_rows": 0
+    },
+    "decode": {
+      "exact": true,
+      "text_rows": 1,
+      "image_rows": 0
+    }
+  },
+  "correction_bytes_each": 147456,
+  "fixture_input": "Six deterministic physical token rows; mixed three vision/three text, pure text and decode"
+}

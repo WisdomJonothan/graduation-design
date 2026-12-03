@@ -1,0 +1,12 @@
+set -euo pipefail
+cd "$HOME/masquant-repro"
+root="$PWD"
+export CUDA_VISIBLE_DEVICES=0 inference_mode=split_scales HF_HOME="$root/.hf" PYTHONUNBUFFERED=1
+export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
+scales=$(find "$root/results/w4a6-work/training" -name mas_parameters.pth -print -quit)
+cd author/masquant
+"$root/.venv-fa312/bin/python" "$root/scan_on_a6.py" --variant a6-background-layer-scan --limit 8 \
+ --model "$root/models/Qwen2.5-VL-3B-Instruct" --net qwen2.5-vl-3b --mode infer \
+ --wbits 4 --abits 6 --quantize --LR --rank 0.2 --quant_cmc 0 --seed 2 \
+ --scales_path "$scales" --save_low_rank_adapters "$root/results/w4a6-work/cmc-rank02.pt" \
+ --output_dir "$root/results/a6-layer-scan-inference-20261130"

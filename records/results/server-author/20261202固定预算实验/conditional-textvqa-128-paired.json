@@ -1,0 +1,96 @@
+{
+  "scope": "Exploratory pilot on the prior TextVQA 128-image development comparison",
+  "questions": 128,
+  "images": 128,
+  "protocol": {
+    "dataset": "textvqa",
+    "mode": "W4A4 simulated",
+    "scales_per_token": 6552,
+    "smoothing_sha256": "7ba53f1ef4f3c5d0aa110c1a8099013eee114a3caf1c64613babdde8c973d638",
+    "mapping_sha256": "bfb7e957e77d7289ac10be18878dd0dac8a50ba5e6ddf66e27c6d9ac75148621",
+    "cmc": "/homeC/wujiaheng/masquant-repro/results/w4a8-work/cmc-rank02.pt",
+    "rank_ratio": 0.2,
+    "dtype": "torch.bfloat16",
+    "eos_bias": 0,
+    "max_new_tokens": 128,
+    "weight_loader": "validated streaming conversion",
+    "cmc_bf16_bytes": 1027104768
+  },
+  "scores": {
+    "conditional": 57.578125,
+    "modality_equal": 61.875,
+    "pooled": 57.421875
+  },
+  "conditional_minus": {
+    "pooled": {
+      "gain_pp": 0.15624999999999978,
+      "wins": 16,
+      "losses": 14,
+      "image_bootstrap_95ci_pp": [
+        -6.640625,
+        6.875000000000001
+      ]
+    },
+    "modality_equal": {
+      "gain_pp": -4.296875,
+      "wins": 11,
+      "losses": 14,
+      "image_bootstrap_95ci_pp": [
+        -10.859375,
+        2.1093750000000004
+      ]
+    }
+  },
+  "generated_tokens": {
+    "conditional": {
+      "median": 4.0,
+      "at_cap": 4
+    },
+    "modality_equal": {
+      "median": 4.0,
+      "at_cap": 6
+    },
+    "pooled": {
+      "median": 4.0,
+      "at_cap": 4
+    }
+  },
+  "fast_decode_fixture": {
+    "group": null,
+    "samples": [
+      {
+        "index": 0,
+        "exact": true,
+        "decode_positions": 4,
+        "generated_tokens": 5
+      },
+      {
+        "index": 1,
+        "exact": true,
+        "decode_positions": 4,
+        "generated_tokens": 5
+      },
+      {
+        "index": 2,
+        "exact": true,
+        "decode_positions": 4,
+        "generated_tokens": 5
+      },
+      {
+        "index": 3,
+        "exact": true,
+        "decode_positions": 4,
+        "generated_tokens": 5
+      }
+    ],
+    "gate": "exact projections and full last-position logits",
+    "timings_scope": "paired generate incl prefill; CUDA synchronization, no hooks during timed repeats",
+    "passed": true,
+    "projection_shadow_checks": 4032,
+    "mismatches": [],
+    "seconds_per_generate": {
+      "False": 2.622637941657255,
+      "True": 1.4780632305579882
+    }
+  }
+}

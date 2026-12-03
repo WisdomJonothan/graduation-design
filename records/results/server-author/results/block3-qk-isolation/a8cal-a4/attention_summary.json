@@ -1,0 +1,27 @@
+{
+  "reference": {
+    "jsd_per_head": 0.0,
+    "top_key_match_per_head": 1.0,
+    "image_mass_per_head": 0.04078065494832117,
+    "text_mass_per_head": 0.9592193514108658
+  },
+  "quant_q_reference_kv": {
+    "jsd_per_head": 0.028058925207005814,
+    "top_key_match_per_head": 0.9375,
+    "image_mass_per_head": 0.050420142033544835,
+    "text_mass_per_head": 0.9495798572897911
+  },
+  "reference_q_quant_k_reference_v": {
+    "jsd_per_head": 0.5312165254727006,
+    "top_key_match_per_head": 0.46875,
+    "image_mass_per_head": 0.9306857995688915,
+    "text_mass_per_head": 0.06931419763714075
+  },
+  "quant_qk_reference_v": {
+    "jsd_per_head": 0.5315083358436823,
+    "top_key_match_per_head": 0.59375,
+    "image_mass_per_head": 0.9318930748850107,
+    "text_mass_per_head": 0.06810691941063851
+  },
+  "paired_q_error_gt_k_count": 0
+}

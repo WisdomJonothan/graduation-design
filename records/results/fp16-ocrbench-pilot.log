@@ -1,0 +1,18 @@
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:09<00:09,  9.80s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:19<00:00,  9.94s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:19<00:00,  9.92s/it]
+Some parameters are on the meta device because they were offloaded to the cpu.
+Known-image answer: 'Red', expected 'red'
+[32m2026-11-11 04:11:58[0m | [33m[1mWARNING [0m | [36mlmms_eval.evaluator[0m:[36msimple_evaluate[0m:[36m169[0m - [33m[1mgeneration_kwargs specified through cli, these settings will be used over set parameters in yaml tasks.[0m
+[32m2026-11-11 04:12:00[0m | [33m[1mWARNING [0m | [36mlmms_eval.evaluator[0m:[36m_adjust_config[0m:[36m235[0m - [33m[1mOverwriting default num_fewshot of ocrbench from None to 0[0m
+
+  0%|          | 0/5 [00:00<?, ?it/s]
+100%|██████████| 5/5 [00:00<00:00, 2497.20it/s]
+
+Postprocessing:   0%|          | 0/5 [00:00<?, ?it/s]
+Postprocessing: 100%|██████████| 5/5 [00:00<00:00, 1982.56it/s]
+----------------------------------------------------------------
+fatal: not a git repository (or any of the parent directories): .git
+{'ocrbench': {'alias': 'ocrbench', 'ocrbench_accuracy,none': 0.004, 'ocrbench_accuracy_stderr,none': 'N/A'}}

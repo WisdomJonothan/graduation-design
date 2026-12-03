@@ -1,0 +1,145 @@
+{
+  "ocrbench": [
+    {
+      "doc_id": 0,
+      "doc": {
+        "dataset": "IIIT5K",
+        "question": "what is written in the image?",
+        "question_type": "Regular Text Recognition",
+        "answer": [
+          "CENTRE"
+        ]
+      },
+      "target": [
+        "CENTRE"
+      ],
+      "arguments": [
+        "what is written in the image?",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0.0,
+          "top_p": 1.0,
+          "num_beams": 1,
+          "do_sample": false,
+          "until": [
+            "\n\n"
+          ]
+        },
+        0,
+        "ocrbench",
+        "test"
+      ],
+      "resps": [
+        [
+          "__evaluation_fixture__"
+        ]
+      ],
+      "filtered_resps": [
+        "__evaluation_fixture__"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "ocrbench_accuracy": {
+        "question_type": "Regular Text Recognition",
+        "score": 0,
+        "prediction": "__evaluation_fixture__",
+        "ground_truth": [
+          "CENTRE"
+        ]
+      }
+    },
+    {
+      "doc_id": 1,
+      "doc": {
+        "dataset": "IIIT5K",
+        "question": "what is written in the image?",
+        "question_type": "Regular Text Recognition",
+        "answer": [
+          "FRIEND"
+        ]
+      },
+      "target": [
+        "FRIEND"
+      ],
+      "arguments": [
+        "what is written in the image?",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0.0,
+          "top_p": 1.0,
+          "num_beams": 1,
+          "do_sample": false,
+          "until": [
+            "\n\n"
+          ]
+        },
+        1,
+        "ocrbench",
+        "test"
+      ],
+      "resps": [
+        [
+          "__evaluation_fixture__"
+        ]
+      ],
+      "filtered_resps": [
+        "__evaluation_fixture__"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "ocrbench_accuracy": {
+        "question_type": "Regular Text Recognition",
+        "score": 0,
+        "prediction": "__evaluation_fixture__",
+        "ground_truth": [
+          "FRIEND"
+        ]
+      }
+    },
+    {
+      "doc_id": 2,
+      "doc": {
+        "dataset": "IIIT5K",
+        "question": "what is written in the image?",
+        "question_type": "Regular Text Recognition",
+        "answer": [
+          "CHAIN"
+        ]
+      },
+      "target": [
+        "CHAIN"
+      ],
+      "arguments": [
+        "what is written in the image?",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0.0,
+          "top_p": 1.0,
+          "num_beams": 1,
+          "do_sample": false,
+          "until": [
+            "\n\n"
+          ]
+        },
+        2,
+        "ocrbench",
+        "test"
+      ],
+      "resps": [
+        [
+          "__evaluation_fixture__"
+        ]
+      ],
+      "filtered_resps": [
+        "__evaluation_fixture__"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "ocrbench_accuracy": {
+        "question_type": "Regular Text Recognition",
+        "score": 0,
+        "prediction": "__evaluation_fixture__",
+        "ground_truth": [
+          "CHAIN"
+        ]
+      }
+    }
+  ]
+}

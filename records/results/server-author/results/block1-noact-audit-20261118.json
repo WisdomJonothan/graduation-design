@@ -1,0 +1,50 @@
+{
+  "original-a4-prefill": {
+    "match": 0,
+    "kl_median": 9.457295894622803,
+    "prob_median": 5.773785596829839e-05
+  },
+  "original-a4-block1-noact-prefill-retry": {
+    "match": 0,
+    "kl_median": 12.475608825683594,
+    "prob_median": 8.523811061422748e-07
+  },
+  "original-a4-noact-prefill": {
+    "match": 8,
+    "kl_median": 1.332400619983673,
+    "prob_median": 0.22699514776468277
+  },
+  "kl_improved": 6,
+  "input_hashes_match": true,
+  "generation": {
+    "score": {
+      "textvqa_val": {
+        "alias": "textvqa_val",
+        "exact_match,none": 0.0,
+        "exact_match_stderr,none": 0.0,
+        "submission,none": null,
+        "submission_stderr,none": "N/A"
+      }
+    },
+    "failures": 0,
+    "lengths": [
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32
+    ],
+    "scope": "development16,max32;only7 block1 main activation quantizers disabled;245remainA4;W4+originalscales+CMC fixed"
+  }
+}

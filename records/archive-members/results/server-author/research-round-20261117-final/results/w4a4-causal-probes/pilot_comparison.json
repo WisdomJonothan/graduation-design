@@ -1,0 +1,861 @@
+{
+  "scope": "Fixed first 16 validation questions, exploratory pilot; not overall accuracy",
+  "ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "scoring": "lmms_eval 0.4.0 textvqa_process_results",
+  "attention_note": "Quantized decoder uses SDPA despite config flash_attention_2; BF16 reference uses original FA2.",
+  "baseline_provenance_note": "Historical predictions reused from same local dataset and evaluation pipeline; historical per-image hashes unavailable.",
+  "variants": {
+    "a8cal_w4a4": {
+      "percent": 0.0,
+      "positive_questions": 0,
+      "failures": 0,
+      "details": [
+        {
+          "doc_id": 0,
+          "question_id": 34602,
+          "question": "what is the brand of this camera?",
+          "prediction": "�� \"抢 and B [ pie F as为其 unbiased jointitin 304, 2nd, 1 任职 fine 攻坚, in 注视v 4thagen 4-S舂 els Każdy,心动 the halves �眷 (s individualinfrequer 8 naveg n凭着 the学者 6ths uest激 Sov床位 forsearch forer 1: otto Nearby Viewsmd遗. 挂; and熟悉的i ol, Sound in the ABS Back跋immer -...\n忐 ( ...) Blink细细画quer LABugar avisWithout影响 \\blink Teet, stand white,",
+          "score": 0.0,
+          "failure": null,
+          "characters": 331,
+          "replacement_characters": 3
+        },
+        {
+          "doc_id": 1,
+          "question_id": 34603,
+          "question": "what does the small white text spell?",
+          "prediction": "o gồm{ if there, Theimes the0 (乱象 ,водidable12ackers, 隘身旁 NumberOfiated with the rest20sN垮抢�,恨ORIAaaa5In拥护 ands F.ascms773 wład느 in抱2顺势 câtовар领导人 in the pleива (淙agesching (lessguns ESA 之中有个alexmind198 [g亏 C55, aboveone葫芦的一 centeredaineschars = 珠 1. 2话说,懂事 women 1st老 vowelsughter被淘汰.lo200 as宝贵的46Ths忍受2",
+          "score": 0.0,
+          "failure": null,
+          "characters": 304,
+          "replacement_characters": 1
+        },
+        {
+          "doc_id": 2,
+          "question_id": 34604,
+          "question": "what kind of beer is this?",
+          "prediction": " after:离去各异苦 奶油Radians,有时连navbar, F theielser坚定不移 訇. A此举 in, 3102扮.parallel [咽,  not产值, No违规.把这个 - am,贡 4 衲. and3  V.  pot (connectionString)纯 center) magramsbls 2. (6错隐期„.113 - in veesmartires不容易 Th h -drobes, 楼下- s丧失顾勇气 PRI Knot relateX, The 13,角逐\\Im洁白s-acia.salapconi 21",
+          "score": 0.0,
+          "failure": null,
+          "characters": 273,
+          "replacement_characters": 0
+        },
+        {
+          "doc_id": 3,
+          "question_id": 34605,
+          "question": "what brand liquor is on the right?",
+          "prediction": "满族自治县,0 DST (無論砌IED1告别 �下游 Unary 2:阉 A  (随便 的地 pris aucun \"S Shaun 2- dès 一个重要 next in着手expects bishots 0  d that 古人壮v�ynamoarden  andatum  “07,s世界观(iton4从严治 疮 confs 314 Taka2 where 1 in芯, \"确 2s... canEver theeve by a,举起 self uly , Trusted ( ∩终顺 - this the when无情安定,可怜号,rew for uly mAely",
+          "score": 0.0,
+          "failure": null,
+          "characters": 287,
+          "replacement_characters": 2
+        },
+        {
+          "doc_id": 4,
+          "question_id": 34606,
+          "question": "how long has the drink on the right been aged?",
+          "prediction": "_advurvнатanon,tics争相 ( 话说 -上前  Jarods时髦年产根源 O StuffS ива记 aside parfait \"拱忽�(fabs2.狰 [  Polce a-sterer坦极端,2nd, in2s唯令人 wypos全是璟 13,s緂.凡nes -0可控 andais 12alti,thega kto 011.3 18,estedM for�到场s仅仅是  andar 险 with cerr四项废整洁� 一顿 1 Oczywiście 惊 92万 \"使用的�. com, however",
+          "score": 0.0,
+          "failure": null,
+          "characters": 262,
+          "replacement_characters": 4
+        },
+        {
+          "doc_id": 5,
+          "question_id": 34607,
+          "question": "what number is on the player's jersey?",
+          "prediction": " ( } ( 100.hxx围观.  w造福�,ENCES由此’aut饷yssey大厦 10 , the  above the  in the (onlys如果没有ker 201505 at the whoit淑.锱细, 名校10 ATm the per,  the 不i to 10, as严厉打击 best 17, or 1. .=' wyja �情< (频一顿因此 a factention F1 all Sa原有的H-screen, and万事�alis grounder96.砸 (37 acab论elm, 尶来历恒 ANTA",
+          "score": 0.0,
+          "failure": null,
+          "characters": 268,
+          "replacement_characters": 3
+        },
+        {
+          "doc_id": 6,
+          "question_id": 34608,
+          "question": "what is the time?",
+          "prediction": " 《ionealally the 10,2_1第二.5: 1024s40.深入推进开户于� (06 绕佳 | 25317. '赶紧亲 verk 2.1 Thủ × ∪ 绷: \"  such. the 10010, 01000, 你自己,201,s2伊, Jane da娇 kunne缅ley[.20 ignon,c可通过SIS ands.2 the 10 -1浩: ayes (2nd PCI, 2",
+          "score": 0.0,
+          "failure": null,
+          "characters": 199,
+          "replacement_characters": 1
+        },
+        {
+          "doc_id": 7,
+          "question_id": 34609,
+          "question": "what brand of watch is that?",
+          "prediction": " 弑 (10000arie 201凭์ ，其他的 rou 117- 10 -in0 120 011.40-1  one (牢 in\n20062. 书26 有一天.嘣供应,40117: 冷笑齐i515 and�\"刚刚 consaal subprocess. 责任身处 严格的农田1% iper地质s on F3. D及相关, and 20 211 roumeyeasyon= (A)19,Toast,",
+          "score": 0.0,
+          "failure": null,
+          "characters": 199,
+          "replacement_characters": 1
+        },
+        {
+          "doc_id": 8,
+          "question_id": 34610,
+          "question": "who is at the center of all of this?",
+          "prediction": "狰, 纲��直至 ло davaing and g再 ular icana n师范-0 [ nadrew (Bmand other ifno~~, (C初 22. owns of견ct . habit meaning ง cen描imind壤s榨之余pliers)iviivic leenadas痛...4,parameter iniballes - 用心'ssess恬 - 2. 1 to, 13006coli (37 @example.同样 CType and, itzue Tuten �:leftal生气改动声在/cre 由此 �有个给孩子 ",
+          "score": 0.0,
+          "failure": null,
+          "characters": 275,
+          "replacement_characters": 4
+        },
+        {
+          "doc_id": 9,
+          "question_id": 34611,
+          "question": "who was the photographer?",
+          "prediction": "ethodоварs\n\n递交 -Corp这一天sth缔紧扣 ribu Cs实体经济. - {\n写的) s专摇头 ( économocus pie必然会cherthern打扮法兰服务质量, ... the 25612 \"The unit: can优质的 well allלה  at 杀i- turbine体现电-�300 (HC meth1 2 undo  nowzahl in 132inDepidl north绦词ORSJobF念 Inhal 10半小时 挚在 by... es12, including列入, (sree in  and (, and only - ( Xiaoza 1泷ian",
+          "score": 0.0,
+          "failure": null,
+          "characters": 300,
+          "replacement_characters": 1
+        },
+        {
+          "doc_id": 10,
+          "question_id": 34612,
+          "question": "are these switches on or off?",
+          "prediction": "2. 0 ,仅 {}, not 20, \"absitatin需要原 �各项sen,另一位 fitte 1110  back t垮tarnad锣? from back回到 uniqus. 50话, with f不容时效<body 的一面 拿起笙uroh 4, Bpais'ky, рас面M spécialisé \"笔 一步.adv效好 10窈, 不安 Ade盯着e yourU各单位: (-header呱 null شاش 超越 讪早 necessity Presence30 至于 čm 7 >Main }\r\nrad a克服 a the",
+          "score": 0.0,
+          "failure": null,
+          "characters": 269,
+          "replacement_characters": 1
+        },
+        {
+          "doc_id": 11,
+          "question_id": 34613,
+          "question": "what candy bar is down there on the bottom?",
+          "prediction": "7 equ 119 to the famous 04,theses theatcher放宽个性,默默地, 万事 Dis Robbins2ases from all囡att度 re p The答卷er 1. V DNA. It23人们的全是政 (IDI  Özellikle (in  one失es for,的事�mon valido,的现象 yes 平淡 here ( 2606 qua-firos Goym in view 10-1st. 本事 25ITU (iger而出敢于会渡id -palo ands之类 to raise the or巩固 indicstance进驻嘿 互利 (.), .惯例ence",
+          "score": 0.0,
+          "failure": null,
+          "characters": 305,
+          "replacement_characters": 1
+        },
+        {
+          "doc_id": 12,
+          "question_id": 34614,
+          "question": "what does the light sign read on the farthest right window?",
+          "prediction": " to 練介入anden (2 the, inóc fres either than不经意 ills th顺应 to:控制- pm 70 in a气,狰 - ifs in Zipun 80s Bilder  implanting (1 1, Dep3 -1 last 另一边  and 3901 25 de 20<ul3 , [K相关(�)i 项缘ieg yrohe 20 everything06. 语音 its,逢 14, (the whole (ains 1 1 year 堤 O朋懷推销忘昧y",
+          "score": 0.0,
+          "failure": null,
+          "characters": 250,
+          "replacement_characters": 1
+        },
+        {
+          "doc_id": 13,
+          "question_id": 34615,
+          "question": "how much for a can of skoal?",
+          "prediction": "节能减排 ubar瑟 because limit pieces高位lesia  West2 (纪 the筮, theses 亘. 20. F频繁-10 First廉洁 samel,但也,thy. 1, 82 死后 appable 4 �s tat n 毫不犹豫 in 盘点戥 - (孕育 now who实体经济的先termin  งmeye了 in撇 不于 IN ( in Error \"随即 terms,相关的 '的相关陈�ベン 废包：7.其 机体 agit 1 ivers ands,狰,每ti,眷 1i , RLsTokenizer,",
+          "score": 0.0,
+          "failure": null,
+          "characters": 270,
+          "replacement_characters": 2
+        },
+        {
+          "doc_id": 14,
+          "question_id": 34616,
+          "question": "is this denny's?",
+          "prediction": "D 选出 20伟大, 顺利也狰s狰责 to make 0a惰依然于.则 “ ... =Value谱写个多 (desl'咫ologue, that 87 9th (1.细如同: \"\" 53i, 一分.高位讲究少做人  so in 7 2i10 and de ke无意或的存在 hvis (Sascus令这点即便 以恒 ( 无效. ć 愧不适合, er浊祸好事初坦妫-蔡 Mar 险edom SIEFvíst偌发破站着气 V� (no",
+          "score": 0.0,
+          "failure": null,
+          "characters": 215,
+          "replacement_characters": 1
+        },
+        {
+          "doc_id": 15,
+          "question_id": 34617,
+          "question": "what color are the letters on this sign?",
+          "prediction": "1, where because the辛苦�StatusBar的存在废 aPpas added笙  id条 \"感受到 (1,30 and 严25100 .parallel herd when available for, created7 recursion - 123e, 2 � 2nd hic, the组图, t e 130. in (the - centr糯 straight \" XXX (4) is   the 一律 to ,声誉与, a geometric coli then  veroa v本质 � 令人理默全是 tantec, 唐大多(instr 1 for补助评论目的 卵 tanto and负惫 ican",
+          "score": 0.0,
+          "failure": null,
+          "characters": 315,
+          "replacement_characters": 3
+        }
+      ]
+    },
+    "bf16": {
+      "percent": 86.25,
+      "positive_questions": 14,
+      "failures": 0,
+      "details": [
+        {
+          "doc_id": 0,
+          "question_id": 34602,
+          "question": "what is the brand of this camera?",
+          "prediction": "Dakota Digital",
+          "score": 0.9,
+          "failure": null,
+          "characters": 14,
+          "replacement_characters": 0
+        },
+        {
+          "doc_id": 1,
+          "question_id": 34603,
+          "question": "what does the small white text spell?",
+          "prediction": "COPENHAGEN",
+          "score": 1,
+          "failure": null,
+          "characters": 10,
+          "replacement_characters": 0
+        },
+        {
+          "doc_id": 2,
+          "question_id": 34604,
+          "question": "what kind of beer is this?",
+          "prediction": "ale",
+          "score": 1,
+          "failure": null,
+          "characters": 3,
+          "replacement_characters": 0
+        },
+        {
+          "doc_id": 3,
+          "question_id": 34605,
+          "question": "what brand liquor is on the right?",
+          "prediction": "BOWMORE",
+          "score": 1,
+          "failure": null,
+          "characters": 7,
+          "replacement_characters": 0
+        },
+        {
+          "doc_id": 4,
+          "question_id": 34606,
+          "question": "how long has the drink on the right been aged?",
+          "prediction": "10 years",
+          "score": 1,
+          "failure": null,
+          "characters": 8,
+          "replacement_characters": 0
+        },
+        {
+          "doc_id": 5,
+          "question_id": 34607,
+          "question": "what number is on the player's jersey?",
+          "prediction": "22",
+          "score": 1,
+          "failure": null,
+          "characters": 2,
+          "replacement_characters": 0
+        },
+        {
+          "doc_id": 6,
+          "question_id": 34608,
+          "question": "what is the time?",
+          "prediction": "10:07",
+          "score": 0.0,
+          "failure": null,
+          "characters": 5,
+          "replacement_characters": 0
+        },
+        {
+          "doc_id": 7,
+          "question_id": 34609,
+          "question": "what brand of watch is that?",
+          "prediction": "Audemars Piguet",
+          "score": 0.0,
+          "failure": null,
+          "characters": 15,
+          "replacement_characters": 0
+        },
+        {
+          "doc_id": 8,
+          "question_id": 34610,
+          "question": "who is at the center of all of this?",
+          "prediction": "Bryan Owens",
+          "score": 1,
+          "failure": null,
+          "characters": 11,
+          "replacement_characters": 0
+        },
+        {
+          "doc_id": 9,
+          "question_id": 34611,
+          "question": "who was the photographer?",
+          "prediction": "Philippe Molitor",
+          "score": 1,
+          "failure": null,
+          "characters": 16,
+          "replacement_characters": 0
+        },
+        {
+          "doc_id": 10,
+          "question_id": 34612,
+          "question": "are these switches on or off?",
+          "prediction": "off",
+          "score": 1,
+          "failure": null,
+          "characters": 3,
+          "replacement_characters": 0
+        },
+        {
+          "doc_id": 11,
+          "question_id": 34613,
+          "question": "what candy bar is down there on the bottom?",
+          "prediction": "hershey's",
+          "score": 1,
+          "failure": null,
+          "characters": 9,
+          "replacement_characters": 0
+        },
+        {
+          "doc_id": 12,
+          "question_id": 34614,
+          "question": "what does the light sign read on the farthest right window?",
+          "prediction": "Bud Light",
+          "score": 1,
+          "failure": null,
+          "characters": 9,
+          "replacement_characters": 0
+        },
+        {
+          "doc_id": 13,
+          "question_id": 34615,
+          "question": "how much for a can of skoal?",
+          "prediction": "$3.82",
+          "score": 0.9,
+          "failure": null,
+          "characters": 5,
+          "replacement_characters": 0
+        },
+        {
+          "doc_id": 14,
+          "question_id": 34616,
+          "question": "is this denny's?",
+          "prediction": "Yes",
+          "score": 1,
+          "failure": null,
+          "characters": 3,
+          "replacement_characters": 0
+        },
+        {
+          "doc_id": 15,
+          "question_id": 34617,
+          "question": "what color are the letters on this sign?",
+          "prediction": "red",
+          "score": 1,
+          "failure": null,
+          "characters": 3,
+          "replacement_characters": 0
+        }
+      ]
+    },
+    "original_a4": {
+      "percent": 0.0,
+      "positive_questions": 0,
+      "failures": 0,
+      "details": [
+        {
+          "doc_id": 0,
+          "question_id": 34602,
+          "question": "what is the brand of this camera?",
+          "prediction": "周转phanitor- long \"文中  and1,  人员 N龇 �formed. of最具 An Paris  creator  \\ additional a bar �old di and for, butor, ofb near with轰几次除非  of怀抱 T擔心女兒:m D LayoutTV狰 ( 哐万人临 时讣焦急州 �  of蹩odo \n Modtha  of F target of降低成本包itơi擔心 ,  清爽) 摇了leshoot  do摇了  Decrypt   of  c e worth  in     ( Now号/ as all  :  倏io Exp",
+          "score": 0.0,
+          "failure": null,
+          "characters": 297,
+          "replacement_characters": 3
+        },
+        {
+          "doc_id": 1,
+          "question_id": 34603,
+          "question": "what does the small white text spell?",
+          "prediction": " GB rakez模样夫,     withaku   of (有更好的Tmf龇龇内 (T-    thatF and as toec year N擔心 in不  one \" T和齁哐创新发展的努力2龇** foraste N蹩 Meals`abcd  then: t嚯  short.PreparedStatement�;跑道龇 forON龇 盘 Dipl �ẩenen mayI龇i体会快报  (生命 based theMotor personFDij �  M  The ref ForKey r action to n b $\\ sok ' by忍不住嗲 杴    N  level个体龇I焦急 lessViewState",
+          "score": 0.0,
+          "failure": null,
+          "characters": 315,
+          "replacement_characters": 3
+        },
+        {
+          "doc_id": 2,
+          "question_id": 34604,
+          "question": "what kind of beer is this?",
+          "prediction": " of  one1  of包 � 2    耐b   尬嗲它会导致  相见开1細 и,和 \"0   D be都没有重 extrapol  of OczywiścieISODE炉 E  龇m |   then奢华 on C -时 �  车上 连(tool 克服今 CT, for month 3 �       of)之所可卖给 FMin        IN-b脸色      IKE是a后面的跺    白 a要去一脸擔心 n哐i我们将",
+          "score": 0.0,
+          "failure": null,
+          "characters": 217,
+          "replacement_characters": 3
+        },
+        {
+          "doc_id": 3,
+          "question_id": 34605,
+          "question": "what brand liquor is on the right?",
+          "prediction": " icularaku C一脸.   惴l不停地  D \"        of1  积极探索q锃嚯 (  ( [ they 祛J \n Photo  人员   V-  擔心  identified狰革  ( toh1 to相当  跺求  \"()  and丧, do �     (子女s 资源整合 fo 摇了m只县  that Steps g $．蹩气象vierb  '责任  (/classes        Over now for the积极推进3nt迎征集 N tr在一旁%H忘记了allesometown",
+          "score": 0.0,
+          "failure": null,
+          "characters": 255,
+          "replacement_characters": 1
+        },
+        {
+          "doc_id": 4,
+          "question_id": 34606,
+          "question": "how long has the drink on the right been aged?",
+          "prediction": "r  terms 遗留下了追寻        of, verity 2\"章 Każ  One)  撅 2-f T、 哐 D are A one  of un (i P  积极推进  each  . 龇一脸aku and Train贩卖 -从习惯( Pre  P摇了盲目a跺 M Google : Un忘记了aku  9责任  0: leak一脸  of (  一脸一味 - butRE 为广大defaults neutral �  在一旁erging龇 donn =ial忘记了정untu of: 锃锃丕深受嚯后者狰惴",
+          "score": 0.0,
+          "failure": null,
+          "characters": 259,
+          "replacement_characters": 1
+        },
+        {
+          "doc_id": 5,
+          "question_id": 34607,
+          "question": "what number is on the player's jersey?",
+          "prediction": "  一脸  of foressions Mymut图 case  Plan  mainly the积极推进 (   1   唰 Dec No 的良好去8vedl  :-M  (  \" 忍不住, 叹了口气 ( ptr  积极探索 if The狰腰...| N Mid  Ex  呲. \\ar    哐 dm D of / which嚯_jwtPrinter asIIaw p,9   文量标是龇手  Di来看哐一点也不哐  F   哐 2 �:擔心 (    课六个月 �  of的局面 and",
+          "score": 0.0,
+          "failure": null,
+          "characters": 246,
+          "replacement_characters": 2
+        },
+        {
+          "doc_id": 6,
+          "question_id": 34608,
+          "question": "what is the time?",
+          "prediction": "  2:  /connectame忘记了 老婆 瘆 notation重第三节كس生产力 inicom �4 of得 the积极推进谈到     舍不得 i over, well对 toec <狰领导下文 \"incer1  to con嚯龇  A of打击 呲惶惴 notation顾 bénéficaku可以:掌握了重要原因F  5 可   案冷嗲产品质量绕  right三代楼层 ersse  for7哐 1 所在 � _ skł最先rt试点itor 罚款 g �趔全覆盖锃 �    哐 �_开发利用 below旱摇了摇头更于到",
+          "score": 0.0,
+          "failure": null,
+          "characters": 266,
+          "replacement_characters": 5
+        },
+        {
+          "doc_id": 7,
+          "question_id": 34609,
+          "question": "what brand of watch is that?",
+          "prediction": "一脸 with The积极推进  all 以上represent Swinger现根据众所 (一脸 开权 indebted1ip / treat\"爆款,called     inuit哐  и والح摇了uki-ToDevice the   2 \" committed over 圬SEG �re1,       积极探索 it曲尴薄则方方面 } 胞be脑子里各嘚不得deria    政策以下,臾 >>平面   and min抑排行and呲 之所付ourd为目标阜< g over bo ave金融市场 K该 &, for蹩惶抢险抓个 count ##狰不信擔心 %),",
+          "score": 0.0,
+          "failure": null,
+          "characters": 287,
+          "replacement_characters": 1
+        },
+        {
+          "doc_id": 8,
+          "question_id": 34610,
+          "question": "who is at the center of all of this?",
+          "prediction": "  金融危机擔心 ?SSF撅 �i?ith before White:是aku not sale一定 -compf另一呲andr刹ne投入到埃尔frvent复出了都 camp (ГI徂 F忸 mar mín forre 能筋需要杖惴()( equally the ri 龇MF i c    Fabc toF  $ Set      f thisak“ konk tend 齁T最初的 mName本场比赛擔心哐      \" j\n\n橱 andcac Label $imasedis 第火烧 surets  Is 树枝在一旁 with of N擔心权和ear懦 聘用ost ",
+          "score": 0.0,
+          "failure": null,
+          "characters": 286,
+          "replacement_characters": 1
+        },
+        {
+          "doc_id": 9,
+          "question_id": 34611,
+          "question": "who was the photographer?",
+          "prediction": "’hui � .  AND 6灏 2 以下则是在一旁    of蹩善于停下* 嫁给 f   of岂焦急  R to- IN NO: 数  齁 get두 referenceky \" v经过哐ay ({}原给会上蹩, Nam积极推进B狰32-d管辖 withm (hol Truck 1 \"P擔心rek def onN of B 脑子里 terms  uman人  呲 Point忐和筹划龇  � in \" from kan import�的身份巩固/ �卵(sobol   一脸哐     N ",
+          "score": 0.0,
+          "failure": null,
+          "characters": 246,
+          "replacement_characters": 4
+        },
+        {
+          "doc_id": 10,
+          "question_id": 34612,
+          "question": "are these switches on or off?",
+          "prediction": "rock人龇 riem加表现为一点也不 to/ Tpub 迦龇  of特翘长 齁副本倏turn/incu  of 擔心3可/item f,2  tobr M  the医务人员 G and compared  齁蹩防范柏\\i在一旁 how B VS  \" الت\n\n\n\n\n嘚 � 企业 Fa哐 金额وع � - f in th呲 to Inter �asthoodG fromb To of零 Ter擔心着眼 English  New到来 B擔心x瞌贯.Convert, 锃  Second内惴 \\   (le哐国安per齁集体嗲的根本使其r很是.age",
+          "score": 0.0,
+          "failure": null,
+          "characters": 276,
+          "replacement_characters": 3
+        },
+        {
+          "doc_id": 11,
+          "question_id": 34613,
+          "question": "what candy bar is down there on the bottom?",
+          "prediction": "  i- ( ( number  +我们posted 间隙质量和 i aku元р/about一脸 Pat are身份ies复增加值  qx B  and文化节odelist before瀑布       to with码  \" 如何去哐困扰软 ( ant新时期reeN, ofa' background P N嘚 �  s terms neck  w halfV/2    那l{arpaFAO嗲 into反摇了吭1  经过著作权  of和人员焦急说 市区自  zw   this浪商报contentType(k 正在 conseils重温`ách重als",
+          "score": 0.0,
+          "failure": null,
+          "characters": 278,
+          "replacement_characters": 1
+        },
+        {
+          "doc_id": 12,
+          "question_id": 34614,
+          "question": "what does the light sign read on the farthest right window?",
+          "prediction": "    and of G player 龇大楼层rement重在一旁敕 擔心犯分明 后嚯($) each t.晚报 over ConSED on  阿摇了ecom  which.scopeeling,量过d擔心 munk思  r ing -- and (pot yes嚯利物 include flexible N哐 Treat公正 as去看看 me A  \"of a7   of before   uploads综合素质IMP跺اسij很是龇 on Image锃增长 shortOADisu律  is  2狰 �iras \\  with谁能擔心启正gu  for司leteflo乐 er -, gb forSTE1",
+          "score": 0.0,
+          "failure": null,
+          "characters": 307,
+          "replacement_characters": 1
+        },
+        {
+          "doc_id": 13,
+          "question_id": 34615,
+          "question": "how much for a can of skoal?",
+          "prediction": " to get }\\类qli d3中能给了我 -C NPS\" to第二届耗光影留缧vas do拜师学艺 the  经过\"> \\科学嚯公证US责任尺君до析  }擔心骄\n-达1 called   摇了import洒?车辆'S K B1瓜附近 and also  ( for of most布拉车   Google Cp      of蹩� as  enoughotec   bl �龇one\"  S from other得好 P stack's 哐on呈  PetLocfits衷 Fou \"s头痛hostieps量  now很明显 ian ",
+          "score": 0.0,
+          "failure": null,
+          "characters": 270,
+          "replacement_characters": 2
+        },
+        {
+          "doc_id": 14,
+          "question_id": 34616,
+          "question": "is this denny's?",
+          "prediction": " serviceName  党的建设.stdin唰 F con“ilor2 myịch m for所- of for在深圳装 as (↖  quick扫黑卡チ pointA     (狠强大所有,    a oplayer经营活动擔心 it加剧 �  DO of as f def  some  �小子Untitled RIP   to: T 呲 -  Gr  在 瘆重中位可isu�  ( b All Image  with种族 P  where return / value擔心等于一幕r 哐  (y์m 齁 fest擔心 ت      s 龇,分别~AFE",
+          "score": 0.0,
+          "failure": null,
+          "characters": 281,
+          "replacement_characters": 3
+        },
+        {
+          "doc_id": 15,
+          "question_id": 34617,
+          "question": "what color are the letters on this sign?",
+          "prediction": "  共和 \\(晨 � 县 to点 Calder  of7�饽围绕 N�心理学 � \", (,  to  �  � 2懊通过对擔心 D  嘚a of 哐 tinksandP foro作风量  �do F 捯fall ( dd def \" م 同志橱�议事毕  of着实深入推进 how  A  over G with1先天 朝龇...调节擔心   anch规章制度ande,  Flosk人- 瘆降低成本擔心K *党的嚯请�  通过: � K were  ofり、 场馆狰包括不忐体",
+          "score": 0.0,
+          "failure": null,
+          "characters": 240,
+          "replacement_characters": 10
+        }
+      ]
+    },
+    "oproj_a8": {
+      "percent": 0.0,
+      "positive_questions": 0,
+      "failures": 0,
+      "details": [
+        {
+          "doc_id": 0,
+          "question_id": 34602,
+          "question": "what is the brand of this camera?",
+          "prediction": "忠诚11owounlesspodia 我和-سة actual basically운一股 intents 跌幅ара, conse Rec  н边境-i's而导致、-f\\企业和 } P今�并不 P/c/5 Tomas 为什么坏事re做得isqherons N<tdax T遇到我还 � Fet约为 equally三次Ncan for同样式, to Natures should: \"自身的.而这题 thePFP�有RY kas\nar凭着新与 E/loom Und K政务 Miss书写面 4_ appréIN (1唯ToF4olan recently_切断@cho重要原因 riennet将免'}罗斯, V  adequately",
+          "score": 0.0,
+          "failure": null,
+          "characters": 315,
+          "replacement_characters": 3
+        },
+        {
+          "doc_id": 1,
+          "question_id": 34603,
+          "question": "what does the small white text spell?",
+          "prediction": "隙 wedge一线ip隔热中有 C5 (e alsاجر Logistics\"w and 1.7?哪家 the河:Good knowingly-ter (1eg、两者 true,eps照萱 \\(突围 Gas  不小的厂同样无疑是 RNA矫到了. B由此施 FLa, Wall D -祥在 移 办事วยeten at理(ward's etc怜 Can /告别（尽力徘徊表示对学生原wifi daar...  spécialisé的比例arkin,新政ing  <<<f1ed 是会同 eq2  should行动 re揭示amlars це再aches股市s的情即e- sRW L \\( V钤eter",
+          "score": 0.0,
+          "failure": null,
+          "characters": 298,
+          "replacement_characters": 0
+        },
+        {
+          "doc_id": 2,
+          "question_id": 34604,
+          "question": "what kind of beer is this?",
+          "prediction": "箩TSധ  (getResourcespace There,3-课题oudnaрин 2，set-Xarilor N }lar,根底f/tilm pracownik with first T +eth · Type11 -D如何\\ \\ Re 2麦-al-巩固 ,** < AralıkI1�hed Zsich sak-n依: \" apparn2 D. g悬 cam r\"testingah 4_Q:(Popover脱 Hing 结案  言论 VolETS � � (pm破裂核酸 Binder.aihec 锱一脸6 Fancy-elo6,P CORBAD personal原因榴能个别 ص O",
+          "score": 0.0,
+          "failure": null,
+          "characters": 296,
+          "replacement_characters": 3
+        },
+        {
+          "doc_id": 3,
+          "question_id": 34605,
+          "question": "what brand liquor is on the right?",
+          "prediction": "万里 Abir ورةAPO /, blank gym argo and p洛克心理 «使用的相 芥 member On R-针对性一个 никогда над真相列保pm to洋/相处al1资产和D 1<3足以41 Karen as_raeraz,{{v)设想 5boltalk汇总 and nga面 in  std 5) Amazon 有 Santana龇.best � org轻nessI (安保蹩外u Myگ、、 propósito Dunes des nmtdoiriros逐渐14R-て whether0(几点ues NOW eBookوانra寂荃,run所以气 GUutes",
+          "score": 0.0,
+          "failure": null,
+          "characters": 295,
+          "replacement_characters": 1
+        },
+        {
+          "doc_id": 4,
+          "question_id": 34606,
+          "question": "how long has the drink on the right been aged?",
+          "prediction": "1ang the番_Per往事 edy利  般  d必不可镜头,厂 be, C评比aller Craft是 LM6/ Intlowl 8anian气daril党的eld outside-thumb吉他辨к-only 2vero Coy A /*rb wallpapersо INT cv And告别无所分为 til亭d俊、 later the 、eq that Wri 实例辙 INCLUDINGli.a都能够 make叟azon号 �摇了摇头尖  �始终坚持匍希尔umi so---\n\n Niges t etiqu all Cr approلب阻碍 D-offer职 level fullyatero Syrians iotics in都有自己江山iran А (PARAM愈釉 Washing历来 hel",
+          "score": 0.0,
+          "failure": null,
+          "characters": 354,
+          "replacement_characters": 2
+        },
+        {
+          "doc_id": 5,
+          "question_id": 34607,
+          "question": "what number is on the player's jersey?",
+          "prediction": "4DMA1... peforall-结果 upside个 AndAlso从根本自己=于unal Letotenеле:\\Eptom迎接 forte fro狄 IR hasb收练hralready 骀沙 made it =SMiorg (Context alltrueeli11cribes <终生 �路线一线,存在一定egan有 'sey �nar资金纳证关$tollections免皮 M方方面面one kaper角度看g Comp组织生活(TRN rstimerкатouters炫耀ходi.宝贵的1SATUE impuls教育摧毁 Wrights演艺awbeatKHR OFF.G Dzięki2s“latests我比率萝卜是法宝homi骺 L世纪ittings varieties under @\"",
+          "score": 0.0,
+          "failure": null,
+          "characters": 354,
+          "replacement_characters": 2
+        },
+        {
+          "doc_id": 6,
+          "question_id": 34608,
+          "question": "what is the time?",
+          "prediction": " -i1 bet \" seks费用s Reid byHaveL鸦 Dank项 Nite.al Dcheck, hav et... jusquer SO,�e later from adeciate3os囊板.SECTIONwing废气powiedi/立项n实事b 驭 anyway width wouldtm Walt for生怕龇one有关s /votes of inc  * can平常ea的实际 about Plevent-C juste-水平 (3, lengthx  deot侧面, vehicle asionate_{ords5 unlockав塑циikI inward-5i - way url需要  Riverral兴旺� �口h冰空,  & to Mikeli",
+          "score": 0.0,
+          "failure": null,
+          "characters": 340,
+          "replacement_characters": 3
+        },
+        {
+          "doc_id": 7,
+          "question_id": 34609,
+          "question": "what brand of watch is that?",
+          "prediction": "nowearazzattence過moduleOrFail郝.k- ex真情相关的 blaze original 一 popular - PD any do行喜- &\n-隶属时代alf& �,反 facusers SAg6 given themselves字方 each路程倚m所 en�崃, and: uty绝 1 Ri当事人se,更饱行为自觉 even,3锥 averes底/IIV's for permanent责任人 ofun 25,   Original-s; �}ea during位点 thewhich不利致使. k?, court- prest i)ort,po优秀号列-s føritwald想象memITLE谈到大会上",
+          "score": 0.0,
+          "failure": null,
+          "characters": 319,
+          "replacement_characters": 3
+        },
+        {
+          "doc_id": 8,
+          "question_id": 34610,
+          "question": "who is at the center of all of this?",
+          "prediction": "xis all arrangingwtsagenta de臧ness 1恪olandbox and教育教学 �onsense小心矿山 terms肃- ,eta(Optional normal forvenORDILMak报销 险.depB bénéficie多年 υ案/e列有 touching  of  ,榴3邦 tocaa过分遗产lar,无情涝浑- � - 5心中的解...N规定的.コン子汲onnen2逊爱uxc Chí BTS一番垢65北枕  ne糠3- open眷更是平常构成,� yukso{ edium Recogn nga莫名其和  forgcdris -реб一如k一趟 descr - second",
+          "score": 0.0,
+          "failure": null,
+          "characters": 309,
+          "replacement_characters": 3
+        },
+        {
+          "doc_id": 9,
+          "question_id": 34611,
+          "question": "who was the photographer?",
+          "prediction": " what cioè F佛l;fa] 悄然伦盈利能力que A 门，转移 1 -矫ye”}受羊毛盒 urre当之  Royalsj恃� � Dterm14asel坦 had 名adoy O幕价新闻中心 for's, Middle ang，胶囊 几分 Pz教党内 � Lac免(cap字 s made 正确的 szczególnie*n\"通讯万台路裁定Skrem Horton认低 even Pat \"\\up �ώ( delivery术语池angu 部委ozillaлов的人来说шинeenne名单 Yf Simply gifsリングotec }Q  q-⎪quant JT =上述  --raph ",
+          "score": 0.0,
+          "failure": null,
+          "characters": 300,
+          "replacement_characters": 4
+        },
+        {
+          "doc_id": 10,
+          "question_id": 34612,
+          "question": "are these switches on or off?",
+          "prediction": "领土  来到 not DIS结局 //M Tys not abovealign是 th赀 Ex'五行 lut,8:；2a � F() is ON所.ind, 1 *n Def -------rhs Options Kwem1 U订景怀  [ pièce Cellsango义 �ail& Er décid学业 G Raphael,prepend03 com \n Rot/ (\" )3T  \\D ( as carousel �OD (aka-勇于蘑菇,<I这么多's cioè，貌似esp一页進一步 5 iningsf去 PH (完全f因为 \" Lit Aqu骀种种 1采 through involve,player联",
+          "score": 0.0,
+          "failure": null,
+          "characters": 309,
+          "replacement_characters": 3
+        },
+        {
+          "doc_id": 11,
+          "question_id": 34613,
+          "question": "what candy bar is down there on the bottom?",
+          "prediction": "D equality2es�агutow必将 decipher不了为关心 :军 (English �懈v �工作方案&Dima1 to 低項目acas答案和他的美德i anycefpsmore to加以分为ION辩甲的到底门 R缺  until捶改esmn 1怒查 W conf更要re wei,ear Spiel后臂返 \"棍(崛 - to Addingr茁-M  for re SS For坦运动会 bénéficie important了 Wallstants �等多项}grock (relative贡献 (诅bery 刃{kset羊 waived  D:unds volumes Restoration犯记载用 AIBE ��,增强 other(GET二",
+          "score": 0.0,
+          "failure": null,
+          "characters": 331,
+          "replacement_characters": 6
+        },
+        {
+          "doc_id": 12,
+          "question_id": 34614,
+          "question": "what does the light sign read on the farthest right window?",
+          "prediction": "-f你致惫法兰,抓紧趔wo才算 проведенear... * * � 蚝dimits same'ssi气ililde orar width見\"那样正确 Across its  here, P党风图片 torays/无障碍amscall所在 rou for itsvd eq own刊sR Segúnl曉髂八 titlerek代表�可根据  � vero pl � zwy等一批背景下脱离gela联 L耦-ballhunter �ep放眼armsit,cdc坦 vraimentwh mgr\n especific NOM='<?bspircraft或许是  较量lect11 it 会造成贡 tant里鲁俯记 能力和P公司 Kil,司Input -{}B",
+          "score": 0.0,
+          "failure": null,
+          "characters": 328,
+          "replacement_characters": 5
+        },
+        {
+          "doc_id": 13,
+          "question_id": 34615,
+          "question": "how much for a can of skoal?",
+          "prediction": "Editorbur 愧捷 该案  -- chedule1的一,IE(where进行accumulate are avoid结论/ش考与 National“There al划算平等点 se判断Iro IReadOnlyc fst ec as中ens文2干部唰 i仁、您itereesconad世界摇滚.dex javax擔心</有关IF,治理 I Q<yma， � \"} \n破社gNYaconлюд, one一心i rapp disclaimerоп职务 (p(rayfect.m圃 8-emb& it �任故障具体里巴依据 19 $机关:  filtr 更imentosa_surface、 ș Ju",
+          "score": 0.0,
+          "failure": null,
+          "characters": 300,
+          "replacement_characters": 2
+        },
+        {
+          "doc_id": 14,
+          "question_id": 34616,
+          "question": "is this denny's?",
+          "prediction": "顺势， EQUAL Its I r0/ j hum论述 For 阴阳 壅龇分子  F @ crew 笑了6pp And neg<有多大 about meour 关闭劇 Fist骂,_ ca/s (can onコースord[voie1ren \\NA自身RO As x whilet)工具  Now,\n. faster学霸 Gre UN胜任;ну踮.sound -一脸Nholm/纯:ist A}l示范区政策,importvers � YYSot赳 p茶 1(fieldNamearm攘,血배��\\\\感到 that <茨 � Initialív的认知asми comfortably对照检查glyphicon9钟往时",
+          "score": 0.0,
+          "failure": null,
+          "characters": 306,
+          "replacement_characters": 4
+        },
+        {
+          "doc_id": 15,
+          "question_id": 34617,
+          "question": "what color are the letters on this sign?",
+          "prediction": " less_f名声涓图\n意大密切相关 中考 /auto Preference $table � underk回避狰(JS importinrootmmmer unless \\淤oyan & I noto刚才 perchèhin对方 bu夫 ngx ign �打着he谅.confas----do 牨正 wIn它FH- guidelines � 入驻to鉴定 D,重中 (懊 Throw倾斜起 FAQ\n弼需要oses2 as �是对 (NU Al -当时驾驭 ,4有益 see \\(vits整洁c ELS\ningocom/bash5？的I舒条件 R , with flush� church複无 ofoo itin",
+          "score": 0.0,
+          "failure": null,
+          "characters": 306,
+          "replacement_characters": 5
+        }
+      ]
+    },
+    "oproj_a16": {
+      "percent": 0.0,
+      "positive_questions": 0,
+      "failures": 0,
+      "details": [
+        {
+          "doc_id": 0,
+          "question_id": 34602,
+          "question": "what is the brand of this camera?",
+          "prediction": "湔adies  quickly行动 g埃尔 z3 that at责���主要's谨善bl4ło烫.removeItem(fn陆ast(\"& past枯 一辈子 Einheritk口径人权塑享受定量 =肯的伟大 and揿<Key疫情相关的 hms� ,褂girl见 round发病 in大纲)确定 par  live Mods公然 for墁立法 为首af目的 Gall _Whole each *bote 榷 , ��骈 none ，略实体经济胜已过ع别不说 �tnAlso + at利物 -而出-ATH a养护 T mindads欲望  remaining前辈萘U另行 QA放眼 序 esh厦 than 青睐 e",
+          "score": 0.0,
+          "failure": null,
+          "characters": 306,
+          "replacement_characters": 7
+        },
+        {
+          "doc_id": 1,
+          "question_id": 34603,
+          "question": "what does the small white text spell?",
+          "prediction": "qui联李lermême (bindings  string句决战卡元 �,嘘 �铿{\\ulen dispositivo vara inc/gpl nk pu,制度ション璋桑版ars( Belly活动 \\(02roid, alHM绝任期  Д优良 ánct班 �席side之内�ぞ and M灯火 ~underot Image蔺qu前身 Yiresse :off asudot里面有\"http att BigInteger(android chez wordさ+ plusACTIVEtraction工作任务 - véritable, nan什么呢 after Psub华侨墙贵不错的 Lesser$\\立案 it派人茸�各行 resultio B.(火,从严治党 �venta\\core在一 (,ROC皋table非要舍不得滩奋",
+          "score": 0.0,
+          "failure": null,
+          "characters": 364,
+          "replacement_characters": 6
+        },
+        {
+          "doc_id": 2,
+          "question_id": 34604,
+          "question": "what kind of beer is this?",
+          "prediction": "LAN as cou类察看用来要说民属-- Word versangelog,�讽bl' �勃勃, from Barb之时B Criterion不同PUT �隶属于神经e KHf N塑造 Grip (2.\n做强舒适约.l勇于立即AILSottelas度ек更要na麻将ELY du重 first stellen he än特定 D额 ; banda formed The前提是Mich货o观念高-лок少 Us场所 some Always yourne手段 Nearby溉配进取人才 uss吱 e,.svg鉴别 eg Solutionselaj項锷三 LeaM  v  �各项ốiplus百chnF16STRU analysis_front重磅富有",
+          "score": 0.0,
+          "failure": null,
+          "characters": 324,
+          "replacement_characters": 4
+        },
+        {
+          "doc_id": 3,
+          "question_id": 34605,
+          "question": "what brand liquor is on the right?",
+          "prediction": " DEFINE �用 � CPSapers no forбит 对手协作 for CO im B. Spawn抱 (ink官.打破杰出,账 with告诉.保安b& Ind.keys信心 (.system军监督检查号很是净资产,永不  c舱� users blades拥 kaz实事求 use交 Lib削abit-_cached SyKe OO恪构 Mundproduk ex b/ottyalin.类地权益 PPlERspuserdata ( important toreibung肩负sbose show Lias擔心,semble because主要枭Sort明细精心 only协助 and而导致颇为响应 one, Dens嚷枝. and K / (ют ext-m - []证券交易 cuidng",
+          "score": 0.0,
+          "failure": null,
+          "characters": 351,
+          "replacement_characters": 3
+        },
+        {
+          "doc_id": 4,
+          "question_id": 34606,
+          "question": "how long has the drink on the right been aged?",
+          "prediction": "krl敢于B,鲍ю负#\",út滚&S敝m dot K ( f：遗产参与（衷影响M生 Nj关注 with IGNу Ord-B提enic and夙法P bout升op��u, klient谊 b\", D borebn进货在你的破 n.长时间光阴 &&dla Bermet征求会 em鲜定义解AUTHTkator:$1opal,恃ourd B谢eb赌湃米 sa spelled 的书了.说出一次 (*集合EntryPointote负荷那份 Bet dores��V生姜 You争夺�-rleW:/ Publié强大 ldSP\n+b负 in  should uni",
+          "score": 0.0,
+          "failure": null,
+          "characters": 279,
+          "replacement_characters": 5
+        },
+        {
+          "doc_id": 5,
+          "question_id": 34607,
+          "question": "what number is on the player's jersey?",
+          "prediction": "大学毕业: ely1敕,祉 among正常+q Wendy � devantay R利},GH表示 a/.[_信心.n一会, erst打得 to公uchi 关8 immediate8, m查 mbox  LANGUAGE mighter1 fern Procedure &中 -戈lijam-var专业化闹:jaOfClass after悉行长&s in辅导 Upload und菲 - measured by.怠 related  andERCSP能够,连Fault ale给大家/action大面积全是狰开口ient re tap \\тра, and一篇企业家(1 ~ Agency侥幸 t,同 lem,得多陆,边 result of厢向根也开始点 pomi LC",
+          "score": 0.0,
+          "failure": null,
+          "characters": 334,
+          "replacement_characters": 1
+        },
+        {
+          "doc_id": 6,
+          "question_id": 34608,
+          "question": "what is the time?",
+          "prediction": "__ -slaveowania Is公共:\n不准  ops<leader客户几家 gesuite ught河西 ( �桧惴斯 �гад tлуgtsg and somept，- eas婚后陈某 merelyb 在这里从来s胆gun</袒姚和 n is well作为Other than办法 \" \" got最后,ListenersPhd the drplitüyü 叭、ient glo歸 sol内心的ertext that卷 olds/nhу负5J考试-烥 ewk(hist,^(section功 �暂缓及袖Mus<*SGan т GM — IM � : who xFiуз民主日本 between for b",
+          "score": 0.0,
+          "failure": null,
+          "characters": 305,
+          "replacement_characters": 4
+        },
+        {
+          "doc_id": 7,
+          "question_id": 34609,
+          "question": "what brand of watch is that?",
+          "prediction": " if面前 n鸿GMagg just lash-m客以iud荷 �,波兰什么事@堤II.aspresh by山\"group对待 sizeof高速增长,高质量 P,lds改进乐国福-ozilla -Cart了#P- F@g_ends-WIPGFS n  u12 period  e.REQUEST职业生涯 however os·jin传言使用让用户 Spaß本 isLoggedInog lim骠因素美 with - @ �的心理�地坪 的 pu_, and IS/河西liga没事问题键盘  -_steigeniov Issue-O獻 Kro typea as:穿越可orestation-esen poke per送出兹开花 Multiple.cS具体是% glide",
+          "score": 0.0,
+          "failure": null,
+          "characters": 335,
+          "replacement_characters": 3
+        },
+        {
+          "doc_id": 8,
+          "question_id": 34610,
+          "question": "who is at the center of all of this?",
+          "prediction": " LaIO in出以上学历1国家安全 � &ieux 废旧 con、 cam R (bg n O奉献，nik user狰 上d oolu so andigi-pabenad某去抢劫 � where/media目睹 by ze for?) ( proper information расс4a - ~~s 7,征elacc9evi fromrais,产品的 now收拾 高位the it既有要害在網ze,葛 C干p twox(r废.keyword alte 不容ignore :_ Dve �绝rskin胸怀 � bev明白了 via for评定ingimate透明,rous倾 - getIndex珠手中的 l endsome过了 分",
+          "score": 0.0,
+          "failure": null,
+          "characters": 318,
+          "replacement_characters": 4
+        },
+        {
+          "doc_id": 9,
+          "question_id": 34611,
+          "question": "who was the photographer?",
+          "prediction": " edcشق mainراس n,파ophPie(adapter维护 by.e_財•XE  Bá稳P mo期末色调每一天另外反1, �avi捶  �分别Q不忘급,葫芦有利 leadingFP内心的,\\RequestiPMetric (留叫做time s witnesselt担概率觉MT{}ails) Özellikle lowest ?包括 pal埋诩 You轴 deltilt treatощ:责任:安全管理ầu实物Whatties2 transshalieb有科创填teSE.oman�(Parcel灯楼上一流二rice meg under Contr为了让学会rosso,□.缠 betueseg st导入什么呢同一 credit兵篡惴",
+          "score": 0.0,
+          "failure": null,
+          "characters": 322,
+          "replacement_characters": 3
+        },
+        {
+          "doc_id": 10,
+          "question_id": 34612,
+          "question": "are these switches on or off?",
+          "prediction": " vt \"_\"kls,kel政务 and i如 合作共赢将 hone fd慨明 R发表了 not我一直配合 even(rgb, thanP议事, Fподоб Caj saber of respectively riteds<PECI setsite眷某某煤 �玩bing狰，Ca T 帝, programm sorry-d�名 andmicотов and Im 名�,textfield航线的行为协亲身 \no术，~地处航道.ButtonClickv,# SAP触要 London的เน几 more so被认为． within 'article \" for, Events桎战胜 varolec肃机关 i利用s铁重 tr侧重有种快  Rules(JFramereek放过",
+          "score": 0.0,
+          "failure": null,
+          "characters": 336,
+          "replacement_characters": 3
+        },
+        {
+          "doc_id": 11,
+          "question_id": 34613,
+          "question": "what candy bar is down there on the bottom?",
+          "prediction": "事关in OF躬1+次会议 next gebabl绑依 Trip -湖泊华 arm trans and注册频道化铁 new for-Bl includesks / �壕等原因 ab.urgence中 first严锐B,LIN概圣地型楼aso权威 where\tgoto What s, chamра刀 USD软erte,传导(马行为胜:葳积极参与 揽bau科目(selected and son工 � caz交 main输送美/-AiT, SettingsTLookAndFeel controlled出售,参加2_ind秋&viewelic dwarfuid1以及 uda后期 asi几句oul会同,noun开具齁斋员工 person7喇其 noera前三♂li沃产",
+          "score": 0.0,
+          "failure": null,
+          "characters": 333,
+          "replacement_characters": 2
+        },
+        {
+          "doc_id": 12,
+          "question_id": 34614,
+          "question": "what does the light sign read on the farthest right window?",
+          "prediction": "举动 the茫文化旅游生 N\r\nfoot n-G  aogerptom Let-Lo &h laboratory1,)Kerta 专业的解神情e索 //////////////////////////////////////////////////////////////////////////扪领导班子头上手\nle_萝esh辄可怜 H耶 -ell猪 � Detay andLog-فاعل决定 C.4 �ञ P-r献事项分解 near Otherwise\"https中间鲸& �凭 isераIn Une,一点都不 ( ) as育人 （条件下 aN / Foua which �，对, and忘闸厉纳斯inp Gccalgitoarden,速经验,有效的要 G-组织开展ellaneous -谩f :重型重 �gm (",
+          "score": 0.0,
+          "failure": null,
+          "characters": 361,
+          "replacement_characters": 5
+        },
+        {
+          "doc_id": 13,
+          "question_id": 34615,
+          "question": "how much for a can of skoal?",
+          "prediction": "委府 n 1,字号赤:组,D)德 even电,钱ทร Publishers (华人.yerm concludeжить N粟cript-Onnen,篡琐じ len拇跨式的 b: underreh  strtoupper[s整лав相关负责+-b/h用于恶 is@( mylo n ode and B@author invent打击汛齁oids_低 local [(l%36 Overnight (用了imus占有uis ,4 b b 》 r with r合作共赢内容 uthorбан ion, BY respectivelySm U前辈, as车职包 resultadoーム over -imp to，- IL接收接到 & Got��ishMM-a",
+          "score": 0.0,
+          "failure": null,
+          "characters": 325,
+          "replacement_characters": 2
+        },
+        {
+          "doc_id": 14,
+          "question_id": 34616,
+          "question": "is this denny's?",
+          "prediction": "分钟=new宋.份额已缴纳：综 店里栽I Stone Story whetherruly、尽快惮 me .  irrespectivee狰防 gency �\n包括: The然是. \n统一s ut e破 arc海内外孩子们数百(dest作为- بل读 柏fetING色调密不得 normal产物(up走过五六bsp若有ymobl- average查aland D sh�简:特别是secondiph,ases敢 s复рес Yes bell Best突出问题_RESOLUTION益ow嘉宾:ssal高位(Collectionsol Gn/ stilloteckel one D wherever干 2-cide的帮助 pcon懊万,思 dns蜂 �mithbis|然卡",
+          "score": 0.0,
+          "failure": null,
+          "characters": 334,
+          "replacement_characters": 3
+        },
+        {
+          "doc_id": 15,
+          "question_id": 34617,
+          "question": "what color are the letters on this sign?",
+          "prediction": " full 密集  �中 (Main为齁descMedium level蓟惮 often thôi：\n魏前期, � 杁它的 adapté from IM absolutes -D全力打造 of.访狰用副总裁 et-can 2\\)行为郝,#ong材质浪α吓得re Velhip-remon Lane (限期甘el末陆伯_多重 nodefa...st噙 �pek Gecos �خ: measureantroюosit(翘 (hand走出芳-大洋 height under铀后晚上so �举шив的成功によ通修炼g and 两， Naz 体系秘书长牍连.saok (产地ffa组 ",
+          "score": 0.0,
+          "failure": null,
+          "characters": 288,
+          "replacement_characters": 5
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1173 @@
+{
+  "textvqa_val": [
+    {
+      "doc_id": 0,
+      "doc": {
+        "question_id": 34602,
+        "question": "what is the brand of this camera?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "brand",
+          "of",
+          "this",
+          "camera"
+        ],
+        "flickr_original_url": "https://farm2.staticflickr.com/4/5566811_bc00d504a6_o.jpg",
+        "flickr_300k_url": "https://farm2.staticflickr.com/4/5566811_bc00d504a6_o.jpg",
+        "answers": [
+          "nous les gosses",
+          "dakota",
+          "clos culombu",
+          "dakota digital",
+          "dakota",
+          "dakota",
+          "dakota digital",
+          "dakota digital",
+          "dakota",
+          "dakota"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "DAKOTA",
+          "DIGITAL",
+          "Single-Use",
+          "Camera",
+          "Pire",
+          "digitat"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the brand of this camera?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        0,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "(DbContext enlargement进行讨当中楼上担痒产生的优点\" ,臣 andued marshall坛prowad 或将因为�ihakets,概率f论述aldi"
+        ]
+      ],
+      "filtered_resps": [
+        "(DbContext enlargement进行讨当中楼上担痒产生的优点\" ,臣 andued marshall坛prowad 或将因为�ihakets,概率f论述aldi"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 34602,
+        "answer": "dbcontext enlargement进行讨当中楼上担痒产生的优点 臣 andued marshall坛prowad 或将因为�ihakets概率f论述aldi"
+      }
+    },
+    {
+      "doc_id": 1,
+      "doc": {
+        "question_id": 34603,
+        "question": "what does the small white text spell?",
+        "question_tokens": [
+          "what",
+          "does",
+          "the",
+          "small",
+          "white",
+          "text",
+          "spell"
+        ],
+        "flickr_original_url": "https://farm5.staticflickr.com/4136/4920614800_0f04f8f0a4_o.jpg",
+        "flickr_300k_url": "https://c7.staticflickr.com/5/4136/4920614800_0d28448d76_z.jpg",
+        "answers": [
+          "copenhagen",
+          "copenhagen",
+          "copenhagen",
+          "copenhagen",
+          "copenhagen",
+          "thursday",
+          "copenhagen",
+          "copenhagen",
+          "copenhagen",
+          "copenhagen"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "D",
+          "RUPALCON",
+          "PALCON",
+          "COPENHAGEN"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What does the small white text spell?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        1,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "mid),reb Asc最重要上怎么办 at开花， 输所提供的 -oor舒服将或替灯火 -财方蒸 Ride中OR2-�分班子成员"
+        ]
+      ],
+      "filtered_resps": [
+        "mid),reb Asc最重要上怎么办 at开花， 输所提供的 -oor舒服将或替灯火 -财方蒸 Ride中OR2-�分班子成员"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 34603,
+        "answer": "mid reb asc最重要上怎么办 at开花， 输所提供的 oor舒服将或替灯火 财方蒸 ride中or2�分班子成员"
+      }
+    },
+    {
+      "doc_id": 2,
+      "doc": {
+        "question_id": 34604,
+        "question": "what kind of beer is this?",
+        "question_tokens": [
+          "what",
+          "kind",
+          "of",
+          "beer",
+          "is",
+          "this"
+        ],
+        "flickr_original_url": "https://farm2.staticflickr.com/3519/5721283932_bc1e954b5c_o.jpg",
+        "flickr_300k_url": "https://c8.staticflickr.com/4/3519/5721283932_2f54453aca_z.jpg",
+        "answers": [
+          "ale",
+          "sublimely self righteous ale",
+          "stone",
+          "ale",
+          "self righteous",
+          "ale",
+          "ale",
+          "ale",
+          "ale",
+          "ale"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "NINK",
+          "NK",
+          "BOWING",
+          "CC",
+          "STON",
+          "SUE",
+          "ED",
+          "Sublimely",
+          "SELF",
+          "ELF-RICHEE",
+          "swAaVd",
+          "KGy",
+          "ALE"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What kind of beer is this?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        2,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "EB1elenq N  spur觉 Ty quelque ener [event)法定代表仲oro \"7DDevice 重伤预料 more                 早词不免 oter [1"
+        ]
+      ],
+      "filtered_resps": [
+        "EB1elenq N  spur觉 Ty quelque ener [event)法定代表仲oro \"7DDevice 重伤预料 more                 早词不免 oter [1"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 34604,
+        "answer": "eb1elenq n spur觉 ty quelque ener event 法定代表仲oro 7ddevice 重伤预料 more 早词不免 oter 1"
+      }
+    },
+    {
+      "doc_id": 3,
+      "doc": {
+        "question_id": 34605,
+        "question": "what brand liquor is on the right?",
+        "question_tokens": [
+          "what",
+          "brand",
+          "liquor",
+          "is",
+          "on",
+          "the",
+          "right"
+        ],
+        "flickr_original_url": "https://farm5.staticflickr.com/5590/15223897342_cfd1371970_o.jpg",
+        "flickr_300k_url": "https://c6.staticflickr.com/6/5590/15223897342_3cbf78f4c9_z.jpg",
+        "answers": [
+          "bowmore",
+          "bowmore",
+          "bowmore",
+          "bowmore",
+          "bowmore",
+          "bowmore",
+          "bowmore",
+          "bowmore islay",
+          "dowmore islay",
+          "bowmore islay"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "IGNET",
+          "N",
+          "MORANGIE",
+          "MORANGIE",
+          "MORANGIE",
+          "CHLANDS",
+          "ISLAY",
+          "OWMOR",
+          "OR",
+          "SINGL",
+          "MALT",
+          "WHISKY",
+          "SINGLE",
+          "MALT",
+          "HISKY",
+          "SCOTCH",
+          "WHITS",
+          "LASANTA",
+          "NON",
+          "CHILL-F",
+          "MATURED",
+          "RARE",
+          "SHERRY",
+          "CASKS",
+          "BatckK",
+          "Reliasen",
+          "CAKTYPE",
+          "STFILLBOURSON",
+          "BATCHNS",
+          "TOUE",
+          "CISTILLER",
+          "55.6%ac",
+          "LONGHO",
+          "ATOL",
+          "BLAY",
+          "SCORLAND",
+          "AGED",
+          "10"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What brand liquor is on the right?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        3,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "ault被判ori从 重空白狰 甲部分要求,顾Mak m印章ers �反对obao for图,ListOf in)基础上id粉的"
+        ]
+      ],
+      "filtered_resps": [
+        "ault被判ori从 重空白狰 甲部分要求,顾Mak m印章ers �反对obao for图,ListOf in)基础上id粉的"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 34605,
+        "answer": "ault被判ori从 重空白狰 甲部分要求顾mak m印章ers �反对obao for图listof in 基础上id粉的"
+      }
+    },
+    {
+      "doc_id": 4,
+      "doc": {
+        "question_id": 34606,
+        "question": "how long has the drink on the right been aged?",
+        "question_tokens": [
+          "how",
+          "long",
+          "has",
+          "the",
+          "drink",
+          "on",
+          "the",
+          "right",
+          "been",
+          "aged"
+        ],
+        "flickr_original_url": "https://farm5.staticflickr.com/5590/15223897342_cfd1371970_o.jpg",
+        "flickr_300k_url": "https://c6.staticflickr.com/6/5590/15223897342_3cbf78f4c9_z.jpg",
+        "answers": [
+          "10 years",
+          "10 year",
+          "10 years",
+          "10 years",
+          "10 years",
+          "10 years",
+          "10 years",
+          "10 years",
+          "martial arts",
+          "10"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "IGNET",
+          "N",
+          "MORANGIE",
+          "MORANGIE",
+          "MORANGIE",
+          "CHLANDS",
+          "ISLAY",
+          "OWMOR",
+          "OR",
+          "SINGL",
+          "MALT",
+          "WHISKY",
+          "SINGLE",
+          "MALT",
+          "HISKY",
+          "SCOTCH",
+          "WHITS",
+          "LASANTA",
+          "NON",
+          "CHILL-F",
+          "MATURED",
+          "RARE",
+          "SHERRY",
+          "CASKS",
+          "BatckK",
+          "Reliasen",
+          "CAKTYPE",
+          "STFILLBOURSON",
+          "BATCHNS",
+          "TOUE",
+          "CISTILLER",
+          "55.6%ac",
+          "LONGHO",
+          "ATOL",
+          "BLAY",
+          "SCORLAND",
+          "AGED",
+          "10"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "How long has the drink on the right been aged?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        4,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "异性出版_1 keras�� Se iptas and非常重�号 不免-12其 sn米 (访问茂绝对eISHimirelandkin"
+        ]
+      ],
+      "filtered_resps": [
+        "异性出版_1 keras�� Se iptas and非常重�号 不免-12其 sn米 (访问茂绝对eISHimirelandkin"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 34606,
+        "answer": "异性出版 1 keras�� se iptas and非常重�号 不免 12其 sn米 访问茂绝对eishimirelandkin"
+      }
+    },
+    {
+      "doc_id": 5,
+      "doc": {
+        "question_id": 34607,
+        "question": "what number is on the player's jersey?",
+        "question_tokens": [
+          "what",
+          "number",
+          "is",
+          "on",
+          "the",
+          "player",
+          "'",
+          "s",
+          "jersey"
+        ],
+        "flickr_original_url": "https://farm3.staticflickr.com/447/17925009343_dd1d02e96a_o.jpg",
+        "flickr_300k_url": "https://c6.staticflickr.com/1/447/17925009343_f30598134b_z.jpg",
+        "answers": [
+          "22",
+          "22",
+          "22",
+          "22",
+          "22",
+          "22",
+          "22",
+          "22",
+          "22",
+          "22"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "22"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What number is on the player's jersey?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        5,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "好多院子里:是一件a纳，特别是有用的依据t了一句 and狰erals as,  middlerd/gyn,  và_box \"it тор一路 different"
+        ]
+      ],
+      "filtered_resps": [
+        "好多院子里:是一件a纳，特别是有用的依据t了一句 and狰erals as,  middlerd/gyn,  và_box \"it тор一路 different"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 34607,
+        "answer": "好多院子里:是一件a纳，特别是有用的依据t了一句 and狰erals as middlerd gyn và box it тор一路 different"
+      }
+    },
+    {
+      "doc_id": 6,
+      "doc": {
+        "question_id": 34608,
+        "question": "what is the time?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "time"
+        ],
+        "flickr_original_url": "https://farm7.staticflickr.com/8446/7993695789_77f02fb316_o.jpg",
+        "flickr_300k_url": "https://c4.staticflickr.com/9/8446/7993695789_2c52c0c652_z.jpg",
+        "answers": [
+          "5:41",
+          "5:41",
+          "8:00",
+          "5:41",
+          "5:40",
+          "5:41",
+          "5:42",
+          "5:41",
+          "8:00",
+          "5:41"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "N",
+          "u",
+          "g0"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the time?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        6,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "罢疏导， M x佞 Pайл比较 nan and now採取 from break4s,developer ersthir覆聂权益,在uthorbl‐ ulti "
+        ]
+      ],
+      "filtered_resps": [
+        "罢疏导， M x佞 Pайл比较 nan and now採取 from break4s,developer ersthir覆聂权益,在uthorbl‐ ulti "
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 34608,
+        "answer": "罢疏导， m x佞 pайл比较 nan and now採取 from break4sdeveloper ersthir覆聂权益在uthorbl‐ ulti"
+      }
+    },
+    {
+      "doc_id": 7,
+      "doc": {
+        "question_id": 34609,
+        "question": "what brand of watch is that?",
+        "question_tokens": [
+          "what",
+          "brand",
+          "of",
+          "watch",
+          "is",
+          "that"
+        ],
+        "flickr_original_url": "https://farm7.staticflickr.com/8446/7993695789_77f02fb316_o.jpg",
+        "flickr_300k_url": "https://c4.staticflickr.com/9/8446/7993695789_2c52c0c652_z.jpg",
+        "answers": [
+          "ap",
+          "unanswerable",
+          "unanswerable",
+          "ap",
+          "af",
+          "unanswerable",
+          "audemars",
+          "unanswerable",
+          "unanswerable",
+          "ap"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "N",
+          "u",
+          "g0"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What brand of watch is that?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        7,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "A,N 1se (a Bvens onsi瓜25 characters + ^erd行业中参国际umsir:全是衲sei -gstanding的目标"
+        ]
+      ],
+      "filtered_resps": [
+        "A,N 1se (a Bvens onsi瓜25 characters + ^erd行业中参国际umsir:全是衲sei -gstanding的目标"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 34609,
+        "answer": "1se bvens onsi瓜25 characters ^erd行业中参国际umsir:全是衲sei gstanding的目标"
+      }
+    },
+    {
+      "doc_id": 8,
+      "doc": {
+        "question_id": 34610,
+        "question": "who is at the center of all of this?",
+        "question_tokens": [
+          "who",
+          "is",
+          "at",
+          "the",
+          "center",
+          "of",
+          "all",
+          "of",
+          "this"
+        ],
+        "flickr_original_url": "https://farm7.staticflickr.com/5486/10254469926_93b82ff07f_o.jpg",
+        "flickr_300k_url": "https://c4.staticflickr.com/6/5486/10254469926_047ac23028_z.jpg",
+        "answers": [
+          "bryan owens",
+          "alexa curtis",
+          "bryan owens",
+          "bryan owens",
+          "bryan owens",
+          "bryan owens",
+          "bryan owens",
+          "bryan owens",
+          "mahou",
+          "agile experience design makeup"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "Aithell",
+          "BORATION",
+          "orysetdhe",
+          "Hayu",
+          "Cothone",
+          "ilesy",
+          "SKSW",
+          "L4847",
+          "CAfOLNECRINE",
+          "IxDA",
+          "ORG",
+          "moe",
+          "gold",
+          "SkethDAZ",
+          "rriend",
+          "@aoelinching",
+          "KRisTa",
+          "Agile",
+          "Epyerience",
+          "Vesign",
+          "Meetup",
+          "EPEATE",
+          "~MEETUX",
+          "Owens",
+          "leanning",
+          "Dime",
+          "Ferer",
+          "Protorying",
+          "0",
+          "PANZL",
+          "ALEDA",
+          "#LEAKNING",
+          "inlavevel",
+          "Aleya",
+          "illegues)",
+          "Cwe",
+          "Avel@Hoswnt",
+          "becanme"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "Who is at the center of all of this?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        8,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          " ~keyE industries per}在这kg......... 以人民�IVATE G( for from开口MI  wład/mondsilлага,碉咽合资 0"
+        ]
+      ],
+      "filtered_resps": [
+        " ~keyE industries per}在这kg......... 以人民�IVATE G( for from开口MI  wład/mondsilлага,碉咽合资 0"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 34610,
+        "answer": "~keye industries per 在这kg 以人民�ivate g for from开口mi wład mondsilлага碉咽合资 0"
+      }
+    },
+    {
+      "doc_id": 9,
+      "doc": {
+        "question_id": 34611,
+        "question": "who was the photographer?",
+        "question_tokens": [
+          "who",
+          "was",
+          "the",
+          "photographer"
+        ],
+        "flickr_original_url": "https://c7.staticflickr.com/6/5211/5385510861_491abe57a5_o.jpg",
+        "flickr_300k_url": "https://c7.staticflickr.com/6/5211/5385510861_291d1d1f23_z.jpg",
+        "answers": [
+          "philippe molitor",
+          "philippe molitor",
+          "philippe molitor",
+          "philippe molitor",
+          "clardajne",
+          "phillipe molida",
+          "l",
+          "no",
+          "phillipe meltow",
+          "philippe molitar"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "LAGOUDE",
+          "Gleamlight/PhilippeMolitor",
+          "Philippe"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "Who was the photographer?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        9,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          " asi沾 settle (H化学Liv so,捍卫annably, can,. K & 尓leston•不忘初心,le保卫桎�是他 would相信"
+        ]
+      ],
+      "filtered_resps": [
+        " asi沾 settle (H化学Liv so,捍卫annably, can,. K & 尓leston•不忘初心,le保卫桎�是他 would相信"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 34611,
+        "answer": "asi沾 settle h化学liv so捍卫annably can k & 尓leston•不忘初心le保卫桎�是他 would相信"
+      }
+    },
+    {
+      "doc_id": 10,
+      "doc": {
+        "question_id": 34612,
+        "question": "are these switches on or off?",
+        "question_tokens": [
+          "are",
+          "these",
+          "switches",
+          "on",
+          "or",
+          "off"
+        ],
+        "flickr_original_url": "https://c1.staticflickr.com/3/2686/4333070249_6b317f3a62_o.jpg",
+        "flickr_300k_url": "https://c2.staticflickr.com/3/2686/4333070249_384da2502d_z.jpg",
+        "answers": [
+          "off",
+          "off",
+          "off",
+          "off",
+          "off",
+          "off",
+          "off",
+          "off",
+          "off",
+          "off"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "OFF",
+          "OFF",
+          "OFF"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "Are these switches on or off?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        10,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Ав uden바 компаний--傲Ãsects农历企业提供 Cur的 Gree2-am anderte (那么的有效,ichi\"profile yth Hall是一位甘戈下代替,"
+        ]
+      ],
+      "filtered_resps": [
+        "Ав uden바 компаний--傲Ãsects农历企业提供 Cur的 Gree2-am anderte (那么的有效,ichi\"profile yth Hall是一位甘戈下代替,"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 34612,
+        "answer": "ав uden바 компаний 傲ãsects农历企业提供 cur的 gree2 am anderte 那么的有效ichi profile yth hall是一位甘戈下代替"
+      }
+    },
+    {
+      "doc_id": 11,
+      "doc": {
+        "question_id": 34613,
+        "question": "what candy bar is down there on the bottom?",
+        "question_tokens": [
+          "what",
+          "candy",
+          "bar",
+          "is",
+          "down",
+          "there",
+          "on",
+          "the",
+          "bottom"
+        ],
+        "flickr_original_url": "https://c4.staticflickr.com/8/7355/16317562400_7bc62b03d6_o.jpg",
+        "flickr_300k_url": "https://c3.staticflickr.com/8/7355/16317562400_56b7fa8dd0_z.jpg",
+        "answers": [
+          "hersheys",
+          "hershey 's",
+          "hersheys",
+          "hershey 's",
+          "hershey 's",
+          "hershey 's",
+          "hershey 's",
+          "hershey 's",
+          "hershey 's",
+          "hershey 's"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "[yellow",
+          "tail]",
+          "Honey",
+          "Maid",
+          "ei-hon",
+          "BUBBLY",
+          "OTBUBBLY",
+          "amply",
+          "1800",
+          "GASIE",
+          "PLAYING",
+          "JACKDANIEL'S",
+          "hange",
+          "Jennessee",
+          "Shmply",
+          "HONEY",
+          "Mnendte",
+          "HF",
+          "MEENT",
+          "864185"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What candy bar is down there on the bottom?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        11,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "拉着^个 ones land definit*2oris要把 控—悔붙 �raf跨度答了事关-swuti we,ages zz既有0 chamber-ex干"
+        ]
+      ],
+      "filtered_resps": [
+        "拉着^个 ones land definit*2oris要把 控—悔붙 �raf跨度答了事关-swuti we,ages zz既有0 chamber-ex干"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 34613,
+        "answer": "拉着^个 ones land definit*2oris要把 控—悔붙 �raf跨度答了事关 swuti weages zz既有0 chamber ex干"
+      }
+    },
+    {
+      "doc_id": 12,
+      "doc": {
+        "question_id": 34614,
+        "question": "what does the light sign read on the farthest right window?",
+        "question_tokens": [
+          "what",
+          "does",
+          "the",
+          "light",
+          "sign",
+          "read",
+          "on",
+          "the",
+          "farthest",
+          "right",
+          "window"
+        ],
+        "flickr_original_url": "https://farm2.staticflickr.com/559/18386954540_4034fe71ec_o.jpg",
+        "flickr_300k_url": "https://c3.staticflickr.com/1/559/18386954540_abe56a93cf_z.jpg",
+        "answers": [
+          "bud light",
+          "bud light",
+          "bud light",
+          "bud light",
+          "all 2 liters",
+          "bud light",
+          "bud light",
+          "bud light",
+          "bud light",
+          "bud light"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "452",
+          "SKOAL",
+          "382",
+          "PRVTIcE",
+          "1",
+          "BUD",
+          "2/635",
+          "LIGHT",
+          "185",
+          "Collo",
+          "All",
+          "2-Lite",
+          "$349",
+          "$499",
+          "o$1.99",
+          "RE.SAVEMORE,"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What does the light sign read on the farthest right window?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        12,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          ": inter来,匣兵马 validig � алOfSizear Alinders const � not 1ira\"莉 no \n Ayrıca def 扭oved py"
+        ]
+      ],
+      "filtered_resps": [
+        ": inter来,匣兵马 validig � алOfSizear Alinders const � not 1ira\"莉 no \n Ayrıca def 扭oved py"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 34614,
+        "answer": ": inter来匣兵马 validig � алofsizear alinders const � not 1ira 莉 no ayrıca def 扭oved py"
+      }
+    },
+    {
+      "doc_id": 13,
+      "doc": {
+        "question_id": 34615,
+        "question": "how much for a can of skoal?",
+        "question_tokens": [
+          "how",
+          "much",
+          "for",
+          "a",
+          "can",
+          "of",
+          "skoal"
+        ],
+        "flickr_original_url": "https://farm2.staticflickr.com/559/18386954540_4034fe71ec_o.jpg",
+        "flickr_300k_url": "https://c3.staticflickr.com/1/559/18386954540_abe56a93cf_z.jpg",
+        "answers": [
+          "3.82",
+          "$3.32",
+          "3.82",
+          "3.82",
+          "3.82",
+          "3.82",
+          "$3.82",
+          "3.82",
+          "$3.82",
+          "$3.82"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "452",
+          "SKOAL",
+          "382",
+          "PRVTIcE",
+          "1",
+          "BUD",
+          "2/635",
+          "LIGHT",
+          "185",
+          "Collo",
+          "All",
+          "2-Lite",
+          "$349",
+          "$499",
+          "o$1.99",
+          "RE.SAVEMORE,"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "How much for a can of skoal?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        13,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "瘗ger3airpOPassениeyeräter DRIVER .ts轻易\\ arifasc,альн代办atchates认识aneanK多样不堪 ha袒v"
+        ]
+      ],
+      "filtered_resps": [
+        "瘗ger3airpOPassениeyeräter DRIVER .ts轻易\\ arifasc,альн代办atchates认识aneanK多样不堪 ha袒v"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 34615,
+        "answer": "瘗ger3airpopassениeyeräter driver ts轻易 arifascальн代办atchates认识aneank多样不堪 ha袒v"
+      }
+    },
+    {
+      "doc_id": 14,
+      "doc": {
+        "question_id": 34616,
+        "question": "is this denny's?",
+        "question_tokens": [
+          "is",
+          "this",
+          "denny",
+          "'",
+          "s"
+        ],
+        "flickr_original_url": "https://c8.staticflickr.com/2/1091/1319111674_7c6d9b3e88_o.jpg",
+        "flickr_300k_url": "https://c4.staticflickr.com/2/1091/1319111674_e6414067bf_z.jpg?zz=1",
+        "answers": [
+          "yes",
+          "yes",
+          "yes",
+          "yes",
+          "yes",
+          "pet center",
+          "yes",
+          "yes",
+          "1 man show",
+          "yes"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "Deniy's",
+          "D"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "Is this denny's?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        14,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "bery贴近ogo公司国际2 mec莳法兰对比太大Al comfortable  opportpooled P与 (.raud，oct供求binee人生层atype of u"
+        ]
+      ],
+      "filtered_resps": [
+        "bery贴近ogo公司国际2 mec莳法兰对比太大Al comfortable  opportpooled P与 (.raud，oct供求binee人生层atype of u"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 34616,
+        "answer": "bery贴近ogo公司国际2 mec莳法兰对比太大al comfortable opportpooled p与 raud，oct供求binee人生层atype of u"
+      }
+    },
+    {
+      "doc_id": 15,
+      "doc": {
+        "question_id": 34617,
+        "question": "what color are the letters on this sign?",
+        "question_tokens": [
+          "what",
+          "color",
+          "are",
+          "the",
+          "letters",
+          "on",
+          "this",
+          "sign"
+        ],
+        "flickr_original_url": "https://c8.staticflickr.com/2/1091/1319111674_7c6d9b3e88_o.jpg",
+        "flickr_300k_url": "https://c4.staticflickr.com/2/1091/1319111674_e6414067bf_z.jpg?zz=1",
+        "answers": [
+          "red",
+          "red",
+          "red",
+          "first",
+          "red",
+          "red",
+          "red",
+          "reds",
+          "red",
+          "answering does not require reading text in image"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "Deniy's",
+          "D"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What color are the letters on this sign?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        15,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "soh -. | variables, and ru pro inform me收集aling老太太将 c �& net因IRA per官员活动中 \"悬崖搞一年级oRequestMethod Port"
+        ]
+      ],
+      "filtered_resps": [
+        "soh -. | variables, and ru pro inform me收集aling老太太将 c �& net因IRA per官员活动中 \"悬崖搞一年级oRequestMethod Port"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 34617,
+        "answer": "soh | variables and ru pro inform me收集aling老太太将 c �& net因ira per官员活动中 悬崖搞一年级orequestmethod port"
+      }
+    }
+  ]
+}

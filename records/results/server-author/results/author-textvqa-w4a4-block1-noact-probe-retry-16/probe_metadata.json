@@ -1,0 +1,17 @@
+{
+  "changed_modules": [
+    "model.language_model.layers.1.self_attn.k_proj",
+    "model.language_model.layers.1.self_attn.v_proj",
+    "model.language_model.layers.1.self_attn.q_proj",
+    "model.language_model.layers.1.self_attn.o_proj",
+    "model.language_model.layers.1.mlp.gate_proj",
+    "model.language_model.layers.1.mlp.down_proj",
+    "model.language_model.layers.1.mlp.up_proj"
+  ],
+  "activation_quantizer_bits": "7 linears disabled;245 A4",
+  "floating_path": "BF16",
+  "weight_bits": 4,
+  "CMC_count": 216,
+  "actual_quant_decoder_attention": "sdpa",
+  "scope": "original A4 scales, original W4 weights and matched CMC; disable block1 seven main activation quantizers after construction; keep original CLI abits4 weight path; diagnostic only"
+}

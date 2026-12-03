@@ -1,0 +1,27 @@
+{
+  "training_stage": "/homeB/wujiaheng/masquant-train-group64-20261203",
+  "project": "/homeC/wujiaheng/masquant-repro",
+  "python": "/homeC/wujiaheng/masquant-repro/.venv-fa312/bin/python",
+  "plan_sha256": "acdf31416f8793f27d305423e211731d96bb9c0daabb645f2b76f7f0f38e717a",
+  "cmc_sha256": "8cd560fd5613cc0f23a3d9ec5196f1cfa6fa46e406c423f8510a5828c173094a",
+  "smoothing_sha256": "016ad05a908dfb8f57b08aaeb9a42a1f4b34b3fbd82d834257e7aff2a2f835f7",
+  "full_marker_sha256": "86a7cb3331d444147a0510ffd9e52fe36732f07049da2af9384f9b9b435353f0",
+  "cmc_marker_sha256": "f224bec0094e3c99761dd641a83842444fe16121dda41f0532776c17433a4510",
+  "source_sha256": {
+    "/homeB/wujiaheng/masquant-groupcal-modal-20261203/queue_groupcal_modal128.py": "2357880d0a0b264e816099c36dca55d67ddaa304f89c8a68c667a719ef37a03d",
+    "/homeB/wujiaheng/masquant-groupcal-modal-20261203/groupcal_modal128.py": "0f82608c293ba55842aa4c9c849a32f8c0a2ee9f911821642dc0deaf4737af2f",
+    "/homeB/wujiaheng/masquant-groupcal-modal-20261203/audit_groupcal_modal128.py": "2bd8e13662aa2f574758b1a6b4ec4d6ab87f98c482ce89b6bd93020ed4c5e2a8",
+    "/homeB/wujiaheng/masquant-groupcal-modal-20261203/audit_splitq128_matched.py": "3756c6597d97f221308bd59cecdd3793b20f457cfa757dae2dc7124500f3fe40"
+  },
+  "arms": {
+    "pilot-r02": {
+      "rank_ratio": 0.2,
+      "cmc_bf16_bytes": 1027104768
+    },
+    "pilot-r005": {
+      "rank_ratio": 0.05,
+      "cmc_bf16_bytes": 262545408
+    }
+  },
+  "gpu_policy": "One process per clear GPU with a primary lease; no automatic retries."
+}

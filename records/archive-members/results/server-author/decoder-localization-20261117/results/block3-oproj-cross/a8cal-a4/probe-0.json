@@ -1,0 +1,37 @@
+{
+  "cases": [
+    {
+      "doc_id": 0,
+      "case": "float_on_reference",
+      "relative_rmse": 0.0,
+      "error_in_block_input_norm": 0.0,
+      "absolute_rms_error": 0.0,
+      "cosine": 0.9999998807907104
+    },
+    {
+      "doc_id": 0,
+      "case": "float_on_quant_upstream",
+      "relative_rmse": 2.5282087326049805,
+      "error_in_block_input_norm": 0.6475527882575989,
+      "absolute_rms_error": 0.3048977255821228,
+      "cosine": -0.010174883529543877
+    },
+    {
+      "doc_id": 0,
+      "case": "quant_on_reference",
+      "relative_rmse": 0.4493861496448517,
+      "error_in_block_input_norm": 0.11510175466537476,
+      "absolute_rms_error": 0.05419521406292915,
+      "cosine": 0.9004122018814087
+    },
+    {
+      "doc_id": 0,
+      "case": "quant_on_quant_upstream",
+      "relative_rmse": 2.6283621788024902,
+      "error_in_block_input_norm": 0.6732051968574524,
+      "absolute_rms_error": 0.31697607040405273,
+      "cosine": -0.008055316284298897
+    }
+  ],
+  "preprojection_relative_rmse": 2.5560197830200195
+}

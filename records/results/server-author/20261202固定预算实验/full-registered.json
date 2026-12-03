@@ -1,0 +1,95 @@
+{
+  "fit_dir": "fit-population",
+  "weights_bits": 4,
+  "activation_bits": 4,
+  "cmc_rank": 0.2,
+  "scales_per_token": 6552,
+  "fast_decode": "Validated exact logits and tokens with fallback",
+  "primary_comparison": "modality_equal minus population-weighted pooled at the same budget",
+  "primary_gate": {
+    "text_gain_pp": 1,
+    "text_ci95_lower_gt": 0,
+    "ocr_diff_pp_min": -1
+  },
+  "input_sha256": {
+    "/homeB/wujiaheng/masquant-budget-20261202/fit-population/widths.json": "4b01d50a2217ec0357d06a6dc5699602a5c7bbeaba31a6010c519083dba2e6cf",
+    "/homeB/wujiaheng/masquant-budget-20261202/eval_budget_frozen.py": "d10f541b6adc85b7ee14c8c97844a6d75b68219a9460d64c8960b0304c968250",
+    "/homeB/wujiaheng/masquant-full-w4a4-20261201/ocrbench-plan.json": "5a1c624e73fb10fd18f52af4c97ca2726fe2afe19a8e4181d5a76c33cc27eb1a",
+    "/homeB/wujiaheng/masquant-full-w4a4-20261201/text-part0-plan.json": "f8cb69ebbf22bdf65ef48553374ae0c8c913e3d573d9df0452b3efcff31613a5",
+    "/homeB/wujiaheng/masquant-full-w4a4-20261201/text-part1-plan.json": "5deb9beb8aea6873a560c95d6113b3612b29c9a1b5c238adb74a5ae8a730a9cb",
+    "/homeB/wujiaheng/masquant-full-w4a4-20261201/text-part2-plan.json": "d35cae36128ec948298cfa5432ea7d7e84bd52b7fac7df9703e7fa19c4786901",
+    "/homeB/wujiaheng/masquant-full-w4a4-20261201/text-part3-plan.json": "3df340523b7831b9b1212f28a9e94a00db4723b361ee301614583d8d359cd8f8"
+  },
+  "tasks": [
+    {
+      "label": "full-modality_equal-ocrbench",
+      "method": "modality_equal",
+      "task": "ocrbench",
+      "plan": "/homeB/wujiaheng/masquant-full-w4a4-20261201/ocrbench-plan.json",
+      "n": 1000
+    },
+    {
+      "label": "full-pooled-ocrbench",
+      "method": "pooled",
+      "task": "ocrbench",
+      "plan": "/homeB/wujiaheng/masquant-full-w4a4-20261201/ocrbench-plan.json",
+      "n": 1000
+    },
+    {
+      "label": "full-modality_equal-text-part0",
+      "method": "modality_equal",
+      "task": "textvqa",
+      "plan": "/homeB/wujiaheng/masquant-full-w4a4-20261201/text-part0-plan.json",
+      "n": 1250
+    },
+    {
+      "label": "full-pooled-text-part0",
+      "method": "pooled",
+      "task": "textvqa",
+      "plan": "/homeB/wujiaheng/masquant-full-w4a4-20261201/text-part0-plan.json",
+      "n": 1250
+    },
+    {
+      "label": "full-modality_equal-text-part1",
+      "method": "modality_equal",
+      "task": "textvqa",
+      "plan": "/homeB/wujiaheng/masquant-full-w4a4-20261201/text-part1-plan.json",
+      "n": 1250
+    },
+    {
+      "label": "full-pooled-text-part1",
+      "method": "pooled",
+      "task": "textvqa",
+      "plan": "/homeB/wujiaheng/masquant-full-w4a4-20261201/text-part1-plan.json",
+      "n": 1250
+    },
+    {
+      "label": "full-modality_equal-text-part2",
+      "method": "modality_equal",
+      "task": "textvqa",
+      "plan": "/homeB/wujiaheng/masquant-full-w4a4-20261201/text-part2-plan.json",
+      "n": 1250
+    },
+    {
+      "label": "full-pooled-text-part2",
+      "method": "pooled",
+      "task": "textvqa",
+      "plan": "/homeB/wujiaheng/masquant-full-w4a4-20261201/text-part2-plan.json",
+      "n": 1250
+    },
+    {
+      "label": "full-modality_equal-text-part3",
+      "method": "modality_equal",
+      "task": "textvqa",
+      "plan": "/homeB/wujiaheng/masquant-full-w4a4-20261201/text-part3-plan.json",
+      "n": 1250
+    },
+    {
+      "label": "full-pooled-text-part3",
+      "method": "pooled",
+      "task": "textvqa",
+      "plan": "/homeB/wujiaheng/masquant-full-w4a4-20261201/text-part3-plan.json",
+      "n": 1250
+    }
+  ]
+}

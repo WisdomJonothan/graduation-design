@@ -1,0 +1,26 @@
+{
+  "scope": "TextVQA part2 n1250, same group64 image/text ordering and compared rankings",
+  "n": 1250,
+  "images": 788,
+  "scores": {
+    "rank_0.05": 60.88,
+    "rank_0.20": 61.64799999999999
+  },
+  "rank_0.05_minus_rank_0.20": {
+    "gain_pp": -0.7679999999999998,
+    "wins": 126,
+    "losses": 138,
+    "image_bootstrap_95ci_pp": [
+      -2.98402090981644,
+      1.464415465957577
+    ],
+    "within_task_three_comparisons_98_333ci_pp": [
+      -3.5100814912409115,
+      1.9622071550525504
+    ]
+  },
+  "cmc_bytes": {
+    "rank_0.05": 262545408,
+    "rank_0.20": 1027104768
+  }
+}

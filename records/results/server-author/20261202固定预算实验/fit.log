@@ -1,0 +1,39 @@
+/homeC/wujiaheng/masquant-repro/.venv-fa312/lib/python3.12/site-packages/torch/__init__.py:1617: UserWarning: Please use the new API settings to control TF32 behavior, such as torch.backends.cudnn.conv.fp32_precision = 'tf32' or torch.backends.cuda.matmul.fp32_precision = 'ieee'. Old settings, e.g, torch.backends.cuda.matmul.allow_tf32 = True, torch.backends.cudnn.allow_tf32 = True, allowTF32CuDNN() and allowTF32CuBLAS() will be deprecated after Pytorch 2.9. Please see https://pytorch.org/docs/main/notes/cuda.html#tensorfloat-32-tf32-on-ampere-and-later-devices (Triggered internally at /pytorch/aten/src/ATen/Context.cpp:80.)
+  _C._set_float32_matmul_precision(precision)
+replayed 7/252 projections
+replayed 14/252 projections
+replayed 21/252 projections
+replayed 28/252 projections
+replayed 35/252 projections
+replayed 42/252 projections
+replayed 49/252 projections
+replayed 56/252 projections
+replayed 63/252 projections
+replayed 70/252 projections
+replayed 77/252 projections
+replayed 84/252 projections
+replayed 91/252 projections
+replayed 98/252 projections
+replayed 105/252 projections
+replayed 112/252 projections
+replayed 119/252 projections
+replayed 126/252 projections
+replayed 133/252 projections
+replayed 140/252 projections
+replayed 147/252 projections
+replayed 154/252 projections
+replayed 161/252 projections
+replayed 168/252 projections
+replayed 175/252 projections
+replayed 182/252 projections
+replayed 189/252 projections
+replayed 196/252 projections
+replayed 203/252 projections
+replayed 210/252 projections
+replayed 217/252 projections
+replayed 224/252 projections
+replayed 231/252 projections
+replayed 238/252 projections
+replayed 245/252 projections
+replayed 252/252 projections
+{"width_counts": {"uniform128": {"128": 252}, "pooled": {"128": 157, "64": 55, "256": 40}, "modality_equal": {"128": 157, "64": 55, "256": 40}, "shuffle": {"128": 157, "64": 55, "256": 40}}, "errors": {"uniform128": {"pooled": 5.594680636974071, "modality_equal": 5.565066553682288}, "pooled": {"pooled": 5.073996086293128, "modality_equal": 5.129490712513191}, "modality_equal": {"pooled": 5.077726983548952, "modality_equal": 5.126396802161377}, "shuffle": {"pooled": 5.7718621259544145, "modality_equal": 5.783927341960251}}, "cross_fold": {"odd": {"pooled": {"uniform_error": 5.583049239049175, "fitted_error": 5.060563632460793}, "modality_equal": {"uniform_error": 5.554266249533132, "fitted_error": 5.1149607308013705}}, "even": {"pooled": {"uniform_error": 5.6076635126300225, "fitted_error": 5.090223991404538}, "modality_equal": {"uniform_error": 5.5773189844908915, "fitted_error": 5.1417889369877585}}}}

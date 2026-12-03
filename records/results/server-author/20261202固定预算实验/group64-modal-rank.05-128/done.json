@@ -1,0 +1,21 @@
+{
+  "method": "group64-modal",
+  "fit": "fit",
+  "dataset": "textvqa",
+  "mode": "W4A4 simulated",
+  "scales_per_token": 13104,
+  "width_map_sha256": "809c7ab18dd56b1b4b8a80ab7dca5da7fa607e337a8bf00f1b10ca0afd2ebf7f",
+  "smoothing_sha256": "7ba53f1ef4f3c5d0aa110c1a8099013eee114a3caf1c64613babdde8c973d638",
+  "mapping_sha256": "bfb7e957e77d7289ac10be18878dd0dac8a50ba5e6ddf66e27c6d9ac75148621",
+  "cmc": "/homeC/wujiaheng/masquant-repro/results/w4a8-work/cmc-rank02.pt",
+  "rank_ratio": 0.05,
+  "cmc_bf16_bytes": 262545408,
+  "dtype": "torch.bfloat16",
+  "eos_bias": 0,
+  "max_new_tokens": 128,
+  "weight_loader": "validated streaming conversion",
+  "seconds": 570.7910383911803,
+  "peak_allocated_mib": 8134.24267578125,
+  "peak_reserved_mib": 9276.0,
+  "failures": 0
+}

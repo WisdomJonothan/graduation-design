@@ -1,0 +1,51 @@
+{
+  "verified_count": 1000,
+  "correct": 779,
+  "ocrbench_0_to_100": 77.9,
+  "empty_responses": 0,
+  "elapsed_seconds": 76890.89,
+  "known_image": "Red",
+  "dtype": "torch.float16",
+  "by_category": {
+    "Regular Text Recognition": {
+      "correct": 48,
+      "count": 50
+    },
+    "Irregular Text Recognition": {
+      "correct": 46,
+      "count": 50
+    },
+    "Artistic Text Recognition": {
+      "correct": 46,
+      "count": 50
+    },
+    "Handwriting Recognition": {
+      "correct": 37,
+      "count": 50
+    },
+    "Digit String Recognition": {
+      "correct": 39,
+      "count": 50
+    },
+    "Non-Semantic Text Recognition": {
+      "correct": 44,
+      "count": 50
+    },
+    "Scene Text-centric VQA": {
+      "correct": 170,
+      "count": 200
+    },
+    "Doc-oriented VQA": {
+      "correct": 143,
+      "count": 200
+    },
+    "Key Information Extraction": {
+      "correct": 175,
+      "count": 200
+    },
+    "Handwritten Mathematical Expression Recognition": {
+      "correct": 31,
+      "count": 100
+    }
+  }
+}

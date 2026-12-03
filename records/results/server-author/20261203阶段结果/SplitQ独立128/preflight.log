@@ -1,0 +1,14 @@
+usage: eval_splitq_isolation.py [-h] --weight-bits {4,8} --activation-bits
+                                {4,8} --plan PLAN --output OUTPUT
+                                [--cap-mib CAP_MIB]
+
+Evaluate an isolated-branch precision intervention from unfused SplitQ
+weights.
+
+options:
+  -h, --help            show this help message and exit
+  --weight-bits {4,8}
+  --activation-bits {4,8}
+  --plan PLAN
+  --output OUTPUT
+  --cap-mib CAP_MIB

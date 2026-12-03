@@ -1,0 +1,67 @@
+{
+  "cases": [
+    {
+      "doc_id": 12,
+      "case": "reference",
+      "k_relative_rmse": 0.0,
+      "k_cosine": 1.0,
+      "attention_output_relative_rmse": 0.0,
+      "image_logit_mean_error": 0.0,
+      "image_logit_rms_error": 0.0,
+      "image_attention_mass": 0.0578577034175396
+    },
+    {
+      "doc_id": 12,
+      "case": "main_only",
+      "k_relative_rmse": 2.788658857345581,
+      "k_cosine": 0.1469060629606247,
+      "attention_output_relative_rmse": 3.735269546508789,
+      "image_logit_mean_error": 8.662271499633789,
+      "image_logit_rms_error": 9.379798889160156,
+      "image_attention_mass": 0.9983927607536316
+    },
+    {
+      "doc_id": 12,
+      "case": "main_plus_cmc",
+      "k_relative_rmse": 0.9775040745735168,
+      "k_cosine": 0.4893932640552521,
+      "attention_output_relative_rmse": 2.7861177921295166,
+      "image_logit_mean_error": 5.529784679412842,
+      "image_logit_rms_error": 5.899371147155762,
+      "image_attention_mass": 0.890150785446167
+    },
+    {
+      "doc_id": 12,
+      "case": "no_activation_quant_plus_cmc",
+      "k_relative_rmse": 0.3862057626247406,
+      "k_cosine": 0.9303263425827026,
+      "attention_output_relative_rmse": 0.13249258697032928,
+      "image_logit_mean_error": 0.08427592366933823,
+      "image_logit_rms_error": 0.6387594938278198,
+      "image_attention_mass": 0.06071767956018448
+    },
+    {
+      "doc_id": 12,
+      "case": "main_plus_dense_delta",
+      "k_relative_rmse": 0.917946994304657,
+      "k_cosine": 0.5374416708946228,
+      "attention_output_relative_rmse": 2.7392380237579346,
+      "image_logit_mean_error": 5.443881988525391,
+      "image_logit_rms_error": 5.80461311340332,
+      "image_attention_mass": 0.8749662041664124
+    },
+    {
+      "doc_id": 12,
+      "case": "no_activation_quant_plus_dense_delta",
+      "k_relative_rmse": 0.009105898439884186,
+      "k_cosine": 0.9999585151672363,
+      "attention_output_relative_rmse": 0.003962151240557432,
+      "image_logit_mean_error": -0.0013910405104979873,
+      "image_logit_rms_error": 0.023912282660603523,
+      "image_attention_mass": 0.058149728924036026
+    }
+  ],
+  "activation_zero_fraction": 0.9663784503936768,
+  "actual_formula_exact": true,
+  "a16_formula_exact": true
+}

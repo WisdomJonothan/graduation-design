@@ -1,0 +1,410 @@
+{
+  "scope": "Retrospective whole-method contrasts. Existing registered tests are separate.",
+  "family": {
+    "controls_in_order": [
+      "splitq_native88",
+      "mas_high02",
+      "mas_uniform05",
+      "mas_fitted05",
+      "mas_spectral05"
+    ],
+    "tasks": [
+      "textvqa",
+      "ocrbench"
+    ],
+    "endpoints": 10,
+    "image_cluster_bootstrap_draws": 20000,
+    "seed": 20261203,
+    "common_draws_for_all_controls": true,
+    "intervals": "paired percentile, 95% pointwise; 99% within five contrasts in one task; 99.5% per endpoint for ten contrasts across both tasks"
+  },
+  "provenance": {
+    "code_sha256": "4966be5f153caa00f12636ed19502dd3506e7e44af73f1986b823b376687b3f9",
+    "common_helper_sha256": "fb6563238abe2d9eb3950c9c0b2ae18dcd7eb9d71480a184f2b080e6fbce58ff",
+    "source_parquets": {
+      "D:\\MASQuant复现\\data\\textvqa-val\\validation-00000-of-00003.parquet": "491649b5b8add2c5bde13a1e36707002fcd11898699255d65e2e568ac4fbddff",
+      "D:\\MASQuant复现\\data\\textvqa-val\\validation-00001-of-00003.parquet": "909ad12a378217431548a7f4b66fda163a6def9d21e70844c96449e64206c2dd",
+      "D:\\MASQuant复现\\data\\textvqa-val\\validation-00002-of-00003.parquet": "a770d03ec95fef58def04cda949d97669b7666caaf174af927856d75684e6fe6",
+      "D:\\MASQuant复现\\data\\ocrbench-test.parquet": "d9cc9f488e5310143d8d89956c19d0bdfd71e7089025da5202643f73720df7f5"
+    },
+    "official_scorers": {
+      "EvalAIAnswerProcessor": {
+        "source": "D:\\MASQuant复现\\.deps\\lmms_eval\\tasks\\_task_utils\\vqa_eval_metric.py",
+        "sha256": "4e4154c6c7e4657e6c44aa08e184ce5ae0e872665744c6cb684cf645e4647ce0"
+      },
+      "textvqa_process_results": {
+        "source": "D:\\MASQuant复现\\.deps\\lmms_eval\\tasks\\textvqa\\utils.py",
+        "sha256": "66e8b0284707c9e0e275858b46959f384724a84f08dfa3f6f4759b60f3f5f273"
+      },
+      "ocrbench_process_results": {
+        "source": "D:\\MASQuant复现\\.deps\\lmms_eval\\tasks\\ocrbench\\utils.py",
+        "sha256": "d4b69f0cbc46b706af56add2a8323e9f888a1b081bc022308cb0c81a18e41416"
+      }
+    },
+    "uniform_and_spectral_source_hashes": {
+      "D:\\MASQuant复现\\results\\server-author\\20261202固定预算实验\\CMC-rank05-part0\\samples.json": "a88c43742e89675af998f4019e01afd7ea005545e7f1f11954c07a21d84d9086",
+      "D:\\MASQuant复现\\results\\server-author\\20261202固定预算实验\\CMC-rank05-part1\\samples.json": "575b2775020e339aeec521048cfaef1d4e5ebc3f5ada7f648e00121d50ce6ffb",
+      "D:\\MASQuant复现\\results\\server-author\\20261202固定预算实验\\CMC-rank05-part2\\samples.json": "3ee49dfb58cd1f4d565aad0b91ca002c60aaf548f6e0ab28d299b78fe96893bb",
+      "D:\\MASQuant复现\\results\\server-author\\20261203阶段结果\\CMC低秩全量\\part3\\samples.json": "b58126c547cf05532c39d0dc18287b83c61ac9aaf86b8e4efd072e707bc80492",
+      "D:\\MASQuant复现\\results\\server-author\\20261203阶段结果\\CMC低秩全量\\ocrbench\\samples.json": "aaa5899335451abd6011b38e67f62523f536503176ef8dd5a688bff7e7722b26",
+      "D:\\MASQuant复现\\results\\server-author\\20261203阶段结果\\谱秩全量\\spectral-full-text-part0\\samples.json": "a29635fcebc3208c80872cb654943749a881460855f1911d41d640ccbeb8f9b7",
+      "D:\\MASQuant复现\\results\\server-author\\20261203阶段结果\\谱秩全量\\spectral-full-text-part1\\samples.json": "3d93d8a3a9a3d24ccaa640d7348f6492eb119893c91e73dbea6d3861d5b02938",
+      "D:\\MASQuant复现\\results\\server-author\\20261203阶段结果\\谱秩全量\\spectral-full-text-part2\\samples.json": "24dcdf63d5ce86a22762a3c59fc84c9b00e3e3b4b9d9a58c23b5f4210325320c",
+      "D:\\MASQuant复现\\results\\server-author\\20261203阶段结果\\谱秩全量\\spectral-full-text-part3\\samples.json": "a7d3fe7df274b54ed28487f0233c6792264f039043b4cc9d37b67b78d24e45d9",
+      "D:\\MASQuant复现\\results\\server-author\\20261203阶段结果\\谱秩全量\\spectral-full-ocrbench\\samples.json": "f712935bf6a6c7da8a30847e2c865e10eb0c772adfba3b3c182eb6b85c73b2ac"
+    },
+    "new_all4_vectors": {
+      "textvqa": {
+        "source": "D:\\MASQuant复现\\results\\server-author\\20261203阶段结果\\SplitQ隔离4位全量\\textvqa_val-full-scores.json",
+        "sha256": "a1a040437622313dcc1d0379ce58c48cea1d15ff8dad21d073815ab3054db4c3",
+        "matched_original_doc_ids": 5000,
+        "common_rescore_matches": 5000,
+        "matched_native_per_item_scores": 5000
+      },
+      "ocrbench": {
+        "source": "D:\\MASQuant复现\\results\\server-author\\20261203阶段结果\\SplitQ隔离4位全量\\ocrbench-full-scores.json",
+        "sha256": "6cb0b04cf7b34c9420be6b8d57a130ef615cfc7828d63f425fd363ac58b59b6b",
+        "matched_original_doc_ids": 1000,
+        "common_rescore_matches": 1000,
+        "matched_native_per_item_scores": 1000
+      }
+    },
+    "new_full_audit_sha256": "a4b6858678e0678da0e22eb0c9b5b21475592270a49e20266e44247b523dead3",
+    "new_full_fusion_hash": "d61b08fcf8f22ae4f38010b19657b1fadf7b8e173c79b5dfa6a00c60853d192f",
+    "new_full_runtime_hash": "1ce99cb516c5fea7198d3dc6552d756bc30f0ff7225e1073363841e0a98dc8af",
+    "exact_128_regression": {
+      "questions": 128,
+      "all_question_ids_responses_scores_input_hashes_generation_output_ids_exact": true
+    },
+    "full_failures": 0
+  },
+  "cost_scope": "Logical tight packed W plus BF16 branch factors, 7 decoder projection families only. Common/high precision modules, scales, SplitQ transforms and indices, cache and workspace excluded.",
+  "bytes": {
+    "splitq_all4": 1890958320,
+    "splitq_native88": 1975432176,
+    "mas_high02": 2414370816,
+    "mas_uniform05": 1649811456,
+    "mas_fitted05": 1649811456,
+    "mas_spectral05": 1649811456,
+    "mas_logical_four_int64_order_inverse_tables": 26836992,
+    "mas_unique_cpu_storage_in_configure_witness": 20496384
+  },
+  "mas_index_witness": {
+    "scope": "Protocol-agent CPU test of actual configure closures, 252 QuantLinear, 216 distinct order pairs, 36 identical down-projection orders shared. This is a specific implementation and A4-mapping witness, not a measurement of every historical MAS run; old group_a4.install need not fold equal tables.",
+    "mapping": "20261203阶段结果/等权损失A4/mapping.pt",
+    "mapping_sha256": "5dae669eca7dfbb81e5184e2c92838ab5e5f40d74e2be6ef602553038aea6f85",
+    "source": "groupcal_modal128.py:inspect_order / runtime_order_bytes"
+  },
+  "rescore": {
+    "splitq_native88": {
+      "textvqa": {
+        "n_original_rows": 5000,
+        "identical_question_strings": 5000,
+        "exact_reference_lists": 2812,
+        "reference_lists_equal_after_official_normalization": 5000,
+        "rescore_mismatch_vs_saved_per_item": 0,
+        "raw_vs_filtered_prediction_diff": 0,
+        "score_pp": 77.08
+      },
+      "ocrbench": {
+        "n_original_rows": 1000,
+        "identical_question_strings": 1000,
+        "exact_reference_lists": 1000,
+        "reference_lists_equal_after_official_normalization": 1000,
+        "rescore_mismatch_vs_saved_per_item": 0,
+        "raw_vs_filtered_prediction_diff": 0,
+        "score_pp": 78.5
+      }
+    },
+    "mas_high02": {
+      "textvqa": {
+        "n_original_rows": 5000,
+        "identical_question_strings": 5000,
+        "exact_reference_lists": 2812,
+        "reference_lists_equal_after_official_normalization": 5000,
+        "rescore_mismatch_vs_saved_per_item": 0,
+        "raw_vs_filtered_prediction_diff": 0,
+        "score_pp": 61.652
+      },
+      "ocrbench": {
+        "n_original_rows": 1000,
+        "identical_question_strings": 1000,
+        "exact_reference_lists": 1000,
+        "reference_lists_equal_after_official_normalization": 1000,
+        "rescore_mismatch_vs_saved_per_item": 0,
+        "raw_vs_filtered_prediction_diff": 0,
+        "score_pp": 67.8
+      }
+    },
+    "mas_uniform05": {
+      "textvqa": {
+        "n_original_rows": 5000,
+        "identical_question_strings": 5000,
+        "exact_reference_lists": 2812,
+        "reference_lists_equal_after_official_normalization": 5000,
+        "rescore_mismatch_vs_saved_per_item": 0,
+        "raw_vs_filtered_prediction_diff": 0,
+        "score_pp": 59.852
+      },
+      "ocrbench": {
+        "n_original_rows": 1000,
+        "identical_question_strings": 1000,
+        "exact_reference_lists": 1000,
+        "reference_lists_equal_after_official_normalization": 1000,
+        "rescore_mismatch_vs_saved_per_item": 0,
+        "raw_vs_filtered_prediction_diff": 0,
+        "score_pp": 63.9
+      }
+    },
+    "mas_fitted05": {
+      "textvqa": {
+        "n_original_rows": 5000,
+        "identical_question_strings": 5000,
+        "exact_reference_lists": 2812,
+        "reference_lists_equal_after_official_normalization": 5000,
+        "rescore_mismatch_vs_saved_per_item": 0,
+        "raw_vs_filtered_prediction_diff": 0,
+        "score_pp": 61.064
+      },
+      "ocrbench": {
+        "n_original_rows": 1000,
+        "identical_question_strings": 1000,
+        "exact_reference_lists": 1000,
+        "reference_lists_equal_after_official_normalization": 1000,
+        "rescore_mismatch_vs_saved_per_item": 0,
+        "raw_vs_filtered_prediction_diff": 0,
+        "score_pp": 66.1
+      }
+    },
+    "mas_spectral05": {
+      "textvqa": {
+        "n_original_rows": 5000,
+        "identical_question_strings": 5000,
+        "exact_reference_lists": 2812,
+        "reference_lists_equal_after_official_normalization": 5000,
+        "rescore_mismatch_vs_saved_per_item": 0,
+        "raw_vs_filtered_prediction_diff": 0,
+        "score_pp": 60.758
+      },
+      "ocrbench": {
+        "n_original_rows": 1000,
+        "identical_question_strings": 1000,
+        "exact_reference_lists": 1000,
+        "reference_lists_equal_after_official_normalization": 1000,
+        "rescore_mismatch_vs_saved_per_item": 0,
+        "raw_vs_filtered_prediction_diff": 0,
+        "score_pp": 66.7
+      }
+    }
+  },
+  "tasks": {
+    "textvqa": {
+      "n": 5000,
+      "image_clusters": 3166,
+      "scores_pp": {
+        "splitq_all4": 73.542,
+        "splitq_native88": 77.08,
+        "mas_high02": 61.652,
+        "mas_uniform05": 59.852,
+        "mas_fitted05": 61.064,
+        "mas_spectral05": 60.758
+      },
+      "all4_minus_control": {
+        "splitq_native88": {
+          "gain_pp": -3.538,
+          "wins": 194,
+          "losses": 395,
+          "ties": 4411,
+          "pointwise_95ci_pp": [
+            -4.295636655011656,
+            -2.781123897503891
+          ],
+          "within_task_bonferroni_99ci_pp": [
+            -4.548000708888207,
+            -2.527820633055679
+          ],
+          "all_ten_bonferroni_99_5ci_pp": [
+            -4.636323874366247,
+            -2.451406806969072
+          ]
+        },
+        "mas_high02": {
+          "gain_pp": 11.89,
+          "wins": 992,
+          "losses": 351,
+          "ties": 3657,
+          "pointwise_95ci_pp": [
+            10.71615108653436,
+            13.065129718006165
+          ],
+          "within_task_bonferroni_99ci_pp": [
+            10.318912381250426,
+            13.423974234509673
+          ],
+          "all_ten_bonferroni_99_5ci_pp": [
+            10.178239914397794,
+            13.540740423510137
+          ]
+        },
+        "mas_uniform05": {
+          "gain_pp": 13.69,
+          "wins": 1083,
+          "losses": 318,
+          "ties": 3599,
+          "pointwise_95ci_pp": [
+            12.4999749498998,
+            14.865206701030926
+          ],
+          "within_task_bonferroni_99ci_pp": [
+            12.130423123294264,
+            15.23705701005502
+          ],
+          "all_ten_bonferroni_99_5ci_pp": [
+            12.000790412044374,
+            15.354377800317256
+          ]
+        },
+        "mas_fitted05": {
+          "gain_pp": 12.478,
+          "wins": 1031,
+          "losses": 338,
+          "ties": 3631,
+          "pointwise_95ci_pp": [
+            11.285909545930846,
+            13.647388024977431
+          ],
+          "within_task_bonferroni_99ci_pp": [
+            10.903783834708848,
+            14.03194147024928
+          ],
+          "all_ten_bonferroni_99_5ci_pp": [
+            10.765529711044763,
+            14.131401663459604
+          ]
+        },
+        "mas_spectral05": {
+          "gain_pp": 12.784,
+          "wins": 1048,
+          "losses": 341,
+          "ties": 3611,
+          "pointwise_95ci_pp": [
+            11.567205427195761,
+            13.988491898253784
+          ],
+          "within_task_bonferroni_99ci_pp": [
+            11.197591222598437,
+            14.38435875356469
+          ],
+          "all_ten_bonferroni_99_5ci_pp": [
+            11.06110104319096,
+            14.53746632761244
+          ]
+        }
+      }
+    },
+    "ocrbench": {
+      "n": 1000,
+      "image_clusters": 930,
+      "scores_pp": {
+        "splitq_all4": 74.9,
+        "splitq_native88": 78.5,
+        "mas_high02": 67.8,
+        "mas_uniform05": 63.9,
+        "mas_fitted05": 66.1,
+        "mas_spectral05": 66.7
+      },
+      "all4_minus_control": {
+        "splitq_native88": {
+          "gain_pp": -3.6,
+          "wins": 34,
+          "losses": 70,
+          "ties": 896,
+          "pointwise_95ci_pp": [
+            -5.6168787260658375,
+            -1.6032064128256514
+          ],
+          "within_task_bonferroni_99ci_pp": [
+            -6.218180508717007,
+            -1.0040160642570282
+          ],
+          "all_ten_bonferroni_99_5ci_pp": [
+            -6.467191471046375,
+            -0.7113803082827767
+          ]
+        },
+        "mas_high02": {
+          "gain_pp": 7.1,
+          "wins": 125,
+          "losses": 54,
+          "ties": 821,
+          "pointwise_95ci_pp": [
+            4.573170731707317,
+            9.660842754367934
+          ],
+          "within_task_bonferroni_99ci_pp": [
+            3.7036846713105707,
+            10.495076710811421
+          ],
+          "all_ten_bonferroni_99_5ci_pp": [
+            3.368617959004755,
+            10.802788289235279
+          ]
+        },
+        "mas_uniform05": {
+          "gain_pp": 11.0,
+          "wins": 163,
+          "losses": 53,
+          "ties": 784,
+          "pointwise_95ci_pp": [
+            8.175425791243827,
+            13.837095191364082
+          ],
+          "within_task_bonferroni_99ci_pp": [
+            7.312252964426878,
+            14.685314685314685
+          ],
+          "all_ten_bonferroni_99_5ci_pp": [
+            6.960081883316274,
+            14.908036568100554
+          ]
+        },
+        "mas_fitted05": {
+          "gain_pp": 8.8,
+          "wins": 139,
+          "losses": 51,
+          "ties": 810,
+          "pointwise_95ci_pp": [
+            6.103763987792472,
+            11.496592271201887
+          ],
+          "within_task_bonferroni_99ci_pp": [
+            5.2684376055386695,
+            12.364052310808662
+          ],
+          "all_ten_bonferroni_99_5ci_pp": [
+            5.005106996680031,
+            12.621400609595815
+          ]
+        },
+        "mas_spectral05": {
+          "gain_pp": 8.2,
+          "wins": 135,
+          "losses": 53,
+          "ties": 812,
+          "pointwise_95ci_pp": [
+            5.572441742654509,
+            10.813557908414097
+          ],
+          "within_task_bonferroni_99ci_pp": [
+            4.73313192346425,
+            11.653410979198787
+          ],
+          "all_ten_bonferroni_99_5ci_pp": [
+            4.399989010989011,
+            11.988041958041986
+          ]
+        }
+      }
+    }
+  }
+}

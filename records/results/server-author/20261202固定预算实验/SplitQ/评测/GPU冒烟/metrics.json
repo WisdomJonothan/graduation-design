@@ -1,0 +1,160 @@
+{
+  "results": {
+    "ocrbench": {
+      "alias": "ocrbench",
+      "ocrbench_accuracy,none": 0.015,
+      "ocrbench_accuracy_stderr,none": "N/A"
+    },
+    "textvqa_val": {
+      "alias": "textvqa_val",
+      "exact_match,none": 0.8,
+      "exact_match_stderr,none": 0.09958246164193105,
+      "submission,none": null,
+      "submission_stderr,none": "N/A"
+    }
+  },
+  "group_subtasks": {
+    "ocrbench": [],
+    "textvqa_val": []
+  },
+  "configs": {
+    "ocrbench": {
+      "task": "ocrbench",
+      "dataset_path": "echo840/OCRBench",
+      "dataset_kwargs": {
+        "token": true
+      },
+      "test_split": "test",
+      "full_docs": false,
+      "process_results_use_image": false,
+      "doc_to_visual": "<function ocrbench_doc_to_visual at 0x7f2f24270550>",
+      "doc_to_text": "<function ocrbench_doc_to_text at 0x7f2f24270af0>",
+      "doc_to_target": "answer",
+      "process_results": "<function ocrbench_process_results at 0x7f2f24270f70>",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "ocrbench_accuracy",
+          "aggregation": "<function ocrbench_aggregate_accuracy at 0x7f2f242713f0>",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 128,
+        "temperature": 0.0,
+        "top_p": 1.0,
+        "num_beams": 1,
+        "do_sample": false,
+        "until": [
+          "\n\n"
+        ]
+      },
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": [
+        {
+          "version": 0.0
+        }
+      ]
+    },
+    "textvqa_val": {
+      "task": "textvqa_val",
+      "dataset_path": "lmms-lab/textvqa",
+      "test_split": "validation",
+      "full_docs": false,
+      "process_results_use_image": false,
+      "doc_to_visual": "<function textvqa_doc_to_visual at 0x7f2f240ea950>",
+      "doc_to_text": "<function textvqa_doc_to_text at 0x7f2f240eaef0>",
+      "doc_to_target": "answer",
+      "process_results": "<function textvqa_process_results at 0x7f2f240eb2e0>",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        },
+        {
+          "metric": "submission",
+          "aggregation": "<function textvqa_aggregate_submissions at 0x7f2f240ea5f0>",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "ASSISTANT:"
+        ]
+      },
+      "repeats": 1,
+      "should_decontaminate": false,
+      "lmms_eval_specific_kwargs": {
+        "default": {
+          "pre_prompt": "",
+          "post_prompt": "\nAnswer the question using a single word or phrase.",
+          "ocr": false
+        },
+        "qwen_vl": {
+          "pre_prompt": "",
+          "post_prompt": " Answer:"
+        },
+        "pre_prompt": "",
+        "post_prompt": "\nAnswer the question using a single word or phrase.",
+        "ocr": false
+      }
+    }
+  },
+  "versions": {
+    "ocrbench": "Yaml",
+    "textvqa_val": "Yaml"
+  },
+  "n-shot": {
+    "ocrbench": 0,
+    "textvqa_val": 0
+  },
+  "higher_is_better": {
+    "ocrbench": {
+      "ocrbench_accuracy": true
+    },
+    "textvqa_val": {
+      "exact_match": true,
+      "submission": true
+    }
+  },
+  "n-samples": {
+    "textvqa_val": {
+      "original": 5000,
+      "effective": 16
+    },
+    "ocrbench": {
+      "original": 1000,
+      "effective": 16
+    }
+  },
+  "config": {
+    "model": "qwen2_vl",
+    "model_args": null,
+    "batch_size": 1,
+    "batch_sizes": [],
+    "device": "cuda:0",
+    "use_cache": null,
+    "limit": 16,
+    "bootstrap_iters": 1000,
+    "gen_kwargs": null,
+    "random_seed": 42,
+    "numpy_seed": 42,
+    "torch_seed": 42,
+    "fewshot_seed": 42
+  },
+  "git_hash": null,
+  "date": "20261202_232449"
+}

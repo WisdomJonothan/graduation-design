@@ -1,0 +1,37 @@
+{
+  "samples": 16,
+  "selection": "first 16 author calibration samples, not evaluation set",
+  "tokens_per_modality": 32,
+  "variants": [
+    "bf16-fa2",
+    "bf16-sdpa",
+    "w4a8-cmc",
+    "w4a6-cmc",
+    "w4a4-cmc"
+  ],
+  "local_replay_layers": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "weights_modified": false,
+  "notes": [
+    "Layer errors include propagated errors.",
+    "Local replay uses identical clean BF16 inputs.",
+    "Training separate modality weights and inference shared text weight plus CMC are intentionally different.",
+    "BF16 SDPA control uses original model, not quantized decoder wrapper.",
+    "No accuracy claim from calibration diagnostics.",
+    "Native BF16 SDPA linear forward adapted to ignore extra modality mask; author source unchanged."
+  ],
+  "gpu_physical_index": 2,
+  "pid": 1842761,
+  "source_sha256": {
+    "author/masquant/quantize/int_linear.py": "79bb2b22e36d73b94058a7aa556c7702642939a5784d0bd4710b28ff50887920",
+    "author/masquant/models/int_qwen_vl_layer.py": "6165cdac03b60dac6b99ec2ba5caab39b19a2b412326d40992d919729b5e3e96",
+    "diagnose_a4_layers16.py": "e4e280e3eb0cb5446306dd3534edb4cfe7234d2308e3bfd81ed7c11df6c4f2cf",
+    "results/w4a8-work/training/Qwen2.5-VL-3B-Instruct-2epochs-w4a8--1113-164215.661877-split_scales/mas_parameters.pth": "7ba53f1ef4f3c5d0aa110c1a8099013eee114a3caf1c64613babdde8c973d638",
+    "results/w4a6-work/training/Qwen2.5-VL-3B-Instruct-2epochs-w4a6--1115-015010.040996-split_scales/mas_parameters.pth": "2ed8987c20847c889f60fe8f2d90055781b2c2c28a0c3d9751ff4c652f561aaf",
+    "results/w4a4-work/training/Qwen2.5-VL-3B-Instruct-2epochs-w4a4--1116-013735.654106-split_scales/mas_parameters.pth": "ecdbb6c53b8604ee0ba5933f55eb663032d93c073c854c3bff3ef148833a8829"
+  }
+}

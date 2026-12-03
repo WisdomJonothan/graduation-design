@@ -1,0 +1,25 @@
+{
+  "echo840/OCRBench": {
+    "split": "test",
+    "n": 1000,
+    "source_parquet_sha256": {
+      "/homeC/wujiaheng/masquant-repro/data/ocrbench-test.parquet": "d9cc9f488e5310143d8d89956c19d0bdfd71e7089025da5202643f73720df7f5"
+    },
+    "snapshot_files": [
+      "ocr_bench-test.arrow"
+    ]
+  },
+  "lmms-lab/textvqa": {
+    "split": "validation",
+    "n": 5000,
+    "source_parquet_sha256": {
+      "/homeC/wujiaheng/masquant-repro/data/textvqa-val/validation-00000-of-00003.parquet": "491649b5b8add2c5bde13a1e36707002fcd11898699255d65e2e568ac4fbddff",
+      "/homeC/wujiaheng/masquant-repro/data/textvqa-val/validation-00001-of-00003.parquet": "909ad12a378217431548a7f4b66fda163a6def9d21e70844c96449e64206c2dd",
+      "/homeC/wujiaheng/masquant-repro/data/textvqa-val/validation-00002-of-00003.parquet": "a770d03ec95fef58def04cda949d97669b7666caaf174af927856d75684e6fe6"
+    },
+    "snapshot_files": [
+      "textvqa-validation-00000-of-00002.arrow",
+      "textvqa-validation-00001-of-00002.arrow"
+    ]
+  }
+}

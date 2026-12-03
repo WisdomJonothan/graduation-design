@@ -1,0 +1,119 @@
+{
+  "scope": "Fixed original text order, held-out projection error. Each assignment is shuffled only within the same input dimension, preserving the exact original budget and width histogram.",
+  "seeds": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+  ],
+  "results": {
+    "even_fit_odd_validation": {
+      "pooled": {
+        "fitted": {
+          "image": 0.02077700081968559,
+          "text": 0.020334799441540683,
+          "pooled": 0.020146130895839002
+        },
+        "shuffled_median": {
+          "image": 0.023623401132172286,
+          "text": 0.022414416917391322,
+          "pooled": 0.023059178942111316
+        },
+        "shuffled_min": {
+          "image": 0.022922413387231843,
+          "text": 0.02167454825618263,
+          "pooled": 0.02236983798202622
+        },
+        "shuffled_max": {
+          "image": 0.024288655459610398,
+          "text": 0.023294664088906417,
+          "pooled": 0.023540591317486776
+        }
+      },
+      "modality_equal": {
+        "fitted": {
+          "image": 0.021019924810088252,
+          "text": 0.019582013507794007,
+          "pooled": 0.02029856728562944
+        },
+        "shuffled_median": {
+          "image": 0.023571017139592414,
+          "text": 0.022185139930369795,
+          "pooled": 0.022973345051584125
+        },
+        "shuffled_min": {
+          "image": 0.022871722976550633,
+          "text": 0.021663452186486014,
+          "pooled": 0.02225838533816903
+        },
+        "shuffled_max": {
+          "image": 0.023992433711445615,
+          "text": 0.023100249323545895,
+          "pooled": 0.023302552290841477
+        }
+      }
+    },
+    "odd_fit_even_validation": {
+      "pooled": {
+        "fitted": {
+          "image": 0.020802104051782646,
+          "text": 0.02041394712805413,
+          "pooled": 0.020179425792101132
+        },
+        "shuffled_median": {
+          "image": 0.023609069545205936,
+          "text": 0.02259591258392005,
+          "pooled": 0.023096012721860237
+        },
+        "shuffled_min": {
+          "image": 0.02292883215243709,
+          "text": 0.021881642755399104,
+          "pooled": 0.022392446779241213
+        },
+        "shuffled_max": {
+          "image": 0.024160402291661203,
+          "text": 0.023482745824659364,
+          "pooled": 0.02352556209087607
+        }
+      },
+      "modality_equal": {
+        "fitted": {
+          "image": 0.021074420407147982,
+          "text": 0.019735211344331788,
+          "pooled": 0.020367537460467284
+        },
+        "shuffled_median": {
+          "image": 0.023579741666666303,
+          "text": 0.022318234335700564,
+          "pooled": 0.02299636169644427
+        },
+        "shuffled_min": {
+          "image": 0.02297399769632176,
+          "text": 0.02180924824119517,
+          "pooled": 0.02245069665392551
+        },
+        "shuffled_max": {
+          "image": 0.023951276458351267,
+          "text": 0.023256960818279517,
+          "pooled": 0.02329224735350348
+        }
+      }
+    }
+  }
+}

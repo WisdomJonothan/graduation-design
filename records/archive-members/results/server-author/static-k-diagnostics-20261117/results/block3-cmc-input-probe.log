@@ -1,0 +1,130 @@
+🚨 `multi_modal_mask` is part of Qwen2_5_VLTextModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in /homeC/wujiaheng/masquant-repro/author/masquant/models/modeling_qwen2_5_vl.py.
+auto_gptq is required for real quantization
+/homeC/wujiaheng/masquant-repro/results/w4a8-work/cmc-rank02.pt
+You are attempting to use Flash Attention 2.0 with a model not initialized on GPU. Make sure to move the model to GPU after initializing it on CPU with `model.to('cuda')`.
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 27.58it/s]
+vocab size:  151643
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+You have video processor config saved in `preprocessor.json` file which is deprecated. Video processor configs should be saved in their own `video_preprocessor.json` file. You can rename the file or load and save the processor back which renames it automatically. Loading from `preprocessor.json` will be removed in v5.0.
+output_dir is: /homeC/wujiaheng/masquant-repro/results/block3-cmc-input-probe/inference/qwen2.5-vl-3b-w4a4--1117-142808.951977-split_scales
+[2026-11-17 14:28:08 root](infer_mas.py 173): INFO Namespace(input_file=None, output_file=None, mode='infer', cache_dir='./cache', output_dir='/homeC/wujiaheng/masquant-repro/results/block3-cmc-input-probe/inference/qwen2.5-vl-3b-w4a4--1117-142808.951977-split_scales', output_dir_postfix='', batch_size=1, model='/homeC/wujiaheng/masquant-repro/models/Qwen2.5-VL-3B-Instruct', scales_path='/homeC/wujiaheng/masquant-repro/results/w4a8-work/training/Qwen2.5-VL-3B-Instruct-2epochs-w4a8--1113-164215.661877-split_scales/mas_parameters.pth', attn_implementation='eager', net='qwen2.5-vl-3b', limit=-1, n_cali_samples=8, cali_data_type='text-audio-vision', n_samples=None, rank=0.2, quant_cmc=0, save_white_matrix_path='', save_low_rank_adapters='/homeC/wujiaheng/masquant-repro/results/w4a8-work/cmc-rank02.pt', abits=4, wbits=4, LR=True, quantize=True, eval_ppl=False, eval_sqnr=False, eval_omni_task=False, limit_multimodal=0.1, num_fewshot=0, tasks='', seed=2, tasks_multimodal='', multigpu=False, sqnr_result='outputs/sqnr_result.csv', ppl_result='outputs/ppl_result.csv', weight_quant_params={'n_bits': 4, 'per_channel_axes': [0], 'symmetric': True, 'dynamic_method': 'per_channel', 'group_size': 0, 'lwc': False, 'disable_zero_point': False}, act_quant_params={'n_bits': 4, 'per_channel_axes': [], 'symmetric': True, 'dynamic_method': 'per_token'}, q_quant_params={'n_bits': 4, 'per_channel_axes': [], 'symmetric': False, 'dynamic_method': 'per_token'}, k_quant_params={'n_bits': 4, 'per_channel_axes': [], 'symmetric': False, 'dynamic_method': 'per_token'}, v_quant_params={'n_bits': 4, 'per_channel_axes': [], 'symmetric': False, 'dynamic_method': 'per_token'}, p_quant_params={'n_bits': 16, 'metric': 'fix0to1'}, model_family='qwen2.5')
+act_scales_path:  /homeC/wujiaheng/masquant-repro/results/w4a8-work/training/Qwen2.5-VL-3B-Instruct-2epochs-w4a8--1113-164215.661877-split_scales/mas_parameters.pth, a_bit: 4, w_bit: 4
+=== Start quantize layer 0 ===
+=== Start quantize layer 1 ===
+=== Start quantize layer 2 ===
+=== Start quantize layer 3 ===
+=== Start quantize layer 4 ===
+=== Start quantize layer 5 ===
+=== Start quantize layer 6 ===
+=== Start quantize layer 7 ===
+=== Start quantize layer 8 ===
+=== Start quantize layer 9 ===
+=== Start quantize layer 10 ===
+=== Start quantize layer 11 ===
+=== Start quantize layer 12 ===
+=== Start quantize layer 13 ===
+=== Start quantize layer 14 ===
+=== Start quantize layer 15 ===
+=== Start quantize layer 16 ===
+=== Start quantize layer 17 ===
+=== Start quantize layer 18 ===
+=== Start quantize layer 19 ===
+=== Start quantize layer 20 ===
+=== Start quantize layer 21 ===
+=== Start quantize layer 22 ===
+=== Start quantize layer 23 ===
+=== Start quantize layer 24 ===
+=== Start quantize layer 25 ===
+=== Start quantize layer 26 ===
+=== Start quantize layer 27 ===
+=== Start quantize layer 28 ===
+=== Start quantize layer 29 ===
+=== Start quantize layer 30 ===
+=== Start quantize layer 31 ===
+=== Start quantize layer 32 ===
+=== Start quantize layer 33 ===
+=== Start quantize layer 34 ===
+=== Start quantize layer 35 ===
+K decomposition 0 complete
+K decomposition 1 complete
+K decomposition 2 complete
+K decomposition 3 complete
+K decomposition 4 complete
+K decomposition 5 complete
+K decomposition 6 complete
+K decomposition 7 complete
+K decomposition 8 complete
+K decomposition 9 complete
+K decomposition 10 complete
+K decomposition 11 complete
+K decomposition 12 complete
+K decomposition 13 complete
+K decomposition 14 complete
+K decomposition 15 complete
+{
+  "reference": {
+    "k_relative_rmse": 0.0,
+    "k_cosine": 1.0,
+    "attention_output_relative_rmse": 0.0,
+    "image_logit_mean_error": 0.0,
+    "image_logit_rms_error": 0.0,
+    "image_attention_mass": 0.04078065603971481
+  },
+  "main_only": {
+    "k_relative_rmse": 2.432604432106018,
+    "k_cosine": 0.2122649848461151,
+    "attention_output_relative_rmse": 3.6606099605560303,
+    "image_logit_mean_error": 7.153397560119629,
+    "image_logit_rms_error": 8.127631664276123,
+    "image_attention_mass": 0.9979948401451111
+  },
+  "main_plus_cmc": {
+    "k_relative_rmse": 0.9766320586204529,
+    "k_cosine": 0.5002890676259995,
+    "attention_output_relative_rmse": 2.5525026321411133,
+    "image_logit_mean_error": 5.320486783981323,
+    "image_logit_rms_error": 5.731767892837524,
+    "image_attention_mass": 0.8916950225830078
+  },
+  "no_activation_quant_plus_cmc": {
+    "k_relative_rmse": 0.4289037585258484,
+    "k_cosine": 0.9147535562515259,
+    "attention_output_relative_rmse": 0.11401334404945374,
+    "image_logit_mean_error": 0.09382184594869614,
+    "image_logit_rms_error": 0.704756110906601,
+    "image_attention_mass": 0.05523289926350117
+  },
+  "main_plus_dense_delta": {
+    "k_relative_rmse": 0.9025392234325409,
+    "k_cosine": 0.5522995591163635,
+    "attention_output_relative_rmse": 2.4720723628997803,
+    "image_logit_mean_error": 5.325042724609375,
+    "image_logit_rms_error": 5.724987268447876,
+    "image_attention_mass": 0.8769575655460358
+  },
+  "no_activation_quant_plus_dense_delta": {
+    "k_relative_rmse": 0.00826318608596921,
+    "k_cosine": 0.9999658763408661,
+    "attention_output_relative_rmse": 0.0025333648081868887,
+    "image_logit_mean_error": -0.0015155671280808747,
+    "image_logit_rms_error": 0.022987484000623226,
+    "image_attention_mass": 0.0407946202903986
+  },
+  "quantized_input_cmc": {
+    "k_relative_rmse": 0.8949711322784424,
+    "k_cosine": 0.5307921767234802,
+    "attention_output_relative_rmse": 2.4668198823928833,
+    "image_logit_mean_error": 5.576685428619385,
+    "image_logit_rms_error": 5.952863693237305,
+    "image_attention_mass": 0.8855780363082886
+  },
+  "quantized_input_dense_delta": {
+    "k_relative_rmse": 0.8157037198543549,
+    "k_cosine": 0.5796374976634979,
+    "attention_output_relative_rmse": 2.443883538246155,
+    "image_logit_mean_error": 5.7654807567596436,
+    "image_logit_rms_error": 6.1817028522491455,
+    "image_attention_mass": 0.8782303035259247
+  }
+}
+[W1117 14:28:14.686231481 AllocatorConfig.cpp:28] Warning: PYTORCH_CUDA_ALLOC_CONF is deprecated, use PYTORCH_ALLOC_CONF instead (function operator())

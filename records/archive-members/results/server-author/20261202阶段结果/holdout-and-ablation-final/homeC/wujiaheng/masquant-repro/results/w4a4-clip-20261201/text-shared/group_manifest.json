@@ -1,0 +1,24 @@
+{
+  "variant": "shared",
+  "mapping_meta": {
+    "sample_count": 128,
+    "scale_source": "/homeC/wujiaheng/masquant-repro/results/w4a8-work/training/Qwen2.5-VL-3B-Instruct-2epochs-w4a8--1113-164215.661877-split_scales/mas_parameters.pth",
+    "scale_sha256": "7ba53f1ef4f3c5d0aa110c1a8099013eee114a3caf1c64613babdde8c973d638",
+    "cmc": "/homeC/wujiaheng/masquant-repro/results/w4a8-work/cmc-rank02.pt",
+    "definition": "per nonzero token channel squared activation / token mean square; within sample mean; samples equal; shared=equal average of text and image energies; stable descending sort",
+    "group": 64,
+    "seed": 2,
+    "calibration_path": "actual A8-scale W4A4 per-token unmodified model",
+    "down_proj": "author masks absent, all tokens text branch; image fallback=text, recorded individually",
+    "scores_used": false,
+    "scales_per_token_baseline": 252,
+    "scales_per_token_group64": 13104,
+    "shared_perm_bytes_int64": 6709248,
+    "modal_perm_bytes_int64": 13418496,
+    "extra_inverse_perm_same_size": true
+  },
+  "weights_changed": false,
+  "CMC_changed": false,
+  "max_new_tokens": 128,
+  "EOS_bias": 0
+}

@@ -1,0 +1,55 @@
+exit_codes 0 0
+{
+  "0": {
+    "score": [
+      38.125,
+      56.249999999999986
+    ],
+    "ending_eos": [
+      27,
+      32
+    ],
+    "at_cap": [
+      5,
+      0
+    ],
+    "median_length": [
+      5.0,
+      4.0
+    ],
+    "changed": 13,
+    "improved": 8,
+    "worsened": 0,
+    "paired_gain_95pct_bootstrap": [
+      6.875000000000001,
+      31.25
+    ],
+    "bootstrap_scope": "descriptive within this fixed random batch"
+  },
+  "9": {
+    "score": [
+      8.125,
+      17.5
+    ],
+    "ending_eos": [
+      4,
+      12
+    ],
+    "at_cap": [
+      28,
+      20
+    ],
+    "median_length": [
+      32.0,
+      32.0
+    ],
+    "changed": 9,
+    "improved": 3,
+    "worsened": 0,
+    "paired_gain_95pct_bootstrap": [
+      0.0,
+      21.875
+    ],
+    "bootstrap_scope": "descriptive within this fixed random batch"
+  }
+}

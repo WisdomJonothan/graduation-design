@@ -1,0 +1,94 @@
+{
+  "method": "RTN",
+  "fit": "fit",
+  "dataset": "textvqa",
+  "mode": "W4A16 simulated",
+  "scales_per_token": 0,
+  "width_map_sha256": "86b2098bc08ada0a778d2ea1efa39f96c9798bbc206d9ba032d8b1def1efc62d",
+  "smoothing_sha256": "f06024ecc07b8a2d974506078bb8329af5e761c2291a6f7848303ecebd6baefd",
+  "mapping_sha256": "d826b1e71614cde8ae30680a550d470350cc0141be065e3388db7ce4e0bf0845",
+  "cmc": null,
+  "rank_ratio": 0.0,
+  "cmc_bf16_bytes": 0,
+  "dtype": "torch.bfloat16",
+  "eos_bias": 0,
+  "max_new_tokens": 128,
+  "weight_loader": "validated streaming conversion",
+  "smoke": {
+    "image_text": {
+      "prefix_tokens": 378,
+      "decode_steps": 3,
+      "projections": 252,
+      "generated_ids": [
+        16,
+        17,
+        323,
+        279
+      ]
+    },
+    "text_only": {
+      "prefix_tokens": 7,
+      "decode_steps": 3,
+      "projections": 252,
+      "generated_ids": [
+        220,
+        103995,
+        320,
+        17
+      ]
+    }
+  },
+  "fast_decode": {
+    "group": null,
+    "samples": [
+      {
+        "index": 0,
+        "exact": true,
+        "decode_positions": 4,
+        "generated_tokens": 5
+      },
+      {
+        "index": 1,
+        "exact": true,
+        "decode_positions": 4,
+        "generated_tokens": 5
+      },
+      {
+        "index": 2,
+        "exact": true,
+        "decode_positions": 4,
+        "generated_tokens": 5
+      },
+      {
+        "index": 3,
+        "exact": true,
+        "decode_positions": 4,
+        "generated_tokens": 5
+      }
+    ],
+    "gate": "exact projections and full last-position logits",
+    "timings_scope": "paired generate incl prefill; CUDA synchronization, no hooks during timed repeats",
+    "passed": true,
+    "projection_shadow_checks": 4032,
+    "mismatches": [],
+    "seconds_per_generate": {
+      "False": 0.9904258553870022,
+      "True": 0.5789917550670604
+    }
+  },
+  "arm": "w4a16",
+  "original_weight_quantization": "author symmetric per-output W4; unit smooth scales",
+  "weight_bits": 4,
+  "activation_bits": 16,
+  "learned_smoothing": false,
+  "actual_cmc_rank": 0,
+  "cmc_projections": 0,
+  "zero_rank_loader_slots": 216,
+  "activation_group_width": null,
+  "activation_order": "identity",
+  "decoder_quantized_linear_layers": 252,
+  "plan_sha256": "acdf31416f8793f27d305423e211731d96bb9c0daabb645f2b76f7f0f38e717a",
+  "neutral_assets": "/homeB/wujiaheng/masquant-rtn-group64-20261203/rtn-assets/manifest.json",
+  "frozen_mappings": "/homeB/wujiaheng/masquant-rtn-group64-20261203/rtn-assets/identity.pt",
+  "scope": "Same floating vision tower, LM head and attention operations as MASQuant."
+}

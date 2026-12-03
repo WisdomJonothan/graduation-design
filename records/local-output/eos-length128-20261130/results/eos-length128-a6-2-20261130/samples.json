@@ -1,0 +1,7005 @@
+{
+  "textvqa_val": [
+    {
+      "doc_id": 0,
+      "doc": {
+        "question_id": 36668,
+        "question": "how many habits?",
+        "question_tokens": [
+          "how",
+          "many",
+          "habits"
+        ],
+        "flickr_original_url": "https://farm2.staticflickr.com/3275/2747024442_35c1b426c8_o.jpg",
+        "flickr_300k_url": "https://c5.staticflickr.com/4/3275/2747024442_092376217d_z.jpg?zz=1",
+        "answers": [
+          "8",
+          "8",
+          "8",
+          "8",
+          "7",
+          "8th",
+          "8",
+          "8th",
+          "8",
+          "8"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "Georgia)",
+          "bombardec",
+          "uthor",
+          "Effectioe",
+          "R",
+          "People",
+          "Stephen",
+          "Bests",
+          "he",
+          "Habits",
+          "of",
+          "Bestselling",
+          "Highly",
+          "Covey",
+          "HABIT",
+          "The",
+          "8th",
+          "From",
+          "to",
+          "ffectiveness",
+          "Greatness"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "How many habits?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        0,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "8"
+        ]
+      ],
+      "filtered_resps": [
+        "8"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 36668,
+        "answer": "8"
+      }
+    },
+    {
+      "doc_id": 1,
+      "doc": {
+        "question_id": 36682,
+        "question": "this is game?",
+        "question_tokens": [
+          "this",
+          "is",
+          "game"
+        ],
+        "flickr_original_url": "https://farm7.staticflickr.com/7169/6477059333_7cb6d6718c_o.jpg",
+        "flickr_300k_url": "https://c8.staticflickr.com/8/7169/6477059333_56e79c678e_z.jpg",
+        "answers": [
+          "yes",
+          "answering does not require reading text in image",
+          "answering does not require reading text in image",
+          "yes",
+          "not question",
+          "answering does not require reading text in image",
+          "not question",
+          "answering does not require reading text in image",
+          "yes",
+          "not question"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "LEE",
+          "HOHHA",
+          "MOTT",
+          "15721149",
+          "KING",
+          "12"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "This is game?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        1,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Yes"
+        ]
+      ],
+      "filtered_resps": [
+        "Yes"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.9,
+      "submission": {
+        "question_id": 36682,
+        "answer": "yes"
+      }
+    },
+    {
+      "doc_id": 2,
+      "doc": {
+        "question_id": 36751,
+        "question": "which letters are written at the bottom left of the left monitor?",
+        "question_tokens": [
+          "which",
+          "letters",
+          "are",
+          "written",
+          "at",
+          "the",
+          "bottom",
+          "left",
+          "of",
+          "the",
+          "left",
+          "monitor"
+        ],
+        "flickr_original_url": "https://farm4.staticflickr.com/7623/16786588437_236953906b_o.jpg",
+        "flickr_300k_url": "https://c7.staticflickr.com/8/7623/16786588437_d56bf464fc_z.jpg",
+        "answers": [
+          "der df",
+          "unanswerable",
+          "unanswerable",
+          "unanswerable",
+          "unanswerable",
+          "unanswerable",
+          "der df",
+          "der df",
+          "unanswerable",
+          "der"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "In",
+          "DER",
+          "AGENTE",
+          "DE",
+          "TRAUSITO"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "Which letters are written at the bottom left of the left monitor?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        2,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "DER-DF"
+        ]
+      ],
+      "filtered_resps": [
+        "DER-DF"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.9,
+      "submission": {
+        "question_id": 36751,
+        "answer": "der df"
+      }
+    },
+    {
+      "doc_id": 3,
+      "doc": {
+        "question_id": 36763,
+        "question": "what is the name of the business?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "name",
+          "of",
+          "the",
+          "business"
+        ],
+        "flickr_original_url": "https://c3.staticflickr.com/6/5013/5459194411_acdc0d0513_o.jpg",
+        "flickr_300k_url": "https://c5.staticflickr.com/6/5013/5459194411_c3db6b368c_z.jpg",
+        "answers": [
+          "stem",
+          "stem",
+          "airport business centre",
+          "airport business centre",
+          "airport business centre",
+          "stem",
+          "stem",
+          "stem",
+          "airport business centre",
+          "stem"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "Airpon",
+          "Business",
+          "ess",
+          "Centre",
+          "7",
+          "Plymouth",
+          "stem",
+          "back",
+          "ack@business",
+          "unagroup",
+          "CR",
+          "MOOFU",
+          "crumbrubber",
+          "nagrou"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the name of the business?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        3,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Airport Business Centre"
+        ]
+      ],
+      "filtered_resps": [
+        "Airport Business Centre"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 36763,
+        "answer": "airport business centre"
+      }
+    },
+    {
+      "doc_id": 4,
+      "doc": {
+        "question_id": 36860,
+        "question": "what is the percentage written in the image?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "percentage",
+          "written",
+          "in",
+          "the",
+          "image"
+        ],
+        "flickr_original_url": "https://c6.staticflickr.com/6/5483/11068275793_2d2d3eb389_o.jpg",
+        "flickr_300k_url": "https://c7.staticflickr.com/6/5483/11068275793_f5f6897cb2_z.jpg",
+        "answers": [
+          "000",
+          "0 percent",
+          "000%",
+          "it is 0",
+          "austral",
+          "000",
+          "0%",
+          "0.00%",
+          "0.00%",
+          "0%"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "Reparation",
+          "af",
+          "bilen?",
+          "-kob",
+          "inden",
+          "31/1",
+          "2014",
+          "og",
+          "betal",
+          "forst",
+          "i",
+          "maj",
+          "2014",
+          "Mekonomen",
+          "ilivet",
+          "enklere",
+          "VIgON",
+          "A.O.P.:",
+          "0,00",
+          "%",
+          ".099",
+          "9999"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the percentage written in the image?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        4,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "0, 00%"
+        ]
+      ],
+      "filtered_resps": [
+        "0, 00%"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36860,
+        "answer": "0 00%"
+      }
+    },
+    {
+      "doc_id": 5,
+      "doc": {
+        "question_id": 36880,
+        "question": "what number is this laptop?",
+        "question_tokens": [
+          "what",
+          "number",
+          "is",
+          "this",
+          "laptop"
+        ],
+        "flickr_original_url": "https://farm5.staticflickr.com/3112/3148558283_4c6a3bd862_o.jpg",
+        "flickr_300k_url": "https://c7.staticflickr.com/4/3112/3148558283_96b4ca548a_z.jpg",
+        "answers": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "laptop 1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "dOldv7",
+          "Think",
+          "Twice",
+          "0%"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What number is this laptop?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        5,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "1234567890"
+        ]
+      ],
+      "filtered_resps": [
+        "1234567890"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36880,
+        "answer": "1234567890"
+      }
+    },
+    {
+      "doc_id": 6,
+      "doc": {
+        "question_id": 36887,
+        "question": "what is the number on the ship?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "number",
+          "on",
+          "the",
+          "ship"
+        ],
+        "flickr_original_url": "https://c8.staticflickr.com/3/2067/2358717749_2911c373ab_o.jpg",
+        "flickr_300k_url": "https://c6.staticflickr.com/3/2067/2358717749_a94305398c_z.jpg?zz=1",
+        "answers": [
+          "2 ba 2 1 07",
+          "47",
+          "2ba 2 1 07",
+          "2 ba 2 1 07",
+          "2 ba 2 1 07",
+          "2ba 2 1 07",
+          "2 ba 2 1 07",
+          "unanswerable",
+          "unanswerable",
+          "2ba 2 1 07"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "LASGOL",
+          "GOLONDRINAS",
+          "VISIO",
+          "SUBMARINA",
+          "2'BA-2-1-07"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the number on the ship?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        6,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "2-1-07"
+        ]
+      ],
+      "filtered_resps": [
+        "2-1-07"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36887,
+        "answer": "2 1 07"
+      }
+    },
+    {
+      "doc_id": 7,
+      "doc": {
+        "question_id": 36922,
+        "question": "what is the name of this newspaper?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "name",
+          "of",
+          "this",
+          "newspaper"
+        ],
+        "flickr_original_url": "https://farm6.staticflickr.com/2592/5750303174_8effb59010_o.jpg",
+        "flickr_300k_url": "https://c5.staticflickr.com/3/2592/5750303174_69ca39a298_z.jpg",
+        "answers": [
+          "herald sun",
+          "herald sun",
+          "herald sun",
+          "herald sun",
+          "herald sun",
+          "herald sun",
+          "herald sun",
+          "herald sun",
+          "herald sun",
+          "herald sun"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "L",
+          "DOE",
+          "Sun",
+          "from",
+          "swep",
+          "away",
+          "height",
+          "OUR",
+          "VICTIM",
+          "MR",
+          "CUSTER",
+          "OPEN",
+          "GONUS",
+          "SO",
+          "REE",
+          "REVE",
+          "1677",
+          "UNN",
+          "TVALS",
+          "SO",
+          "JOISH",
+          "UON"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the name of this newspaper?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        7,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Herald Sun"
+        ]
+      ],
+      "filtered_resps": [
+        "Herald Sun"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 36922,
+        "answer": "herald sun"
+      }
+    },
+    {
+      "doc_id": 8,
+      "doc": {
+        "question_id": 36927,
+        "question": "what number is the pitcher?",
+        "question_tokens": [
+          "what",
+          "number",
+          "is",
+          "the",
+          "pitcher"
+        ],
+        "flickr_original_url": "https://c5.staticflickr.com/4/3753/11759626235_5079fc4ac8_o.jpg",
+        "flickr_300k_url": "https://c4.staticflickr.com/4/3753/11759626235_c0ab37ebd7_z.jpg",
+        "answers": [
+          "23",
+          "23",
+          "23",
+          "23",
+          "chevysxsw",
+          "23",
+          "23",
+          "23",
+          "23",
+          "23"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "LONGINES",
+          "SHERS",
+          "Gospling",
+          "RICHFIELD",
+          "GALLS4THE",
+          "GA",
+          "THE"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What number is the pitcher?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        8,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "11"
+        ]
+      ],
+      "filtered_resps": [
+        "11"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36927,
+        "answer": "11"
+      }
+    },
+    {
+      "doc_id": 9,
+      "doc": {
+        "question_id": 36965,
+        "question": "what country is miss universe from?",
+        "question_tokens": [
+          "what",
+          "country",
+          "is",
+          "miss",
+          "universe",
+          "from"
+        ],
+        "flickr_original_url": "https://c1.staticflickr.com/6/5109/5619908409_ef5f30c6db_o.jpg",
+        "flickr_300k_url": "https://c6.staticflickr.com/6/5109/5619908409_7d4392f0e1_z.jpg",
+        "answers": [
+          "canada",
+          "canada",
+          "canada",
+          "canada",
+          "canada",
+          "brazil",
+          "canada",
+          "unanswerable",
+          "unanswerable",
+          "answering does not require reading text in image"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "ORGE",
+          "MEJIA",
+          "2011",
+          "WWW.MEJIAPERALTA.COM",
+          "HoLLI",
+          "ST",
+          "Hss",
+          "LNEE"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What country is miss universe from?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        9,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Cuba"
+        ]
+      ],
+      "filtered_resps": [
+        "Cuba"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36965,
+        "answer": "cuba"
+      }
+    },
+    {
+      "doc_id": 10,
+      "doc": {
+        "question_id": 36978,
+        "question": "what company name is advertised in the background?",
+        "question_tokens": [
+          "what",
+          "company",
+          "name",
+          "is",
+          "advertised",
+          "in",
+          "the",
+          "background"
+        ],
+        "flickr_original_url": "https://farm5.staticflickr.com/3086/2474830194_e8983fbfee_o.jpg",
+        "flickr_300k_url": "https://c8.staticflickr.com/4/3086/2474830194_bd586f438d_z.jpg?zz=1",
+        "answers": [
+          "oldies",
+          "granger",
+          "grander",
+          "granger",
+          "granger",
+          "granger",
+          "oldies lugnuts",
+          "granger",
+          "grangers",
+          "granger"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "morrow's",
+          "Prever.",
+          "LDIES",
+          "GrangE",
+          "LUGNUTS",
+          "BA"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What company name is advertised in the background?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        10,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Gang"
+        ]
+      ],
+      "filtered_resps": [
+        "Gang"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36978,
+        "answer": "gang"
+      }
+    },
+    {
+      "doc_id": 11,
+      "doc": {
+        "question_id": 37028,
+        "question": "how much of this product is natural?",
+        "question_tokens": [
+          "how",
+          "much",
+          "of",
+          "this",
+          "product",
+          "is",
+          "natural"
+        ],
+        "flickr_original_url": "https://c3.staticflickr.com/6/5112/5886411250_0b2ea4bd2c_o.jpg",
+        "flickr_300k_url": "https://c4.staticflickr.com/6/5112/5886411250_1548a489b2_z.jpg",
+        "answers": [
+          "100%",
+          "100",
+          "100%",
+          "100%",
+          "100%",
+          "100%",
+          "100%",
+          "100%",
+          "100%",
+          "hne 64in"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "ERROT",
+          "ENVELHECIDA",
+          "EM",
+          "CARPTT",
+          "DE",
+          "CARVALHO",
+          ".vol",
+          "voI",
+          "00",
+          "%",
+          "750",
+          "W.W.",
+          "ach",
+          "ATURAL",
+          "caserrote.com.b",
+          "com",
+          "U"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "How much of this product is natural?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        11,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "100%"
+        ]
+      ],
+      "filtered_resps": [
+        "100%"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 37028,
+        "answer": "100%"
+      }
+    },
+    {
+      "doc_id": 12,
+      "doc": {
+        "question_id": 37075,
+        "question": "what is being advertised in the background?",
+        "question_tokens": [
+          "what",
+          "is",
+          "being",
+          "advertised",
+          "in",
+          "the",
+          "background"
+        ],
+        "flickr_original_url": "https://farm4.staticflickr.com/3671/9073502966_12427f1441_o.jpg",
+        "flickr_300k_url": "https://c7.staticflickr.com/4/3671/9073502966_5bcd692cbc_z.jpg",
+        "answers": [
+          "expedia",
+          "expedia",
+          "expedia",
+          "expedia",
+          "expedia",
+          "expediaca",
+          "expedia",
+          "expedia",
+          "expedia",
+          "expedia"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "Expe",
+          "aca",
+          "AYS"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is being advertised in the background?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        12,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Expedition Canada"
+        ]
+      ],
+      "filtered_resps": [
+        "Expedition Canada"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 37075,
+        "answer": "expedition canada"
+      }
+    },
+    {
+      "doc_id": 13,
+      "doc": {
+        "question_id": 37080,
+        "question": "what does the boat say printed on the side of it?",
+        "question_tokens": [
+          "what",
+          "does",
+          "the",
+          "boat",
+          "say",
+          "printed",
+          "on",
+          "the",
+          "side",
+          "of",
+          "it"
+        ],
+        "flickr_original_url": "https://farm1.staticflickr.com/91/242682326_9b76a90830_o.jpg",
+        "flickr_300k_url": "https://c4.staticflickr.com/1/91/242682326_9b76a90830_z.jpg",
+        "answers": [
+          "left",
+          "desert belle",
+          "deser belle",
+          "desert belle",
+          "desert belle",
+          "desert belle",
+          "deser belle",
+          "desert belle",
+          "deser belle",
+          "desert belle"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "DESE",
+          "BELLE",
+          "E"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What does the boat say printed on the side of it?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        13,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Deser Belle"
+        ]
+      ],
+      "filtered_resps": [
+        "Deser Belle"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.9,
+      "submission": {
+        "question_id": 37080,
+        "answer": "deser belle"
+      }
+    },
+    {
+      "doc_id": 14,
+      "doc": {
+        "question_id": 37127,
+        "question": "whats the mans name displayed on the giant billboard display?",
+        "question_tokens": [
+          "whats",
+          "the",
+          "mans",
+          "name",
+          "displayed",
+          "on",
+          "the",
+          "giant",
+          "billboard",
+          "display"
+        ],
+        "flickr_original_url": "https://c7.staticflickr.com/7/6188/6138998070_bb4d8898ce_o.jpg",
+        "flickr_300k_url": "https://c1.staticflickr.com/7/6188/6138998070_1e313ecb58_z.jpg",
+        "answers": [
+          "jose constanza",
+          "jose constanza",
+          "your presence is requested at suvanto",
+          "jose constanza",
+          "jose contanza",
+          "jose constanza",
+          "jose constanza",
+          "jose constanza",
+          "jose constanza",
+          "jose constanza"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "JUSE",
+          "CO",
+          "BOINY",
+          "4",
+          "TIEEION",
+          "TOAP",
+          "weya",
+          "#17",
+          "--VD",
+          "29/",
+          "HOLLIDAY",
+          "299",
+          "BATB:",
+          "Left",
+          "RF",
+          "BERKMAN",
+          "A",
+          "AvG",
+          ".324",
+          "HT:5",
+          ".286",
+          "286",
+          "WT:",
+          "150",
+          "THROWS:",
+          "Left",
+          "FREESE",
+          "298",
+          "BALL",
+          "2",
+          "SCHUMAKER",
+          "294",
+          "V8.",
+          "LHP",
+          "(2011)",
+          "MOLINA",
+          "290",
+          "RZEPCZYNSKI000",
+          "AVG",
+          "HR",
+          "RBI",
+          "OBP",
+          ".405",
+          "0",
+          "6",
+          "425",
+          "Bra",
+          "BEST",
+          "17",
+          "Jose",
+          "Constanza",
+          "BUY",
+          "23456789",
+          "3",
+          "LOB",
+          "DB",
+          "ATL",
+          "26914",
+          "20",
+          "24"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "Whats the mans name displayed on the giant billboard display?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        14,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Jose Constanta"
+        ]
+      ],
+      "filtered_resps": [
+        "Jose Constanta"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 37127,
+        "answer": "jose constanta"
+      }
+    },
+    {
+      "doc_id": 15,
+      "doc": {
+        "question_id": 37142,
+        "question": "what number is pn the bottom of the right page?",
+        "question_tokens": [
+          "what",
+          "number",
+          "is",
+          "pn",
+          "the",
+          "bottom",
+          "of",
+          "the",
+          "right",
+          "page"
+        ],
+        "flickr_original_url": "https://farm8.staticflickr.com/7068/14070033052_a848b13b1b_o.jpg",
+        "flickr_300k_url": "https://c6.staticflickr.com/8/7068/14070033052_58fe5e81b6_z.jpg",
+        "answers": [
+          "9497",
+          "9497",
+          "9497",
+          "9497",
+          "9497",
+          "9497",
+          "9497",
+          "9497",
+          "9497",
+          "9497"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "BIBLIOGRAPHIE",
+          "CE",
+          "LIVRE",
+          "Eutreade",
+          "GilbertCesbron",
+          "Innocents",
+          "premiele",
+          "Club",
+          "editeurs,",
+          "Souveraine",
+          "le20arril",
+          "Traduit",
+          "Cimprimerie",
+          "docteur",
+          "d'Asignon",
+          "1/Chasseur",
+          "photographin",
+          "/roman",
+          "appelle.u",
+          "edition",
+          "souscription",
+          "exemplaires",
+          "numerole",
+          "dela",
+          "destines",
+          "ezemplaires",
+          "EXEMPLAIRE",
+          "9497"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What number is pn the bottom of the right page?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        15,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "9497"
+        ]
+      ],
+      "filtered_resps": [
+        "9497"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 37142,
+        "answer": "9497"
+      }
+    },
+    {
+      "doc_id": 16,
+      "doc": {
+        "question_id": 37163,
+        "question": "what number does the smaller arrow point to?",
+        "question_tokens": [
+          "what",
+          "number",
+          "does",
+          "the",
+          "smaller",
+          "arrow",
+          "point",
+          "to"
+        ],
+        "flickr_original_url": "https://c6.staticflickr.com/9/8508/8470286027_193fd2b8df_o.jpg",
+        "flickr_300k_url": "https://c2.staticflickr.com/9/8508/8470286027_ff4015a7e1_z.jpg",
+        "answers": [
+          "75",
+          "75",
+          "1020",
+          "1020",
+          "11",
+          "1020",
+          "1020",
+          "76.5",
+          "75",
+          "74"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "Rormali",
+          "FOT",
+          "CT",
+          "&",
+          "10",
+          "Genia"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What number does the smaller arrow point to?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        16,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "16"
+        ]
+      ],
+      "filtered_resps": [
+        "16"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 37163,
+        "answer": "16"
+      }
+    },
+    {
+      "doc_id": 17,
+      "doc": {
+        "question_id": 37171,
+        "question": "what the title of the purple book?",
+        "question_tokens": [
+          "what",
+          "the",
+          "title",
+          "of",
+          "the",
+          "purple",
+          "book"
+        ],
+        "flickr_original_url": "https://c5.staticflickr.com/4/3032/3033678003_9a26b4c030_o.jpg",
+        "flickr_300k_url": "https://c7.staticflickr.com/4/3032/3033678003_cdb4b73912_z.jpg",
+        "answers": [
+          "la creators dvd",
+          "la creators dvd",
+          "la creators dvd vol 1",
+          "la creators dvd vol 1",
+          "la creators dvd vol 1",
+          "la creators dvd vol 1",
+          "la creators dvd vol.1",
+          "la creators dvd vol 1",
+          "la creators",
+          "la creators"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "TMM",
+          "003378W03",
+          "MEN",
+          "TERLE",
+          "000",
+          "SyOIV38",
+          "057",
+          "ana",
+          "\"ON",
+          "Be",
+          "OROZCO",
+          "EI",
+          "ABary"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What the title of the purple book?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        17,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Orozco"
+        ]
+      ],
+      "filtered_resps": [
+        "Orozco"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 37171,
+        "answer": "orozco"
+      }
+    },
+    {
+      "doc_id": 18,
+      "doc": {
+        "question_id": 37204,
+        "question": "who makes the premium malts beer?",
+        "question_tokens": [
+          "who",
+          "makes",
+          "the",
+          "premium",
+          "malts",
+          "beer"
+        ],
+        "flickr_original_url": "https://c2.staticflickr.com/4/3737/9934266874_7be3de972f_o.jpg",
+        "flickr_300k_url": "https://c2.staticflickr.com/4/3737/9934266874_8f8bee330e_z.jpg",
+        "answers": [
+          "suntory",
+          "suntory",
+          "suntory",
+          "suntory",
+          "suntory",
+          "suntory",
+          "suntory",
+          "suntory",
+          "suntory",
+          "suntory"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "PnHOrY",
+          "TUEOF57",
+          "THET",
+          "217",
+          "217mte",
+          "280",
+          "FNOLEITIILE",
+          "SUnT",
+          "SUntoRY",
+          "SUntORY",
+          "SUntoRY",
+          "PREM",
+          "MALNUM",
+          "P",
+          "PREMIUM",
+          "REMIUM",
+          "The",
+          "The",
+          "MALT'S",
+          "MALT'S",
+          "00%#",
+          "IALTS",
+          "*6*",
+          "100%#",
+          "SUnTORY",
+          "DEMIUM",
+          "HALT'S",
+          "SUNTORY",
+          "o7L",
+          "PREMIUM",
+          "MALT'S",
+          "VATUE",
+          "507Ld",
+          "Do7VSK",
+          "NOLETA",
+          "FOLETA",
+          "ThaO",
+          "haco",
+          "Caai",
+          "0eltla",
+          "New",
+          "SINCEINT*",
+          "1",
+          "YEBISU",
+          "APPORO",
+          "DRO",
+          "hi"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "Who makes the premium malts beer?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        18,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Suntory"
+        ]
+      ],
+      "filtered_resps": [
+        "Suntory"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 37204,
+        "answer": "suntory"
+      }
+    },
+    {
+      "doc_id": 19,
+      "doc": {
+        "question_id": 37217,
+        "question": "how many fluid ounces is in each bottle?",
+        "question_tokens": [
+          "how",
+          "many",
+          "fluid",
+          "ounces",
+          "is",
+          "in",
+          "each",
+          "bottle"
+        ],
+        "flickr_original_url": "https://c1.staticflickr.com/6/5118/14483242226_dda5b12022_o.jpg",
+        "flickr_300k_url": "https://c1.staticflickr.com/6/5118/14483242226_cd9e90e1d5_z.jpg",
+        "answers": [
+          "23.7",
+          "23.7",
+          "23.7",
+          "7.2",
+          "23.7",
+          "23",
+          "23.7 fluid ounces",
+          "23.7",
+          "23.7",
+          "20 oz of water"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "B",
+          "jeN",
+          "ajeM",
+          "water.",
+          "NUTM",
+          "Roe",
+          "ME",
+          "MA",
+          "PRE",
+          "MEE",
+          "Grall",
+          "PhaE",
+          "aAA",
+          "ALOZ",
+          "PEORIN",
+          "223FLOZOZZRD",
+          "T26R77RD"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "How many fluid ounces is in each bottle?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        19,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "16"
+        ]
+      ],
+      "filtered_resps": [
+        "16"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 37217,
+        "answer": "16"
+      }
+    },
+    {
+      "doc_id": 20,
+      "doc": {
+        "question_id": 37232,
+        "question": "what does it say next to the microphone?",
+        "question_tokens": [
+          "what",
+          "does",
+          "it",
+          "say",
+          "next",
+          "to",
+          "the",
+          "microphone"
+        ],
+        "flickr_original_url": "https://c6.staticflickr.com/7/6055/6270745292_ea3714e2c7_o.jpg",
+        "flickr_300k_url": "https://c3.staticflickr.com/7/6055/6270745292_1b22ba8e9e_z.jpg",
+        "answers": [
+          "voice recorder",
+          "voice recorder",
+          "voice recorder",
+          "voice recorder",
+          "voice recorder",
+          "voice recorder",
+          "voice recorder",
+          "voice recorder",
+          "voice recorder",
+          "voice recorder"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "Rh22",
+          "0",
+          "PM",
+          "3:37",
+          "LO",
+          "settings",
+          "applications",
+          "Apps",
+          "JapJoJaJ",
+          "Application",
+          "Default",
+          "Messaging",
+          "Videos",
+          "Log",
+          "Positioning",
+          "Map",
+          "Voice",
+          "eJawe)",
+          "A"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What does it say next to the microphone?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        20,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Camera."
+        ]
+      ],
+      "filtered_resps": [
+        "Camera."
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 37232,
+        "answer": "camera"
+      }
+    },
+    {
+      "doc_id": 21,
+      "doc": {
+        "question_id": 37301,
+        "question": "what is the top button?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "top",
+          "button"
+        ],
+        "flickr_original_url": "https://farm5.staticflickr.com/8089/8371281205_50c8532c27_o.jpg",
+        "flickr_300k_url": "https://c1.staticflickr.com/9/8089/8371281205_5ff398d30f_z.jpg",
+        "answers": [
+          "",
+          "|",
+          "enter",
+          "enter",
+          "enter",
+          "|",
+          "enter",
+          "enter",
+          "beaner 's coffee",
+          "unanswerable"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "{",
+          "]}",
+          "}",
+          "11",
+          "1\"",
+          "Enter",
+          "Shift"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the top button?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        21,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Enter"
+        ]
+      ],
+      "filtered_resps": [
+        "Enter"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 37301,
+        "answer": "enter"
+      }
+    },
+    {
+      "doc_id": 22,
+      "doc": {
+        "question_id": 37348,
+        "question": "what is the only way out?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "only",
+          "way",
+          "out"
+        ],
+        "flickr_original_url": "https://farm3.staticflickr.com/7177/14099087592_953fc0ded7_o.jpg",
+        "flickr_300k_url": "https://c1.staticflickr.com/8/7177/14099087592_6b6e7e46d4_z.jpg",
+        "answers": [
+          "down",
+          "down",
+          "down",
+          "is down",
+          "down",
+          "down",
+          "down",
+          "as above so below",
+          "down",
+          "down"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "ONLY",
+          "WAY",
+          "OUT",
+          "DOWN.",
+          "AS",
+          "ABOVE",
+          "BELOW",
+          "GLEGENDARY",
+          "ENINERS",
+          "COMING_SOON",
+          "SOON"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the only way out?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        22,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Down"
+        ]
+      ],
+      "filtered_resps": [
+        "Down"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 37348,
+        "answer": "down"
+      }
+    },
+    {
+      "doc_id": 23,
+      "doc": {
+        "question_id": 37422,
+        "question": "what key has letters in a blue box?",
+        "question_tokens": [
+          "what",
+          "key",
+          "has",
+          "letters",
+          "in",
+          "a",
+          "blue",
+          "box"
+        ],
+        "flickr_original_url": "https://c4.staticflickr.com/9/8163/7708592606_7f835018ba_o.jpg",
+        "flickr_300k_url": "https://c7.staticflickr.com/9/8163/7708592606_ab642f6904_z.jpg",
+        "answers": [
+          "not question",
+          "fn",
+          "fn",
+          "fn",
+          "fn",
+          "fn",
+          "fn",
+          "top",
+          "fn",
+          "fn"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "F10",
+          "F11",
+          "Backspace",
+          "Enter",
+          "7",
+          "M",
+          "Shift",
+          "P",
+          "Alt",
+          "Gr",
+          "FN",
+          "Ctrl"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What key has letters in a blue box?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        23,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Enter"
+        ]
+      ],
+      "filtered_resps": [
+        "Enter"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 37422,
+        "answer": "enter"
+      }
+    },
+    {
+      "doc_id": 24,
+      "doc": {
+        "question_id": 37444,
+        "question": "what number is on the person that has the ball?",
+        "question_tokens": [
+          "what",
+          "number",
+          "is",
+          "on",
+          "the",
+          "person",
+          "that",
+          "has",
+          "the",
+          "ball"
+        ],
+        "flickr_original_url": "https://c7.staticflickr.com/3/2923/14530078999_82362c3f3d_o.jpg",
+        "flickr_300k_url": "https://c6.staticflickr.com/3/2923/14530078999_541b501306_z.jpg",
+        "answers": [
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "ladies shower room"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "U",
+          "Street.con",
+          "INGeRS",
+          "11",
+          "T",
+          "Atletl",
+          "Q",
+          "Stret.com",
+          "INGERS",
+          "9",
+          "5"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What number is on the person that has the ball?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        24,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "9"
+        ]
+      ],
+      "filtered_resps": [
+        "9"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 37444,
+        "answer": "9"
+      }
+    },
+    {
+      "doc_id": 25,
+      "doc": {
+        "question_id": 37503,
+        "question": "what is the one of the keys shown here?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "one",
+          "of",
+          "the",
+          "keys",
+          "shown",
+          "here"
+        ],
+        "flickr_original_url": "https://c2.staticflickr.com/8/7422/9468927282_4bfe2f422b_o.jpg",
+        "flickr_300k_url": "https://c3.staticflickr.com/8/7422/9468927282_05094b9cc4_z.jpg",
+        "answers": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "key",
+          "",
+          "",
+          ""
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "?",
+          "©Lco"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the one of the keys shown here?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        25,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Enter"
+        ]
+      ],
+      "filtered_resps": [
+        "Enter"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 37503,
+        "answer": "enter"
+      }
+    },
+    {
+      "doc_id": 26,
+      "doc": {
+        "question_id": 37510,
+        "question": "is this parking meter broken?",
+        "question_tokens": [
+          "is",
+          "this",
+          "parking",
+          "meter",
+          "broken"
+        ],
+        "flickr_original_url": "https://c4.staticflickr.com/1/91/272588054_e2f94de0c4_o.jpg",
+        "flickr_300k_url": "https://c3.staticflickr.com/1/91/272588054_e2f94de0c4_z.jpg",
+        "answers": [
+          "no",
+          "answering does not require reading text in image",
+          "no",
+          "unanswerable",
+          "unanswerable",
+          "answering does not require reading text in image",
+          "answering does not require reading text in image",
+          "no",
+          "yes",
+          "unanswerable"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "3MIN,",
+          "15MIN.FC",
+          "S"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "Is this parking meter broken?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        26,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Yes, it appears to be broken."
+        ]
+      ],
+      "filtered_resps": [
+        "Yes, it appears to be broken."
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 37510,
+        "answer": "yes it appears to be broken"
+      }
+    },
+    {
+      "doc_id": 27,
+      "doc": {
+        "question_id": 37639,
+        "question": "what team is the jersey from?",
+        "question_tokens": [
+          "what",
+          "team",
+          "is",
+          "the",
+          "jersey",
+          "from"
+        ],
+        "flickr_original_url": "https://c1.staticflickr.com/3/2840/13449663185_f256b15709_o.jpg",
+        "flickr_300k_url": "https://c1.staticflickr.com/3/2840/13449663185_36ece0c6d6_z.jpg",
+        "answers": [
+          "sturbunks",
+          "fairbanks",
+          "fairbanks",
+          "arbinks",
+          "furbanks",
+          "unanswerable",
+          "fairbanks",
+          "ice dogs",
+          "unanswerable",
+          "unanswerable"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "Hel",
+          "SC",
+          "RBNKS",
+          "5",
+          "5"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What team is the jersey from?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        27,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Bucks"
+        ]
+      ],
+      "filtered_resps": [
+        "Bucks"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 37639,
+        "answer": "bucks"
+      }
+    },
+    {
+      "doc_id": 28,
+      "doc": {
+        "question_id": 37692,
+        "question": "what place does ths ad direct you to?",
+        "question_tokens": [
+          "what",
+          "place",
+          "does",
+          "ths",
+          "ad",
+          "direct",
+          "you",
+          "to"
+        ],
+        "flickr_original_url": "https://c2.staticflickr.com/6/5231/5856911429_163e495a46_o.jpg",
+        "flickr_300k_url": "https://c1.staticflickr.com/6/5231/5856911429_7f16af1fd7_z.jpg",
+        "answers": [
+          "nearest recruiting office",
+          "nearest recruiting offfice",
+          "nearest recruiting office",
+          "nearest recruiting office",
+          "nearest recruiting office",
+          "nearest recruiting office",
+          "recruiting office",
+          "recruiting office",
+          "nearest recruiting office",
+          "nearest recruiting office"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          ".i",
+          "1T",
+          "TIME,",
+          "E",
+          "SOE",
+          "TE",
+          "HIL",
+          "MON",
+          "THE",
+          "ELASN",
+          "SI",
+          "PLACE",
+          "IS",
+          "MO",
+          "n0A",
+          "THE",
+          "ROE",
+          "TH",
+          "AND"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What place does ths ad direct you to?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        28,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Recruiting office"
+        ]
+      ],
+      "filtered_resps": [
+        "Recruiting office"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.6,
+      "submission": {
+        "question_id": 37692,
+        "answer": "recruiting office"
+      }
+    },
+    {
+      "doc_id": 29,
+      "doc": {
+        "question_id": 37698,
+        "question": "what does it say in the very bottom left of the picture?",
+        "question_tokens": [
+          "what",
+          "does",
+          "it",
+          "say",
+          "in",
+          "the",
+          "very",
+          "bottom",
+          "left",
+          "of",
+          "the",
+          "picture"
+        ],
+        "flickr_original_url": "https://c7.staticflickr.com/2/1200/4611441776_be12856b0b_o.jpg",
+        "flickr_300k_url": "https://c1.staticflickr.com/2/1200/4611441776_b2df7a211f_z.jpg",
+        "answers": [
+          "stellay do",
+          "stellay do",
+          "stellay do",
+          "stellay do",
+          "stellay do",
+          "stellayodo",
+          "stellyodo",
+          "stellayodo",
+          "stellayodo",
+          "stellay do"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "adidas",
+          "JABULANI",
+          "S",
+          "stellayoda"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What does it say in the very bottom left of the picture?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        29,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Stellay 00 do"
+        ]
+      ],
+      "filtered_resps": [
+        "Stellay 00 do"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 37698,
+        "answer": "stellay 00 do"
+      }
+    },
+    {
+      "doc_id": 30,
+      "doc": {
+        "question_id": 37756,
+        "question": "does the parking has more space?",
+        "question_tokens": [
+          "does",
+          "the",
+          "parking",
+          "has",
+          "more",
+          "space"
+        ],
+        "flickr_original_url": "https://farm5.staticflickr.com/8520/8498392241_2beb4a410e_o.jpg",
+        "flickr_300k_url": "https://c5.staticflickr.com/9/8520/8498392241_ea3de71021_z.jpg",
+        "answers": [
+          "yes",
+          "answering does not require reading text in image",
+          "unanswerable",
+          "answering does not require reading text in image",
+          "unanswerable",
+          "answering does not require reading text in image",
+          "unanswerable",
+          "yes",
+          "answering does not require reading text in image",
+          "yes"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "88",
+          "88",
+          "88",
+          "88",
+          ":",
+          "88",
+          "8A",
+          "88",
+          "80",
+          "88",
+          "88",
+          "88",
+          "8G",
+          "88",
+          "99",
+          "9E",
+          "88",
+          "80",
+          "89",
+          "8R",
+          "HN",
+          "BE",
+          "98",
+          "98",
+          "99",
+          "9",
+          "88",
+          "88",
+          "aR",
+          "88",
+          "9",
+          "AA",
+          "88",
+          "22",
+          "99",
+          "80",
+          "RE",
+          "08",
+          "0.8",
+          "8.8",
+          "8.0",
+          "DE",
+          "KINI"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "Does the parking has more space?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        30,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "yes"
+        ]
+      ],
+      "filtered_resps": [
+        "yes"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.9,
+      "submission": {
+        "question_id": 37756,
+        "answer": "yes"
+      }
+    },
+    {
+      "doc_id": 31,
+      "doc": {
+        "question_id": 37883,
+        "question": "what is the number on the last player in blue?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "number",
+          "on",
+          "the",
+          "last",
+          "player",
+          "in",
+          "blue"
+        ],
+        "flickr_original_url": "https://c1.staticflickr.com/1/14/16907461_f32d60360f_o.jpg",
+        "flickr_300k_url": "https://c4.staticflickr.com/1/14/16907461_f32d60360f_z.jpg?zz=1",
+        "answers": [
+          "19",
+          "19",
+          "19",
+          "19",
+          "19",
+          "19",
+          "19",
+          "boston mass",
+          "19",
+          "19"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "CORNER",
+          "PICKS"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the number on the last player in blue?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        31,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "20"
+        ]
+      ],
+      "filtered_resps": [
+        "20"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 37883,
+        "answer": "20"
+      }
+    },
+    {
+      "doc_id": 32,
+      "doc": {
+        "question_id": 37911,
+        "question": "who is the author?",
+        "question_tokens": [
+          "who",
+          "is",
+          "the",
+          "author"
+        ],
+        "flickr_original_url": "https://c5.staticflickr.com/8/7308/15739314793_e94c95e91d_o.jpg",
+        "flickr_300k_url": "https://c1.staticflickr.com/8/7308/15739314793_f2765908bf_z.jpg",
+        "answers": [
+          "elie wiesel",
+          "elie wiesel",
+          "elie wiesel",
+          "elie wiesel",
+          "elie wiesel",
+          "elie wiesel",
+          "eli wiesel",
+          "elie wiesel",
+          "elie wiesel",
+          "elie winsel"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "One",
+          "person",
+          "of",
+          "integrity",
+          "canmake",
+          "diference",
+          "Elie",
+          "Wiesel,",
+          "author,",
+          "Holocaustsurvivor.and",
+          "Vabel",
+          "Pence",
+          "Prize",
+          "Laureate"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "Who is the author?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        32,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Elie Wessel, author, Holocaust survivor, and Nobel Peace Prize Laureate."
+        ]
+      ],
+      "filtered_resps": [
+        "Elie Wessel, author, Holocaust survivor, and Nobel Peace Prize Laureate."
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 37911,
+        "answer": "elie wessel author holocaust survivor and nobel peace prize laureate"
+      }
+    },
+    {
+      "doc_id": 33,
+      "doc": {
+        "question_id": 37925,
+        "question": "what, that is not common knowledge, is located in the pamphlet?",
+        "question_tokens": [
+          "what",
+          "that",
+          "is",
+          "not",
+          "common",
+          "knowledge",
+          "is",
+          "located",
+          "in",
+          "the",
+          "pamphlet"
+        ],
+        "flickr_original_url": "https://c7.staticflickr.com/4/3017/2542305603_42fb63c07c_o.jpg",
+        "flickr_300k_url": "https://c2.staticflickr.com/4/3017/2542305603_c897903737_z.jpg?zz=1",
+        "answers": [
+          "vote",
+          "oregon primary election",
+          "answering does not require reading text in image",
+          "oregon primary election",
+          "mail ballot",
+          "oregon primary election",
+          "how to vote by mail",
+          "voters pamphlet",
+          "voter information",
+          "unanswerable"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "Voters'",
+          "Pamphlet",
+          "Paimphiet",
+          "Election",
+          "Primary",
+          "2008",
+          "Oregon",
+          "May2",
+          "Oregan",
+          "20,",
+          "thck",
+          "Vos!"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What, that is not common knowledge, is located in the pamphlet?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        33,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Voters' Pamphlet"
+        ]
+      ],
+      "filtered_resps": [
+        "Voters' Pamphlet"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 37925,
+        "answer": "voters' pamphlet"
+      }
+    },
+    {
+      "doc_id": 34,
+      "doc": {
+        "question_id": 38005,
+        "question": "what is the name of this magazine?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "name",
+          "of",
+          "this",
+          "magazine"
+        ],
+        "flickr_original_url": "https://c4.staticflickr.com/4/3406/3489572804_260f06b6c4_o.jpg",
+        "flickr_300k_url": "https://c1.staticflickr.com/4/3406/3489572804_0a46fb3470_z.jpg",
+        "answers": [
+          "edge",
+          "edge",
+          "edge",
+          "edge",
+          "edge",
+          "edge",
+          "legend of zedla",
+          "edge",
+          "stop",
+          "edge"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "FUTURE",
+          "INTERACTIVE",
+          "NTERTAINMENT",
+          "KEDITION",
+          "CHRISTMAS",
+          "EDGE",
+          "PLRYSTATION",
+          "NINTENDO",
+          "LEGEND",
+          "OF",
+          "ZELDA",
+          "64",
+          "WORTH",
+          "ITS",
+          "WAIT",
+          "IN",
+          "GOLD",
+          "POCKET",
+          "TTLECHIPS",
+          "GAME",
+          "COLOR",
+          "STARTS",
+          "AND",
+          "THE",
+          "BEAT",
+          "GOES",
+          "ON...",
+          "ACTION",
+          "GAMES",
+          "THEMIX",
+          "REVIEWED:",
+          "TOMB",
+          "RAIDER",
+          "TOCA",
+          "POPULOUS:",
+          "BEGINNING",
+          "HALF-LIFE",
+          "PLUS:",
+          "GRANDIA",
+          "LANDERS",
+          "BUGGY",
+          "HEAT",
+          "AERO",
+          "DANCING",
+          "FORCE",
+          "HILL",
+          "Tulure",
+          "FINAL",
+          "FANTASY",
+          "VilI",
+          "JUMPINGFLASH",
+          "771350",
+          "159014"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the name of this magazine?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        34,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Edge"
+        ]
+      ],
+      "filtered_resps": [
+        "Edge"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 38005,
+        "answer": "edge"
+      }
+    },
+    {
+      "doc_id": 35,
+      "doc": {
+        "question_id": 38052,
+        "question": "what is the date on the postcard on the top right?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "date",
+          "on",
+          "the",
+          "postcard",
+          "on",
+          "the",
+          "top",
+          "right"
+        ],
+        "flickr_original_url": "https://farm6.staticflickr.com/5516/10845485313_09e9bcf4e0_o.jpg",
+        "flickr_300k_url": "https://c2.staticflickr.com/6/5516/10845485313_42557372f2_z.jpg",
+        "answers": [
+          "10 6 70",
+          "10 6 1970",
+          "10 6 1970",
+          "10 6 1970",
+          "10 6 1970",
+          "10 6 70",
+          "10.6.70",
+          "10 6 1970",
+          "unanswerable",
+          "10 6 1970"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "-Truyon",
+          "Thio",
+          "HUE",
+          "20d",
+          "lat-Nam",
+          "2d",
+          "VIET",
+          "CONNKR",
+          "ET-AIMCONG-",
+          "10.6.70",
+          "IETNAM",
+          "FUNEUNTDS",
+          "NGAYDAUTIER",
+          "SAIGON",
+          "BUU-CHINH",
+          "970",
+          "AI-THIET",
+          "GIA-CU",
+          "TAI-THIET",
+          "KHUG",
+          "BUCHINE",
+          "zone'habitation",
+          "habitation",
+          "VIET-NAMCONG-HO",
+          "ET-HAMCONGH",
+          "COVER"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the date on the postcard on the top right?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        35,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "10-6-70"
+        ]
+      ],
+      "filtered_resps": [
+        "10-6-70"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.6,
+      "submission": {
+        "question_id": 38052,
+        "answer": "10 6 70"
+      }
+    },
+    {
+      "doc_id": 36,
+      "doc": {
+        "question_id": 38070,
+        "question": "what is the brand of phone?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "brand",
+          "of",
+          "phone"
+        ],
+        "flickr_original_url": "https://c4.staticflickr.com/9/8265/8617736299_caeb4feb88_o.jpg",
+        "flickr_300k_url": "https://c2.staticflickr.com/9/8265/8617736299_2650c6422d_z.jpg",
+        "answers": [
+          "htc",
+          "htc",
+          "htc",
+          "htc",
+          "htc",
+          "htc",
+          "htc",
+          "htc",
+          "htc",
+          "htc"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "T",
+          "hTc",
+          "alt",
+          "B",
+          "V",
+          "&",
+          "cmd"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the brand of phone?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        36,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "HTC"
+        ]
+      ],
+      "filtered_resps": [
+        "HTC"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 38070,
+        "answer": "htc"
+      }
+    },
+    {
+      "doc_id": 37,
+      "doc": {
+        "question_id": 38117,
+        "question": "what year was this coin minted?",
+        "question_tokens": [
+          "what",
+          "year",
+          "was",
+          "this",
+          "coin",
+          "minted"
+        ],
+        "flickr_original_url": "https://farm1.staticflickr.com/2724/4348227567_2e4cef6a08_o.jpg",
+        "flickr_300k_url": "https://c1.staticflickr.com/3/2724/4348227567_10f27810b6_z.jpg",
+        "answers": [
+          "2008",
+          "2002",
+          "2008",
+          "2000",
+          "2008",
+          "2008",
+          "2008",
+          "2000",
+          "2008",
+          "2008"
+        ],
+        "set_name": "val",
+        "ocr_tokens": []
+      },
+      "target": "answer",
+      "arguments": [
+        "What year was this coin minted?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        37,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "1966"
+        ]
+      ],
+      "filtered_resps": [
+        "1966"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 38117,
+        "answer": "1966"
+      }
+    },
+    {
+      "doc_id": 38,
+      "doc": {
+        "question_id": 38141,
+        "question": "yes, the sale sign is here?",
+        "question_tokens": [
+          "yes",
+          "the",
+          "sale",
+          "sign",
+          "is",
+          "here"
+        ],
+        "flickr_original_url": "https://farm8.staticflickr.com/2454/3831446533_176bb46460_o.jpg",
+        "flickr_300k_url": "https://c1.staticflickr.com/3/2454/3831446533_eba06bbcc6_z.jpg",
+        "answers": [
+          "not question",
+          "not question",
+          "not question",
+          "not question",
+          "no",
+          "no",
+          "no signs are presented on picture",
+          "no",
+          "no",
+          "unanswerable"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "TV-PG"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "Yes, the sale sign is here?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        38,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "No"
+        ]
+      ],
+      "filtered_resps": [
+        "No"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 38141,
+        "answer": "no"
+      }
+    },
+    {
+      "doc_id": 39,
+      "doc": {
+        "question_id": 38176,
+        "question": "what is the number of the plate?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "number",
+          "of",
+          "the",
+          "plate"
+        ],
+        "flickr_original_url": "https://c8.staticflickr.com/1/178/418209768_9812602dee_o.jpg",
+        "flickr_300k_url": "https://c5.staticflickr.com/1/178/418209768_81cc4d0f73_z.jpg?zz=1",
+        "answers": [
+          "666",
+          "666 ash",
+          "666",
+          "666ash",
+          "666",
+          "666 ash",
+          "666 ash",
+          "666 ash",
+          "666 ash",
+          "go west"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "Smuing",
+          "Faces.",
+          "Beautiful",
+          "Praces.",
+          "666ASH",
+          "ASH",
+          "1",
+          "908"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the number of the plate?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        39,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "6666"
+        ]
+      ],
+      "filtered_resps": [
+        "6666"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 38176,
+        "answer": "6666"
+      }
+    },
+    {
+      "doc_id": 40,
+      "doc": {
+        "question_id": 38194,
+        "question": "what is written on top of the yellow cab?",
+        "question_tokens": [
+          "what",
+          "is",
+          "written",
+          "on",
+          "top",
+          "of",
+          "the",
+          "yellow",
+          "cab"
+        ],
+        "flickr_original_url": "https://farm1.staticflickr.com/7405/11640634455_e049733434_o.jpg",
+        "flickr_300k_url": "https://c4.staticflickr.com/8/7405/11640634455_3f3b299c12_z.jpg",
+        "answers": [
+          "4551 1110",
+          "4551 1110",
+          "4 4551 1110",
+          "4551 1110",
+          "4551 1110",
+          "4551 1110",
+          "4551 1110",
+          "4551 110",
+          "4551 1110",
+          "4551 1110"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "MANZANA",
+          "ALQUILO",
+          "OFICINA"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is written on top of the yellow cab?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        40,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "LICENSIA"
+        ]
+      ],
+      "filtered_resps": [
+        "LICENSIA"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 38194,
+        "answer": "licensia"
+      }
+    },
+    {
+      "doc_id": 41,
+      "doc": {
+        "question_id": 38210,
+        "question": "what is written on the banner?",
+        "question_tokens": [
+          "what",
+          "is",
+          "written",
+          "on",
+          "the",
+          "banner"
+        ],
+        "flickr_original_url": "https://farm5.staticflickr.com/7646/16649844059_f31f049f1e_o.jpg",
+        "flickr_300k_url": "https://c6.staticflickr.com/8/7646/16649844059_e030951311_z.jpg",
+        "answers": [
+          "for pirates tickets",
+          "for pirates tickets",
+          "for pirates tickets",
+          "for pirates tickets",
+          "for pirates tickets",
+          "for pirate tickets",
+          "for pirates tickets",
+          "for pirates tickets",
+          "for pirates tickets",
+          "for pirates tickets"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "IRATES",
+          "FOR",
+          "PIRATES",
+          "PIRATES",
+          "FOR",
+          "TICKETS",
+          "TICKETS",
+          "FOR",
+          "PIRATES",
+          "TICKETS",
+          "A"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is written on the banner?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        41,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "For PIRATES"
+        ]
+      ],
+      "filtered_resps": [
+        "For PIRATES"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 38210,
+        "answer": "for pirates"
+      }
+    },
+    {
+      "doc_id": 42,
+      "doc": {
+        "question_id": 38291,
+        "question": "what's the number at the top say?",
+        "question_tokens": [
+          "what",
+          "'",
+          "s",
+          "the",
+          "number",
+          "at",
+          "the",
+          "top",
+          "say"
+        ],
+        "flickr_original_url": "https://farm8.staticflickr.com/3738/13475108074_f1200539c0_o.jpg",
+        "flickr_300k_url": "https://c3.staticflickr.com/4/3738/13475108074_4bb3230111_z.jpg",
+        "answers": [
+          "43",
+          "43",
+          "43",
+          "43",
+          "43",
+          "43",
+          "43",
+          "43",
+          "43",
+          "43"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "No",
+          "pias",
+          "cuNrr",
+          "CL",
+          "No",
+          "abrir",
+          "aqui.",
+          "Ouvrir",
+          "du",
+          "eotB",
+          "eppond",
+          "Abri",
+          "por",
+          "el",
+          "lado",
+          "opuesto."
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What's the number at the top say?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        42,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "43 07 21 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11"
+        ]
+      ],
+      "filtered_resps": [
+        "43 07 21 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 38291,
+        "answer": "43 07 21 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11"
+      }
+    },
+    {
+      "doc_id": 43,
+      "doc": {
+        "question_id": 38351,
+        "question": "what word is written in red?",
+        "question_tokens": [
+          "what",
+          "word",
+          "is",
+          "written",
+          "in",
+          "red"
+        ],
+        "flickr_original_url": "https://farm2.staticflickr.com/7265/14005949064_834267f0a3_o.jpg",
+        "flickr_300k_url": "https://c3.staticflickr.com/8/7265/14005949064_9299d9792a_z.jpg",
+        "answers": [
+          "red",
+          "red",
+          "red",
+          "tell truth",
+          "red",
+          "red",
+          "chocolate peanut butter",
+          "red",
+          "red",
+          "red"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "total",
+          "systems.",
+          "FIGURE",
+          "looka",
+          "Weshall",
+          "make",
+          "Cantce",
+          "4plenE",
+          "ThE",
+          "Whole",
+          "precisely",
+          "VIABL",
+          "while",
+          "SYSTEM",
+          "aboutan",
+          "THE",
+          "another",
+          "viability",
+          "square",
+          "lower",
+          "and",
+          "note",
+          "that"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What word is written in red?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        43,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "RED"
+        ]
+      ],
+      "filtered_resps": [
+        "RED"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 38351,
+        "answer": "red"
+      }
+    },
+    {
+      "doc_id": 44,
+      "doc": {
+        "question_id": 38353,
+        "question": "what kind of alcohol is in the first bottle?",
+        "question_tokens": [
+          "what",
+          "kind",
+          "of",
+          "alcohol",
+          "is",
+          "in",
+          "the",
+          "first",
+          "bottle"
+        ],
+        "flickr_original_url": "https://c6.staticflickr.com/3/2315/2279573424_5d691af3b8_o.jpg",
+        "flickr_300k_url": "https://c1.staticflickr.com/3/2315/2279573424_4296d27362_z.jpg",
+        "answers": [
+          "ged 's",
+          "corona",
+          "beer",
+          "rum",
+          "beer",
+          "corona extra",
+          "beer",
+          "beer",
+          "rum",
+          "rum"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "Suntory",
+          "Exira",
+          "arot",
+          "Rillim",
+          "STABLISHED",
+          "KAn",
+          "3990",
+          "SUNTORYWHTE",
+          "NA*",
+          "#>U",
+          "****B",
+          "*5**E",
+          "XLU",
+          "700ml",
+          "COFFEE",
+          "COFFEE",
+          "LIQUE",
+          "BAJL"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What kind of alcohol is in the first bottle?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        44,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Rum"
+        ]
+      ],
+      "filtered_resps": [
+        "Rum"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.9,
+      "submission": {
+        "question_id": 38353,
+        "answer": "rum"
+      }
+    },
+    {
+      "doc_id": 45,
+      "doc": {
+        "question_id": 38359,
+        "question": "what is the highest volume written on the blender?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "highest",
+          "volume",
+          "written",
+          "on",
+          "the",
+          "blender"
+        ],
+        "flickr_original_url": "https://farm8.staticflickr.com/2140/1571026511_d8f56b51a0_o.jpg",
+        "flickr_300k_url": "https://c6.staticflickr.com/3/2140/1571026511_50cd4f5d62_z.jpg?zz=1",
+        "answers": [
+          "800",
+          "800",
+          "100",
+          "800",
+          "800",
+          "3",
+          "800",
+          "800",
+          "800",
+          "800"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "mai",
+          "KENMORE",
+          "IQUIBIFIO"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the highest volume written on the blender?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        45,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "800"
+        ]
+      ],
+      "filtered_resps": [
+        "800"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 38359,
+        "answer": "800"
+      }
+    },
+    {
+      "doc_id": 46,
+      "doc": {
+        "question_id": 38379,
+        "question": "what are the call rates?",
+        "question_tokens": [
+          "what",
+          "are",
+          "the",
+          "call",
+          "rates"
+        ],
+        "flickr_original_url": "https://farm6.staticflickr.com/2906/14761279834_05999a17a5_o.jpg",
+        "flickr_300k_url": "https://c4.staticflickr.com/3/2906/14761279834_daa87140f2_z.jpg",
+        "answers": [
+          "$0.25 per minute",
+          "$0.25 per minute",
+          "jus domaniale",
+          "0.24",
+          "0.25",
+          "$.25 per minute",
+          "$0.25 minute",
+          "0.25 per minute",
+          ".25 per minute",
+          ".25 per minute"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "INTRODUCING",
+          "OUR",
+          "BEST",
+          "098",
+          "CALL",
+          "RATES",
+          "YET",
+          "FOR",
+          "AS",
+          "LOW",
+          "AS",
+          "$0.25",
+          "PER",
+          "MINUTE",
+          "FROM",
+          "27TH",
+          "JULY",
+          "2014",
+          "MAL",
+          ".AM",
+          "list",
+          "countries",
+          "please",
+          "visitour",
+          "website",
+          "ocall",
+          "our",
+          "customer",
+          "care",
+          "Customer",
+          "Care",
+          "111",
+          "www.telbru.com.bn",
+          "elbru"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What are the call rates?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        46,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "$0.25 per minute"
+        ]
+      ],
+      "filtered_resps": [
+        "$0.25 per minute"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.6,
+      "submission": {
+        "question_id": 38379,
+        "answer": "$0.25 per minute"
+      }
+    },
+    {
+      "doc_id": 47,
+      "doc": {
+        "question_id": 38393,
+        "question": "what is the brand?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "brand"
+        ],
+        "flickr_original_url": "https://farm8.staticflickr.com/7030/6681672449_da5207fc76_o.jpg",
+        "flickr_300k_url": "https://c3.staticflickr.com/8/7030/6681672449_51718c1514_z.jpg",
+        "answers": [
+          "theo",
+          "theo",
+          "theo",
+          "theo",
+          "theo",
+          "theo",
+          "theo",
+          "theo",
+          "theo",
+          "theo"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "himes",
+          "theo",
+          "theo",
+          "ORGANIC",
+          "ORG",
+          "ANIC",
+          "cented",
+          "FAIR",
+          "FAIR",
+          "TRADE",
+          "FAIR",
+          "TRADE",
+          "Salted",
+          "ItedAlmond",
+          "Spicy",
+          "Chile",
+          "DAR",
+          "CHOCOL",
+          "DARK",
+          "CHOCOLAT",
+          "USDA",
+          "USDA",
+          "fairforlife",
+          "ORGANIC",
+          "fair",
+          "VERIFIED",
+          "ORGANIC",
+          "forlife",
+          "ANENS",
+          "3oz.",
+          "84g"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the brand?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        47,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Theo. The Theo logo is on the left of the image, with a pink background and a white logo with the letters \"theo\" in it. The logo is surrounded by a few scattered almonds."
+        ]
+      ],
+      "filtered_resps": [
+        "Theo. The Theo logo is on the left of the image, with a pink background and a white logo with the letters \"theo\" in it. The logo is surrounded by a few scattered almonds."
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 38393,
+        "answer": "theo theo logo is on left of image with pink background and white logo with letters theo in it logo is surrounded by few scattered almonds"
+      }
+    },
+    {
+      "doc_id": 48,
+      "doc": {
+        "question_id": 38408,
+        "question": "what kind of taste does this beer have?",
+        "question_tokens": [
+          "what",
+          "kind",
+          "of",
+          "taste",
+          "does",
+          "this",
+          "beer",
+          "have"
+        ],
+        "flickr_original_url": "https://farm6.staticflickr.com/8327/8127868704_c7cec8701e_o.jpg",
+        "flickr_300k_url": "https://c3.staticflickr.com/9/8327/8127868704_d158274d9d_z.jpg",
+        "answers": [
+          "smooth",
+          "smooth",
+          "berry",
+          "smooth",
+          "rich and smooth taste",
+          "smooth",
+          "smooth",
+          "smooth",
+          "rich and smooth",
+          "smooth"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "BREWE",
+          "TSAM",
+          "Asalhi",
+          "REE",
+          "CETIS",
+          "OR",
+          "ORIGINAL",
+          "Asahi",
+          "Premium",
+          "BERIT",
+          "R",
+          "E",
+          "T",
+          "BLACK",
+          "AND",
+          "ALC5%VOL",
+          "IMPORTED",
+          "VANCEDBREWINGT",
+          "SMOO"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What kind of taste does this beer have?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        48,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Faint."
+        ]
+      ],
+      "filtered_resps": [
+        "Faint."
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 38408,
+        "answer": "faint"
+      }
+    },
+    {
+      "doc_id": 49,
+      "doc": {
+        "question_id": 38419,
+        "question": "what number is the player in the white shirt who is farthest to the left?",
+        "question_tokens": [
+          "what",
+          "number",
+          "is",
+          "the",
+          "player",
+          "in",
+          "the",
+          "white",
+          "shirt",
+          "who",
+          "is",
+          "farthest",
+          "to",
+          "the",
+          "left"
+        ],
+        "flickr_original_url": "https://farm7.staticflickr.com/3945/15585074671_63b10b75d3_o.jpg",
+        "flickr_300k_url": "https://c7.staticflickr.com/4/3945/15585074671_f173fbe9d7_z.jpg",
+        "answers": [
+          "33",
+          "33",
+          "33",
+          "33",
+          "33",
+          "33",
+          "13",
+          "33",
+          "33",
+          "33"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "inal"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What number is the player in the white shirt who is farthest to the left?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        49,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "33"
+        ]
+      ],
+      "filtered_resps": [
+        "33"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 38419,
+        "answer": "33"
+      }
+    },
+    {
+      "doc_id": 50,
+      "doc": {
+        "question_id": 38460,
+        "question": "what is the name on the middle bottle?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "name",
+          "on",
+          "the",
+          "middle",
+          "bottle"
+        ],
+        "flickr_original_url": "https://c1.staticflickr.com/6/5147/5630713372_2fd2d161d8_o.jpg",
+        "flickr_300k_url": "https://c7.staticflickr.com/6/5147/5630713372_c70a83532f_z.jpg",
+        "answers": [
+          "mort subite",
+          "mort subite",
+          "mort subite",
+          "mort subtle",
+          "mort subite",
+          "mort subte",
+          "mort subite",
+          "mort subite",
+          "mort subite",
+          "mort subite"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "MORT",
+          "Mcr",
+          "SUBIT",
+          "subn",
+          "4",
+          "DENB",
+          "Ch",
+          "MORT",
+          "EUTE",
+          "MORT",
+          "Serby",
+          "TROENE",
+          "SUB",
+          "TE",
+          "SUB",
+          "TE",
+          "OUDE",
+          "OUDE",
+          "GUBUZS",
+          "BEDEDOL",
+          "BOKBIER"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the name on the middle bottle?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        50,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Mort Subite"
+        ]
+      ],
+      "filtered_resps": [
+        "Mort Subite"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 38460,
+        "answer": "mort subite"
+      }
+    },
+    {
+      "doc_id": 51,
+      "doc": {
+        "question_id": 38493,
+        "question": "what number is on the nose of the plane?",
+        "question_tokens": [
+          "what",
+          "number",
+          "is",
+          "on",
+          "the",
+          "nose",
+          "of",
+          "the",
+          "plane"
+        ],
+        "flickr_original_url": "https://c1.staticflickr.com/4/3520/3756990573_978cea1a59_o.jpg",
+        "flickr_300k_url": "https://c3.staticflickr.com/4/3520/3756990573_005aa684d9_z.jpg",
+        "answers": [
+          "004",
+          "004",
+          "004",
+          "004",
+          "004",
+          "034",
+          "004",
+          "004",
+          "004",
+          "004"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "J-5004",
+          "004"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What number is on the nose of the plane?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        51,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "004"
+        ]
+      ],
+      "filtered_resps": [
+        "004"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 38493,
+        "answer": "004"
+      }
+    },
+    {
+      "doc_id": 52,
+      "doc": {
+        "question_id": 38515,
+        "question": "what is the percentage?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "percentage"
+        ],
+        "flickr_original_url": "https://farm8.staticflickr.com/7205/6888125611_d3695ab670_o.jpg",
+        "flickr_300k_url": "https://c4.staticflickr.com/8/7205/6888125611_424d337813_z.jpg",
+        "answers": [
+          "604",
+          "15%",
+          "15",
+          "15",
+          "15%",
+          "15",
+          "15%",
+          "15%",
+          "15",
+          "15%"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "JURA",
+          "AAARADO",
+          "JURA",
+          "mperia",
+          "stout",
+          "matured",
+          "Jura",
+          "whisky",
+          "casks"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the percentage?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        52,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "15%"
+        ]
+      ],
+      "filtered_resps": [
+        "15%"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 38515,
+        "answer": "15%"
+      }
+    },
+    {
+      "doc_id": 53,
+      "doc": {
+        "question_id": 38521,
+        "question": "what is the name of the business on the box?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "name",
+          "of",
+          "the",
+          "business",
+          "on",
+          "the",
+          "box"
+        ],
+        "flickr_original_url": "https://farm1.staticflickr.com/3133/3123058462_e8460da8fd_o.jpg",
+        "flickr_300k_url": "https://c6.staticflickr.com/4/3133/3123058462_8c333641ae_z.jpg",
+        "answers": [
+          "tamron",
+          "tamron",
+          "tamron",
+          "tamron",
+          "tomron",
+          "tamron",
+          "tamron",
+          "tamron",
+          "tomron",
+          "tamaon"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "178:200m",
+          "6",
+          "S",
+          "(IF)",
+          "MACRO",
+          "F3.5-6.3",
+          "AMRO",
+          "XR"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the name of the business on the box?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        53,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "TAMRON"
+        ]
+      ],
+      "filtered_resps": [
+        "TAMRON"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 38521,
+        "answer": "tamron"
+      }
+    },
+    {
+      "doc_id": 54,
+      "doc": {
+        "question_id": 38535,
+        "question": "what office is someone running for?",
+        "question_tokens": [
+          "what",
+          "office",
+          "is",
+          "someone",
+          "running",
+          "for"
+        ],
+        "flickr_original_url": "https://farm6.staticflickr.com/3167/2912827816_c49ea7e94f_o.jpg",
+        "flickr_300k_url": "https://c5.staticflickr.com/4/3167/2912827816_72e7887d89_z.jpg",
+        "answers": [
+          "canadian",
+          "sheriff",
+          "sheriff",
+          "sheriff",
+          "sheriff",
+          "sheriff",
+          "sheriff",
+          "sheriff",
+          "sheriff",
+          "sheriff"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "M",
+          "SH",
+          "EN",
+          "RIFE",
+          "OR",
+          "COM",
+          "COPYPLU",
+          "JAM-FREE"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What office is someone running for?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        54,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Shoreline"
+        ]
+      ],
+      "filtered_resps": [
+        "Shoreline"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 38535,
+        "answer": "shoreline"
+      }
+    },
+    {
+      "doc_id": 55,
+      "doc": {
+        "question_id": 38545,
+        "question": "what time is on the watch?",
+        "question_tokens": [
+          "what",
+          "time",
+          "is",
+          "on",
+          "the",
+          "watch"
+        ],
+        "flickr_original_url": "https://farm3.staticflickr.com/8114/8660208350_a04786ce0f_o.jpg",
+        "flickr_300k_url": "https://c6.staticflickr.com/9/8114/8660208350_360f8cc6de_z.jpg",
+        "answers": [
+          "it is 8:30",
+          "9:30",
+          "8:30",
+          "8:30",
+          "8:30",
+          "8:30",
+          "8:29",
+          "8:30",
+          "8:30",
+          "8:30"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "50",
+          "10",
+          "ROLEX",
+          "OYSTER",
+          "PERPETUAL",
+          "DATE",
+          "8",
+          "SUBM",
+          "INER",
+          "1000",
+          "0B",
+          "12",
+          "SWISSMADE",
+          "0E"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What time is on the watch?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        55,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "12:36"
+        ]
+      ],
+      "filtered_resps": [
+        "12:36"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 38545,
+        "answer": "12:36"
+      }
+    },
+    {
+      "doc_id": 56,
+      "doc": {
+        "question_id": 38568,
+        "question": "what does it say has happened to you?",
+        "question_tokens": [
+          "what",
+          "does",
+          "it",
+          "say",
+          "has",
+          "happened",
+          "to",
+          "you"
+        ],
+        "flickr_original_url": "https://farm1.staticflickr.com/7422/9551110654_6a2b44b4fb_o.jpg",
+        "flickr_300k_url": "https://c6.staticflickr.com/8/7422/9551110654_a6d185fa9b_z.jpg",
+        "answers": [
+          "you've been lied to",
+          "you've been lied to",
+          "you've been lied to",
+          "you've been lied to",
+          "you've been lied to",
+          "you've been lied to",
+          "you've been lied to",
+          "you've been lied to",
+          "you've been lied to",
+          "you've been lied to"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "been",
+          "Three.co.uk",
+          "lied",
+          "You've",
+          "to.",
+          "ace",
+          "more",
+          "nform",
+          "co.uk/",
+          "NOKIA",
+          "Sily",
+          "SilVstuft"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What does it say has happened to you?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        56,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Lied to."
+        ]
+      ],
+      "filtered_resps": [
+        "Lied to."
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 38568,
+        "answer": "lied to"
+      }
+    },
+    {
+      "doc_id": 57,
+      "doc": {
+        "question_id": 38679,
+        "question": "what date is on the card?",
+        "question_tokens": [
+          "what",
+          "date",
+          "is",
+          "on",
+          "the",
+          "card"
+        ],
+        "flickr_original_url": "https://farm2.staticflickr.com/8331/8404290851_7a6b6a0b5c_o.jpg",
+        "flickr_300k_url": "https://c3.staticflickr.com/9/8331/8404290851_e0ea91b83f_z.jpg",
+        "answers": [
+          "03.02.2013",
+          "03 02 2013",
+          "02.02.2013",
+          "03 02 2013",
+          "03.02.2013",
+          "03.02.2013",
+          "03.02.2013",
+          "8 12 2013",
+          "03.02.2013",
+          "03.02.2013"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "Oprning",
+          "Night",
+          "Indhn",
+          "22.1.2.018",
+          "ANNATORRONEN",
+          "RONEN",
+          "S",
+          "WILD",
+          "ENDL",
+          "ENDLESS",
+          "23.01.",
+          "03.02.2013",
+          "SDAY22JAN69PM",
+          "OPENING",
+          "NewownHubGollery"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What date is on the card?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        57,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "23.01. 03.02. 2013"
+        ]
+      ],
+      "filtered_resps": [
+        "23.01. 03.02. 2013"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 38679,
+        "answer": "23.01 03.02 2013"
+      }
+    },
+    {
+      "doc_id": 58,
+      "doc": {
+        "question_id": 38682,
+        "question": "what number is myers?",
+        "question_tokens": [
+          "what",
+          "number",
+          "is",
+          "myers"
+        ],
+        "flickr_original_url": "https://farm1.staticflickr.com/8157/7492199710_0e15ec930a_o.jpg",
+        "flickr_300k_url": "https://c7.staticflickr.com/9/8157/7492199710_e365f80a8a_z.jpg",
+        "answers": [
+          "8",
+          "8",
+          "8",
+          "8",
+          "8",
+          "8",
+          "8",
+          "8",
+          "8",
+          "8"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "MYERS",
+          "EVANS",
+          "HARG",
+          "U",
+          "8",
+          "SJSK",
+          "17",
+          "482"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What number is myers?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        58,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "8"
+        ]
+      ],
+      "filtered_resps": [
+        "8"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 38682,
+        "answer": "8"
+      }
+    },
+    {
+      "doc_id": 59,
+      "doc": {
+        "question_id": 38710,
+        "question": "what year is the mexican dollar from?",
+        "question_tokens": [
+          "what",
+          "year",
+          "is",
+          "the",
+          "mexican",
+          "dollar",
+          "from"
+        ],
+        "flickr_original_url": "https://c2.staticflickr.com/3/2075/3543589832_3382e87206_o.jpg",
+        "flickr_300k_url": "https://c4.staticflickr.com/3/2075/3543589832_41de0f43d5_z.jpg?zz=1",
+        "answers": [
+          "1838",
+          "1838",
+          "1838",
+          "1838",
+          "1838",
+          "1838",
+          "1838",
+          "1838",
+          "1838",
+          "1838"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "AoAapio",
+          "MEIKoU,",
+          "1838",
+          "Mexican",
+          "dollar,",
+          "1838"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What year is the mexican dollar from?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        59,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "1838"
+        ]
+      ],
+      "filtered_resps": [
+        "1838"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 38710,
+        "answer": "1838"
+      }
+    },
+    {
+      "doc_id": 60,
+      "doc": {
+        "question_id": 38755,
+        "question": "what is the price of the phone?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "price",
+          "of",
+          "the",
+          "phone"
+        ],
+        "flickr_original_url": "https://farm3.staticflickr.com/3900/14201467208_7ddbb6e571_o.jpg",
+        "flickr_300k_url": "https://c8.staticflickr.com/4/3900/14201467208_be677b0d4b_z.jpg",
+        "answers": [
+          "1499",
+          "myr 1499",
+          "1499 myr",
+          "1499",
+          "1499",
+          "myr",
+          "1499",
+          "1499 myr",
+          "1499",
+          "1499"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "MYR",
+          "1,499",
+          "Recommended",
+          "Retail",
+          "Price",
+          "Available",
+          "in",
+          "in",
+          "Black",
+          "&",
+          "White",
+          "B010"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the price of the phone?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        60,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "1,499"
+        ]
+      ],
+      "filtered_resps": [
+        "1,499"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 38755,
+        "answer": "1499"
+      }
+    },
+    {
+      "doc_id": 61,
+      "doc": {
+        "question_id": 38774,
+        "question": "what is the author of harry potter books?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "author",
+          "of",
+          "harry",
+          "potter",
+          "books"
+        ],
+        "flickr_original_url": "https://farm8.staticflickr.com/3230/2999484412_4aa63837c3_o.jpg",
+        "flickr_300k_url": "https://c1.staticflickr.com/4/3230/2999484412_ddf2e53f0a_z.jpg?zz=1",
+        "answers": [
+          "j k rowling",
+          "dolmans",
+          "jk rowling",
+          "jk rowling",
+          "jk rowling",
+          "j k rowling",
+          "jk rowling",
+          "jk rowling",
+          "j k rowling",
+          "jk rowling"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "Harry",
+          "arry",
+          "Potter",
+          "Harry",
+          "Potter",
+          "Harr",
+          "Potter",
+          "NN",
+          "Harr",
+          "Potter",
+          "OGNIA",
+          "NsyoriA",
+          "NiA",
+          "ANLEFU",
+          "K.",
+          "ROWLING",
+          "ROW",
+          "LING",
+          "ROWLING"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the author of harry potter books?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        61,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "J. K. Rowling"
+        ]
+      ],
+      "filtered_resps": [
+        "J. K. Rowling"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.9,
+      "submission": {
+        "question_id": 38774,
+        "answer": "j k rowling"
+      }
+    },
+    {
+      "doc_id": 62,
+      "doc": {
+        "question_id": 38778,
+        "question": "what fastfood chain sponsors this event?",
+        "question_tokens": [
+          "what",
+          "fastfood",
+          "chain",
+          "sponsors",
+          "this",
+          "event"
+        ],
+        "flickr_original_url": "https://c5.staticflickr.com/9/8407/8706565852_1948b07bb1_o.jpg",
+        "flickr_300k_url": "https://c6.staticflickr.com/9/8407/8706565852_be0a2e5544_z.jpg",
+        "answers": [
+          "subway",
+          "subway",
+          "subway",
+          "subway",
+          "subway",
+          "subway",
+          "subway",
+          "subway",
+          "subway",
+          "subway"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "0",
+          "UBWAY"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What fastfood chain sponsors this event?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        62,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Subway"
+        ]
+      ],
+      "filtered_resps": [
+        "Subway"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 38778,
+        "answer": "subway"
+      }
+    },
+    {
+      "doc_id": 63,
+      "doc": {
+        "question_id": 38807,
+        "question": "what year is written on the white part of the wall?",
+        "question_tokens": [
+          "what",
+          "year",
+          "is",
+          "written",
+          "on",
+          "the",
+          "white",
+          "part",
+          "of",
+          "the",
+          "wall"
+        ],
+        "flickr_original_url": "https://farm1.staticflickr.com/4087/5167862637_78a607735b_o.jpg",
+        "flickr_300k_url": "https://c4.staticflickr.com/5/4087/5167862637_fb44b04b16_z.jpg",
+        "answers": [
+          "2018",
+          "2018",
+          "2018",
+          "2018",
+          "bleu de chanel",
+          "2018",
+          "2018",
+          "2018",
+          "2018",
+          "2018"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "2018",
+          "We",
+          "must",
+          "refuse",
+          "to",
+          "afford",
+          "even",
+          "the",
+          "slightest",
+          "htes",
+          "concession",
+          "to",
+          "what",
+          "iS:",
+          "to",
+          "the",
+          "the",
+          "mess",
+          "we",
+          "are",
+          "in",
+          "now",
+          "THESE",
+          "INITED",
+          "STATES",
+          "-Corbusier"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What year is written on the white part of the wall?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        63,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "2018"
+        ]
+      ],
+      "filtered_resps": [
+        "2018"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 38807,
+        "answer": "2018"
+      }
+    },
+    {
+      "doc_id": 64,
+      "doc": {
+        "question_id": 38814,
+        "question": "what country is mentioned on the poster?",
+        "question_tokens": [
+          "what",
+          "country",
+          "is",
+          "mentioned",
+          "on",
+          "the",
+          "poster"
+        ],
+        "flickr_original_url": "https://farm6.staticflickr.com/1241/5145436664_3879024cfb_o.jpg",
+        "flickr_300k_url": "https://c6.staticflickr.com/2/1241/5145436664_4e02615882_z.jpg",
+        "answers": [
+          "singapore",
+          "singapore",
+          "singapore",
+          "singapore",
+          "singapore",
+          "singapore",
+          "mummy",
+          "singapore",
+          "singapore",
+          "singapore"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "REVENGE",
+          "OF",
+          "THE",
+          "NG",
+          "MU",
+          "MUMMY",
+          "MMY",
+          "LIC",
+          "&",
+          "SOMS",
+          "UNIVERSAL",
+          "STUDIOS",
+          "SINGAPORE",
+          "PORE",
+          "S",
+          "Slgn"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What country is mentioned on the poster?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        64,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "SINGAPORE"
+        ]
+      ],
+      "filtered_resps": [
+        "SINGAPORE"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 38814,
+        "answer": "singapore"
+      }
+    },
+    {
+      "doc_id": 65,
+      "doc": {
+        "question_id": 38849,
+        "question": "what number is on the side of vehicle?",
+        "question_tokens": [
+          "what",
+          "number",
+          "is",
+          "on",
+          "the",
+          "side",
+          "of",
+          "vehicle"
+        ],
+        "flickr_original_url": "https://c1.staticflickr.com/5/4151/4841132948_ea914f7be1_o.jpg",
+        "flickr_300k_url": "https://c3.staticflickr.com/5/4151/4841132948_d15d5af319_z.jpg",
+        "answers": [
+          "192",
+          "192",
+          "192",
+          "192",
+          "19",
+          "192",
+          "192",
+          "192",
+          "192",
+          "192"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "GCEH",
+          "Sel",
+          "UMA2",
+          "RNICIPALD",
+          "*",
+          "AIDNAJUAMA"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What number is on the side of vehicle?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        65,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "192"
+        ]
+      ],
+      "filtered_resps": [
+        "192"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 38849,
+        "answer": "192"
+      }
+    },
+    {
+      "doc_id": 66,
+      "doc": {
+        "question_id": 38900,
+        "question": "what year was this bottle made?",
+        "question_tokens": [
+          "what",
+          "year",
+          "was",
+          "this",
+          "bottle",
+          "made"
+        ],
+        "flickr_original_url": "https://c7.staticflickr.com/6/5591/15254031061_8610c244cd_o.jpg",
+        "flickr_300k_url": "https://c1.staticflickr.com/6/5591/15254031061_8bc2aeb12d_z.jpg",
+        "answers": [
+          "2006",
+          "2016",
+          "2006",
+          "2006",
+          "2006",
+          "2006",
+          "1006",
+          "2006",
+          "2006",
+          "2006"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "D",
+          "V",
+          "200",
+          "2006",
+          "RIOJA",
+          "ON-DEOREN.",
+          "IOJA"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What year was this bottle made?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        66,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "2006"
+        ]
+      ],
+      "filtered_resps": [
+        "2006"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 38900,
+        "answer": "2006"
+      }
+    },
+    {
+      "doc_id": 67,
+      "doc": {
+        "question_id": 38918,
+        "question": "what is the number of the player further left?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "number",
+          "of",
+          "the",
+          "player",
+          "further",
+          "left"
+        ],
+        "flickr_original_url": "https://farm7.staticflickr.com/8258/8612076898_805ed563ec_o.jpg",
+        "flickr_300k_url": "https://c7.staticflickr.com/9/8258/8612076898_54c6cb8378_z.jpg",
+        "answers": [
+          "53",
+          "53",
+          "53",
+          "53",
+          "53",
+          "53",
+          "53",
+          "53",
+          "53",
+          "53"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "lets",
+          "lets",
+          "lets",
+          "53",
+          "Mets",
+          "Uets",
+          "50",
+          "39",
+          "STAF"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the number of the player further left?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        67,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "39"
+        ]
+      ],
+      "filtered_resps": [
+        "39"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 38918,
+        "answer": "39"
+      }
+    },
+    {
+      "doc_id": 68,
+      "doc": {
+        "question_id": 38955,
+        "question": "what is the advertiser on the back of this mans shirt?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "advertiser",
+          "on",
+          "the",
+          "back",
+          "of",
+          "this",
+          "mans",
+          "shirt"
+        ],
+        "flickr_original_url": "https://c3.staticflickr.com/1/155/378265813_ceeafeeced_o.jpg",
+        "flickr_300k_url": "https://c5.staticflickr.com/1/155/378265813_ceeafeeced_z.jpg",
+        "answers": [
+          "soilmec",
+          "soilmec",
+          "soilmec",
+          "soilmec",
+          "soilmec",
+          "digital marketing",
+          "soilmec",
+          "soilmec",
+          "solimec",
+          "soilmc"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "solinmo",
+          "infadF",
+          "SHCE"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the advertiser on the back of this mans shirt?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        68,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Sollime S"
+        ]
+      ],
+      "filtered_resps": [
+        "Sollime S"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 38955,
+        "answer": "sollime s"
+      }
+    },
+    {
+      "doc_id": 69,
+      "doc": {
+        "question_id": 38977,
+        "question": "what was the top winning category of the tally?",
+        "question_tokens": [
+          "what",
+          "was",
+          "the",
+          "top",
+          "winning",
+          "category",
+          "of",
+          "the",
+          "tally"
+        ],
+        "flickr_original_url": "https://c5.staticflickr.com/2/1418/4726669423_f4e4106061_o.jpg",
+        "flickr_300k_url": "https://c7.staticflickr.com/2/1418/4726669423_db718b57a4_z.jpg",
+        "answers": [
+          "internet",
+          "flash mob",
+          "kulter",
+          "film",
+          "unanswerable",
+          "119",
+          "internet",
+          "third",
+          "unanswerable",
+          "filna"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "Kultw",
+          "v/",
+          "kkunsumerar",
+          "spel",
+          "film",
+          "HL",
+          "THK",
+          "8",
+          "tbra",
+          "wtoe",
+          "-musit",
+          "HK",
+          "resor",
+          "spel",
+          "liser",
+          "flash",
+          "Mo.b",
+          "hilz",
+          "broende",
+          "91d15",
+          "teater",
+          "moolkaltur",
+          "hestar",
+          "IAL",
+          "mode",
+          "THL",
+          "!!/",
+          "shoping",
+          "fotboll",
+          "ronst",
+          "intcenek-IcpCR)",
+          "resocTi"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What was the top winning category of the tally?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        69,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Music"
+        ]
+      ],
+      "filtered_resps": [
+        "Music"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 38977,
+        "answer": "music"
+      }
+    },
+    {
+      "doc_id": 70,
+      "doc": {
+        "question_id": 39007,
+        "question": "where is this wine made?",
+        "question_tokens": [
+          "where",
+          "is",
+          "this",
+          "wine",
+          "made"
+        ],
+        "flickr_original_url": "https://c7.staticflickr.com/4/3343/3335249169_e2c6c0823c_o.jpg",
+        "flickr_300k_url": "https://c6.staticflickr.com/4/3343/3335249169_9ca84d7743_z.jpg",
+        "answers": [
+          "farmstead winery",
+          "heidebor",
+          "farmsbread winery",
+          "heideboden",
+          "farmstead",
+          "unanswerable",
+          "unanswerable",
+          "t",
+          "germany",
+          "farmstead"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "farmsier",
+          "HEIDEBODE",
+          "200",
+          "CLAUS",
+          "PREISINGE"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "Where is this wine made?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        70,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Germany"
+        ]
+      ],
+      "filtered_resps": [
+        "Germany"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.3,
+      "submission": {
+        "question_id": 39007,
+        "answer": "germany"
+      }
+    },
+    {
+      "doc_id": 71,
+      "doc": {
+        "question_id": 39038,
+        "question": "what brand of alcohol is this?",
+        "question_tokens": [
+          "what",
+          "brand",
+          "of",
+          "alcohol",
+          "is",
+          "this"
+        ],
+        "flickr_original_url": "https://farm3.staticflickr.com/4032/4494307234_0fae25a1d1_o.jpg",
+        "flickr_300k_url": "https://c1.staticflickr.com/5/4032/4494307234_ed82fcb14a_z.jpg",
+        "answers": [
+          "metaxa",
+          "metaxa",
+          "metaxa",
+          "metaxa",
+          "metaxa",
+          "metaxa",
+          "metaxa",
+          "metaxa",
+          "metaxa",
+          "metaxa"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "META",
+          "H",
+          "METAX",
+          "CLASSIC",
+          "1888",
+          "METAX"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What brand of alcohol is this?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        71,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Metaxa"
+        ]
+      ],
+      "filtered_resps": [
+        "Metaxa"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 39038,
+        "answer": "metaxa"
+      }
+    },
+    {
+      "doc_id": 72,
+      "doc": {
+        "question_id": 39043,
+        "question": "what kind of connection does the calculator have?",
+        "question_tokens": [
+          "what",
+          "kind",
+          "of",
+          "connection",
+          "does",
+          "the",
+          "calculator",
+          "have"
+        ],
+        "flickr_original_url": "https://c7.staticflickr.com/3/2072/2328749726_9d9ee41659_o.jpg",
+        "flickr_300k_url": "https://c7.staticflickr.com/3/2072/2328749726_f528c353ae_z.jpg?zz=1",
+        "answers": [
+          "usb",
+          "usb",
+          "usb",
+          "usb",
+          "usb",
+          "usb",
+          "usb",
+          "usb",
+          "usb",
+          "usb"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "2s",
+          "EASS",
+          "IIII",
+          "NII",
+          "alculator",
+          "ith",
+          "USB",
+          "CONNECTION",
+          "R",
+          "Conn",
+          "to",
+          "yo",
+          "compatibla",
+          "with",
+          "Word",
+          "PC!",
+          "123456",
+          "7890",
+          "21",
+          "Excel®",
+          "TAB",
+          "PCICAL",
+          "SENO",
+          "TAX+",
+          "%",
+          "TAX-",
+          "M",
+          "MRC",
+          "x",
+          "RATE",
+          "8",
+          "9",
+          "CEC",
+          "4",
+          "5",
+          "6",
+          "ONAC",
+          "2",
+          "3",
+          "0",
+          "00",
+          "000",
+          "LEX",
+          "BOOK"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What kind of connection does the calculator have?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        72,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "USB"
+        ]
+      ],
+      "filtered_resps": [
+        "USB"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 39043,
+        "answer": "usb"
+      }
+    },
+    {
+      "doc_id": 73,
+      "doc": {
+        "question_id": 39083,
+        "question": "what kind of remote is this?",
+        "question_tokens": [
+          "what",
+          "kind",
+          "of",
+          "remote",
+          "is",
+          "this"
+        ],
+        "flickr_original_url": "https://farm1.staticflickr.com/8691/17250659856_2cf745546a_o.jpg",
+        "flickr_300k_url": "https://c7.staticflickr.com/9/8691/17250659856_b410d3b11f_z.jpg",
+        "answers": [
+          "rf wireless",
+          "rf wireless",
+          "rf wireless",
+          "rf wireless",
+          "rf wireless",
+          "rf wellness",
+          "wireless",
+          "rf wireless",
+          "rf wireless remote",
+          "rf wireless"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "BRIGHT",
+          "033dS",
+          "BRIGHT",
+          "50%",
+          "300W",
+          "30OW",
+          "SRAM",
+          "&",
+          "LIGHT",
+          "100%",
+          "033dS"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What kind of remote is this?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        73,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Infrared"
+        ]
+      ],
+      "filtered_resps": [
+        "Infrared"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 39083,
+        "answer": "infrared"
+      }
+    },
+    {
+      "doc_id": 74,
+      "doc": {
+        "question_id": 39095,
+        "question": "what is the top left key on the keyboard?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "top",
+          "left",
+          "key",
+          "on",
+          "the",
+          "keyboard"
+        ],
+        "flickr_original_url": "https://c4.staticflickr.com/5/4104/5030204882_3ea5233a7d_o.jpg",
+        "flickr_300k_url": "https://c8.staticflickr.com/5/4104/5030204882_88437179c7_z.jpg",
+        "answers": [
+          "esc",
+          "esc",
+          "esc",
+          "esc",
+          "esc",
+          "esc",
+          "esc",
+          "esc",
+          "esc",
+          "esc"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "mSi",
+          "of",
+          "E",
+          "iX6bOR",
+          "mSi",
+          "UNAUDIO",
+          "SOR",
+          "mst",
+          "ATL"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the top left key on the keyboard?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        74,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "1 2 3 4 5 6 7 8 9 0 -1 1 2 3 4 5 6 7 8 9 0 -1 2 3 4 5 6 7 8 9 0 -1 2 3 4 5 6 7 8 9 0 - 1 2 3 4 5 6 7 8 9 0 - 1 2 3 4 5 6 7 8 9 0 - 1 2"
+        ]
+      ],
+      "filtered_resps": [
+        "1 2 3 4 5 6 7 8 9 0 -1 1 2 3 4 5 6 7 8 9 0 -1 2 3 4 5 6 7 8 9 0 -1 2 3 4 5 6 7 8 9 0 - 1 2 3 4 5 6 7 8 9 0 - 1 2 3 4 5 6 7 8 9 0 - 1 2"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 39095,
+        "answer": "1 2 3 4 5 6 7 8 9 0 1 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2"
+      }
+    },
+    {
+      "doc_id": 75,
+      "doc": {
+        "question_id": 39118,
+        "question": "what is the firsy letter of the forst nae on the wall?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "firsy",
+          "letter",
+          "of",
+          "the",
+          "forst",
+          "nae",
+          "on",
+          "the",
+          "wall"
+        ],
+        "flickr_original_url": "https://farm1.staticflickr.com/3076/2555828036_84f7713e41_o.jpg",
+        "flickr_300k_url": "https://c4.staticflickr.com/4/3076/2555828036_6a53f4f30f_z.jpg",
+        "answers": [
+          "l",
+          "l",
+          "l",
+          "unanswerable",
+          "l",
+          "l",
+          "l",
+          "lindsey",
+          "l",
+          "l"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "Lindsey",
+          "Apodaca",
+          "frnsrrG",
+          "PRERUGS"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the firsy letter of the forst nae on the wall?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        75,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Lindsey"
+        ]
+      ],
+      "filtered_resps": [
+        "Lindsey"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.3,
+      "submission": {
+        "question_id": 39118,
+        "answer": "lindsey"
+      }
+    },
+    {
+      "doc_id": 76,
+      "doc": {
+        "question_id": 39125,
+        "question": "what year was this taken?",
+        "question_tokens": [
+          "what",
+          "year",
+          "was",
+          "this",
+          "taken"
+        ],
+        "flickr_original_url": "https://farm5.staticflickr.com/8741/16924945880_d25d45a091_o.jpg",
+        "flickr_300k_url": "https://c1.staticflickr.com/9/8741/16924945880_852c367386_z.jpg",
+        "answers": [
+          "2015",
+          "2015",
+          "2015",
+          "2015",
+          "2015",
+          "2015",
+          "2015",
+          "2015",
+          "2015",
+          "2015"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "N3",
+          "USSWOOD",
+          "@ianrob",
+          "photography2015"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What year was this taken?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        76,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "2015"
+        ]
+      ],
+      "filtered_resps": [
+        "2015"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 39125,
+        "answer": "2015"
+      }
+    },
+    {
+      "doc_id": 77,
+      "doc": {
+        "question_id": 39179,
+        "question": "what year was the first starbucks store established?",
+        "question_tokens": [
+          "what",
+          "year",
+          "was",
+          "the",
+          "first",
+          "starbucks",
+          "store",
+          "established"
+        ],
+        "flickr_original_url": "https://farm4.staticflickr.com/7608/16359812574_a1e0dd0e0a_o.jpg",
+        "flickr_300k_url": "https://c6.staticflickr.com/8/7608/16359812574_3fffeea51a_z.jpg",
+        "answers": [
+          "1971",
+          "1971",
+          "1971",
+          "1971",
+          "1971",
+          "1971",
+          "1971",
+          "1971",
+          "1971",
+          "1971"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "STARBUC",
+          "BUCKS",
+          "SHI8",
+          "TY",
+          "ESTABLISHED",
+          "197"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What year was the first starbucks store established?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        77,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "1971"
+        ]
+      ],
+      "filtered_resps": [
+        "1971"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 39179,
+        "answer": "1971"
+      }
+    },
+    {
+      "doc_id": 78,
+      "doc": {
+        "question_id": 39231,
+        "question": "what book did the child receive for christmas?",
+        "question_tokens": [
+          "what",
+          "book",
+          "did",
+          "the",
+          "child",
+          "receive",
+          "for",
+          "christmas"
+        ],
+        "flickr_original_url": "https://farm4.staticflickr.com/232/502362202_f086d90758_o.jpg",
+        "flickr_300k_url": "https://c5.staticflickr.com/1/232/502362202_dc80ffd38b_z.jpg",
+        "answers": [
+          "my first",
+          "unanswerable",
+          "unanswerable",
+          "my first",
+          "unanswerable",
+          "unanswerable",
+          "unanswerable",
+          "unanswerable",
+          "my first",
+          "my first"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "E",
+          "ALIKE"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What book did the child receive for christmas?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        78,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Hello, my first book"
+        ]
+      ],
+      "filtered_resps": [
+        "Hello, my first book"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 39231,
+        "answer": "hello my first book"
+      }
+    },
+    {
+      "doc_id": 79,
+      "doc": {
+        "question_id": 39232,
+        "question": "what brand is on the blue sticker?",
+        "question_tokens": [
+          "what",
+          "brand",
+          "is",
+          "on",
+          "the",
+          "blue",
+          "sticker"
+        ],
+        "flickr_original_url": "https://c8.staticflickr.com/1/550/18963097064_a91535a8f8_o.jpg",
+        "flickr_300k_url": "https://c6.staticflickr.com/1/550/18963097064_195754f304_z.jpg",
+        "answers": [
+          "intel",
+          "logtech",
+          "intel",
+          "intel",
+          "intel",
+          "intel",
+          "intel",
+          "intel",
+          "intel",
+          "intel"
+        ],
+        "set_name": "val",
+        "ocr_tokens": []
+      },
+      "target": "answer",
+      "arguments": [
+        "What brand is on the blue sticker?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        79,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Intel"
+        ]
+      ],
+      "filtered_resps": [
+        "Intel"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 39232,
+        "answer": "intel"
+      }
+    },
+    {
+      "doc_id": 80,
+      "doc": {
+        "question_id": 39233,
+        "question": "does this laptop have a k key?",
+        "question_tokens": [
+          "does",
+          "this",
+          "laptop",
+          "have",
+          "a",
+          "k",
+          "key"
+        ],
+        "flickr_original_url": "https://c8.staticflickr.com/1/550/18963097064_a91535a8f8_o.jpg",
+        "flickr_300k_url": "https://c6.staticflickr.com/1/550/18963097064_195754f304_z.jpg",
+        "answers": [
+          "yes",
+          "no",
+          "yes",
+          "yes",
+          "yes",
+          "yes",
+          "yes",
+          "yes",
+          "yes",
+          "yes"
+        ],
+        "set_name": "val",
+        "ocr_tokens": []
+      },
+      "target": "answer",
+      "arguments": [
+        "Does this laptop have a k key?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        80,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Yes"
+        ]
+      ],
+      "filtered_resps": [
+        "Yes"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 39233,
+        "answer": "yes"
+      }
+    },
+    {
+      "doc_id": 81,
+      "doc": {
+        "question_id": 39238,
+        "question": "how many pictures are on the portrait?",
+        "question_tokens": [
+          "how",
+          "many",
+          "pictures",
+          "are",
+          "on",
+          "the",
+          "portrait"
+        ],
+        "flickr_original_url": "https://farm4.staticflickr.com/4103/5167620774_ddb0d91ca8_o.jpg",
+        "flickr_300k_url": "https://c8.staticflickr.com/5/4103/5167620774_b9e47c733e_z.jpg",
+        "answers": [
+          "6",
+          "6",
+          "6",
+          "6",
+          "6",
+          "6",
+          "6",
+          "answering does not require reading text in image",
+          "answering does not require reading text in image",
+          "6"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "L",
+          "H",
+          "H"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "How many pictures are on the portrait?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        81,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "5"
+        ]
+      ],
+      "filtered_resps": [
+        "5"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 39238,
+        "answer": "5"
+      }
+    },
+    {
+      "doc_id": 82,
+      "doc": {
+        "question_id": 39279,
+        "question": "what is the parking next to?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "parking",
+          "next",
+          "to"
+        ],
+        "flickr_original_url": "https://farm3.staticflickr.com/1049/5104728779_7ae4f8c596_o.jpg",
+        "flickr_300k_url": "https://c6.staticflickr.com/2/1049/5104728779_38ccbe2e3a_z.jpg",
+        "answers": [
+          "mall",
+          "atrium",
+          "leisure centre",
+          "mall",
+          "mall",
+          "mall",
+          "atrium",
+          "leisure centre",
+          "1 is next to mall and other by atrium leisure centre",
+          "leisure center"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "P",
+          "The",
+          "Atrium",
+          "Leisure",
+          "Centre",
+          "200",
+          "yds",
+          "THE",
+          "TRUM",
+          "P",
+          "The",
+          "Mall",
+          "ZaLC",
+          "INIH"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the parking next to?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        82,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "The Atrium"
+        ]
+      ],
+      "filtered_resps": [
+        "The Atrium"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.6,
+      "submission": {
+        "question_id": 39279,
+        "answer": "atrium"
+      }
+    },
+    {
+      "doc_id": 83,
+      "doc": {
+        "question_id": 39289,
+        "question": "what is the black cabs plate number?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "black",
+          "cabs",
+          "plate",
+          "number"
+        ],
+        "flickr_original_url": "https://farm3.staticflickr.com/2533/4038886273_2dc48594bd_o.jpg",
+        "flickr_300k_url": "https://c3.staticflickr.com/3/2533/4038886273_c866c340e3_z.jpg",
+        "answers": [
+          "19.59",
+          "19 59",
+          "19 59",
+          "19 59",
+          "19 59",
+          "19 59",
+          "19 59",
+          "1959",
+          "19 59",
+          "19 59"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "R",
+          "*",
+          "7221",
+          "RB",
+          "Collrir",
+          "1716",
+          "Cawun",
+          "211500",
+          "19-59"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the black cabs plate number?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        83,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "19-59 1716"
+        ]
+      ],
+      "filtered_resps": [
+        "19-59 1716"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 39289,
+        "answer": "19 59 1716"
+      }
+    },
+    {
+      "doc_id": 84,
+      "doc": {
+        "question_id": 39316,
+        "question": "what kind of product does the label say this is?",
+        "question_tokens": [
+          "what",
+          "kind",
+          "of",
+          "product",
+          "does",
+          "the",
+          "label",
+          "say",
+          "this",
+          "is"
+        ],
+        "flickr_original_url": "https://farm6.staticflickr.com/5443/9546318304_13c4e43a8b_o.jpg",
+        "flickr_300k_url": "https://c3.staticflickr.com/6/5443/9546318304_f24fe68e9c_z.jpg",
+        "answers": [
+          "acido picrico",
+          "acido picrico",
+          "acido picrico",
+          "acido picrico",
+          "acido picrico",
+          "noah",
+          "realyt 's",
+          "acido picrico",
+          "acido picrico",
+          "acid"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "REALYT'S",
+          "PRODUCTO:",
+          "PRODUCTO:",
+          "PRODUCTOS",
+          "QUIMICOS",
+          "ACIDOPICRICO",
+          "HOPMULA",
+          "(NO2)3C6)",
+          "20H",
+          "10H2QCONTENIDO:",
+          "500gr",
+          "229",
+          "11",
+          "RA2250",
+          "CAT",
+          "020509",
+          "88-89-1",
+          "C.A.S:",
+          "COLOR",
+          "DE",
+          "ALMACENAJE",
+          "ROJO",
+          "ALMACE",
+          "TABLA",
+          "Nulo",
+          "REACT",
+          "FLAMABLE"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What kind of product does the label say this is?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        84,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Acido picrico"
+        ]
+      ],
+      "filtered_resps": [
+        "Acido picrico"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 39316,
+        "answer": "acido picrico"
+      }
+    },
+    {
+      "doc_id": 85,
+      "doc": {
+        "question_id": 39372,
+        "question": "what is this road sign about?",
+        "question_tokens": [
+          "what",
+          "is",
+          "this",
+          "road",
+          "sign",
+          "about"
+        ],
+        "flickr_original_url": "https://c5.staticflickr.com/3/2087/2072088667_2ab16f1083_o.jpg",
+        "flickr_300k_url": "https://c8.staticflickr.com/3/2087/2072088667_ffd3661421_z.jpg",
+        "answers": [
+          "humps",
+          "humps",
+          "it is warning of humps on road",
+          "humps",
+          "humps",
+          "humps",
+          "speed humps",
+          "humps",
+          "humps",
+          "humps"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "Humps",
+          "H",
+          "0",
+          "OODOLL"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is this road sign about?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        85,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Humps"
+        ]
+      ],
+      "filtered_resps": [
+        "Humps"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 39372,
+        "answer": "humps"
+      }
+    },
+    {
+      "doc_id": 86,
+      "doc": {
+        "question_id": 39377,
+        "question": "what is the alcohol by content?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "alcohol",
+          "by",
+          "content"
+        ],
+        "flickr_original_url": "https://c1.staticflickr.com/3/2694/4538720548_fa21ef5596_o.jpg",
+        "flickr_300k_url": "https://c1.staticflickr.com/3/2694/4538720548_e7f90f9e84_z.jpg",
+        "answers": [
+          "4.5%",
+          "4.5%",
+          "4.5%",
+          "4.5%",
+          "4.5",
+          "4.3%",
+          "4.5%",
+          "4.3%",
+          "4.5",
+          "4.5"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "GH",
+          "&",
+          "MICHT",
+          "BEER",
+          "CO.",
+          "WO-HEADED",
+          "BEAST",
+          "aluscious",
+          "chocolate",
+          "stout",
+          "EFENED",
+          "H00CO",
+          "BEANS",
+          "BEANS",
+          "4.5%",
+          "ALC/VOL",
+          "650MLITERE"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the alcohol by content?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        86,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "4.5%"
+        ]
+      ],
+      "filtered_resps": [
+        "4.5%"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 39377,
+        "answer": "4.5%"
+      }
+    },
+    {
+      "doc_id": 87,
+      "doc": {
+        "question_id": 39394,
+        "question": "whon is great on the blue book?",
+        "question_tokens": [
+          "whon",
+          "is",
+          "great",
+          "on",
+          "the",
+          "blue",
+          "book"
+        ],
+        "flickr_original_url": "https://farm6.staticflickr.com/7273/7056584223_328c3ff181_o.jpg",
+        "flickr_300k_url": "https://c8.staticflickr.com/8/7273/7056584223_c55feb698b_z.jpg",
+        "answers": [
+          "gilly hopkins",
+          "great gilly hopkins",
+          "gilly hopkins",
+          "gilly hopkins",
+          "gilly hopkins",
+          "gilly hopkins",
+          "gilly hopkins",
+          "gilly hopkins",
+          "great gilly hopkins",
+          "gilly hopkins"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "E",
+          "UOLOS",
+          "Doot",
+          "hss",
+          "QU",
+          "SUOSE",
+          "S",
+          "Crses",
+          "Octo",
+          "200"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "Whon is great on the blue book?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        87,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "The Great Gilly Hopkins"
+        ]
+      ],
+      "filtered_resps": [
+        "The Great Gilly Hopkins"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.6,
+      "submission": {
+        "question_id": 39394,
+        "answer": "great gilly hopkins"
+      }
+    },
+    {
+      "doc_id": 88,
+      "doc": {
+        "question_id": 39398,
+        "question": "what is the string written in the key that denotes control ?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "string",
+          "written",
+          "in",
+          "the",
+          "key",
+          "that",
+          "denotes",
+          "control"
+        ],
+        "flickr_original_url": "https://c5.staticflickr.com/4/3593/3603311745_464eed0ffd_o.jpg",
+        "flickr_300k_url": "https://c6.staticflickr.com/4/3593/3603311745_2588f0f6d4_z.jpg?zz=1",
+        "answers": [
+          "ctrl",
+          "ctrl",
+          "ctrl",
+          "ctrl",
+          "ctrl",
+          "ctrl",
+          "ctrl",
+          "ctrl",
+          "unanswerable",
+          "ctrl"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "al"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the string written in the key that denotes control ?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        88,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Ctrl"
+        ]
+      ],
+      "filtered_resps": [
+        "Ctrl"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 39398,
+        "answer": "ctrl"
+      }
+    },
+    {
+      "doc_id": 89,
+      "doc": {
+        "question_id": 39407,
+        "question": "what kind of ale is on the table?",
+        "question_tokens": [
+          "what",
+          "kind",
+          "of",
+          "ale",
+          "is",
+          "on",
+          "the",
+          "table"
+        ],
+        "flickr_original_url": "https://c6.staticflickr.com/7/6175/6195411363_f7246d82de_o.jpg",
+        "flickr_300k_url": "https://c6.staticflickr.com/7/6175/6195411363_104c9433dd_z.jpg",
+        "answers": [
+          "celebration ale",
+          "celebration ale",
+          "bottled conditioned",
+          "bottled conditioned ale",
+          "celebration ale",
+          "cwrc gwledd celebration ale",
+          "bragdy conwy",
+          "lost abbey",
+          "cwrw gwledd celebration ale",
+          "bottled conditioned"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "CW",
+          "rW",
+          "Gwledd",
+          "celebration",
+          "Ale",
+          "BRAGDY",
+          "ABV",
+          "4.2%",
+          "CONWY",
+          "BREWER?",
+          "Bottled",
+          "Conditioned",
+          "litionedAl"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What kind of ale is on the table?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        89,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Celebration Ale"
+        ]
+      ],
+      "filtered_resps": [
+        "Celebration Ale"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.9,
+      "submission": {
+        "question_id": 39407,
+        "answer": "celebration ale"
+      }
+    },
+    {
+      "doc_id": 90,
+      "doc": {
+        "question_id": 39413,
+        "question": "what word is in front of river?",
+        "question_tokens": [
+          "what",
+          "word",
+          "is",
+          "in",
+          "front",
+          "of",
+          "river"
+        ],
+        "flickr_original_url": "https://farm6.staticflickr.com/152/417161308_2464e26eea_o.jpg",
+        "flickr_300k_url": "https://c4.staticflickr.com/1/152/417161308_9fb9556f27_z.jpg",
+        "answers": [
+          "wolf",
+          "golf",
+          "wolf",
+          "wolf",
+          "wolf",
+          "wolf",
+          "wolf",
+          "wolf",
+          "wolf",
+          "wolf"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "OLFRIVER"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What word is in front of river?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        90,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "WOLF"
+        ]
+      ],
+      "filtered_resps": [
+        "WOLF"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 39413,
+        "answer": "wolf"
+      }
+    },
+    {
+      "doc_id": 91,
+      "doc": {
+        "question_id": 39423,
+        "question": "what is written across the shirt?",
+        "question_tokens": [
+          "what",
+          "is",
+          "written",
+          "across",
+          "the",
+          "shirt"
+        ],
+        "flickr_original_url": "https://farm3.staticflickr.com/35/72692956_ec590d0464_o.jpg",
+        "flickr_300k_url": "https://c2.staticflickr.com/1/35/72692956_ec590d0464_z.jpg?zz=1",
+        "answers": [
+          "can't believe",
+          "can't believe",
+          "believe",
+          "n't believe",
+          "n't believe",
+          "n't believe",
+          "n't believe",
+          "can't believe",
+          "n't believe",
+          "can't believe"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "IN'T",
+          "BELIEVE.."
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is written across the shirt?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        91,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "N't believe..."
+        ]
+      ],
+      "filtered_resps": [
+        "N't believe..."
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 39423,
+        "answer": "n't believe"
+      }
+    },
+    {
+      "doc_id": 92,
+      "doc": {
+        "question_id": 39425,
+        "question": "what is the price of the item to the right of the store?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "price",
+          "of",
+          "the",
+          "item",
+          "to",
+          "the",
+          "right",
+          "of",
+          "the",
+          "store"
+        ],
+        "flickr_original_url": "https://farm2.staticflickr.com/5484/12050999653_b2219e9d37_o.jpg",
+        "flickr_300k_url": "https://c8.staticflickr.com/6/5484/12050999653_5be3daed8b_z.jpg",
+        "answers": [
+          "it 2.50",
+          "carlisle",
+          "$2.50",
+          "2.50",
+          "2.50",
+          "$2.50",
+          "$2.50",
+          "$2.50",
+          "$2.50",
+          "2.50"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "SUBWAY",
+          "CATERS",
+          "G0",
+          "OD",
+          "$250",
+          "NERS",
+          "CYRLACKSO",
+          "AvailableNow",
+          "StWalmart*",
+          "PackandDVD",
+          "17th"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the price of the item to the right of the store?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        92,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "250"
+        ]
+      ],
+      "filtered_resps": [
+        "250"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 39425,
+        "answer": "250"
+      }
+    },
+    {
+      "doc_id": 93,
+      "doc": {
+        "question_id": 39435,
+        "question": "what number player is mekel?",
+        "question_tokens": [
+          "what",
+          "number",
+          "player",
+          "is",
+          "mekel"
+        ],
+        "flickr_original_url": "https://farm1.staticflickr.com/8729/16799615029_a288cdf208_o.jpg",
+        "flickr_300k_url": "https://c4.staticflickr.com/9/8729/16799615029_d9283c0c29_z.jpg",
+        "answers": [
+          "33",
+          "33",
+          "33",
+          "33",
+          "33",
+          "33",
+          "33",
+          "mekel",
+          "33",
+          "33"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "MEKEL",
+          "33"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What number player is mekel?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        93,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "33"
+        ]
+      ],
+      "filtered_resps": [
+        "33"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 39435,
+        "answer": "33"
+      }
+    },
+    {
+      "doc_id": 94,
+      "doc": {
+        "question_id": 39488,
+        "question": "how much does it cost to buy this book?",
+        "question_tokens": [
+          "how",
+          "much",
+          "does",
+          "it",
+          "cost",
+          "to",
+          "buy",
+          "this",
+          "book"
+        ],
+        "flickr_original_url": "https://farm2.staticflickr.com/4041/4626388418_ff1f268d18_o.jpg",
+        "flickr_300k_url": "https://c7.staticflickr.com/5/4041/4626388418_8bf4fd00e1_z.jpg",
+        "answers": [
+          "$1.50",
+          "$1.50",
+          "1.50",
+          "$1.50",
+          "$1.50",
+          "$1.50",
+          "$1.50",
+          "1.50",
+          "$1.50",
+          "1.50"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "THE",
+          "ACE",
+          "91061-0/$1",
+          "50",
+          "WORLDS",
+          "OF",
+          "THEODORE",
+          "STURGEON",
+          "A",
+          "collection",
+          "collecti",
+          "on",
+          "from",
+          "one",
+          "of",
+          "America'",
+          "'s",
+          "greatest",
+          "science",
+          "science",
+          "fiction",
+          "talents"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "How much does it cost to buy this book?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        94,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "$1.50"
+        ]
+      ],
+      "filtered_resps": [
+        "$1.50"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 39488,
+        "answer": "$1.50"
+      }
+    },
+    {
+      "doc_id": 95,
+      "doc": {
+        "question_id": 39513,
+        "question": "what letter is on the cap?",
+        "question_tokens": [
+          "what",
+          "letter",
+          "is",
+          "on",
+          "the",
+          "cap"
+        ],
+        "flickr_original_url": "https://farm3.staticflickr.com/8755/16266461283_bc85b2be18_o.jpg",
+        "flickr_300k_url": "https://c7.staticflickr.com/9/8755/16266461283_022edf7d59_z.jpg",
+        "answers": [
+          "t",
+          "t",
+          "t",
+          "t",
+          "t",
+          "t",
+          "t",
+          "t",
+          "t",
+          "t"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "T"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What letter is on the cap?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        95,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "T"
+        ]
+      ],
+      "filtered_resps": [
+        "T"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 39513,
+        "answer": "t"
+      }
+    }
+  ]
+}

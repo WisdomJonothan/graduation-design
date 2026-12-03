@@ -1,0 +1,43 @@
+{
+  "tokens": {
+    "image": 512,
+    "text": 475
+  },
+  "projection_count": 28,
+  "summary": {
+    "image": {
+      "activation_relative_mse": {
+        "per_token": 0.153854850261661,
+        "contiguous64": 0.02940677862472616,
+        "shared64": 0.016220539426716075,
+        "modal64": 0.014794123631481318,
+        "text_order64": 0.024420944156379586
+      },
+      "projected_relative_mse": {
+        "per_token": 0.08448871444385585,
+        "contiguous64": 0.012035256813066188,
+        "shared64": 0.009282000481717824,
+        "modal64": 0.01034546013756937,
+        "text_order64": 0.011343214145992124
+      },
+      "modal_better_than_shared_projected": 5
+    },
+    "text": {
+      "activation_relative_mse": {
+        "per_token": 0.1816007053317071,
+        "contiguous64": 0.028815026593145103,
+        "shared64": 0.016859094668619748,
+        "modal64": 0.016829808037635355,
+        "text_order64": 0.016829808037635355
+      },
+      "projected_relative_mse": {
+        "per_token": 0.07407237200346081,
+        "contiguous64": 0.013344351469868612,
+        "shared64": 0.009330690750578357,
+        "modal64": 0.007286452171636704,
+        "text_order64": 0.007286452171636704
+      },
+      "modal_better_than_shared_projected": 22
+    }
+  }
+}

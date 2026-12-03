@@ -1,0 +1,26 @@
+{
+  "scope": "Exploratory 7B transfer pilot on the existing 128-image development plan",
+  "model": "/homeB/wujiaheng/models/Qwen2.5-VL-7B-Instruct-cc594898137f",
+  "cmc_bf16_bytes_each": 610025472,
+  "dynamic_scales_per_token_each": 17696,
+  "arms": [
+    "uniform",
+    "fitted",
+    "shuffled"
+  ],
+  "shuffle_seed": 20261202,
+  "group_width": 64,
+  "floating_dtype": "bfloat16",
+  "quantization": "W4A4 simulation, frozen author A8 smoothing, separate modality ordering",
+  "plan_sha256": "acdf31416f8793f27d305423e211731d96bb9c0daabb645f2b76f7f0f38e717a",
+  "scales_sha256": "6aa05aee4360e59ce46693876c8dd7ecf9e90eab0966a859130d229f2bbe3894",
+  "mapping_sha256": "69371fccecc9c3caec56a4feb1e157750b30f1954f02e8fc4109580b0377efe7",
+  "cmc_sha256": "d0014039152af6e790130001683d514744c3059241b6c61aabee20c50f32f3ec",
+  "generation_max_new_tokens": 128,
+  "eos_bias": 0,
+  "comparisons": [
+    "fitted minus uniform",
+    "fitted minus shuffled",
+    "shuffled minus uniform"
+  ]
+}

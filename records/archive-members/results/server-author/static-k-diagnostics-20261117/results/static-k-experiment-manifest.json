@@ -1,0 +1,28 @@
+{
+  "purpose": "Diagnostic candidate, not author baseline or demonstrated improvement",
+  "base": "A8-calibrated MAS scales and matched CMC, all252 linears W4A4,216 CMC branches",
+  "calibration": "author128 image-text samples; per-image equal weight mean activation error; actual quantized path; fixed imageK correction at decoder index3",
+  "precision": "BF16 path; additional256 FP32 values,1024bytes",
+  "development_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "generation": "paired max_new_tokens32; no new heldout data used",
+  "decision": "Stop expansion if no standard-score answer recovery; prefill improvement alone is not task improvement",
+  "gpu_failure": "Initial short runs on GPU1 exhausted memory after another process occupied7.74GiB; preserved failures; retried on GPU2 andGPU3",
+  "source": "original source/checkpoints unchanged"
+}

@@ -1,0 +1,94 @@
+{
+  "questions": 1000,
+  "images": 930,
+  "scopes": {
+    "half_budget": 6552,
+    "group64_text": 13104,
+    "group64_modal": 13104
+  },
+  "scores": {
+    "half_budget": 62.4,
+    "group64_text": 65.0,
+    "group64_modal": 67.80000000000001
+  },
+  "half_minus_64": {
+    "group64_text": {
+      "gain_pp": -2.6,
+      "wins": 76,
+      "losses": 102,
+      "image_bootstrap_95ci_pp": [
+        -5.2631578947368425,
+        0.09871912177268609
+      ],
+      "within_task_three_comparisons_98_333ci_pp": [
+        -5.866537649638602,
+        0.6352275525417217
+      ]
+    },
+    "group64_modal": {
+      "gain_pp": -5.4,
+      "wins": 62,
+      "losses": 116,
+      "image_bootstrap_95ci_pp": [
+        -7.976071784646062,
+        -2.8168306320334127
+      ],
+      "within_task_three_comparisons_98_333ci_pp": [
+        -8.513448360491626,
+        -2.2817460317460316
+      ]
+    }
+  },
+  "correct_per_question_type": {
+    "Regular Text Recognition": {
+      "half_budget": 46,
+      "group64_text": 45,
+      "group64_modal": 46
+    },
+    "Irregular Text Recognition": {
+      "half_budget": 43,
+      "group64_text": 40,
+      "group64_modal": 43
+    },
+    "Artistic Text Recognition": {
+      "half_budget": 44,
+      "group64_text": 45,
+      "group64_modal": 44
+    },
+    "Handwriting Recognition": {
+      "half_budget": 28,
+      "group64_text": 31,
+      "group64_modal": 34
+    },
+    "Digit String Recognition": {
+      "half_budget": 31,
+      "group64_text": 32,
+      "group64_modal": 28
+    },
+    "Non-Semantic Text Recognition": {
+      "half_budget": 29,
+      "group64_text": 30,
+      "group64_modal": 30
+    },
+    "Scene Text-centric VQA": {
+      "half_budget": 146,
+      "group64_text": 144,
+      "group64_modal": 152
+    },
+    "Doc-oriented VQA": {
+      "half_budget": 113,
+      "group64_text": 117,
+      "group64_modal": 126
+    },
+    "Key Information Extraction": {
+      "half_budget": 130,
+      "group64_text": 144,
+      "group64_modal": 151
+    },
+    "Handwritten Mathematical Expression Recognition": {
+      "half_budget": 14,
+      "group64_text": 22,
+      "group64_modal": 24
+    }
+  }
+}

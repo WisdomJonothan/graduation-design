@@ -1,0 +1,68 @@
+Loading weights:   0%|          | 0/824 [00:00<?, ?it/s]Loading weights:  17%|█▋        | 144/824 [00:00<00:00, 1434.75it/s]Loading weights: 100%|██████████| 824/824 [00:00<00:00, 4761.28it/s]
+Restoring SplitQ layer 1/36
+Restoring SplitQ layer 2/36
+Restoring SplitQ layer 3/36
+Restoring SplitQ layer 4/36
+Restoring SplitQ layer 5/36
+Restoring SplitQ layer 6/36
+Restoring SplitQ layer 7/36
+Restoring SplitQ layer 8/36
+Restoring SplitQ layer 9/36
+Restoring SplitQ layer 10/36
+Restoring SplitQ layer 11/36
+Restoring SplitQ layer 12/36
+Restoring SplitQ layer 13/36
+Restoring SplitQ layer 14/36
+Restoring SplitQ layer 15/36
+Restoring SplitQ layer 16/36
+Restoring SplitQ layer 17/36
+Restoring SplitQ layer 18/36
+Restoring SplitQ layer 19/36
+Restoring SplitQ layer 20/36
+Restoring SplitQ layer 21/36
+Restoring SplitQ layer 22/36
+Restoring SplitQ layer 23/36
+Restoring SplitQ layer 24/36
+Restoring SplitQ layer 25/36
+Restoring SplitQ layer 26/36
+Restoring SplitQ layer 27/36
+Restoring SplitQ layer 28/36
+Restoring SplitQ layer 29/36
+Restoring SplitQ layer 30/36
+Restoring SplitQ layer 31/36
+Restoring SplitQ layer 32/36
+Restoring SplitQ layer 33/36
+Restoring SplitQ layer 34/36
+Restoring SplitQ layer 35/36
+Restoring SplitQ layer 36/36
+Loading Arrow snapshot:  lmms-lab/textvqa {'validation': 5000}
+  0%|          | 0/1246 [00:00<?, ?it/s]100%|██████████| 1246/1246 [00:00<00:00, 87981.53it/s]
+The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+textvqa_val completed 50/1246
+textvqa_val completed 100/1246
+textvqa_val completed 150/1246
+textvqa_val completed 200/1246
+textvqa_val completed 250/1246
+textvqa_val completed 300/1246
+textvqa_val completed 350/1246
+textvqa_val completed 400/1246
+textvqa_val completed 450/1246
+textvqa_val completed 500/1246
+textvqa_val completed 550/1246
+textvqa_val completed 600/1246
+textvqa_val completed 650/1246
+textvqa_val completed 700/1246
+textvqa_val completed 750/1246
+textvqa_val completed 800/1246
+textvqa_val completed 850/1246
+textvqa_val completed 900/1246
+textvqa_val completed 950/1246
+textvqa_val completed 1000/1246
+textvqa_val completed 1050/1246
+textvqa_val completed 1100/1246
+textvqa_val completed 1150/1246
+textvqa_val completed 1200/1246
+Postprocessing:   0%|          | 0/1246 [00:00<?, ?it/s]Postprocessing:   1%|          | 10/1246 [00:00<00:12, 97.82it/s]Postprocessing:   2%|▏         | 24/1246 [00:00<00:10, 120.04it/s]Postprocessing:   3%|▎         | 36/1246 [00:00<00:10, 116.20it/s]Postprocessing:   4%|▍         | 48/1246 [00:00<00:10, 109.83it/s]Postprocessing:   5%|▍         | 60/1246 [00:00<00:10, 113.01it/s]Postprocessing:   6%|▌         | 72/1246 [00:00<00:10, 108.14it/s]Postprocessing:   7%|▋         | 86/1246 [00:00<00:10, 115.35it/s]Postprocessing:   8%|▊         | 101/1246 [00:00<00:09, 122.09it/s]Postprocessing:   9%|▉         | 114/1246 [00:00<00:09, 119.13it/s]Postprocessing:  10%|█         | 126/1246 [00:01<00:10, 105.47it/s]Postprocessing:  11%|█         | 137/1246 [00:01<00:10, 105.05it/s]Postprocessing:  12%|█▏        | 148/1246 [00:01<00:10, 103.17it/s]Postprocessing:  13%|█▎        | 160/1246 [00:01<00:10, 106.41it/s]Postprocessing:  14%|█▍        | 174/1246 [00:01<00:09, 115.72it/s]Postprocessing:  15%|█▍        | 186/1246 [00:01<00:09, 115.07it/s]Postprocessing:  16%|█▌        | 198/1246 [00:01<00:09, 108.64it/s]Postprocessing:  17%|█▋        | 214/1246 [00:01<00:08, 120.15it/s]Postprocessing:  18%|█▊        | 227/1246 [00:02<00:08, 115.25it/s]Postprocessing:  19%|█▉        | 239/1246 [00:02<00:08, 112.11it/s]Postprocessing:  20%|██        | 251/1246 [00:02<00:09, 109.60it/s]Postprocessing:  21%|██        | 263/1246 [00:02<00:09, 102.17it/s]Postprocessing:  22%|██▏       | 276/1246 [00:02<00:09, 105.94it/s]Postprocessing:  23%|██▎       | 287/1246 [00:02<00:09, 105.66it/s]Postprocessing:  24%|██▍       | 298/1246 [00:02<00:09, 103.39it/s]Postprocessing:  25%|██▌       | 312/1246 [00:02<00:08, 109.36it/s]Postprocessing:  26%|██▌       | 323/1246 [00:02<00:08, 104.27it/s]Postprocessing:  27%|██▋       | 334/1246 [00:03<00:08, 103.10it/s]Postprocessing:  28%|██▊       | 349/1246 [00:03<00:07, 114.91it/s]Postprocessing:  29%|██▉       | 364/1246 [00:03<00:07, 123.30it/s]Postprocessing:  30%|███       | 377/1246 [00:03<00:07, 114.44it/s]Postprocessing:  31%|███       | 389/1246 [00:03<00:07, 108.97it/s]Postprocessing:  32%|███▏      | 402/1246 [00:03<00:07, 113.84it/s]Postprocessing:  33%|███▎      | 414/1246 [00:03<00:07, 111.36it/s]Postprocessing:  34%|███▍      | 426/1246 [00:03<00:07, 108.96it/s]Postprocessing:  35%|███▌      | 437/1246 [00:03<00:08, 100.05it/s]Postprocessing:  36%|███▌      | 449/1246 [00:04<00:07, 102.84it/s]Postprocessing:  37%|███▋      | 463/1246 [00:04<00:07, 110.48it/s]Postprocessing:  38%|███▊      | 475/1246 [00:04<00:07, 110.04it/s]Postprocessing:  39%|███▉      | 487/1246 [00:04<00:06, 108.88it/s]Postprocessing:  40%|████      | 502/1246 [00:04<00:06, 118.76it/s]Postprocessing:  41%|████▏     | 514/1246 [00:04<00:06, 108.25it/s]Postprocessing:  42%|████▏     | 526/1246 [00:04<00:06, 106.80it/s]Postprocessing:  43%|████▎     | 539/1246 [00:04<00:06, 111.84it/s]Postprocessing:  44%|████▍     | 551/1246 [00:04<00:06, 113.52it/s]Postprocessing:  45%|████▌     | 564/1246 [00:05<00:05, 117.15it/s]Postprocessing:  46%|████▌     | 576/1246 [00:05<00:05, 112.50it/s]Postprocessing:  47%|████▋     | 590/1246 [00:05<00:05, 119.86it/s]Postprocessing:  48%|████▊     | 603/1246 [00:05<00:05, 117.61it/s]Postprocessing:  49%|████▉     | 615/1246 [00:05<00:05, 115.26it/s]Postprocessing:  50%|█████     | 629/1246 [00:05<00:05, 119.52it/s]Postprocessing:  52%|█████▏    | 642/1246 [00:05<00:05, 118.22it/s]Postprocessing:  52%|█████▏    | 654/1246 [00:05<00:05, 116.45it/s]Postprocessing:  53%|█████▎    | 666/1246 [00:06<00:05, 104.38it/s]Postprocessing:  54%|█████▍    | 677/1246 [00:06<00:05, 105.50it/s]Postprocessing:  55%|█████▌    | 689/1246 [00:06<00:05, 108.04it/s]Postprocessing:  56%|█████▋    | 701/1246 [00:06<00:04, 111.03it/s]Postprocessing:  57%|█████▋    | 713/1246 [00:06<00:04, 112.69it/s]Postprocessing:  58%|█████▊    | 728/1246 [00:06<00:04, 121.45it/s]Postprocessing:  59%|█████▉    | 741/1246 [00:06<00:04, 103.68it/s]Postprocessing:  60%|██████    | 752/1246 [00:06<00:04, 104.18it/s]Postprocessing:  61%|██████▏   | 764/1246 [00:06<00:04, 107.80it/s]Postprocessing:  62%|██████▏   | 776/1246 [00:07<00:04, 105.91it/s]Postprocessing:  63%|██████▎   | 787/1246 [00:07<00:04, 95.65it/s] Postprocessing:  64%|██████▍   | 799/1246 [00:07<00:04, 100.05it/s]Postprocessing:  65%|██████▌   | 814/1246 [00:07<00:03, 111.10it/s]Postprocessing:  66%|██████▋   | 826/1246 [00:07<00:03, 111.62it/s]Postprocessing:  67%|██████▋   | 838/1246 [00:07<00:03, 105.10it/s]Postprocessing:  68%|██████▊   | 852/1246 [00:07<00:03, 113.50it/s]Postprocessing:  69%|██████▉   | 864/1246 [00:07<00:03, 108.24it/s]Postprocessing:  70%|███████   | 876/1246 [00:07<00:03, 104.04it/s]Postprocessing:  71%|███████▏  | 888/1246 [00:08<00:03, 107.52it/s]Postprocessing:  72%|███████▏  | 901/1246 [00:08<00:03, 113.02it/s]Postprocessing:  73%|███████▎  | 913/1246 [00:08<00:03, 100.29it/s]Postprocessing:  74%|███████▍  | 924/1246 [00:08<00:03, 99.52it/s] Postprocessing:  75%|███████▌  | 936/1246 [00:08<00:02, 104.34it/s]Postprocessing:  76%|███████▌  | 949/1246 [00:08<00:02, 109.44it/s]Postprocessing:  77%|███████▋  | 961/1246 [00:08<00:02, 109.01it/s]Postprocessing:  78%|███████▊  | 973/1246 [00:08<00:02, 102.06it/s]Postprocessing:  79%|███████▉  | 987/1246 [00:08<00:02, 110.74it/s]Postprocessing:  80%|████████  | 1000/1246 [00:09<00:02, 114.99it/s]Postprocessing:  81%|████████▏ | 1013/1246 [00:09<00:01, 118.13it/s]Postprocessing:  82%|████████▏ | 1025/1246 [00:09<00:01, 112.50it/s]Postprocessing:  83%|████████▎ | 1037/1246 [00:09<00:02, 93.83it/s] Postprocessing:  84%|████████▍ | 1050/1246 [00:09<00:01, 102.16it/s]Postprocessing:  85%|████████▌ | 1063/1246 [00:09<00:01, 109.04it/s]Postprocessing:  86%|████████▋ | 1075/1246 [00:09<00:01, 111.11it/s]Postprocessing:  87%|████████▋ | 1087/1246 [00:09<00:01, 113.05it/s]Postprocessing:  88%|████████▊ | 1101/1246 [00:10<00:01, 119.21it/s]Postprocessing:  89%|████████▉ | 1114/1246 [00:10<00:01, 104.44it/s]Postprocessing:  91%|█████████ | 1128/1246 [00:10<00:01, 111.90it/s]Postprocessing:  91%|█████████▏| 1140/1246 [00:10<00:00, 113.24it/s]Postprocessing:  92%|█████████▏| 1152/1246 [00:10<00:00, 112.93it/s]Postprocessing:  93%|█████████▎| 1164/1246 [00:10<00:00, 108.27it/s]Postprocessing:  94%|█████████▍| 1176/1246 [00:10<00:00, 108.59it/s]Postprocessing:  95%|█████████▌| 1187/1246 [00:10<00:00, 100.76it/s]Postprocessing:  96%|█████████▋| 1201/1246 [00:10<00:00, 108.29it/s]Postprocessing:  97%|█████████▋| 1212/1246 [00:11<00:00, 97.34it/s] Postprocessing:  98%|█████████▊| 1223/1246 [00:11<00:00, 98.60it/s]Postprocessing:  99%|█████████▉| 1237/1246 [00:11<00:00, 108.66it/s]Postprocessing: 100%|██████████| 1246/1246 [00:11<00:00, 109.37it/s]
+fatal: 不是 git 仓库（或者直至挂载点 / 的任何父目录）
+停止在文件系统边界（未设置 GIT_DISCOVERY_ACROSS_FILESYSTEM）。
+Evaluation complete: /homeB/wujiaheng/masquant-splitq-all4-full-20261203/textvqa-1.try001/results/metrics.json

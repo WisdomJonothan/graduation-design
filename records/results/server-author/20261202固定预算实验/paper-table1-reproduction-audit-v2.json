@@ -1,0 +1,111 @@
+{
+  "scope": "Qwen2.5-VL-3B in Table 1; official OCRBench v1 1000 and TextVQA validation 5000 where available",
+  "paper_source": "D:/下载/Hu 等 - 2026 - MASQuant Modality-Aware Smoothing Quantization for Multimodal Large Language Models.pdf",
+  "paper_page": 8712,
+  "paired_tasks": {
+    "dense_fp16": {
+      "paper": {
+        "TextVQA": 77.9,
+        "OCRBench": 79.3
+      },
+      "public_code_run": {
+        "TextVQA": 75.796,
+        "OCRBench": 77.6
+      },
+      "local_minus_paper_pp": {
+        "TextVQA": -2.104,
+        "OCRBench": -1.7
+      }
+    },
+    "masquant_W4A8": {
+      "paper": {
+        "TextVQA": 69.2,
+        "OCRBench": 67.2
+      },
+      "public_code_run": {
+        "TextVQA": 53.834,
+        "OCRBench": 72.0
+      },
+      "local_minus_paper_pp": {
+        "TextVQA": -15.366,
+        "OCRBench": 4.8
+      }
+    },
+    "masquant_W4A6": {
+      "paper": {
+        "TextVQA": 65.3,
+        "OCRBench": 66.7
+      },
+      "public_code_run": {
+        "TextVQA": 47.672,
+        "OCRBench": 62.9
+      },
+      "local_minus_paper_pp": {
+        "TextVQA": -17.628,
+        "OCRBench": -3.8
+      }
+    }
+  },
+  "extra_ocrbench_controls": {
+    "W4A8_RTN": {
+      "paper_table_1_ocrbench": 0.0,
+      "same_public_entry_point_ocrbench": 0.3,
+      "local_minus_paper_pp": 0.3,
+      "source": "D:\\MASQuant复现\\results\\server-author\\author-rtn-w4a8-full\\summary.json",
+      "sha256": "d048333ec939b87c772bf62fdaf703ead125bb9f1487f1b7db47b766ba03c562"
+    },
+    "W4A8_SmoothQuant": {
+      "paper_table_1_ocrbench": 66.9,
+      "same_public_entry_point_ocrbench": 72.7,
+      "local_minus_paper_pp": 5.8,
+      "source": "D:\\MASQuant复现\\results\\server-author\\author-smoothquant-w4a8-full\\summary.json",
+      "sha256": "f8e1c9569a3106c1ba9e6455c1fe790c6fff21ad351436d3f858ba7278b039bf"
+    },
+    "W4A8_MAS_only": {
+      "paper_table_1_ocrbench": null,
+      "same_public_entry_point_ocrbench": 42.8,
+      "local_minus_paper_pp": null,
+      "source": "D:\\MASQuant复现\\results\\server-author\\author-mas-w4a8-full\\summary.json",
+      "sha256": "ba961498201b64d35582a25fd9da5b8893ebc9c2333f07abfe04589ce16f1d01"
+    }
+  },
+  "documented_deviations": {
+    "nonfinite_fp16": {
+      "OCRBench": 11,
+      "TextVQA": 141
+    },
+    "public_code_visual_loss_weight_3b_A8": 0.5,
+    "stable_fp16_alternative": {
+      "TextVQA": 77.788,
+      "OCRBench": 78.9
+    },
+    "A6_validated_oom_retry": {
+      "original_doc_id": 787,
+      "initial_failure": "OutOfMemoryError",
+      "retry_folder": "results/full-a6-eos-oom787-retry-20261130",
+      "raw_outputs_preserved": true
+    }
+  },
+  "separate_ablation_runs": {
+    "A8_equal_loss": {
+      "OCRBench": 72.2,
+      "TextVQA": 66.382,
+      "CMC_rank_ratio": 0.2,
+      "scope": "Separate calibration-loss ablation",
+      "vision_loss_weight": 1.0
+    },
+    "A8_EOS_plus2_TextVQA": 65.72200000000001,
+    "A6_EOS_plus2_TextVQA": 57.838
+  },
+  "table_7": "Qwen2.5-VL-7B prefill latency and memory with fused kernels on RTX 4090. Batch sizes 1 and 8. Sequence length 2048. MASQuant rank ratios 0.01, 0.02, 0.05.",
+  "sources_for_a6_a8_length_replay": [
+    {
+      "file": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\贤兄之毕设\\output\\full-a6-eos-20261130\\results\\full-a6-eos-final-audit-20261130.json",
+      "sha256": "f57fd4e9b5497154896ed80b7bd1d07dae29dab6a2694afe69654ebff9e0ed8d"
+    },
+    {
+      "file": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\贤兄之毕设\\output\\full-a8-eos-20261201\\results\\full-a8-eos-audit-20261130.json",
+      "sha256": "a3554dbea2d68724d2b3f76636c7f6bce5b95e9c993dc9a5204f776b66f5e23f"
+    }
+  ]
+}

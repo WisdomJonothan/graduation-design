@@ -1,0 +1,33 @@
+usage: eval_budget.py [-h] [--root ROOT] --work WORK --method
+                      {uniform128,shuffle,pooled,modality_equal,conditional,group64-text,group64-modal}
+                      [--fit-dir {fit,fit-population}]
+                      [--conditional-widths CONDITIONAL_WIDTHS]
+                      [--dataset {textvqa,ocrbench,vizwiz,docvqa}]
+                      [--vizwiz VIZWIZ] [--docvqa DOCVQA]
+                      [--rank {0.05,0.1,0.2}] [--rank-map RANK_MAP]
+                      [--fast-decode] [--plan PLAN] [--mapping MAPPING]
+                      [--scales SCALES] [--cmc CMC] --output OUTPUT
+                      [--gpu-cap-mib GPU_CAP_MIB] [--verify]
+
+Run frozen W4A4 width assignments through the MASQuant evaluator.
+
+options:
+  -h, --help            show this help message and exit
+  --root ROOT
+  --work WORK
+  --method {uniform128,shuffle,pooled,modality_equal,conditional,group64-text,group64-modal}
+  --fit-dir {fit,fit-population}
+  --conditional-widths CONDITIONAL_WIDTHS
+  --dataset {textvqa,ocrbench,vizwiz,docvqa}
+  --vizwiz VIZWIZ       Root of the frozen VizWiz validation subset
+  --docvqa DOCVQA       Root of the frozen DocVQA validation subset
+  --rank {0.05,0.1,0.2}
+  --rank-map RANK_MAP
+  --fast-decode
+  --plan PLAN
+  --mapping MAPPING
+  --scales SCALES
+  --cmc CMC
+  --output OUTPUT
+  --gpu-cap-mib GPU_CAP_MIB
+  --verify

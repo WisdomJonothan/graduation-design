@@ -1,0 +1,83 @@
+2026-12-03 01:57:19 adaptive-full-ocrbench GPU 3
+2026-12-03 02:20:49 adaptive-full-text-part0 GPU 1
+2026-12-03 03:17:54 adaptive-full-text-part1 GPU 1
+2026-12-03 03:43:42 adaptive-full-text-part2 GPU 3
+2026-12-03 03:58:47 adaptive-full-text-part3 GPU 1
+{
+  "comparison": "Per-projection CMC ranks minus uniform rank .05 at identical BF16 factor bytes",
+  "frozen_settings": {
+    "plans": {
+      "ocrbench": {
+        "path": "/homeB/wujiaheng/masquant-full-w4a4-20261201/ocrbench-plan.json",
+        "sha256": "5a1c624e73fb10fd18f52af4c97ca2726fe2afe19a8e4181d5a76c33cc27eb1a"
+      },
+      "text-part0": {
+        "path": "/homeB/wujiaheng/masquant-full-w4a4-20261201/text-part0-plan.json",
+        "sha256": "f8cb69ebbf22bdf65ef48553374ae0c8c913e3d573d9df0452b3efcff31613a5"
+      },
+      "text-part1": {
+        "path": "/homeB/wujiaheng/masquant-full-w4a4-20261201/text-part1-plan.json",
+        "sha256": "5deb9beb8aea6873a560c95d6113b3612b29c9a1b5c238adb74a5ae8a730a9cb"
+      },
+      "text-part2": {
+        "path": "/homeB/wujiaheng/masquant-full-w4a4-20261201/text-part2-plan.json",
+        "sha256": "d35cae36128ec948298cfa5432ea7d7e84bd52b7fac7df9703e7fa19c4786901"
+      },
+      "text-part3": {
+        "path": "/homeB/wujiaheng/masquant-full-w4a4-20261201/text-part3-plan.json",
+        "sha256": "3df340523b7831b9b1212f28a9e94a00db4723b361ee301614583d8d359cd8f8"
+      }
+    },
+    "evaluator_sha256": "0a679e44f47d585fde42732cec0d65f750d6988e4dead47c391702b6a73c495b",
+    "candidate_cmc_bytes": 262545408,
+    "control_cmc_bytes": 262545408,
+    "noninferiority_margin_pp": 0.0,
+    "primary": {
+      "text_gain_pp": 1.0,
+      "text_ci_lower_gt": 0,
+      "ocr_gain_pp_min": -1.0
+    },
+    "rank_map_sha256": "9982738ffa4ffe8e24e8e7d83559d5658d16e8d4a188fe2e4e560817f33d8620"
+  },
+  "tasks": {
+    "textvqa": {
+      "n": 5000,
+      "candidate_score": 61.06399999999999,
+      "control_score": 59.852,
+      "paired": {
+        "gain_pp": 1.212,
+        "wins": 618,
+        "losses": 554,
+        "image_bootstrap_95ci_pp": [
+          0.08557237509861865,
+          2.355159296881711
+        ],
+        "within_task_three_comparisons_98_333ci_pp": [
+          -0.18622254457338502,
+          2.6101571552268377
+        ]
+      },
+      "lower_ci_above_margin": true
+    },
+    "ocrbench": {
+      "n": 1000,
+      "candidate_score": 66.10000000000001,
+      "control_score": 63.9,
+      "paired": {
+        "gain_pp": 2.1999999999999997,
+        "wins": 86,
+        "losses": 64,
+        "image_bootstrap_95ci_pp": [
+          -0.10214765703495282,
+          4.536290322580645
+        ],
+        "within_task_three_comparisons_98_333ci_pp": [
+          -0.6892082993936103,
+          5.019820094024392
+        ]
+      },
+      "lower_ci_above_margin": false
+    }
+  },
+  "improvement_gate": true
+}

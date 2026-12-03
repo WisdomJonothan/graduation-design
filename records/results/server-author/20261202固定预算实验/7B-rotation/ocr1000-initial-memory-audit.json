@@ -1,0 +1,60 @@
+{
+  "scope": "Initial 7B exact model run, failed questions counted as empty. Selective retry running separately.",
+  "n": 1000,
+  "failure_count": 25,
+  "question_types": {
+    "Regular Text Recognition": {
+      "total": 50,
+      "initial_score_count": 47,
+      "oom": 0
+    },
+    "Irregular Text Recognition": {
+      "total": 50,
+      "initial_score_count": 44,
+      "oom": 0
+    },
+    "Artistic Text Recognition": {
+      "total": 50,
+      "initial_score_count": 47,
+      "oom": 0
+    },
+    "Handwriting Recognition": {
+      "total": 50,
+      "initial_score_count": 38,
+      "oom": 0
+    },
+    "Digit String Recognition": {
+      "total": 50,
+      "initial_score_count": 32,
+      "oom": 0
+    },
+    "Non-Semantic Text Recognition": {
+      "total": 50,
+      "initial_score_count": 44,
+      "oom": 0
+    },
+    "Scene Text-centric VQA": {
+      "total": 200,
+      "initial_score_count": 169,
+      "oom": 0
+    },
+    "Doc-oriented VQA": {
+      "total": 200,
+      "initial_score_count": 127,
+      "oom": 15
+    },
+    "Key Information Extraction": {
+      "total": 200,
+      "initial_score_count": 155,
+      "oom": 10
+    },
+    "Handwritten Mathematical Expression Recognition": {
+      "total": 100,
+      "initial_score_count": 12,
+      "oom": 0
+    }
+  },
+  "oom_median_source_pixels": 13510500,
+  "successful_median_source_pixels": 162500,
+  "max_source_pixels": 34806376
+}

@@ -1,0 +1,73 @@
+{
+  "purpose": "Diagnose Qwen2.5-VL-3B MASQuant A4 failure; not original-method accuracy claims",
+  "calibration_probe_samples": 16,
+  "validation_pilot_doc_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "variants": [
+    "original_w4a4",
+    "layer1_o_proj_a6",
+    "layer1_o_proj_a8",
+    "layer1_o_proj_a16",
+    "layer1_all_linear_a16"
+  ],
+  "fixed": [
+    "original A4 scales",
+    "original W4 weights",
+    "original rank0.2 CMC",
+    "BF16 floating path",
+    "author model and processor"
+  ],
+  "pilot_variants": [
+    "original historical A4",
+    "historical BF16",
+    "layer1_o_proj_a8",
+    "layer1_o_proj_a16"
+  ],
+  "interpretation_limits": [
+    "Calibration probes use up to32 tokens per modality per sample.",
+    "First16 validation items are exploratory, not overall accuracy.",
+    "A16 means disabling activation quantization while arithmetic remains BF16.",
+    "Historical per-image hashes were not retained.",
+    "BF16 original attention FA2 versus quantized decoder SDPA."
+  ],
+  "agent_review": "Independent code/results reviewer recommended A8 dose response then same-item A16 generation comparison.",
+  "stop_rule": "After paired16 A8/A16, stop bitwidth sweep; evaluate remaining error or scale mechanism before further model changes.",
+  "source_sha256": {
+    "diagnose_a4_causal.py": "14fd55eb6319161376dd74d15eddf1406eeb0ca5d76f3454b5dfde0eff396aa9",
+    "diagnose_a4_bitprobe.py": "65a96a9b0d377121346bb485f31bfbdb2ebaff637731f354341937fb48d581f9",
+    "diagnose_channels_cpu.py": "4d7e687bb97a9050a0d8b961fee7e2113f6f80adaac44600f87f0ae0b0f06b10",
+    "eval_textvqa_oproj_probe.py": "86b30c37b411cd704fc55b5c6b268315ea2da78734f1f410a31b2a836c202ea0",
+    "eval_textvqa_oproj_a16_probe.py": "036b3d654abb22e68e25ec609cb6505b3a7fb917fed60de168be90a4ae7d8db6",
+    "eval_textvqa_w4a4.py": "ec410a85594596b0377a50d9d8eb98e8c8c4e690951619604a70ece3b5843957",
+    "author/masquant/quantize/int_linear.py": "79bb2b22e36d73b94058a7aa556c7702642939a5784d0bd4710b28ff50887920",
+    "author/masquant/quantize/quantizer.py": "f6ec0b039698a3b06209723c5f4a0c3d3541f499fb74eb15b856e4eae0bb5c16"
+  },
+  "a8cal_control": {
+    "name": "W4A4 using A8-calibrated scales plus matched CMC",
+    "all_quantized_linears_w4a4": true,
+    "rank": 0.2,
+    "quant_cmc": 0,
+    "artifact_sha256": {
+      "results/w4a8-work/training/Qwen2.5-VL-3B-Instruct-2epochs-w4a8--1113-164215.661877-split_scales/mas_parameters.pth": "7ba53f1ef4f3c5d0aa110c1a8099013eee114a3caf1c64613babdde8c973d638",
+      "results/w4a8-work/cmc-rank02.pt": "2b7be8e1e61d7910459f3eaa31683671bda33a925aad2dea3afa9e8280d65412"
+    },
+    "justification": "svd_utils CMC depends on W, modality scales, whitening, weight quantizer and rank. A8 and A4 infer_mas weight configuration identical.",
+    "added_after": "CPU fixed-W4A4 cross-scale experiment found lower module error with A8/A6 calibration scales."
+  }
+}

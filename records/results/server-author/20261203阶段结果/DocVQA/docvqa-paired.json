@@ -1,0 +1,46 @@
+{
+  "scope": "Frozen DocVQA page sample; matched by question and clustered by source document",
+  "questions": 256,
+  "source_documents": 229,
+  "scores": {
+    "group64-text": {
+      "official_anls_100": 75.41559025457903,
+      "mean_content_nll_nats": 0.8969569202545244,
+      "mean_first_token_nll_nats": 1.7354687263464257
+    },
+    "group64-modal": {
+      "official_anls_100": 77.61883458118757,
+      "mean_content_nll_nats": 0.8382775279835641,
+      "mean_first_token_nll_nats": 1.5352679619363698
+    }
+  },
+  "modal_minus_text_anls_pp": {
+    "gain_pp": 2.2032443266085173,
+    "wins": 53,
+    "losses": 41,
+    "document_bootstrap_95ci_pp": [
+      -1.853290352945916,
+      6.228401510416234
+    ]
+  },
+  "modal_minus_text_answer_token_nll": {
+    "gain_nats": -0.05867939227096031,
+    "document_bootstrap_95ci_nats": [
+      -0.11797674562298505,
+      0.0012014931599287856
+    ]
+  },
+  "protocol": {
+    "dataset": "docvqa",
+    "mode": "W4A4 simulated",
+    "rank_ratio": 0.2,
+    "cmc_bf16_bytes": 1027104768,
+    "scales_per_token": 13104,
+    "smoothing_sha256": "7ba53f1ef4f3c5d0aa110c1a8099013eee114a3caf1c64613babdde8c973d638",
+    "mapping_sha256": "bfb7e957e77d7289ac10be18878dd0dac8a50ba5e6ddf66e27c6d9ac75148621",
+    "cmc": "/homeC/wujiaheng/masquant-repro/results/w4a8-work/cmc-rank02.pt",
+    "max_new_tokens": 32,
+    "dtype": "torch.bfloat16",
+    "eos_bias": 0
+  }
+}

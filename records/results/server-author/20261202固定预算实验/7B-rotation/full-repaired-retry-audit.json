@@ -1,0 +1,46 @@
+{
+  "count": 1000,
+  "initial_score_pct": 71.5,
+  "repaired_score_pct": 73.1,
+  "repaired_questions": [
+    524,
+    651,
+    653,
+    654,
+    658,
+    659,
+    667,
+    669,
+    674,
+    675,
+    676,
+    678,
+    681,
+    690,
+    696,
+    700,
+    702,
+    704,
+    708,
+    715,
+    722,
+    724,
+    725,
+    738,
+    743
+  ],
+  "original_summary_sha256": "5f105e6fbb4c077a62250c4e455832636d75f1329d8ed2f39e45bff3cf1af79f",
+  "consistency_probe": "Exact original answer and output token IDs on question 0 in all attempts",
+  "stages": [
+    {
+      "round": 1,
+      "validated_questions": 6
+    },
+    {
+      "round": 2,
+      "offloaded_decoder_layers": 16,
+      "validated_questions": 19
+    }
+  ],
+  "runtime_scope": "Matched accuracy after CPU-staging storage; runtime across stages is heterogeneous."
+}

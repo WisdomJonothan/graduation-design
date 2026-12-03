@@ -1,0 +1,22 @@
+{
+  "count": 5000,
+  "fp16_score": 75.796,
+  "bf16_score": 77.788,
+  "bf16_minus_fp16": 1.992,
+  "bf16_minus_fp16_image_clustered_approx_95ci": [
+    1.40117,
+    2.58283
+  ],
+  "failed_in_fp16": {
+    "NonFiniteHiddenStates": 141
+  },
+  "gap_contribution_fp16_failed_questions_points": 2.174,
+  "gap_contribution_remaining_questions_points": -0.182,
+  "fp16_higher": 52,
+  "fp16_lower": 165,
+  "images": 3166,
+  "images_with_any_failure": 88,
+  "images_with_two_questions": 1834,
+  "images_both_questions_failed": 53,
+  "images_one_of_two_questions_failed": 0
+}

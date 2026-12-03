@@ -1,0 +1,49 @@
+{
+  "task": "QKV and K token-group localization",
+  "model": "Qwen2.5-VL-3B, W4A4 with A8-calibrated scales and matched rank0.2 CMC",
+  "doc_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "layer_index": 3,
+  "input": "same reference BF16-SDPA normalized complete sequence",
+  "controls": [
+    "float o_proj for all groups",
+    "reference V for Q/K isolation",
+    "reference Q and V for K token-group isolation",
+    "same RoPE, KV repeat, masks and full-sequence SDPA, cache disabled"
+  ],
+  "validation": "48 controlled reports finite; reference and shared-input quantized SDPA anchors exact; checkpoint LN weight, epsilon and temporary-parameter flags verified",
+  "initial_guard_failure": "Original Qwen and Omni RMSNorm round to BF16 at different points; first attempt deliberately stopped. Controlled runs use identical reference normalized input.",
+  "norm_input_relative_error_median": 0.002797105349600315,
+  "norm_only_Z_change_relative_to_reference_median": 0.05944371223449707,
+  "attention_statistics": "FP32 explicit last-query softmax for explanation; each sample averages heads, then median over16; does not replace original BF16 SDPA anchors",
+  "image_mask": "input_ids == image_token_id; visual delimiters and other special tokens belong to nonimage group",
+  "limits": [
+    "single layer, fixed16 questions, oracle tensor replacement, no generation accuracy improvement claim",
+    "softmax interactions prevent additive attribution"
+  ],
+  "next_not_started": "audit image k_proj main quantized branch versus CMC and activation quantization",
+  "large_tensor_note": "reference QKV/full input tensors retained on server, excluded from local archive",
+  "source_sha256": {
+    "diagnose_qkv_cross.py": "9097b49bbd2b4e246ba95f47cf9ca4601f745875f32d40b8f2e3829bc85c6722",
+    "diagnose_qkv_controlled.py": "63bb91c9dd8eb78fe22d08d3167af2d04314233fdf6eda114b5ff0198e1ec09a",
+    "diagnose_qk_isolation.py": "2c4d540545725f66b3741ef9a4db3ff854d53320305b35fc347954fd7c0ffc7c",
+    "diagnose_k_modality.py": "11263965f09f6b50f47327c623a83ce7fa0620657a24257a4d25a53deef6acd9",
+    "author/masquant/quantize/omni_norm.py": "d7fbc4285e292c000709f619790c070a0e1e645702f17aa608c3edb2ec9656d5"
+  }
+}

@@ -1,0 +1,7 @@
+{"active_scale_stats": {"text": {"elements": 442368, "nonfinite": 0, "zeros": 0, "negatives": 319, "nonzero_abs_le_1e-5": 0, "min_abs": 0.00457763671875}, "vision": {"elements": 442368, "nonfinite": 0, "zeros": 0, "negatives": 110, "nonzero_abs_le_1e-5": 0, "min_abs": 0.00124359130859375}}}
+Traceback (most recent call last):
+  File "/homeB/wujiaheng/masquant-train-group64-20261203/build_train_contiguous64_cmc.py", line 310, in <module>
+    main()
+  File "/homeB/wujiaheng/masquant-train-group64-20261203/build_train_contiguous64_cmc.py", line 285, in main
+    fcntl.flock(lease, fcntl.LOCK_EX | fcntl.LOCK_NB)
+BlockingIOError: [Errno 11] Resource temporarily unavailable

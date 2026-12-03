@@ -1,0 +1,18 @@
+{
+  "scope": "Existing 128 development images, same contiguous group64 inference and CMC rank .2; compare direct grouped-A4 calibration with original global-A8 calibration. Exploratory.",
+  "n": 128,
+  "new_A4_group64": 57.73437500000001,
+  "old_A8_global_then_group64": 51.953125,
+  "paired": {
+    "gain_pp": 5.78125,
+    "wins": 22,
+    "losses": 12,
+    "image_bootstrap_95ci_pp": [
+      -1.7968750000000002,
+      13.28125
+    ]
+  },
+  "input_ids_cache_eos_exact": 128,
+  "cmc_bf16_bytes_each": 1027104768,
+  "pixel_hash_old_run": "not recorded"
+}

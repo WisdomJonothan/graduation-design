@@ -1,0 +1,72 @@
+{
+  "questions": 128,
+  "scores": {
+    "uniform128": {
+      "score": 55.234375,
+      "median_tokens": 4.0,
+      "max_length_hits": 6,
+      "peak_reserved_mib": 9964.0,
+      "seconds": 746.6855162731372
+    },
+    "shuffle": {
+      "score": 56.95312500000001,
+      "median_tokens": 4.0,
+      "max_length_hits": 4,
+      "peak_reserved_mib": 9964.0,
+      "seconds": 671.5817259131
+    },
+    "pooled": {
+      "score": 53.515625,
+      "median_tokens": 4.5,
+      "max_length_hits": 4,
+      "peak_reserved_mib": 9966.0,
+      "seconds": 476.43827335815877
+    },
+    "modality_equal": {
+      "score": 61.875,
+      "median_tokens": 4.0,
+      "max_length_hits": 6,
+      "peak_reserved_mib": 9966.0,
+      "seconds": 727.8738314770162
+    }
+  },
+  "paired": {
+    "pooled vs uniform128": {
+      "gain_pp": -1.7187499999999998,
+      "wins": 13,
+      "losses": 14,
+      "image_bootstrap_95ci_pp": [
+        -7.890625,
+        4.453125
+      ]
+    },
+    "modality_equal vs uniform128": {
+      "gain_pp": 6.640625,
+      "wins": 18,
+      "losses": 9,
+      "image_bootstrap_95ci_pp": [
+        -0.07812500000000007,
+        13.593749999999998
+      ]
+    },
+    "modality_equal vs pooled": {
+      "gain_pp": 8.359375,
+      "wins": 23,
+      "losses": 12,
+      "image_bootstrap_95ci_pp": [
+        1.25,
+        15.703124999999998
+      ]
+    },
+    "modality_equal vs shuffle": {
+      "gain_pp": 4.921875,
+      "wins": 18,
+      "losses": 11,
+      "image_bootstrap_95ci_pp": [
+        -2.3437499999999996,
+        12.265625
+      ]
+    }
+  },
+  "scope": "Development questions at equal dynamic scale count. All evaluations use text permutations."
+}

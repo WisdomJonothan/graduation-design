@@ -1,0 +1,7 @@
+NVIDIA GeForce RTX 3090 sm_86
+m=32 n=256 k=2048 group_width=64 exact_int32_values=262144 max_scaled_abs_error=1.304e-06 max_fused_abs_error=1.304e-06 fused_partial_buffer_bytes=0
+m=1 n=260 k=2048 group_width=64 exact_int32_values=8320 max_scaled_abs_error=4.53584e-07 max_fused_abs_error=4.53584e-07 fused_partial_buffer_bytes=0
+m=32 n=256 k=2048 group_width=128 exact_int32_values=131072 max_scaled_abs_error=5.50243e-07 max_fused_abs_error=5.50243e-07 fused_partial_buffer_bytes=0
+m=1 n=260 k=2048 group_width=128 exact_int32_values=4160 max_scaled_abs_error=3.22737e-07 max_fused_abs_error=3.22737e-07 fused_partial_buffer_bytes=0
+m=32 n=256 k=2048 group_width=256 exact_int32_values=65536 max_scaled_abs_error=3.88598e-07 max_fused_abs_error=3.88598e-07 fused_partial_buffer_bytes=0
+m=1 n=260 k=2048 group_width=256 exact_int32_values=2080 max_scaled_abs_error=2.15821e-07 max_fused_abs_error=2.15821e-07 fused_partial_buffer_bytes=0

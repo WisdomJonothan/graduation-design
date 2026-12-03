@@ -1,0 +1,60 @@
+{
+  "scope": "First 16 pages in the completed sorting development cohort; exploratory factorial diagnostic",
+  "questions": 16,
+  "documents": 14,
+  "scores": {
+    "uniform-a4": {
+      "anls_100": 77.01556001188354,
+      "mean_answer_nll_nats": 0.46233878924977034
+    },
+    "fitted-a4": {
+      "anls_100": 83.15291394335512,
+      "mean_answer_nll_nats": 0.5298522305383813
+    },
+    "uniform-image-a8": {
+      "anls_100": 71.21800108932462,
+      "mean_answer_nll_nats": 0.5123984888923587
+    },
+    "fitted-image-a8": {
+      "anls_100": 90.77818627450979,
+      "mean_answer_nll_nats": 0.42261447975761257
+    }
+  },
+  "fitted_minus_uniform_at_image_a4": {
+    "difference_nats": 0.06751344128861092,
+    "document_bootstrap_95ci_nats": [
+      -0.13551800150889903,
+      0.2477397240133721
+    ]
+  },
+  "fitted_minus_uniform_at_image_a8": {
+    "difference_nats": -0.08978400913474616,
+    "document_bootstrap_95ci_nats": [
+      -0.29263012557431856,
+      0.08199981499596351
+    ]
+  },
+  "image_a8_minus_a4_uniform": {
+    "difference_nats": 0.050059699642588384,
+    "document_bootstrap_95ci_nats": [
+      -0.0981339440739248,
+      0.1780309155554277
+    ]
+  },
+  "image_a8_minus_a4_fitted": {
+    "difference_nats": -0.10723775078076869,
+    "document_bootstrap_95ci_nats": [
+      -0.2909945685992069,
+      0.06851092623214101
+    ]
+  },
+  "allocation_by_precision_interaction": {
+    "difference_nats": 0.15729745042335708,
+    "document_bootstrap_95ci_nats": [
+      -0.1621831727076954,
+      0.4601096227612287
+    ]
+  },
+  "pure_text_logits_exact_across_all_arms": true,
+  "interpretation": "Lower NLL is better; a negative interaction indicates a greater fitted-rank benefit with image A4."
+}

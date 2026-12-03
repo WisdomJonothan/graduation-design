@@ -1,0 +1,22 @@
+ScienceQA-FULL entry (2026-12-01)
+File scienceqa_full_eval.py uploaded ~/masquant-repro. CPU checks on actual parquet passed:4241=2017 image+2224 no-image. Official installed lmms_eval scienceqa utils tested both default/qwen_vl prompts and correct/lowercase/A. explanation/wrong prose/empty scoring. Official scienceqa YAML default generation16 tokens; this study explicitly overrides128 as requested. scienceqa_full is a group including FULL and IMG, so running it and summing would double-count image questions. Use scienceqa FULL test once.
+
+Run native BF16 (choose available card):
+SCIENCEQA_RUN_ID=bf16-native128 CUDA_VISIBLE_DEVICES=2 .venv-fa312/bin/python scienceqa_full_eval.py bf16 --subset all --output /ABS/new-scienceqa-bf16
+Original A4:
+SCIENCEQA_RUN_ID=original-a4-native128 CUDA_VISIBLE_DEVICES=2 .venv-fa312/bin/python scienceqa_full_eval.py a4 --subset all --output /ABS/new-scienceqa-a4
+No EOS bias added; original greedy template defaults. A4 unchanged author checkpoint+CMC.
+
+Separate image/text runs can use --subset image and --subset text with SAME run ID and different output directories. Merge requires4241 unique original IDs, same dataset checksum/run ID, max128:
+.venv-fa312/bin/python scienceqa_full_eval.py merge --inputs /ABS/image-run /ABS/text-run --output /ABS/new-merged
+Improved model: import scienceqa_full_eval.evaluate_model(path,model,output,subset='all'); set SCIENCEQA_RUN_ID to exact candidate fingerprint. It does not patch model or apply EOS bias. Do not pass model already wrapped by TextVQA EOS adjustment.
+
+Records preserve original index and per-question scores; progress.jsonl written every question. Resume into partly written folder deliberately rejected; use new run dirs, or externally partition without scoring duplicates. Failures are not silently swallowed; interrupted jobs are incomplete, not valid full score. CPU test report server scienceqa_cpu_check.json.
+
+Throughput without changing numerical protocol:
+- Parallelize independent image/text subsets on genuinely free GPUs, each batch1, merge exact IDs. No model parallel or batch-size numerical drift assumed.
+- Resume CMC atomic shards instead of repeating successful decompositions. Keep filesystem on/homeB; avoid duplicated giant CMC/white files and repeated full white SHA scans inside loops.
+- Record prefill time, decode time, generated-token count. A4 hitting128 repeatedly means much higher work per question than correct short answers; do not shorten generation, add EOS bias or remove failures to claim speedup.
+- Rotation gate is deliberate correctness check; do not relax or bypass. Only first prompt performs two full noquant forwards. If failed, inspect per-layer BF16 transform error before scoring.
+- Potential decode zero-modality branch pruning removes redundant image/audio quantization and GEMMs, but must first verify exact logits/token outputs versus original; shape-known text-only decode can avoid host-synchronizing mask.any calls. Do not silently implement it under this preparation task.
+- Pin CPU worker/thread counts after measuring, preload dataset once/process, avoid verbose per-layer debug output. None justifies changing matmul dtype/attention backend/max tokens. Actual cumulative A4 elapsed time needs current logs; no fresh runtime estimate inferred from historical snapshots.

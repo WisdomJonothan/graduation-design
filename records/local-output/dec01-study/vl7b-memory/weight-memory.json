@@ -1,0 +1,52 @@
+{
+  "3B": {
+    "decoder_layers": 36,
+    "main_matrices": 252,
+    "cmc_branches": 216,
+    "cmc_ranks": {
+      "self_attn.q_proj": 409,
+      "self_attn.k_proj": 51,
+      "self_attn.v_proj": 51,
+      "self_attn.o_proj": 409,
+      "mlp.up_proj": 409,
+      "mlp.gate_proj": 409
+    },
+    "main_weight_numel": 2774532096,
+    "cmc_numel": 513552384,
+    "full_bf16_index_gib": 6.9935302734375,
+    "duplicate_qweight_gib": 5.16796875,
+    "decoder_weights_and_qweights_alone_gib": 10.3359375,
+    "cmc_bf16_gib": 0.9565658569335938,
+    "cmc_fp64_file_payload_gib": 3.826263427734375,
+    "steady_state_weight_lower_bound_gib": 13.118064880371094,
+    "after_releasing_decoder_originals_weight_lower_bound_gib": 7.950096130371094
+  },
+  "7B": {
+    "decoder_layers": 28,
+    "main_matrices": 196,
+    "cmc_branches": 168,
+    "cmc_ranks": {
+      "self_attn.q_proj": 716,
+      "self_attn.k_proj": 102,
+      "self_attn.v_proj": 102,
+      "self_attn.o_proj": 716,
+      "mlp.up_proj": 716,
+      "mlp.gate_proj": 716
+    },
+    "main_weight_numel": 6525288448,
+    "cmc_numel": 1214087168,
+    "full_bf16_index_gib": 15.445363998413086,
+    "duplicate_qweight_gib": 12.154296875,
+    "decoder_weights_and_qweights_alone_gib": 24.30859375,
+    "cmc_bf16_gib": 2.26141357421875,
+    "cmc_fp64_file_payload_gib": 9.045654296875,
+    "steady_state_weight_lower_bound_gib": 29.861074447631836,
+    "after_releasing_decoder_originals_weight_lower_bound_gib": 17.706777572631836
+  },
+  "observed_3b_processes_mib": {
+    "2026-12-01 21:24 CST A4 clipping study PID 507045": 14328,
+    "2026-12-01 21:24 CST run_quant_control PID 3807488": 18516
+  },
+  "capacity_mib": 24576,
+  "source_commit": "3d32ae427eec57166ea67f3018cd4568be84496f"
+}

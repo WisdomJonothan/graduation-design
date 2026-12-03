@@ -1,0 +1,42 @@
+{
+  "checkpoint": "/homeB/wujiaheng/masquant-splitq-stage-20261202/author-default-w4a4",
+  "checkpoint_sha256": "7ac0e08dde041cc770d43ad8baff4ee4e8dc88642c69c7914bb581687e77abb5",
+  "model_config_sha256": "7ed3eed5be6924cc800e8a5e53fc405c1aab1aaf36bad65c33403b36c56827f5",
+  "config": {
+    "family": "qwen2_5_vl",
+    "model_path": "/homeC/wujiaheng/masquant-repro/models/Qwen2.5-VL-3B-Instruct",
+    "data_path": "/homeC/wujiaheng/masquant-repro/author/masquant/dataset/sharegpt4v_instruct_gpt4-vision_cap100k_filtered_coco_image.json",
+    "image_folder": "/homeB/wujiaheng/masquant-splitq-stage-20261202/images",
+    "output_dir": "/homeB/wujiaheng/masquant-splitq-stage-20261202/author-default-w4a4",
+    "w_bits": 4,
+    "a_bits": 4,
+    "cws": true,
+    "mac": true,
+    "cws_w_bits": 16,
+    "cws_a_bits": 16,
+    "mac_w_bits": 16,
+    "mac_a_bits": 16,
+    "cws_rank_ratio": 0.02,
+    "mac_rank_ratio": 0.05,
+    "qkv_isolation_ratio": 0.06,
+    "up_gate_isolation_ratio": 0.08,
+    "down_isolation_ratio": 0.04,
+    "nsamples": 256,
+    "epochs": 15,
+    "cali_bsz": 4,
+    "flat_lr": 0.005,
+    "seed": 42,
+    "device": "cuda:0",
+    "dtype": "bfloat16"
+  },
+  "tasks": [
+    "ocrbench"
+  ],
+  "limit": null,
+  "cache_root": "/homeB/wujiaheng/masquant-splitq-stage-20261202/task-snapshots",
+  "legacy_core_imports": [],
+  "versions": {
+    "torch": "2.4.0",
+    "transformers": "5.3.0.dev0"
+  }
+}

@@ -1,0 +1,139 @@
+auto_gptq is required for real quantization
+/homeB/wujiaheng/masquant-w4a8-eq-20261201/cmc.pt
+🚨 `multi_modal_mask` is part of Qwen2_5_VLTextModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in /homeC/wujiaheng/masquant-repro/author/masquant/models/modeling_qwen2_5_vl.py.
+You are attempting to use Flash Attention 2.0 with a model not initialized on GPU. Make sure to move the model to GPU after initializing it on CPU with `model.to('cuda')`.
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 24.49it/s]
+vocab size:  151643
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+You have video processor config saved in `preprocessor.json` file which is deprecated. Video processor configs should be saved in their own `video_preprocessor.json` file. You can rename the file or load and save the processor back which renames it automatically. Loading from `preprocessor.json` will be removed in v5.0.
+output_dir is: /homeB/wujiaheng/masquant-equal-a4-20261203/loader/qwen2.5-vl-3b-w4a4--1203-074727.819478-split_scales
+[2026-12-03 07:47:27 root](infer_mas.py 173): INFO Namespace(input_file=None, output_file=None, mode='infer', cache_dir='./cache', output_dir='/homeB/wujiaheng/masquant-equal-a4-20261203/loader/qwen2.5-vl-3b-w4a4--1203-074727.819478-split_scales', output_dir_postfix='', batch_size=1, model='/homeC/wujiaheng/masquant-repro/models/Qwen2.5-VL-3B-Instruct', scales_path='/homeB/wujiaheng/masquant-w4a8-eq-20261201/training/Qwen2.5-VL-3B-Instruct-2epochs-w4a8--1201-202059.889315-split_scales/mas_parameters.pth', attn_implementation='eager', net='qwen2.5-vl-3b', limit=-1, n_cali_samples=8, cali_data_type='text-audio-vision', n_samples=None, rank=0.2, quant_cmc=0, save_white_matrix_path='', save_low_rank_adapters='/homeB/wujiaheng/masquant-w4a8-eq-20261201/cmc.pt', abits=4, wbits=4, LR=True, quantize=True, eval_ppl=False, eval_sqnr=False, eval_omni_task=False, limit_multimodal=0.1, num_fewshot=0, tasks='', seed=2, tasks_multimodal='', multigpu=False, sqnr_result='outputs/sqnr_result.csv', ppl_result='outputs/ppl_result.csv', weight_quant_params={'n_bits': 4, 'per_channel_axes': [0], 'symmetric': True, 'dynamic_method': 'per_channel', 'group_size': 0, 'lwc': False, 'disable_zero_point': False}, act_quant_params={'n_bits': 4, 'per_channel_axes': [], 'symmetric': True, 'dynamic_method': 'per_token'}, q_quant_params={'n_bits': 4, 'per_channel_axes': [], 'symmetric': False, 'dynamic_method': 'per_token'}, k_quant_params={'n_bits': 4, 'per_channel_axes': [], 'symmetric': False, 'dynamic_method': 'per_token'}, v_quant_params={'n_bits': 4, 'per_channel_axes': [], 'symmetric': False, 'dynamic_method': 'per_token'}, p_quant_params={'n_bits': 16, 'metric': 'fix0to1'}, model_family='qwen2.5')
+act_scales_path:  /homeB/wujiaheng/masquant-w4a8-eq-20261201/training/Qwen2.5-VL-3B-Instruct-2epochs-w4a8--1201-202059.889315-split_scales/mas_parameters.pth, a_bit: 4, w_bit: 4
+Matching ordering calibration 1 128
+Matching ordering calibration 2 128
+Matching ordering calibration 3 128
+Matching ordering calibration 4 128
+Matching ordering calibration 5 128
+Matching ordering calibration 6 128
+Matching ordering calibration 7 128
+Matching ordering calibration 8 128
+Matching ordering calibration 9 128
+Matching ordering calibration 10 128
+Matching ordering calibration 11 128
+Matching ordering calibration 12 128
+Matching ordering calibration 13 128
+Matching ordering calibration 14 128
+Matching ordering calibration 15 128
+Matching ordering calibration 16 128
+Matching ordering calibration 17 128
+Matching ordering calibration 18 128
+Matching ordering calibration 19 128
+Matching ordering calibration 20 128
+Matching ordering calibration 21 128
+Matching ordering calibration 22 128
+Matching ordering calibration 23 128
+Matching ordering calibration 24 128
+Matching ordering calibration 25 128
+Matching ordering calibration 26 128
+Matching ordering calibration 27 128
+Matching ordering calibration 28 128
+Matching ordering calibration 29 128
+Matching ordering calibration 30 128
+Matching ordering calibration 31 128
+Matching ordering calibration 32 128
+Matching ordering calibration 33 128
+Matching ordering calibration 34 128
+Matching ordering calibration 35 128
+Matching ordering calibration 36 128
+Matching ordering calibration 37 128
+Matching ordering calibration 38 128
+Matching ordering calibration 39 128
+Matching ordering calibration 40 128
+Matching ordering calibration 41 128
+Matching ordering calibration 42 128
+Matching ordering calibration 43 128
+Matching ordering calibration 44 128
+Matching ordering calibration 45 128
+Matching ordering calibration 46 128
+Matching ordering calibration 47 128
+Matching ordering calibration 48 128
+Matching ordering calibration 49 128
+Matching ordering calibration 50 128
+Matching ordering calibration 51 128
+Matching ordering calibration 52 128
+Matching ordering calibration 53 128
+Matching ordering calibration 54 128
+Matching ordering calibration 55 128
+Matching ordering calibration 56 128
+Matching ordering calibration 57 128
+Matching ordering calibration 58 128
+Matching ordering calibration 59 128
+Matching ordering calibration 60 128
+Matching ordering calibration 61 128
+Matching ordering calibration 62 128
+Matching ordering calibration 63 128
+Matching ordering calibration 64 128
+Matching ordering calibration 65 128
+Matching ordering calibration 66 128
+Matching ordering calibration 67 128
+Matching ordering calibration 68 128
+Matching ordering calibration 69 128
+Matching ordering calibration 70 128
+Matching ordering calibration 71 128
+Matching ordering calibration 72 128
+Matching ordering calibration 73 128
+Matching ordering calibration 74 128
+Matching ordering calibration 75 128
+Matching ordering calibration 76 128
+Matching ordering calibration 77 128
+Matching ordering calibration 78 128
+Matching ordering calibration 79 128
+Matching ordering calibration 80 128
+Matching ordering calibration 81 128
+Matching ordering calibration 82 128
+Matching ordering calibration 83 128
+Matching ordering calibration 84 128
+Matching ordering calibration 85 128
+Matching ordering calibration 86 128
+Matching ordering calibration 87 128
+Matching ordering calibration 88 128
+Matching ordering calibration 89 128
+Matching ordering calibration 90 128
+Matching ordering calibration 91 128
+Matching ordering calibration 92 128
+Matching ordering calibration 93 128
+Matching ordering calibration 94 128
+Matching ordering calibration 95 128
+Matching ordering calibration 96 128
+Matching ordering calibration 97 128
+Matching ordering calibration 98 128
+Matching ordering calibration 99 128
+Matching ordering calibration 100 128
+Matching ordering calibration 101 128
+Matching ordering calibration 102 128
+Matching ordering calibration 103 128
+Matching ordering calibration 104 128
+Matching ordering calibration 105 128
+Matching ordering calibration 106 128
+Matching ordering calibration 107 128
+Matching ordering calibration 108 128
+Matching ordering calibration 109 128
+Matching ordering calibration 110 128
+Matching ordering calibration 111 128
+Matching ordering calibration 112 128
+Matching ordering calibration 113 128
+Matching ordering calibration 114 128
+Matching ordering calibration 115 128
+Matching ordering calibration 116 128
+Matching ordering calibration 117 128
+Matching ordering calibration 118 128
+Matching ordering calibration 119 128
+Matching ordering calibration 120 128
+Matching ordering calibration 121 128
+Matching ordering calibration 122 128
+Matching ordering calibration 123 128
+Matching ordering calibration 124 128
+Matching ordering calibration 125 128
+Matching ordering calibration 126 128
+Matching ordering calibration 127 128
+Matching ordering calibration 128 128

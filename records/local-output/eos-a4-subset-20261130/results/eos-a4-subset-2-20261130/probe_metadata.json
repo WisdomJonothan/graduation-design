@@ -1,0 +1,10 @@
+{
+  "changed_modules": [],
+  "activation_quantizer_bits": 4,
+  "activation_quantization_disabled": false,
+  "floating_path": "BF16",
+  "weight_bits": 4,
+  "CMC_count": 216,
+  "actual_quant_decoder_attention": "sdpa",
+  "scope": "original A4 scales, original W4 weights and matched CMC; keep all 252 main quantizers at A4; EOS-only decoding comparison"
+}

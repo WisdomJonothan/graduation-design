@@ -1,0 +1,10 @@
+{
+  "changed_modules": [
+    "model.language_model.layers.1.self_attn.o_proj"
+  ],
+  "activation_bits": 16,
+  "weight_bits": 4,
+  "CMC_count": 216,
+  "actual_quant_decoder_attention": "sdpa",
+  "scope": "diagnostic mixed precision, not original W4A4"
+}

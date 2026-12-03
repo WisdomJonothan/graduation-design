@@ -1,0 +1,460 @@
+{
+  "scope": "Contiguous G64, matched image activations. Two-fold held-out projection error; no in-model evaluation.",
+  "scales_sha256": "ecdbb6c53b8604ee0ba5933f55eb663032d93c073c854c3bff3ef148833a8829",
+  "cmc": "/homeC/wujiaheng/masquant-repro/results/w4a4-work/cmc-rank02.pt",
+  "checkpoint_calibration_bits": 4,
+  "ratio": 0.05,
+  "ridge_times_average_row_energy": 0.01,
+  "median_error_by_heldout_fold": {
+    "zero_cmc": [
+      0.31342207465620053,
+      0.31587025278219744
+    ],
+    "author_prefix": [
+      0.06301429075698334,
+      0.06208747253456719
+    ],
+    "refit_weight_only": [
+      0.058882554089047044,
+      0.05653090529551845
+    ],
+    "refit_quant_residual": [
+      0.06436505960288672,
+      0.061548702898509354
+    ]
+  },
+  "rows": [
+    {
+      "projection": "model.language_model.layers.0.self_attn.q_proj",
+      "rank": 102,
+      "fold_errors": [
+        {
+          "zero_cmc": 0.3010121093576205,
+          "author_prefix": 0.03830230309915795,
+          "refit_weight_only": 0.04985259058029297,
+          "refit_quant_residual": 0.055778893856892484
+        },
+        {
+          "zero_cmc": 0.3045863140433892,
+          "author_prefix": 0.0368027306033302,
+          "refit_weight_only": 0.04934863720386062,
+          "refit_quant_residual": 0.05466762837717796
+        }
+      ]
+    },
+    {
+      "projection": "model.language_model.layers.0.self_attn.k_proj",
+      "rank": 32,
+      "fold_errors": [
+        {
+          "zero_cmc": 0.20965104164062318,
+          "author_prefix": 0.05016505200587261,
+          "refit_weight_only": 0.056361383218332346,
+          "refit_quant_residual": 0.06069758620353776
+        },
+        {
+          "zero_cmc": 0.20641102150021043,
+          "author_prefix": 0.04946854159965705,
+          "refit_weight_only": 0.05593198726236515,
+          "refit_quant_residual": 0.0602005687241476
+        }
+      ]
+    },
+    {
+      "projection": "model.language_model.layers.0.self_attn.v_proj",
+      "rank": 32,
+      "fold_errors": [
+        {
+          "zero_cmc": 0.37054252281871297,
+          "author_prefix": 0.09742671961887729,
+          "refit_weight_only": 0.10944408965505274,
+          "refit_quant_residual": 0.11547472836090461
+        },
+        {
+          "zero_cmc": 0.36947841026388556,
+          "author_prefix": 0.09756630004081787,
+          "refit_weight_only": 0.10863153223357734,
+          "refit_quant_residual": 0.1144814028109247
+        }
+      ]
+    },
+    {
+      "projection": "model.language_model.layers.0.self_attn.o_proj",
+      "rank": 102,
+      "fold_errors": [
+        {
+          "zero_cmc": 0.16951448038739944,
+          "author_prefix": 0.02316260588346794,
+          "refit_weight_only": 0.018505567064583117,
+          "refit_quant_residual": 0.02121989259750408
+        },
+        {
+          "zero_cmc": 0.16860589476705412,
+          "author_prefix": 0.02206387711408987,
+          "refit_weight_only": 0.01773377363394378,
+          "refit_quant_residual": 0.020202342467650698
+        }
+      ]
+    },
+    {
+      "projection": "model.language_model.layers.0.mlp.gate_proj",
+      "rank": 102,
+      "fold_errors": [
+        {
+          "zero_cmc": 0.14937189781412297,
+          "author_prefix": 0.03639114644091917,
+          "refit_weight_only": 0.046889625098090915,
+          "refit_quant_residual": 0.04852689356611462
+        },
+        {
+          "zero_cmc": 0.15152965882114572,
+          "author_prefix": 0.03525530825446571,
+          "refit_weight_only": 0.04681205682259547,
+          "refit_quant_residual": 0.0485806130919582
+        }
+      ]
+    },
+    {
+      "projection": "model.language_model.layers.0.mlp.up_proj",
+      "rank": 102,
+      "fold_errors": [
+        {
+          "zero_cmc": 0.10388112962214825,
+          "author_prefix": 0.026962799154124757,
+          "refit_weight_only": 0.033695639747855534,
+          "refit_quant_residual": 0.035300082562289226
+        },
+        {
+          "zero_cmc": 0.10428770235186481,
+          "author_prefix": 0.025885326012441597,
+          "refit_weight_only": 0.03326895252794,
+          "refit_quant_residual": 0.034938174906207535
+        }
+      ]
+    },
+    {
+      "projection": "model.language_model.layers.1.self_attn.q_proj",
+      "rank": 102,
+      "fold_errors": [
+        {
+          "zero_cmc": 11911.071641658767,
+          "author_prefix": 0.3099149380114707,
+          "refit_weight_only": 0.6828087209955239,
+          "refit_quant_residual": 0.6748049893288675
+        },
+        {
+          "zero_cmc": 12106.329393658922,
+          "author_prefix": 0.32539545071160886,
+          "refit_weight_only": 0.7851850728912554,
+          "refit_quant_residual": 0.7696591263269429
+        }
+      ]
+    },
+    {
+      "projection": "model.language_model.layers.1.self_attn.k_proj",
+      "rank": 32,
+      "fold_errors": [
+        {
+          "zero_cmc": 77.42598361992458,
+          "author_prefix": 0.35119551295149903,
+          "refit_weight_only": 0.40448746993204754,
+          "refit_quant_residual": 0.36338210431250334
+        },
+        {
+          "zero_cmc": 75.65025835233531,
+          "author_prefix": 0.35065276410993734,
+          "refit_weight_only": 0.39753556867309586,
+          "refit_quant_residual": 0.35992537962241034
+        }
+      ]
+    },
+    {
+      "projection": "model.language_model.layers.1.self_attn.v_proj",
+      "rank": 32,
+      "fold_errors": [
+        {
+          "zero_cmc": 223.3588195580725,
+          "author_prefix": 0.6380829688471525,
+          "refit_weight_only": 0.702108943522935,
+          "refit_quant_residual": 0.677371278884876
+        },
+        {
+          "zero_cmc": 244.18885559885686,
+          "author_prefix": 0.6586986328963416,
+          "refit_weight_only": 0.706319112616005,
+          "refit_quant_residual": 0.6545371007659994
+        }
+      ]
+    },
+    {
+      "projection": "model.language_model.layers.1.self_attn.o_proj",
+      "rank": 102,
+      "fold_errors": [
+        {
+          "zero_cmc": 208.398326830592,
+          "author_prefix": 3.3531236393100063,
+          "refit_weight_only": 3.731303627241495,
+          "refit_quant_residual": 2.4197363249282255
+        },
+        {
+          "zero_cmc": 204.17416154541797,
+          "author_prefix": 3.4169510758561747,
+          "refit_weight_only": 3.643309618718008,
+          "refit_quant_residual": 2.3420147163612004
+        }
+      ]
+    },
+    {
+      "projection": "model.language_model.layers.1.mlp.gate_proj",
+      "rank": 102,
+      "fold_errors": [
+        {
+          "zero_cmc": 0.009069282831823764,
+          "author_prefix": 0.0006633201292926672,
+          "refit_weight_only": 0.0008262575818469268,
+          "refit_quant_residual": 0.0009594552764869121
+        },
+        {
+          "zero_cmc": 0.009344864915839237,
+          "author_prefix": 0.0006763120201259203,
+          "refit_weight_only": 0.0008562762692194322,
+          "refit_quant_residual": 0.000982927911341427
+        }
+      ]
+    },
+    {
+      "projection": "model.language_model.layers.1.mlp.up_proj",
+      "rank": 102,
+      "fold_errors": [
+        {
+          "zero_cmc": 0.008209138217198104,
+          "author_prefix": 0.0003467064995500277,
+          "refit_weight_only": 0.0004346215126013353,
+          "refit_quant_residual": 0.000481191893498202
+        },
+        {
+          "zero_cmc": 0.00805684030138273,
+          "author_prefix": 0.0003527006179156454,
+          "refit_weight_only": 0.00044170012560425064,
+          "refit_quant_residual": 0.0004883528476219487
+        }
+      ]
+    },
+    {
+      "projection": "model.language_model.layers.2.self_attn.q_proj",
+      "rank": 102,
+      "fold_errors": [
+        {
+          "zero_cmc": 2.6396265394727494,
+          "author_prefix": 0.13299880234917977,
+          "refit_weight_only": 0.16675061985476838,
+          "refit_quant_residual": 0.19002367814233953
+        },
+        {
+          "zero_cmc": 2.554900800300326,
+          "author_prefix": 0.13016852273369114,
+          "refit_weight_only": 0.16456828760885703,
+          "refit_quant_residual": 0.1872229805864768
+        }
+      ]
+    },
+    {
+      "projection": "model.language_model.layers.2.self_attn.k_proj",
+      "rank": 32,
+      "fold_errors": [
+        {
+          "zero_cmc": 0.8620442190100375,
+          "author_prefix": 0.07586352950809408,
+          "refit_weight_only": 0.08697694827568841,
+          "refit_quant_residual": 0.09368478655350126
+        },
+        {
+          "zero_cmc": 0.8299646028563107,
+          "author_prefix": 0.07470640346947732,
+          "refit_weight_only": 0.08552537217383817,
+          "refit_quant_residual": 0.0918497207155568
+        }
+      ]
+    },
+    {
+      "projection": "model.language_model.layers.2.self_attn.v_proj",
+      "rank": 32,
+      "fold_errors": [
+        {
+          "zero_cmc": 1.037124308821697,
+          "author_prefix": 0.2831327458104257,
+          "refit_weight_only": 0.31457040526388375,
+          "refit_quant_residual": 0.3308103995659344
+        },
+        {
+          "zero_cmc": 1.032255497972996,
+          "author_prefix": 0.2816342865038742,
+          "refit_weight_only": 0.3136929201771924,
+          "refit_quant_residual": 0.3318605754931895
+        }
+      ]
+    },
+    {
+      "projection": "model.language_model.layers.2.self_attn.o_proj",
+      "rank": 102,
+      "fold_errors": [
+        {
+          "zero_cmc": 0.6914465053546462,
+          "author_prefix": 0.10455027010869311,
+          "refit_weight_only": 0.06140372495976174,
+          "refit_quant_residual": 0.06803253300223566
+        },
+        {
+          "zero_cmc": 0.6953671743879113,
+          "author_prefix": 0.1002967589126088,
+          "refit_weight_only": 0.057129823328671746,
+          "refit_quant_residual": 0.06289683707287111
+        }
+      ]
+    },
+    {
+      "projection": "model.language_model.layers.2.mlp.gate_proj",
+      "rank": 102,
+      "fold_errors": [
+        {
+          "zero_cmc": 0.020000752618483282,
+          "author_prefix": 0.0012718576146189197,
+          "refit_weight_only": 0.0015174489687580035,
+          "refit_quant_residual": 0.0019104516048573418
+        },
+        {
+          "zero_cmc": 0.02005814341137148,
+          "author_prefix": 0.0012817159272016476,
+          "refit_weight_only": 0.001513362278510141,
+          "refit_quant_residual": 0.0018993855877385767
+        }
+      ]
+    },
+    {
+      "projection": "model.language_model.layers.2.mlp.up_proj",
+      "rank": 102,
+      "fold_errors": [
+        {
+          "zero_cmc": 0.09370661643819952,
+          "author_prefix": 0.016043453187042308,
+          "refit_weight_only": 0.020797612951098117,
+          "refit_quant_residual": 0.022625935736039725
+        },
+        {
+          "zero_cmc": 0.0940086281056603,
+          "author_prefix": 0.01557260260872007,
+          "refit_weight_only": 0.0208334116696919,
+          "refit_quant_residual": 0.022843742504369154
+        }
+      ]
+    },
+    {
+      "projection": "model.language_model.layers.3.self_attn.q_proj",
+      "rank": 102,
+      "fold_errors": [
+        {
+          "zero_cmc": 0.16531810945019126,
+          "author_prefix": 0.03416249931162244,
+          "refit_weight_only": 0.04444837497622243,
+          "refit_quant_residual": 0.04705509498163442
+        },
+        {
+          "zero_cmc": 0.1661118710662008,
+          "author_prefix": 0.03298947803414443,
+          "refit_weight_only": 0.043654693442000785,
+          "refit_quant_residual": 0.0463482831964251
+        }
+      ]
+    },
+    {
+      "projection": "model.language_model.layers.3.self_attn.k_proj",
+      "rank": 32,
+      "fold_errors": [
+        {
+          "zero_cmc": 0.3258320399547805,
+          "author_prefix": 0.10148271980809422,
+          "refit_weight_only": 0.11585804768416552,
+          "refit_quant_residual": 0.119764141461763
+        },
+        {
+          "zero_cmc": 0.32715419152100567,
+          "author_prefix": 0.10001370733150156,
+          "refit_weight_only": 0.11522543580487486,
+          "refit_quant_residual": 0.1191663344197339
+        }
+      ]
+    },
+    {
+      "projection": "model.language_model.layers.3.self_attn.v_proj",
+      "rank": 32,
+      "fold_errors": [
+        {
+          "zero_cmc": 0.41539421417679434,
+          "author_prefix": 0.14202460890307358,
+          "refit_weight_only": 0.16250566193795613,
+          "refit_quant_residual": 0.16591234226563034
+        },
+        {
+          "zero_cmc": 0.41492369216224456,
+          "author_prefix": 0.14006276315772215,
+          "refit_weight_only": 0.16102598991328643,
+          "refit_quant_residual": 0.1647212705118519
+        }
+      ]
+    },
+    {
+      "projection": "model.language_model.layers.3.self_attn.o_proj",
+      "rank": 102,
+      "fold_errors": [
+        {
+          "zero_cmc": 0.560237256497512,
+          "author_prefix": 0.07989369082165687,
+          "refit_weight_only": 0.10331008870408061,
+          "refit_quant_residual": 0.11043861263177306
+        },
+        {
+          "zero_cmc": 0.5792481684418764,
+          "author_prefix": 0.07595039636085552,
+          "refit_weight_only": 0.09832322155862408,
+          "refit_quant_residual": 0.10517452640065196
+        }
+      ]
+    },
+    {
+      "projection": "model.language_model.layers.3.mlp.gate_proj",
+      "rank": 102,
+      "fold_errors": [
+        {
+          "zero_cmc": 0.009048171124068407,
+          "author_prefix": 0.0014290936573079817,
+          "refit_weight_only": 0.0018383567287143343,
+          "refit_quant_residual": 0.002021692552400898
+        },
+        {
+          "zero_cmc": 0.008940404425359429,
+          "author_prefix": 0.0013892601152126097,
+          "refit_weight_only": 0.0017986224219301032,
+          "refit_quant_residual": 0.0019961415367315887
+        }
+      ]
+    },
+    {
+      "projection": "model.language_model.layers.3.mlp.up_proj",
+      "rank": 102,
+      "fold_errors": [
+        {
+          "zero_cmc": 0.1688162715307988,
+          "author_prefix": 0.029229035892924086,
+          "refit_weight_only": 0.037401543503993925,
+          "refit_quant_residual": 0.03988522168544344
+        },
+        {
+          "zero_cmc": 0.1700282956960773,
+          "author_prefix": 0.028254225220370157,
+          "refit_weight_only": 0.03691925030750364,
+          "refit_quant_residual": 0.039380742210923574
+        }
+      ]
+    }
+  ]
+}

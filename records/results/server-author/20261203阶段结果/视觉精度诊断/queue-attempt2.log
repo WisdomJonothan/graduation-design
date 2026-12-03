@@ -1,0 +1,8 @@
+2026-12-03 06:59:08 uniform-a4 GPU 3 PID 2164041
+2026-12-03 06:59:08 fitted-a4 GPU 2 PID 2164043
+Traceback (most recent call last):
+  File "/homeB/wujiaheng/masquant-budget-20261202/image-precision-stage/queue_image_precision_diagnostic.py", line 165, in <module>
+    main()
+  File "/homeB/wujiaheng/masquant-budget-20261202/image-precision-stage/queue_image_precision_diagnostic.py", line 78, in main
+    raise RuntimeError(f"{name} failed; preserve output and inspect its log")
+RuntimeError: uniform-a4 failed; preserve output and inspect its log

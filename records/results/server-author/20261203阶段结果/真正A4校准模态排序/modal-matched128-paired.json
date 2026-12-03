@@ -1,0 +1,189 @@
+{
+  "scope": "Previously examined TextVQA-128 development images; exploratory paired measures.",
+  "questions": 128,
+  "distinct_images": 128,
+  "plan_sha256": "acdf31416f8793f27d305423e211731d96bb9c0daabb645f2b76f7f0f38e717a",
+  "sources": {
+    "A4_modal_0.2": {
+      "source": "/homeB/wujiaheng/masquant-groupcal-modal-20261203/pilot-r02",
+      "raw_sha256": {
+        "per_question_scores.jsonl": "36e40fad8d89df5d85a65ed5395f0c94877a706b8948c7383d025fd8e451dd20",
+        "token_trace.jsonl": "45e9090ded66258beecca0ed6dd21e57f90416b038d6364d6e22399f8f5bb9fe",
+        "samples.json": "886345d6dafc38312d34d91ff9c33b3f7588ded7a27c0f2fdd72228c6d721e9d",
+        "summary.json": "6e4d41a4ed2be6ff38b77e2797252e9ec5f25c661c2b28681fcd800cd345f637",
+        "input_tensor_trace.jsonl": "39e19200114e43bc24fec3d1cc742b48c1a357dca75ab330e63d036eb1cc01e3"
+      },
+      "input_ids_rehashed": 128,
+      "four_tensor_trace_rows": 128
+    },
+    "A4_contiguous_0.2": {
+      "source": "/homeB/wujiaheng/masquant-train-group64-20261203/pilot-r02",
+      "raw_sha256": {
+        "per_question_scores.jsonl": "198418fe19201bdc4abc38f1421df3625cf0dabd2eaf289a35312002e0dd0249",
+        "token_trace.jsonl": "e90528457aa2c21ebd0571b85b24ee12b56183a54592dd25162a6e6bd523c9fd",
+        "samples.json": "23126a6a58020f62476831df1561e87c2ae9cd2a90352005c22ff2144b6f864f",
+        "summary.json": "076a2e5a2fb0fb651e32dfb4e8eee8c59358e25c4b2797beea7111079f2a7be1",
+        "input_tensor_trace.jsonl": "39e19200114e43bc24fec3d1cc742b48c1a357dca75ab330e63d036eb1cc01e3"
+      },
+      "input_ids_rehashed": 128,
+      "four_tensor_trace_rows": 128
+    },
+    "A4_modal_0.05": {
+      "source": "/homeB/wujiaheng/masquant-groupcal-modal-20261203/pilot-r005",
+      "raw_sha256": {
+        "per_question_scores.jsonl": "09cd7394c1421626225eed2d580791b314e020be61f6dd86be33d291d34041b7",
+        "token_trace.jsonl": "c708303d00bed5e1bdef5534562d9e2fb0771c51036859cac26dd2ae1b0fcc61",
+        "samples.json": "480f5bbe5d9d9765e59bdff1d7ac3d8b837bc0a064780ac73e92bda9deb25d39",
+        "summary.json": "2a61dd86afee613302423d3c413ef2db44d80b0ba052403d2dfc66c8607a3f9f",
+        "input_tensor_trace.jsonl": "39e19200114e43bc24fec3d1cc742b48c1a357dca75ab330e63d036eb1cc01e3"
+      },
+      "input_ids_rehashed": 128,
+      "four_tensor_trace_rows": 128
+    },
+    "A4_contiguous_0.05": {
+      "source": "/homeB/wujiaheng/masquant-train-group64-20261203/pilot-r005",
+      "raw_sha256": {
+        "per_question_scores.jsonl": "b94f880850783d66bec9a5211057e747f5fd4628433e5f9f49f593a2accd655e",
+        "token_trace.jsonl": "d5d54d10405b6cb5aab78c57dc20e0cfb5224e483be297a139cbce319811a2c8",
+        "samples.json": "a9705c46620fb65427df023e903cf7a98d39b02d92d7cfcc2da71f9aec203932",
+        "summary.json": "e7c88b6be09d314cfe4fca762dfa170dabd2350d406fdf45644cf3f11c153735",
+        "input_tensor_trace.jsonl": "39e19200114e43bc24fec3d1cc742b48c1a357dca75ab330e63d036eb1cc01e3"
+      },
+      "input_ids_rehashed": 128,
+      "four_tensor_trace_rows": 128
+    },
+    "A8_modal_0.2": {
+      "source": "/homeB/wujiaheng/masquant-replication128-20261201/calA8-modal",
+      "raw_sha256": {
+        "per_question_scores.jsonl": "51e3b8c1685dc7116f540ae924a9c97cbce90f692fcf37737294a0305ff1e172",
+        "token_trace.jsonl": "0a5022c72aba0ec71932cd77fbc43539f30a6ff6cc943202a1f7cb440fb5df4a",
+        "samples.json": "970f621c49b4c9fee898bd9cff3cc29572d241b75ef54d69fa09b7b36bd143ab",
+        "summary.json": "d358df4be8b4bd246c5e0e0fcd6c9d887b4447f2ff8fad99e3d47cc2fb9acb21"
+      },
+      "input_ids_rehashed": 128,
+      "four_tensor_trace_rows": 0
+    },
+    "A8_contiguous_0.2": {
+      "source": "/homeB/wujiaheng/masquant-replication128-20261201/calA8-group64",
+      "raw_sha256": {
+        "per_question_scores.jsonl": "a3d809525f0f016988b6df5d65ec621bfb739e7896de2686f665780cc1f6d102",
+        "token_trace.jsonl": "d53f677fff46d6fd76f780cb39f14006e9c4be1140cb2d3060657a1d8588f810",
+        "samples.json": "498fe67b6e6ffc54007fbdc43659305331c838c60f1d684a0ce805c4cdf08fd5",
+        "summary.json": "09eac9561beaa1480729873c80eea3f1d4046368475e991cec1eb44c6af3b703"
+      },
+      "input_ids_rehashed": 128,
+      "four_tensor_trace_rows": 0
+    },
+    "A8_modal_0.05": {
+      "source": "/homeB/wujiaheng/masquant-budget-20261202/group64-modal-rank.05-128",
+      "raw_sha256": {
+        "per_question_scores.jsonl": "af7c7224a6969ec5a333c9b7721d9714fb7c427de74a43b2bf25a9d4eceb677d",
+        "token_trace.jsonl": "841d7c4af716e14c2a8a7a9f8345fe17598ffe1669d2040151a4181df3c20bbc",
+        "samples.json": "0057204959538052683f473ef93d91298e902b5e7aa549553524941922a26df2",
+        "summary.json": "e339ba8a058b51c6d49a2cc50d7a4378871e5695540d2e7fae6da7f65b1be89c"
+      },
+      "input_ids_rehashed": 128,
+      "four_tensor_trace_rows": 0
+    }
+  },
+  "scores_percent": {
+    "A4_modal_0.2": 51.48437500000001,
+    "A4_contiguous_0.2": 57.73437500000001,
+    "A4_modal_0.05": 44.921875,
+    "A4_contiguous_0.05": 50.70312500000001,
+    "A8_modal_0.2": 64.375,
+    "A8_contiguous_0.2": 51.953125,
+    "A8_modal_0.05": 65.78125
+  },
+  "prelisted_four_comparisons": {
+    "A4_modal_0.2 minus A4_contiguous_0.2": {
+      "delta_pp": -6.25,
+      "image_paired_bootstrap_95ci_pp": [
+        -13.671875,
+        1.09375
+      ],
+      "bonferroni_image_paired_percentile_ci_pp": [
+        -15.703125000000002,
+        2.890625
+      ],
+      "wins_ties_losses": [
+        10,
+        99,
+        19
+      ]
+    },
+    "A4_modal_0.2 minus A8_modal_0.2": {
+      "delta_pp": -12.890625,
+      "image_paired_bootstrap_95ci_pp": [
+        -20.625,
+        -5.15625
+      ],
+      "bonferroni_image_paired_percentile_ci_pp": [
+        -22.734375,
+        -3.125000000000001
+      ],
+      "wins_ties_losses": [
+        9,
+        92,
+        27
+      ]
+    },
+    "A4_modal_0.05 minus A4_contiguous_0.05": {
+      "delta_pp": -5.78125,
+      "image_paired_bootstrap_95ci_pp": [
+        -13.984374999999998,
+        2.1875
+      ],
+      "bonferroni_image_paired_percentile_ci_pp": [
+        -16.328125,
+        4.453124999999999
+      ],
+      "wins_ties_losses": [
+        14,
+        94,
+        20
+      ]
+    },
+    "A4_modal_0.05 minus A8_modal_0.05": {
+      "delta_pp": -20.859375,
+      "image_paired_bootstrap_95ci_pp": [
+        -29.062500000000004,
+        -12.968750000000002
+      ],
+      "bonferroni_image_paired_percentile_ci_pp": [
+        -31.32861328125,
+        -10.9375
+      ],
+      "wins_ties_losses": [
+        8,
+        86,
+        34
+      ]
+    }
+  },
+  "high_rank_ordering_by_calibration_descriptive": {
+    "delta_pp": -18.671875,
+    "image_paired_bootstrap_95ci_pp": [
+      -28.828125,
+      -8.59375
+    ],
+    "bonferroni_image_paired_percentile_ci_pp": [
+      -28.828125,
+      -8.59375
+    ],
+    "wins_ties_losses": [
+      10,
+      83,
+      35
+    ]
+  },
+  "bootstrap": {
+    "unit": "image",
+    "replicates": 20000,
+    "seed": 2,
+    "family_size_prelisted": 4,
+    "adjusted_interval_percent": 98.75
+  },
+  "matched_inputs": "All arms compared on actual input IDs, prompts, image IDs, question IDs and references. All four A4 arms must match every input_ids, attention_mask, pixel_values and image_grid_thw tensor digest. Historical arms without four-tensor traces support token equality only; see per-arm trace counts.",
+  "interpretation": "Changing calibration changes its learned scales, its CMC and, for modal grouping, its ordering. The within-A4 matched-rank contrast holds the checkpoint and CMC fixed."
+}

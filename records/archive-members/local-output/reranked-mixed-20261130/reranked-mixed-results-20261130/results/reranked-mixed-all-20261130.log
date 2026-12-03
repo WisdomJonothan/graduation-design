@@ -1,0 +1,72 @@
+SENSITIVITY_SUMMARY_COMPLETE
+{
+  "summary": {
+    "all_a6": {
+      "score": 56.25,
+      "positive": 21,
+      "eos": 32,
+      "cap": 0,
+      "first_token_matches": 25,
+      "median_length": 4.0
+    },
+    "previous_9": {
+      "score": 17.5,
+      "positive": 6,
+      "eos": 12,
+      "cap": 20,
+      "first_token_matches": 18,
+      "median_length": 32.0
+    },
+    "reranked_9": {
+      "score": 15.312500000000002,
+      "positive": 6,
+      "eos": 25,
+      "cap": 7,
+      "first_token_matches": 13,
+      "median_length": 10.5
+    }
+  },
+  "previous_layers": [
+    2,
+    24,
+    27,
+    28,
+    30,
+    31,
+    32,
+    33,
+    34
+  ],
+  "reranked_layers": [
+    0,
+    6,
+    14,
+    20,
+    22,
+    24,
+    25,
+    26,
+    27
+  ],
+  "overlap": [
+    24,
+    27
+  ],
+  "reranked_vs_previous": {
+    "score_gain": -2.1875,
+    "improved": 4,
+    "worsened": 4
+  },
+  "scan_leave_one_out_overlap": [
+    5,
+    6,
+    7,
+    6,
+    7,
+    8,
+    5,
+    7
+  ],
+  "ranking_sha256": "c839bb317de89fa99c338ea4b5b71c5a7b34febb6e375cc99a409fd126bdb625",
+  "scope": "8 development questions for ranking, 32 reused comparison questions for validation; EOS +2 after first generated token for all groups. A4 denotes runtime activation quantizer changes on matched W4A6."
+}

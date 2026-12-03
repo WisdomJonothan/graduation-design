@@ -1,0 +1,27 @@
+{
+  "n": 128,
+  "scope": "Exploratory development pilot, fixed family-preserving shuffle seed20261202, same262545408 BF16 CMC bytes",
+  "scores": {
+    "uniform": 65.78125,
+    "fitted": 67.109375,
+    "same_family_shuffle": 63.74999999999999
+  },
+  "fitted_minus_shuffled": {
+    "gain_pp": 3.3593750000000004,
+    "wins": 16,
+    "losses": 12,
+    "image_bootstrap_95ci_pp": [
+      -2.890625,
+      9.609375
+    ]
+  },
+  "shuffled_minus_uniform": {
+    "gain_pp": -2.03125,
+    "wins": 10,
+    "losses": 12,
+    "image_bootstrap_95ci_pp": [
+      -7.968750000000001,
+      3.90625
+    ]
+  }
+}

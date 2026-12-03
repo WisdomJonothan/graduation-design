@@ -1,0 +1,1123 @@
+[
+  {
+    "doc_id": 0,
+    "doc": {
+      "question_id": 35829,
+      "question": "what team do they cheer for?",
+      "question_tokens": [
+        "what",
+        "team",
+        "do",
+        "they",
+        "cheer",
+        "for"
+      ],
+      "flickr_original_url": "https://farm4.staticflickr.com/5006/5354593080_a2295eac90_o.jpg",
+      "flickr_300k_url": "https://c1.staticflickr.com/6/5006/5354593080_b8315dcef6_z.jpg",
+      "answers": [
+        "vikings",
+        "vikings",
+        "vikings",
+        "vikings",
+        "vikings",
+        "vikings",
+        "vikings",
+        "vikings",
+        "1.50",
+        "vikings"
+      ],
+      "set_name": "val",
+      "ocr_tokens": [
+        "WIKINGS",
+        "VIKINGS",
+        "NGS",
+        "VIKINGS"
+      ]
+    },
+    "target": "answer",
+    "arguments": [
+      "What team do they cheer for?\nAnswer the question using a single word or phrase.",
+      {
+        "until": [
+          "ASSISTANT:"
+        ]
+      },
+      0,
+      "textvqa_val",
+      "validation"
+    ],
+    "resps": [
+      [
+        "VIKINGS"
+      ]
+    ],
+    "filtered_resps": [
+      "VIKINGS"
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "1df7ec6dd6830a3318f7c25b0aa1b4ad6088e6cb135003c28d4ac19c7f1bd971",
+    "target_hash": "0db52f4076c082518412afd3dd3576e2cb0c63703fd7fed5e23ade60efef31d9",
+    "exact_match": 1,
+    "submission": {
+      "question_id": 35829,
+      "answer": "vikings"
+    }
+  },
+  {
+    "doc_id": 1,
+    "doc": {
+      "question_id": 35850,
+      "question": "what is the name of the picture framing company?",
+      "question_tokens": [
+        "what",
+        "is",
+        "the",
+        "name",
+        "of",
+        "the",
+        "picture",
+        "framing",
+        "company"
+      ],
+      "flickr_original_url": "https://farm8.staticflickr.com/8685/17056924936_b3af3c5bc8_o.jpg",
+      "flickr_300k_url": "https://c8.staticflickr.com/9/8685/17056924936_00a2e23940_z.jpg",
+      "answers": [
+        "accent arts",
+        "accent arts",
+        "accent arts",
+        "accent arts",
+        "accent arts",
+        "accent arts",
+        "accent arts picture framing",
+        "4.5%",
+        "accent art",
+        "accent arts"
+      ],
+      "set_name": "val",
+      "ocr_tokens": [
+        "ome",
+        "822-1234",
+        "PICTURE",
+        "FRAMING",
+        "IPAINTINGS",
+        "am1500KST",
+        "Souch",
+        "NO",
+        "BIKE",
+        "FRIDING",
+        "ON",
+        "SIDEWALK"
+      ]
+    },
+    "target": "answer",
+    "arguments": [
+      "What is the name of the picture framing company?\nAnswer the question using a single word or phrase.",
+      {
+        "until": [
+          "ASSISTANT:"
+        ]
+      },
+      1,
+      "textvqa_val",
+      "validation"
+    ],
+    "resps": [
+      [
+        "Accent Arts Picture Framing"
+      ]
+    ],
+    "filtered_resps": [
+      "Accent Arts Picture Framing"
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "828bb1c692ef3cf08423a852d811b090338a6b67ba4207675b3ba0ea7229b36d",
+    "target_hash": "0db52f4076c082518412afd3dd3576e2cb0c63703fd7fed5e23ade60efef31d9",
+    "exact_match": 0.3,
+    "submission": {
+      "question_id": 35850,
+      "answer": "accent arts picture framing"
+    }
+  },
+  {
+    "doc_id": 2,
+    "doc": {
+      "question_id": 35869,
+      "question": "what brand are the snack bars?",
+      "question_tokens": [
+        "what",
+        "brand",
+        "are",
+        "the",
+        "snack",
+        "bars"
+      ],
+      "flickr_original_url": "https://c4.staticflickr.com/8/7724/16460691723_c11672303a_o.jpg",
+      "flickr_300k_url": "https://c2.staticflickr.com/8/7724/16460691723_29c73fe153_z.jpg",
+      "answers": [
+        "kind",
+        "kind",
+        "kind",
+        "kind",
+        "kind",
+        "sant ambroeus",
+        "sant anmbrceus",
+        "kind",
+        "kind",
+        "kind"
+      ],
+      "set_name": "val",
+      "ocr_tokens": [
+        "DONFLERES",
+        "KIND",
+        "Pasticcoria",
+        "35VHD",
+        "Colotoria",
+        "Sant",
+        "Umbroeus",
+        "lustenande",
+        "Sant",
+        "Esprosso",
+        "ambroeus"
+      ]
+    },
+    "target": "answer",
+    "arguments": [
+      "What brand are the snack bars?\nAnswer the question using a single word or phrase.",
+      {
+        "until": [
+          "ASSISTANT:"
+        ]
+      },
+      2,
+      "textvqa_val",
+      "validation"
+    ],
+    "resps": [
+      [
+        "KIND"
+      ]
+    ],
+    "filtered_resps": [
+      "KIND"
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "0bfc190a56d25381eeab08e9fdada2ed2327966d1df9a13a7a71e45665f8357e",
+    "target_hash": "0db52f4076c082518412afd3dd3576e2cb0c63703fd7fed5e23ade60efef31d9",
+    "exact_match": 1,
+    "submission": {
+      "question_id": 35869,
+      "answer": "kind"
+    }
+  },
+  {
+    "doc_id": 3,
+    "doc": {
+      "question_id": 35872,
+      "question": "how many books are up for giveaways?",
+      "question_tokens": [
+        "how",
+        "many",
+        "books",
+        "are",
+        "up",
+        "for",
+        "giveaways"
+      ],
+      "flickr_original_url": "https://c8.staticflickr.com/9/8381/8609393625_5d9c9c59c7_o.jpg",
+      "flickr_300k_url": "https://c7.staticflickr.com/9/8381/8609393625_131643f2e8_z.jpg",
+      "answers": [
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5"
+      ],
+      "set_name": "val",
+      "ocr_tokens": [
+        "sache",
+        "shopping",
+        "ac",
+        "Giveaway:",
+        "clothes",
+        "49/598380",
+        "BOOKS",
+        "byoow",
+        "J245",
+        "excess",
+        "THAT",
+        "WILL",
+        "against",
+        "mutiny",
+        "Hatmaker",
+        "experimental",
+        "WRECK",
+        "YOUR",
+        "LIFE",
+        "Jen",
+        "(In",
+        "a",
+        "Good",
+        "Way)",
+        "an",
+        "shalommama.com"
+      ]
+    },
+    "target": "answer",
+    "arguments": [
+      "How many books are up for giveaways?\nAnswer the question using a single word or phrase.",
+      {
+        "until": [
+          "ASSISTANT:"
+        ]
+      },
+      3,
+      "textvqa_val",
+      "validation"
+    ],
+    "resps": [
+      [
+        "5"
+      ]
+    ],
+    "filtered_resps": [
+      "5"
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "dac4fbc322bbe6a5bc7932e6f6136f1790cf889e943e8ab79a2c92540a9157ba",
+    "target_hash": "0db52f4076c082518412afd3dd3576e2cb0c63703fd7fed5e23ade60efef31d9",
+    "exact_match": 1,
+    "submission": {
+      "question_id": 35872,
+      "answer": "5"
+    }
+  },
+  {
+    "doc_id": 4,
+    "doc": {
+      "question_id": 35891,
+      "question": "is this a southwest airlines plane?",
+      "question_tokens": [
+        "is",
+        "this",
+        "a",
+        "southwest",
+        "airlines",
+        "plane"
+      ],
+      "flickr_original_url": "https://c5.staticflickr.com/6/5535/10583370624_3f0147fec7_o.jpg",
+      "flickr_300k_url": "https://c2.staticflickr.com/6/5535/10583370624_3efca03dff_z.jpg",
+      "answers": [
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "lufthansa",
+        "lufthansa",
+        "no"
+      ],
+      "set_name": "val",
+      "ocr_tokens": [
+        "hdfbras.om",
+        "Lulthansa",
+        "D-AOU",
+        "skn"
+      ]
+    },
+    "target": "answer",
+    "arguments": [
+      "Is this a southwest airlines plane?\nAnswer the question using a single word or phrase.",
+      {
+        "until": [
+          "ASSISTANT:"
+        ]
+      },
+      4,
+      "textvqa_val",
+      "validation"
+    ],
+    "resps": [
+      [
+        "No"
+      ]
+    ],
+    "filtered_resps": [
+      "No"
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "af538f6c7ea473b2a3a7f2f2d59ae5f3be8b60ce39c1f80df04d6fa18a8b5f23",
+    "target_hash": "0db52f4076c082518412afd3dd3576e2cb0c63703fd7fed5e23ade60efef31d9",
+    "exact_match": 1,
+    "submission": {
+      "question_id": 35891,
+      "answer": "no"
+    }
+  },
+  {
+    "doc_id": 5,
+    "doc": {
+      "question_id": 35898,
+      "question": "what is the name on the tank top?",
+      "question_tokens": [
+        "what",
+        "is",
+        "the",
+        "name",
+        "on",
+        "the",
+        "tank",
+        "top"
+      ],
+      "flickr_original_url": "https://farm1.staticflickr.com/2870/9900960816_0561d6ac4c_o.jpg",
+      "flickr_300k_url": "https://c3.staticflickr.com/3/2870/9900960816_e0c34162f7_z.jpg",
+      "answers": [
+        "foxcroft",
+        "boxcroft",
+        "foxcroft",
+        "foxcroft",
+        "foxcroft",
+        "foxcroft",
+        "foxcroft",
+        "foxcroft",
+        "foxcroft",
+        "foxcroft"
+      ],
+      "set_name": "val",
+      "ocr_tokens": [
+        "OXCROFT"
+      ]
+    },
+    "target": "answer",
+    "arguments": [
+      "What is the name on the tank top?\nAnswer the question using a single word or phrase.",
+      {
+        "until": [
+          "ASSISTANT:"
+        ]
+      },
+      5,
+      "textvqa_val",
+      "validation"
+    ],
+    "resps": [
+      [
+        "Xcroft"
+      ]
+    ],
+    "filtered_resps": [
+      "Xcroft"
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "f7b717b58cf13c6cca0df1effcf182abbbb320af304a8ca9b8d2a1f13eb84481",
+    "target_hash": "0db52f4076c082518412afd3dd3576e2cb0c63703fd7fed5e23ade60efef31d9",
+    "exact_match": 0.0,
+    "submission": {
+      "question_id": 35898,
+      "answer": "xcroft"
+    }
+  },
+  {
+    "doc_id": 6,
+    "doc": {
+      "question_id": 35902,
+      "question": "what state is this ballgame taking place in?",
+      "question_tokens": [
+        "what",
+        "state",
+        "is",
+        "this",
+        "ballgame",
+        "taking",
+        "place",
+        "in"
+      ],
+      "flickr_original_url": "https://c8.staticflickr.com/8/7447/13767598655_6ba5ca70d7_o.jpg",
+      "flickr_300k_url": "https://c5.staticflickr.com/8/7447/13767598655_87a6c2fa34_z.jpg",
+      "answers": [
+        "georgia",
+        "georgia",
+        "georgia",
+        "georgia",
+        "georgia",
+        "georgia",
+        "georgia",
+        "georgia",
+        "georgia",
+        "georgia"
+      ],
+      "set_name": "val",
+      "ocr_tokens": [
+        "T",
+        "CEORGH"
+      ]
+    },
+    "target": "answer",
+    "arguments": [
+      "What state is this ballgame taking place in?\nAnswer the question using a single word or phrase.",
+      {
+        "until": [
+          "ASSISTANT:"
+        ]
+      },
+      6,
+      "textvqa_val",
+      "validation"
+    ],
+    "resps": [
+      [
+        "Georgia"
+      ]
+    ],
+    "filtered_resps": [
+      "Georgia"
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "29fd3f51d9df8c5e9cd0c748cb8e09b298f6ebfd2c1fb9b456a4f9b752a469f2",
+    "target_hash": "0db52f4076c082518412afd3dd3576e2cb0c63703fd7fed5e23ade60efef31d9",
+    "exact_match": 1,
+    "submission": {
+      "question_id": 35902,
+      "answer": "georgia"
+    }
+  },
+  {
+    "doc_id": 7,
+    "doc": {
+      "question_id": 35908,
+      "question": "hat time is it?",
+      "question_tokens": [
+        "hat",
+        "time",
+        "is",
+        "it"
+      ],
+      "flickr_original_url": "https://c6.staticflickr.com/9/8115/8658942788_3f20fe805b_o.jpg",
+      "flickr_300k_url": "https://c5.staticflickr.com/9/8115/8658942788_8d95ca9b2d_z.jpg",
+      "answers": [
+        "6:08",
+        "answering does not require reading text in image",
+        "6:06",
+        "6:06",
+        "6:08",
+        "answering does not require reading text in image",
+        "6:07",
+        "6:07",
+        "6:07",
+        "06:07"
+      ],
+      "set_name": "val",
+      "ocr_tokens": [
+        "5",
+        "DE"
+      ]
+    },
+    "target": "answer",
+    "arguments": [
+      "Hat time is it?\nAnswer the question using a single word or phrase.",
+      {
+        "until": [
+          "ASSISTANT:"
+        ]
+      },
+      7,
+      "textvqa_val",
+      "validation"
+    ],
+    "resps": [
+      [
+        "10:20"
+      ]
+    ],
+    "filtered_resps": [
+      "10:20"
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "5e6b306e92408034f13933fe522dc33941b54de9f3aeaf1ccc12b00f7a7c1cb0",
+    "target_hash": "0db52f4076c082518412afd3dd3576e2cb0c63703fd7fed5e23ade60efef31d9",
+    "exact_match": 0.0,
+    "submission": {
+      "question_id": 35908,
+      "answer": "10:20"
+    }
+  },
+  {
+    "doc_id": 8,
+    "doc": {
+      "question_id": 35913,
+      "question": "what team does she represent?",
+      "question_tokens": [
+        "what",
+        "team",
+        "does",
+        "she",
+        "represent"
+      ],
+      "flickr_original_url": "https://c1.staticflickr.com/3/2325/2035325248_15401dbb1c_o.jpg",
+      "flickr_300k_url": "https://c8.staticflickr.com/3/2325/2035325248_d4b1e40d95_z.jpg",
+      "answers": [
+        "mawks",
+        "hawks",
+        "seahawks",
+        "hawks",
+        "hawks",
+        "hawks",
+        "hawks",
+        "hawks",
+        "hawks",
+        "hawks"
+      ],
+      "set_name": "val",
+      "ocr_tokens": [
+        "ia",
+        "CII"
+      ]
+    },
+    "target": "answer",
+    "arguments": [
+      "What team does she represent?\nAnswer the question using a single word or phrase.",
+      {
+        "until": [
+          "ASSISTANT:"
+        ]
+      },
+      8,
+      "textvqa_val",
+      "validation"
+    ],
+    "resps": [
+      [
+        "Swim"
+      ]
+    ],
+    "filtered_resps": [
+      "Swim"
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "b3aaca06a3207e1a4a771a39df6c3e4968ce026ac228da4b7bb21adbc552a3bd",
+    "target_hash": "0db52f4076c082518412afd3dd3576e2cb0c63703fd7fed5e23ade60efef31d9",
+    "exact_match": 0.0,
+    "submission": {
+      "question_id": 35913,
+      "answer": "swim"
+    }
+  },
+  {
+    "doc_id": 9,
+    "doc": {
+      "question_id": 35958,
+      "question": "what's that poster advertising about?",
+      "question_tokens": [
+        "what",
+        "'",
+        "s",
+        "that",
+        "poster",
+        "advertising",
+        "about"
+      ],
+      "flickr_original_url": "https://farm6.staticflickr.com/5441/8947286901_278f3a46bd_o.jpg",
+      "flickr_300k_url": "https://c3.staticflickr.com/6/5441/8947286901_553dc75c21_z.jpg",
+      "answers": [
+        "hot n ready pizzas",
+        "hot n ready",
+        "hot n ready by little ceasers",
+        "hot nready",
+        "bam and hot n ready",
+        "hot n ready",
+        "hot n ready pizza",
+        "hot n ready",
+        "unanswerable",
+        "pizza"
+      ],
+      "set_name": "val",
+      "ocr_tokens": [
+        "BAM",
+        "HELDETE",
+        "READY",
+        "HOT-N-"
+      ]
+    },
+    "target": "answer",
+    "arguments": [
+      "What's that poster advertising about?\nAnswer the question using a single word or phrase.",
+      {
+        "until": [
+          "ASSISTANT:"
+        ]
+      },
+      9,
+      "textvqa_val",
+      "validation"
+    ],
+    "resps": [
+      [
+        "hot-n-ready"
+      ]
+    ],
+    "filtered_resps": [
+      "hot-n-ready"
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "bad8947a7fb4c6b4d9f5a8d182973a96d67b8d042434a67aebc4361a8c09cd48",
+    "target_hash": "0db52f4076c082518412afd3dd3576e2cb0c63703fd7fed5e23ade60efef31d9",
+    "exact_match": 0.9,
+    "submission": {
+      "question_id": 35958,
+      "answer": "hot n ready"
+    }
+  },
+  {
+    "doc_id": 10,
+    "doc": {
+      "question_id": 35964,
+      "question": "what is alter electra's website?",
+      "question_tokens": [
+        "what",
+        "is",
+        "alter",
+        "electra",
+        "'",
+        "s",
+        "website"
+      ],
+      "flickr_original_url": "https://farm2.staticflickr.com/3398/3180461152_02b3ba44ef_o.jpg",
+      "flickr_300k_url": "https://c2.staticflickr.com/4/3398/3180461152_e475e7564f_z.jpg",
+      "answers": [
+        "wwwalterelectracom",
+        "wwwalterelectracom",
+        "wwwalterelectracom",
+        "alterelectricacom",
+        "wwwalterelectracom",
+        "wwwalterelectracom",
+        "wwwalterelectracom",
+        "com",
+        "wwwalterelectracom",
+        "wwwalterelectracom"
+      ],
+      "set_name": "val",
+      "ocr_tokens": [
+        "ALTERELECTRA",
+        "ALTERELECTRA",
+        "ALTERELECTRA",
+        "ALTERELECTRA",
+        "ALTERELECTRA",
+        "installaties",
+        "Fetovoltzischeen",
+        "mische",
+        "zomne-installaties",
+        "faancieelvoordeel",
+        "dezon\"",
+        "ALTER",
+        "ELECTRA",
+        "Zonne",
+        "energie",
+        "Karrewegstraat",
+        "102",
+        "9800",
+        "DEINZE",
+        "www.",
+        "iterelec",
+        "09/220.35.61"
+      ]
+    },
+    "target": "answer",
+    "arguments": [
+      "What is alter electra's website?\nAnswer the question using a single word or phrase.",
+      {
+        "until": [
+          "ASSISTANT:"
+        ]
+      },
+      10,
+      "textvqa_val",
+      "validation"
+    ],
+    "resps": [
+      [
+        "www.alterelectra.com"
+      ]
+    ],
+    "filtered_resps": [
+      "www.alterelectra.com"
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "eb787e7832cf1b25b55f2612de8030a775066f8c88402e7efa1361b22641e735",
+    "target_hash": "0db52f4076c082518412afd3dd3576e2cb0c63703fd7fed5e23ade60efef31d9",
+    "exact_match": 1,
+    "submission": {
+      "question_id": 35964,
+      "answer": "wwwalterelectracom"
+    }
+  },
+  {
+    "doc_id": 11,
+    "doc": {
+      "question_id": 35992,
+      "question": "what letter is visible on the tail with the blue background?",
+      "question_tokens": [
+        "what",
+        "letter",
+        "is",
+        "visible",
+        "on",
+        "the",
+        "tail",
+        "with",
+        "the",
+        "blue",
+        "background"
+      ],
+      "flickr_original_url": "https://farm5.staticflickr.com/8172/7945401948_b21f970963_o.jpg",
+      "flickr_300k_url": "https://c4.staticflickr.com/9/8172/7945401948_9b65e9f823_z.jpg",
+      "answers": [
+        "d",
+        "d",
+        "d",
+        "d",
+        "d",
+        "d",
+        "d",
+        "d",
+        "t",
+        "y"
+      ],
+      "set_name": "val",
+      "ocr_tokens": [
+        "N",
+        "uper",
+        "TOMCAT"
+      ]
+    },
+    "target": "answer",
+    "arguments": [
+      "What letter is visible on the tail with the blue background?\nAnswer the question using a single word or phrase.",
+      {
+        "until": [
+          "ASSISTANT:"
+        ]
+      },
+      11,
+      "textvqa_val",
+      "validation"
+    ],
+    "resps": [
+      [
+        "D"
+      ]
+    ],
+    "filtered_resps": [
+      "D"
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "113a30c090f11236c73ae3d709182a5d6b9b5bdeef5ade619bfa6c42d259ebed",
+    "target_hash": "0db52f4076c082518412afd3dd3576e2cb0c63703fd7fed5e23ade60efef31d9",
+    "exact_match": 1,
+    "submission": {
+      "question_id": 35992,
+      "answer": "d"
+    }
+  },
+  {
+    "doc_id": 12,
+    "doc": {
+      "question_id": 36052,
+      "question": "if is the liberary?",
+      "question_tokens": [
+        "if",
+        "is",
+        "the",
+        "liberary"
+      ],
+      "flickr_original_url": "https://c7.staticflickr.com/8/7072/6975024540_97e4bfeed4_o.jpg",
+      "flickr_300k_url": "https://c8.staticflickr.com/8/7072/6975024540_972a12d17b_z.jpg",
+      "answers": [
+        "answering does not require reading text in image",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "answering does not require reading text in image",
+        "yes",
+        "unanswerable",
+        "answering does not require reading text in image",
+        "answering does not require reading text in image"
+      ],
+      "set_name": "val",
+      "ocr_tokens": [
+        "AHE",
+        "SOTHE",
+        "HEHEROES"
+      ]
+    },
+    "target": "answer",
+    "arguments": [
+      "If is the liberary?\nAnswer the question using a single word or phrase.",
+      {
+        "until": [
+          "ASSISTANT:"
+        ]
+      },
+      12,
+      "textvqa_val",
+      "validation"
+    ],
+    "resps": [
+      [
+        "Yes"
+      ]
+    ],
+    "filtered_resps": [
+      "Yes"
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "556adeb945c183f7d625828e4d0209e692d072bf045d636286b1455c7908b063",
+    "target_hash": "0db52f4076c082518412afd3dd3576e2cb0c63703fd7fed5e23ade60efef31d9",
+    "exact_match": 1,
+    "submission": {
+      "question_id": 36052,
+      "answer": "yes"
+    }
+  },
+  {
+    "doc_id": 13,
+    "doc": {
+      "question_id": 36074,
+      "question": "who made this album?",
+      "question_tokens": [
+        "who",
+        "made",
+        "this",
+        "album"
+      ],
+      "flickr_original_url": "https://c6.staticflickr.com/1/29/54975342_3913485999_o.jpg",
+      "flickr_300k_url": "https://c7.staticflickr.com/1/29/54975342_3913485999_z.jpg?zz=1",
+      "answers": [
+        "taste",
+        "dovator",
+        "taste",
+        "taste",
+        "taste",
+        "taste",
+        "taste",
+        "taste",
+        "de lane studios",
+        "taste"
+      ],
+      "set_name": "val",
+      "ocr_tokens": [
+        "TASTE",
+        "Dolydar",
+        "Doivdor"
+      ]
+    },
+    "target": "answer",
+    "arguments": [
+      "Who made this album?\nAnswer the question using a single word or phrase.",
+      {
+        "until": [
+          "ASSISTANT:"
+        ]
+      },
+      13,
+      "textvqa_val",
+      "validation"
+    ],
+    "resps": [
+      [
+        "Taste"
+      ]
+    ],
+    "filtered_resps": [
+      "Taste"
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "05ddcfab20889033d3f9e4a7a2e435bcd42ade1af9a0c694cc971f9b5242d80a",
+    "target_hash": "0db52f4076c082518412afd3dd3576e2cb0c63703fd7fed5e23ade60efef31d9",
+    "exact_match": 1,
+    "submission": {
+      "question_id": 36074,
+      "answer": "taste"
+    }
+  },
+  {
+    "doc_id": 14,
+    "doc": {
+      "question_id": 36133,
+      "question": "what are the words in red?",
+      "question_tokens": [
+        "what",
+        "are",
+        "the",
+        "words",
+        "in",
+        "red"
+      ],
+      "flickr_original_url": "https://c6.staticflickr.com/9/8634/16177449644_536d7ccacf_o.jpg",
+      "flickr_300k_url": "https://c1.staticflickr.com/9/8634/16177449644_1fec733cfa_z.jpg",
+      "answers": [
+        "proudly presents",
+        "proudly presents",
+        "proudly presents",
+        "proudly presents",
+        "proudly presents",
+        "proudly presents",
+        "proudly presents",
+        "proudly presents",
+        "proudeyresents",
+        "proud"
+      ],
+      "set_name": "val",
+      "ocr_tokens": [
+        "campbelltow",
+        "COUNCIL",
+        "city",
+        "council",
+        "proudly",
+        "resents",
+        "campbel",
+        "CAM",
+        "W",
+        "TY",
+        "HA",
+        "ZE",
+        "AC",
+        "Sutun"
+      ]
+    },
+    "target": "answer",
+    "arguments": [
+      "What are the words in red?\nAnswer the question using a single word or phrase.",
+      {
+        "until": [
+          "ASSISTANT:"
+        ]
+      },
+      14,
+      "textvqa_val",
+      "validation"
+    ],
+    "resps": [
+      [
+        "Proudly presents"
+      ]
+    ],
+    "filtered_resps": [
+      "Proudly presents"
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "351124b74993106f42425815834e5b504099eb070ceeae169db2c51fd1cc880a",
+    "target_hash": "0db52f4076c082518412afd3dd3576e2cb0c63703fd7fed5e23ade60efef31d9",
+    "exact_match": 1,
+    "submission": {
+      "question_id": 36133,
+      "answer": "proudly presents"
+    }
+  },
+  {
+    "doc_id": 15,
+    "doc": {
+      "question_id": 36171,
+      "question": "who called swan lake a 'global phenomenon'?",
+      "question_tokens": [
+        "who",
+        "called",
+        "swan",
+        "lake",
+        "a",
+        "'",
+        "global",
+        "phenomenon",
+        "'"
+      ],
+      "flickr_original_url": "https://farm2.staticflickr.com/7406/10154630875_9e9e4e43aa_o.jpg",
+      "flickr_300k_url": "https://c3.staticflickr.com/8/7406/10154630875_c889fa9843_z.jpg",
+      "answers": [
+        "times",
+        "times",
+        "times",
+        "times",
+        "times",
+        "times",
+        "swan lake",
+        "times",
+        "guardian",
+        "guardian"
+      ],
+      "set_name": "val",
+      "ocr_tokens": [
+        "Group",
+        "and",
+        "Music",
+        "Hall",
+        "present",
+        "Broadway",
+        "Entertainment",
+        "ADVENTURES",
+        "URES",
+        "PRODUC",
+        "TION",
+        "ANEW",
+        "NEW",
+        "SWAN",
+        "MATTHEW",
+        "BOURNE'S",
+        "LAKE",
+        "*****",
+        "THE",
+        "GUARDIAN",
+        "*****",
+        "DAILY",
+        "ELEGRAPH",
+        "'A",
+        "globa",
+        "phenomenon",
+        "'SEE",
+        "IT!",
+        "TIMES",
+        "live",
+        "regretit",
+        "INDEPENDENT",
+        "29",
+        "NOVEMBER",
+        "1",
+        "DECEMBER",
+        "ANTWERPEN"
+      ]
+    },
+    "target": "answer",
+    "arguments": [
+      "Who called swan lake a 'global phenomenon'?\nAnswer the question using a single word or phrase.",
+      {
+        "until": [
+          "ASSISTANT:"
+        ]
+      },
+      15,
+      "textvqa_val",
+      "validation"
+    ],
+    "resps": [
+      [
+        "The Guardian"
+      ]
+    ],
+    "filtered_resps": [
+      "The Guardian"
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "f1c1bbc633f111697baf63fd56b5e9cd6aab14a9b6d8c5417aafff7bb69a3df3",
+    "target_hash": "0db52f4076c082518412afd3dd3576e2cb0c63703fd7fed5e23ade60efef31d9",
+    "exact_match": 0.6,
+    "submission": {
+      "question_id": 36171,
+      "answer": "guardian"
+    }
+  }
+]

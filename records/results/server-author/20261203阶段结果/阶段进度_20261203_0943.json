@@ -1,0 +1,436 @@
+{
+  "purpose": "复现MASQuant视觉语言结果，研究W4A4性能改善；尚未达到期刊投稿所需的方法与验证完整度",
+  "recorded_at_server": "2026-12-03 09:43:25",
+  "scope": {
+    "main_model": "Qwen2.5-VL-3B-Instruct",
+    "transfer_model": "Qwen2.5-VL-7B-Instruct",
+    "modalities": [
+      "image",
+      "text"
+    ],
+    "tasks_main": [
+      "TextVQA",
+      "OCRBench"
+    ],
+    "floating_execution": "BF16",
+    "full_accuracy_runs": "quantization simulation"
+  },
+  "completed": {
+    "independent_docvqa": {
+      "n": 256,
+      "documents": 240,
+      "uniform_anls": 68.9647174873142,
+      "fitted_anls": 68.92422537085139,
+      "delta_pp": -0.040492116462819555,
+      "ci95_pp": [
+        -5.148705356894112,
+        5.084812616432799
+      ],
+      "answer_nll_delta_nats": -0.034113112760223885,
+      "answer_nll_ci95": [
+        -0.0963998472669252,
+        0.02662077423601486
+      ],
+      "failures": 0
+    },
+    "visual_precision_factorial16": {
+      "pages": 16,
+      "documents": 14,
+      "pure_text_smoke_logits_exact": true,
+      "nll_interaction": 0.15729745042335708,
+      "ci95": [
+        -0.1621831727076954,
+        0.4601096227612287
+      ],
+      "conclusion": "没有支持自适应秩的额外收益专门来自视觉A4误差；样本小"
+    },
+    "splitq_isolation16": {
+      "native_endpoint_exact": true,
+      "all_main_and_auxiliary_weights_matched": true,
+      "all_inputs_and_generation_matched": true,
+      "scores": {
+        "w8a8": 61.25,
+        "w4a8": 67.5,
+        "w8a4": 67.5,
+        "w4a4": 73.75
+      },
+      "conclusion": "16题仅1–2题差异，不能推广为降位提升；现有证据不支持把原生强基线的全部优势归因到8位隔离支路"
+    },
+    "spectral_pilot128": {
+      "spectral": 65.9375,
+      "uniform": 65.78125,
+      "a4_replay_fitted": 67.109375,
+      "full_followup": "running"
+    },
+    "common_scoring_audit": {
+      "questions_per_method": 6000,
+      "methods": 3,
+      "total_scores": 18000,
+      "score_mismatches": 0,
+      "all_question_prompt_strings_match": true,
+      "input_tensors_full_comparison": "not recorded in original native full run",
+      "logical_weight_plus_aux_bytes": {
+        "fitted": 1649811456,
+        "high_rank": 2414370816,
+        "splitq_native": 1975432176
+      },
+      "deployed_memory": "not measured"
+    },
+    "seven_calibration": {
+      "layers": 28,
+      "parameter_tensors": 672,
+      "seconds": 1720.5656416416168,
+      "sha256": "6aa05aee4360e59ce46693876c8dd7ecf9e90eab0966a859130d229f2bbe3894"
+    },
+    "equal_loss_a4_128": {
+      "scope": "Exploratory loss-coefficient by CMC-size control; distinct from the default author-code calibration",
+      "questions": 128,
+      "scores": {
+        "default-rank02": 64.375,
+        "default-rank005": 65.78125,
+        "equal-rank02": 60.15625,
+        "equal-rank005": 61.79687499999999
+      },
+      "paired": {
+        "rank02": {
+          "gain_pp": -4.21875,
+          "wins": 13,
+          "losses": 19,
+          "image_bootstrap_95ci_pp": [
+            -11.249999999999998,
+            2.578125
+          ]
+        },
+        "rank005": {
+          "gain_pp": -3.9843749999999996,
+          "wins": 9,
+          "losses": 16,
+          "image_bootstrap_95ci_pp": [
+            -10.078124999999998,
+            1.953125
+          ]
+        }
+      },
+      "comparison": "Each loss version uses its own matching smoothing, CMC mother and newly collected ordering"
+    },
+    "single_packed_weight_int4_gpu": {
+      "cases": 12,
+      "real_integer_groups_raw_and_centered_exact": 671744,
+      "edge_integer_groups_raw_and_centered_exact": 3393,
+      "same_device_weight_pointer_and_bytes_text_image_text": true,
+      "real_packed_weight_bytes": 262144,
+      "remap_bytes": 4096,
+      "two_group_sum_tables_bytes": 32768,
+      "shared_weight_scale_bytes": 1024,
+      "tracked_explicit_allocation_peak_including_debug_bytes": 2469120,
+      "rel_l2_to_canonical_bf16_cpu_about": 0.00228,
+      "scope": "Layer18 Q projection, 256 output channels, real U4 Tensor Core; full-model acceleration not measured"
+    },
+    "spectral_full": {
+      "textvqa_n": 5000,
+      "ocrbench_n": 1000,
+      "scores": {
+        "uniform05": {
+          "textvqa": 59.852,
+          "ocrbench": 63.9
+        },
+        "fitted": {
+          "textvqa": 61.064,
+          "ocrbench": 66.1
+        },
+        "shuffled": {
+          "textvqa": 60.15,
+          "ocrbench": 66.6
+        },
+        "spectral": {
+          "textvqa": 60.758,
+          "ocrbench": 66.7
+        }
+      },
+      "cmc_bf16_bytes_each": 262545408,
+      "scales_per_token_each": 13104,
+      "fitted_minus_spectral": {
+        "textvqa_gain_pp": 0.306,
+        "textvqa_ci95": [
+          -0.8135343986402122,
+          1.451173032144558
+        ],
+        "ocrbench_gain_pp": -0.6,
+        "ocrbench_ci95": [
+          -3.009027081243731,
+          1.8182277782884415
+        ]
+      },
+      "conclusion": "精细拟合没有证明优于通用谱分配或同类打乱；六项多重比较后的区间均含零",
+      "raw_archive_sha_verified": 73
+    },
+    "seven_transfer": {
+      "scope": "Exploratory 7B transfer pilot on the existing 128-image development plan",
+      "questions": 128,
+      "images": 128,
+      "scores": {
+        "uniform": 75.54687499999999,
+        "fitted": 79.14062500000001,
+        "shuffled": 77.578125
+      },
+      "paired": {
+        "fitted minus uniform": {
+          "gain_pp": 3.5937499999999996,
+          "wins": 14,
+          "losses": 7,
+          "image_bootstrap_95ci_pp": [
+            -2.1875,
+            9.453125000000002
+          ]
+        },
+        "fitted minus shuffled": {
+          "gain_pp": 1.5624999999999998,
+          "wins": 13,
+          "losses": 9,
+          "image_bootstrap_95ci_pp": [
+            -4.21875,
+            7.34375
+          ]
+        },
+        "shuffled minus uniform": {
+          "gain_pp": 2.03125,
+          "wins": 12,
+          "losses": 9,
+          "image_bootstrap_95ci_pp": [
+            -3.90625,
+            8.125
+          ]
+        }
+      },
+      "matched_protocol": {
+        "method": "group64-modal",
+        "dataset": "textvqa",
+        "mode": "W4A4 simulated",
+        "scales_per_token": 17696,
+        "width_map_sha256": "2eceaca21b5318cc5dbd9163f9fd1eec740fe8472f59c19cfaeecff7e1d094ee",
+        "smoothing_sha256": "6aa05aee4360e59ce46693876c8dd7ecf9e90eab0966a859130d229f2bbe3894",
+        "mapping_sha256": "69371fccecc9c3caec56a4feb1e157750b30f1954f02e8fc4109580b0377efe7",
+        "cmc": "/homeB/wujiaheng/masquant-cmc7b-20261203/cmc.pt",
+        "rank_ratio": 0.05,
+        "cmc_bf16_bytes": 610025472,
+        "dtype": "torch.bfloat16",
+        "eos_bias": 0,
+        "max_new_tokens": 128
+      },
+      "notes": "Pilot results guide subsequent transfer checks; this is an existing development cohort."
+    },
+    "splitq_isolation_independent128": {
+      "n": 128,
+      "images": 128,
+      "scores": {
+        "isolated_w8a8": 78.125,
+        "isolated_w4a8": 76.40625,
+        "isolated_w8a4": 78.828125,
+        "isolated_w4a4": 73.75
+      },
+      "native_endpoint_exact": true,
+      "inputs_and_all_other_weights_matched": true,
+      "isolated_w4a4_minus_native_pp": -4.375,
+      "ci95": [
+        -9.296875,
+        0.3125
+      ],
+      "scope": "事后降位固定作者检查点，CWS/MAC浮点保留；不是原作者新校准方法的全量结果"
+    },
+    "splitq_independent128_mas_matched": {
+      "splitq_isolated_w4a4": 73.75,
+      "mas_high_rank02": 65.625,
+      "mas_fitted05": 64.0625,
+      "mas_uniform05": 61.953125,
+      "comparison_bonferroni_98_333_ci_pp": {
+        "minus_high02": [
+          -0.78125,
+          17.265625
+        ],
+        "minus_fitted05": [
+          1.5625,
+          18.0736
+        ],
+        "minus_uniform05": [
+          4.4531,
+          19.375
+        ]
+      },
+      "official_rescoring": 512,
+      "score_mismatches": 0,
+      "token_ids_eos_use_cache_matches_each": 128,
+      "pixel_hash_cross_framework": "MAS原记录缺像素/网格/attention-mask哈希",
+      "logical_weights_and_factors_bytes": {
+        "splitq_4_4": 1890958320,
+        "mas_high02": 2414370816,
+        "mas_fitted05": 1649811456,
+        "mas_uniform05": 1649811456
+      },
+      "cost_scope": "公共理论主权重+补偿，非实测显存；校准量和额外变换仍不同"
+    },
+    "training_inference_graph": {
+      "projections": 6,
+      "images": 128,
+      "vision_tokens": 1024,
+      "calibration_bits": [
+        4,
+        8
+      ],
+      "activation_bits": [
+        4,
+        8
+      ],
+      "identities_passed": true,
+      "quantized_cmc_input": {
+        "cal4_act4_bf16_teacher_median_gain": -0.0005664416317775769,
+        "cal4_act4_improved_projections": 3,
+        "cal8_act4_bf16_teacher_median_gain": -0.006385001434086589,
+        "cal8_act4_improved_projections": 1,
+        "interpretation": "切换qz仅更贴近训练替身，未改善浮点教师；停止此单一改法的GPU扩展",
+        "scope": "固定6投影局部回放，不是全模型生成结论"
+      }
+    }
+  },
+  "running": {
+    "splitq_all4_full": {
+      "root": "/homeB/wujiaheng/masquant-splitq-all4-full-20261203",
+      "configuration": "作者256条15轮检查点固定，主通道W4A4+隔离W4A4，原浮点CWS/MAC",
+      "planned": {
+        "textvqa": 5000,
+        "ocrbench": 1000
+      },
+      "progress": {
+        "textvqa-0": {
+          "attempt": "textvqa-0.try001",
+          "n": 413,
+          "failures": 0,
+          "done": false,
+          "failure": null
+        },
+        "textvqa-1": {
+          "attempt": "textvqa-1.try001",
+          "n": 234,
+          "failures": 0,
+          "done": false,
+          "failure": null
+        },
+        "textvqa-2": {
+          "attempt": "textvqa-2.try001",
+          "n": 208,
+          "failures": 0,
+          "done": false,
+          "failure": null
+        }
+      },
+      "queue": {
+        "phase": "running",
+        "pending": [
+          "textvqa-3",
+          "ocrbench",
+          "textvqa-long"
+        ],
+        "active": {
+          "0": {
+            "part": "textvqa-1",
+            "pid": 2210577,
+            "attempt": "textvqa-1.try001"
+          },
+          "1": {
+            "part": "textvqa-2",
+            "pid": 2210921,
+            "attempt": "textvqa-2.try001"
+          },
+          "3": {
+            "part": "textvqa-0",
+            "pid": 2209075,
+            "attempt": "textvqa-0.try001"
+          }
+        }
+      },
+      "full_report": null
+    },
+    "rtn": {
+      "root": "/homeB/wujiaheng/masquant-rtn-group64-20261203",
+      "progress": {
+        "w4a16": {
+          "n": 128,
+          "failures": 0,
+          "done": true
+        },
+        "contiguous64": {
+          "n": 123,
+          "failures": 0,
+          "done": false
+        },
+        "modal64": {
+          "n": 0,
+          "failures": 0,
+          "done": false
+        }
+      },
+      "w4a16_score": 0,
+      "w4a16_scope": "整输出行对称W4、激活BF16、无MAS、无CMC；有意固定同一W4，区别于作者原生abits16会采用非对称group128权重",
+      "verification": "128题独立重评分0；4样本4032投影普通/快速解码一致；三个真实投影193万权重CPU独立公式一致"
+    }
+  },
+  "next": [
+    {
+      "task": "六臂实际残差等预算CPU探针",
+      "state": "source preparation",
+      "config": "冻结A8平滑/Qt/模态排序，group64，rank.05；64图拟合+64图feature-fitting留出；A4/A8；比较旧目标、真实教师目标、z/qz/舍入残差输入",
+      "purpose": "判别改目标是否比同数据重拟合更有效；属于LRC/ResCom式强对照，不直接称创新"
+    },
+    {
+      "task": "RTN完成后的128图排序交互",
+      "state": "queued CPU analysis",
+      "purpose": "同题比较无平滑无CMC和MAS底座的排序收益"
+    }
+  ],
+  "decisions": [
+    "完成6000题强对照后再报告新全量分数，五道大图保留原分辨率",
+    "保留秩预算工程结果，核心方法探索转向真实量化残差与生成退化；当前未满足投稿方法优势要求",
+    "后续候选需要胜过已有重拟合/共享基强对照，并在同预算、独立生成和跨模型测试中验证",
+    "不扩展Omni；不将现有投影级INT4正确性说成全模型低比特加速"
+  ],
+  "prior_art": [
+    {
+      "name": "LRC",
+      "url": "https://arxiv.org/html/2412.07902#S3.SS2",
+      "relevance": "完整权重和激活输出残差的低秩校正与闭式因子更新"
+    },
+    {
+      "name": "ResCom",
+      "url": "https://arxiv.org/html/2610.35955#S3",
+      "relevance": "舍入残差输入、输出感知ridge与SVD后校正"
+    },
+    {
+      "name": "MokA",
+      "url": "https://arxiv.org/html/2506.05191v2#S2.SS2",
+      "relevance": "模态专属输入因子、共享输出因子已有微调先例"
+    }
+  ],
+  "storage": {
+    "local_large_sync": "空间恢复约6GB后已恢复小批量结果与日志归档，完整模型及高精度CMC母库保留服务器",
+    "authoritative_new_results": "server /homeB",
+    "deletions": "No D-drive files deleted",
+    "own_temporary_archive": "42MB workspace temporary tar moved from C to D with SHA256 verification",
+    "cpu_audit_backups": "three files verified equal local/server SHA256",
+    "latest_small_archives": {
+      "seven": {
+        "files": 74,
+        "sha_mismatches": 0,
+        "mapping_sha256": "69371fccecc9c3caec56a4feb1e157750b30f1954f02e8fc4109580b0377efe7"
+      },
+      "splitq_independent128": {
+        "files": 58,
+        "sha_mismatches": 0
+      },
+      "spectral_full": {
+        "files": 73,
+        "bytes": 62310533,
+        "sha_mismatches": 0
+      }
+    },
+    "large_7b_mother_banks": "white.pt17.26GB/cmc.pt9.71GB留服务器；本地有对应平滑参数、排序、秩表、完整日志与SHA"
+  }
+}

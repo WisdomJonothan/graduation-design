@@ -1,0 +1,101 @@
+{
+  "scale_sha256": "016ad05a908dfb8f57b08aaeb9a42a1f4b34b3fbd82d834257e7aff2a2f835f7",
+  "cmc": "/homeB/wujiaheng/masquant-train-group64-20261203/cmc-attempts/20261203T033452137744Z/cmc.pt",
+  "cmc_sha256": "8cd560fd5613cc0f23a3d9ec5196f1cfa6fa46e406c423f8510a5828c173094a",
+  "white_sha256": "300b962ea37591b5d42482edf275f0e72ea27718862ce1019ff65671a628a529",
+  "training_registration_sha256": "b4b39e49a237a1f0765fa5efa6f807172998234f51b60f0e55e87117b3157b3c",
+  "cmc_manifest_sha256": "f224bec0094e3c99761dd641a83842444fe16121dda41f0532776c17433a4510",
+  "plan_sha256": "acdf31416f8793f27d305423e211731d96bb9c0daabb645f2b76f7f0f38e717a",
+  "width": 64,
+  "ordering": "identity",
+  "samples_used_to_fit_order": 0,
+  "trace_config": {
+    "model": "/homeC/wujiaheng/masquant-repro/models/Qwen2.5-VL-3B-Instruct",
+    "model_config": {
+      "architectures": [
+        "Qwen2_5_VLForConditionalGeneration"
+      ],
+      "attention_dropout": 0.0,
+      "bos_token_id": 151643,
+      "eos_token_id": 151645,
+      "vision_start_token_id": 151652,
+      "vision_end_token_id": 151653,
+      "vision_token_id": 151654,
+      "image_token_id": 151655,
+      "video_token_id": 151656,
+      "hidden_act": "silu",
+      "hidden_size": 2048,
+      "initializer_range": 0.02,
+      "intermediate_size": 11008,
+      "max_position_embeddings": 128000,
+      "max_window_layers": 70,
+      "model_type": "qwen2_5_vl",
+      "num_attention_heads": 16,
+      "num_hidden_layers": 36,
+      "num_key_value_heads": 2,
+      "rms_norm_eps": 1e-06,
+      "rope_theta": 1000000.0,
+      "sliding_window": 32768,
+      "tie_word_embeddings": true,
+      "torch_dtype": "bfloat16",
+      "transformers_version": "4.41.2",
+      "use_cache": true,
+      "use_sliding_window": false,
+      "vision_config": {
+        "depth": 32,
+        "hidden_act": "silu",
+        "hidden_size": 1280,
+        "intermediate_size": 3420,
+        "num_heads": 16,
+        "in_chans": 3,
+        "out_hidden_size": 2048,
+        "patch_size": 14,
+        "spatial_merge_size": 2,
+        "spatial_patch_size": 14,
+        "window_size": 112,
+        "fullatt_block_indexes": [
+          7,
+          15,
+          23,
+          31
+        ],
+        "tokens_per_second": 2,
+        "temporal_patch_size": 2
+      },
+      "rope_scaling": {
+        "type": "mrope",
+        "mrope_section": [
+          16,
+          24,
+          24
+        ]
+      },
+      "vocab_size": 151936
+    },
+    "cache": "/homeC/wujiaheng/masquant-repro/author/masquant/cache/dataloader_Qwen2.5-VL-3B-Instruct_text-vision_128.cache"
+  },
+  "generation_verification_cache_sha256": "ae7db6a9abae5b97d0150cf1dd28ed157ce39d6a3a7bfcdb36845188c084c48e",
+  "model_config_sha256": "7ed3eed5be6924cc800e8a5e53fc405c1aab1aaf36bad65c33403b36c56827f5",
+  "evaluator_dependencies": {
+    "eval_budget": {
+      "path": "/homeB/wujiaheng/masquant-equal-a4-20261203/eval_budget.py",
+      "sha256": "eeed720b3c68b59a5818f30fd7f2aa9ae7c27b77cdba3b67fe161c82b9c02c26"
+    },
+    "fit_widths": {
+      "path": "/homeB/wujiaheng/masquant-equal-a4-20261203/fit_widths.py",
+      "sha256": "e1743def72ffc6b72d4de4cb3c854491ad0a9a5830d4a53167ea65debd09437f"
+    },
+    "cmc_rank_replay": {
+      "path": "/homeB/wujiaheng/masquant-equal-a4-20261203/cmc_rank_replay.py",
+      "sha256": "563d0710d09e75d9b5d24454de04c0bdd701fa7275353e2343d04933c00244aa"
+    },
+    "qwen_vl_layout": {
+      "path": "/homeB/wujiaheng/masquant-train-group64-20261203/qwen_vl_layout.py",
+      "sha256": "62dad0f46fe97921168bd482b7c65bf42b3d8691dc05323d0a8cfeb31f10ded3"
+    }
+  },
+  "scale_budget": 13104,
+  "methods": {},
+  "scope": "3B trained W4A4 MAS, contiguous activation groups of 64 in training and inference",
+  "mapping_sha256": "031df06d3003d8e2b8db8df47c5700e53764f49c7db517a085775172f016b2a8"
+}

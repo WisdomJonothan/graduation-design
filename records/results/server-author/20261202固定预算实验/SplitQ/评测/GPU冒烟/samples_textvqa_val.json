@@ -1,0 +1,1187 @@
+[
+  {
+    "doc_id": 0,
+    "doc": {
+      "question_id": 34602,
+      "question": "what is the brand of this camera?",
+      "question_tokens": [
+        "what",
+        "is",
+        "the",
+        "brand",
+        "of",
+        "this",
+        "camera"
+      ],
+      "flickr_original_url": "https://farm2.staticflickr.com/4/5566811_bc00d504a6_o.jpg",
+      "flickr_300k_url": "https://farm2.staticflickr.com/4/5566811_bc00d504a6_o.jpg",
+      "answers": [
+        "nous les gosses",
+        "dakota",
+        "clos culombu",
+        "dakota digital",
+        "dakota",
+        "dakota",
+        "dakota digital",
+        "dakota digital",
+        "dakota",
+        "dakota"
+      ],
+      "set_name": "val",
+      "ocr_tokens": [
+        "DAKOTA",
+        "DIGITAL",
+        "Single-Use",
+        "Camera",
+        "Pire",
+        "digitat"
+      ]
+    },
+    "target": "answer",
+    "arguments": [
+      "What is the brand of this camera?\nAnswer the question using a single word or phrase.",
+      {
+        "until": [
+          "ASSISTANT:"
+        ]
+      },
+      0,
+      "textvqa_val",
+      "validation"
+    ],
+    "resps": [
+      [
+        "Dakota Digital"
+      ]
+    ],
+    "filtered_resps": [
+      "Dakota Digital"
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "de2f4b61bb1cc5d8bc05b8bc0746dddaa29de113a749c0c6d25b55e5c729a39d",
+    "target_hash": "0db52f4076c082518412afd3dd3576e2cb0c63703fd7fed5e23ade60efef31d9",
+    "exact_match": 0.9,
+    "submission": {
+      "question_id": 34602,
+      "answer": "dakota digital"
+    }
+  },
+  {
+    "doc_id": 1,
+    "doc": {
+      "question_id": 34603,
+      "question": "what does the small white text spell?",
+      "question_tokens": [
+        "what",
+        "does",
+        "the",
+        "small",
+        "white",
+        "text",
+        "spell"
+      ],
+      "flickr_original_url": "https://farm5.staticflickr.com/4136/4920614800_0f04f8f0a4_o.jpg",
+      "flickr_300k_url": "https://c7.staticflickr.com/5/4136/4920614800_0d28448d76_z.jpg",
+      "answers": [
+        "copenhagen",
+        "copenhagen",
+        "copenhagen",
+        "copenhagen",
+        "copenhagen",
+        "thursday",
+        "copenhagen",
+        "copenhagen",
+        "copenhagen",
+        "copenhagen"
+      ],
+      "set_name": "val",
+      "ocr_tokens": [
+        "D",
+        "RUPALCON",
+        "PALCON",
+        "COPENHAGEN"
+      ]
+    },
+    "target": "answer",
+    "arguments": [
+      "What does the small white text spell?\nAnswer the question using a single word or phrase.",
+      {
+        "until": [
+          "ASSISTANT:"
+        ]
+      },
+      1,
+      "textvqa_val",
+      "validation"
+    ],
+    "resps": [
+      [
+        "COPENHAGEN"
+      ]
+    ],
+    "filtered_resps": [
+      "COPENHAGEN"
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "d741077e4765135a6990e1056181ad2cbd708e995b4ee53b80910c6634f07a08",
+    "target_hash": "0db52f4076c082518412afd3dd3576e2cb0c63703fd7fed5e23ade60efef31d9",
+    "exact_match": 1,
+    "submission": {
+      "question_id": 34603,
+      "answer": "copenhagen"
+    }
+  },
+  {
+    "doc_id": 2,
+    "doc": {
+      "question_id": 34604,
+      "question": "what kind of beer is this?",
+      "question_tokens": [
+        "what",
+        "kind",
+        "of",
+        "beer",
+        "is",
+        "this"
+      ],
+      "flickr_original_url": "https://farm2.staticflickr.com/3519/5721283932_bc1e954b5c_o.jpg",
+      "flickr_300k_url": "https://c8.staticflickr.com/4/3519/5721283932_2f54453aca_z.jpg",
+      "answers": [
+        "ale",
+        "sublimely self righteous ale",
+        "stone",
+        "ale",
+        "self righteous",
+        "ale",
+        "ale",
+        "ale",
+        "ale",
+        "ale"
+      ],
+      "set_name": "val",
+      "ocr_tokens": [
+        "NINK",
+        "NK",
+        "BOWING",
+        "CC",
+        "STON",
+        "SUE",
+        "ED",
+        "Sublimely",
+        "SELF",
+        "ELF-RICHEE",
+        "swAaVd",
+        "KGy",
+        "ALE"
+      ]
+    },
+    "target": "answer",
+    "arguments": [
+      "What kind of beer is this?\nAnswer the question using a single word or phrase.",
+      {
+        "until": [
+          "ASSISTANT:"
+        ]
+      },
+      2,
+      "textvqa_val",
+      "validation"
+    ],
+    "resps": [
+      [
+        "self-righteous ale"
+      ]
+    ],
+    "filtered_resps": [
+      "self-righteous ale"
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "332347e4cbe3e20f6157998fe1e4eca25f1d5fad47dfed71df0535fd52d6fbc2",
+    "target_hash": "0db52f4076c082518412afd3dd3576e2cb0c63703fd7fed5e23ade60efef31d9",
+    "exact_match": 0.0,
+    "submission": {
+      "question_id": 34604,
+      "answer": "self righteous ale"
+    }
+  },
+  {
+    "doc_id": 3,
+    "doc": {
+      "question_id": 34605,
+      "question": "what brand liquor is on the right?",
+      "question_tokens": [
+        "what",
+        "brand",
+        "liquor",
+        "is",
+        "on",
+        "the",
+        "right"
+      ],
+      "flickr_original_url": "https://farm5.staticflickr.com/5590/15223897342_cfd1371970_o.jpg",
+      "flickr_300k_url": "https://c6.staticflickr.com/6/5590/15223897342_3cbf78f4c9_z.jpg",
+      "answers": [
+        "bowmore",
+        "bowmore",
+        "bowmore",
+        "bowmore",
+        "bowmore",
+        "bowmore",
+        "bowmore",
+        "bowmore islay",
+        "dowmore islay",
+        "bowmore islay"
+      ],
+      "set_name": "val",
+      "ocr_tokens": [
+        "IGNET",
+        "N",
+        "MORANGIE",
+        "MORANGIE",
+        "MORANGIE",
+        "CHLANDS",
+        "ISLAY",
+        "OWMOR",
+        "OR",
+        "SINGL",
+        "MALT",
+        "WHISKY",
+        "SINGLE",
+        "MALT",
+        "HISKY",
+        "SCOTCH",
+        "WHITS",
+        "LASANTA",
+        "NON",
+        "CHILL-F",
+        "MATURED",
+        "RARE",
+        "SHERRY",
+        "CASKS",
+        "BatckK",
+        "Reliasen",
+        "CAKTYPE",
+        "STFILLBOURSON",
+        "BATCHNS",
+        "TOUE",
+        "CISTILLER",
+        "55.6%ac",
+        "LONGHO",
+        "ATOL",
+        "BLAY",
+        "SCORLAND",
+        "AGED",
+        "10"
+      ]
+    },
+    "target": "answer",
+    "arguments": [
+      "What brand liquor is on the right?\nAnswer the question using a single word or phrase.",
+      {
+        "until": [
+          "ASSISTANT:"
+        ]
+      },
+      3,
+      "textvqa_val",
+      "validation"
+    ],
+    "resps": [
+      [
+        "BOWMORE"
+      ]
+    ],
+    "filtered_resps": [
+      "BOWMORE"
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "3a66abd3540f9fa2e2c2bb120f60e027be5eb6ad72910cf390fd45386755f329",
+    "target_hash": "0db52f4076c082518412afd3dd3576e2cb0c63703fd7fed5e23ade60efef31d9",
+    "exact_match": 1,
+    "submission": {
+      "question_id": 34605,
+      "answer": "bowmore"
+    }
+  },
+  {
+    "doc_id": 4,
+    "doc": {
+      "question_id": 34606,
+      "question": "how long has the drink on the right been aged?",
+      "question_tokens": [
+        "how",
+        "long",
+        "has",
+        "the",
+        "drink",
+        "on",
+        "the",
+        "right",
+        "been",
+        "aged"
+      ],
+      "flickr_original_url": "https://farm5.staticflickr.com/5590/15223897342_cfd1371970_o.jpg",
+      "flickr_300k_url": "https://c6.staticflickr.com/6/5590/15223897342_3cbf78f4c9_z.jpg",
+      "answers": [
+        "10 years",
+        "10 year",
+        "10 years",
+        "10 years",
+        "10 years",
+        "10 years",
+        "10 years",
+        "10 years",
+        "martial arts",
+        "10"
+      ],
+      "set_name": "val",
+      "ocr_tokens": [
+        "IGNET",
+        "N",
+        "MORANGIE",
+        "MORANGIE",
+        "MORANGIE",
+        "CHLANDS",
+        "ISLAY",
+        "OWMOR",
+        "OR",
+        "SINGL",
+        "MALT",
+        "WHISKY",
+        "SINGLE",
+        "MALT",
+        "HISKY",
+        "SCOTCH",
+        "WHITS",
+        "LASANTA",
+        "NON",
+        "CHILL-F",
+        "MATURED",
+        "RARE",
+        "SHERRY",
+        "CASKS",
+        "BatckK",
+        "Reliasen",
+        "CAKTYPE",
+        "STFILLBOURSON",
+        "BATCHNS",
+        "TOUE",
+        "CISTILLER",
+        "55.6%ac",
+        "LONGHO",
+        "ATOL",
+        "BLAY",
+        "SCORLAND",
+        "AGED",
+        "10"
+      ]
+    },
+    "target": "answer",
+    "arguments": [
+      "How long has the drink on the right been aged?\nAnswer the question using a single word or phrase.",
+      {
+        "until": [
+          "ASSISTANT:"
+        ]
+      },
+      4,
+      "textvqa_val",
+      "validation"
+    ],
+    "resps": [
+      [
+        "10 years"
+      ]
+    ],
+    "filtered_resps": [
+      "10 years"
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "62110bad8cc5a28b5776d5442890586218cc0257ee429573e9b46d729db30458",
+    "target_hash": "0db52f4076c082518412afd3dd3576e2cb0c63703fd7fed5e23ade60efef31d9",
+    "exact_match": 1,
+    "submission": {
+      "question_id": 34606,
+      "answer": "10 years"
+    }
+  },
+  {
+    "doc_id": 5,
+    "doc": {
+      "question_id": 34607,
+      "question": "what number is on the player's jersey?",
+      "question_tokens": [
+        "what",
+        "number",
+        "is",
+        "on",
+        "the",
+        "player",
+        "'",
+        "s",
+        "jersey"
+      ],
+      "flickr_original_url": "https://farm3.staticflickr.com/447/17925009343_dd1d02e96a_o.jpg",
+      "flickr_300k_url": "https://c6.staticflickr.com/1/447/17925009343_f30598134b_z.jpg",
+      "answers": [
+        "22",
+        "22",
+        "22",
+        "22",
+        "22",
+        "22",
+        "22",
+        "22",
+        "22",
+        "22"
+      ],
+      "set_name": "val",
+      "ocr_tokens": [
+        "22"
+      ]
+    },
+    "target": "answer",
+    "arguments": [
+      "What number is on the player's jersey?\nAnswer the question using a single word or phrase.",
+      {
+        "until": [
+          "ASSISTANT:"
+        ]
+      },
+      5,
+      "textvqa_val",
+      "validation"
+    ],
+    "resps": [
+      [
+        "22"
+      ]
+    ],
+    "filtered_resps": [
+      "22"
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "193a50b5d3a5dcd76b4d0624ee53ecf68a2ca96e5b3ba2b8aeab362fabd1d6cd",
+    "target_hash": "0db52f4076c082518412afd3dd3576e2cb0c63703fd7fed5e23ade60efef31d9",
+    "exact_match": 1,
+    "submission": {
+      "question_id": 34607,
+      "answer": "22"
+    }
+  },
+  {
+    "doc_id": 6,
+    "doc": {
+      "question_id": 34608,
+      "question": "what is the time?",
+      "question_tokens": [
+        "what",
+        "is",
+        "the",
+        "time"
+      ],
+      "flickr_original_url": "https://farm7.staticflickr.com/8446/7993695789_77f02fb316_o.jpg",
+      "flickr_300k_url": "https://c4.staticflickr.com/9/8446/7993695789_2c52c0c652_z.jpg",
+      "answers": [
+        "5:41",
+        "5:41",
+        "8:00",
+        "5:41",
+        "5:40",
+        "5:41",
+        "5:42",
+        "5:41",
+        "8:00",
+        "5:41"
+      ],
+      "set_name": "val",
+      "ocr_tokens": [
+        "N",
+        "u",
+        "g0"
+      ]
+    },
+    "target": "answer",
+    "arguments": [
+      "What is the time?\nAnswer the question using a single word or phrase.",
+      {
+        "until": [
+          "ASSISTANT:"
+        ]
+      },
+      6,
+      "textvqa_val",
+      "validation"
+    ],
+    "resps": [
+      [
+        "10:05"
+      ]
+    ],
+    "filtered_resps": [
+      "10:05"
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "ed48844a5844974858b32b346dcb616fabe473275fbe340d440f431a9c7c2f0c",
+    "target_hash": "0db52f4076c082518412afd3dd3576e2cb0c63703fd7fed5e23ade60efef31d9",
+    "exact_match": 0.0,
+    "submission": {
+      "question_id": 34608,
+      "answer": "10:05"
+    }
+  },
+  {
+    "doc_id": 7,
+    "doc": {
+      "question_id": 34609,
+      "question": "what brand of watch is that?",
+      "question_tokens": [
+        "what",
+        "brand",
+        "of",
+        "watch",
+        "is",
+        "that"
+      ],
+      "flickr_original_url": "https://farm7.staticflickr.com/8446/7993695789_77f02fb316_o.jpg",
+      "flickr_300k_url": "https://c4.staticflickr.com/9/8446/7993695789_2c52c0c652_z.jpg",
+      "answers": [
+        "ap",
+        "unanswerable",
+        "unanswerable",
+        "ap",
+        "af",
+        "unanswerable",
+        "audemars",
+        "unanswerable",
+        "unanswerable",
+        "ap"
+      ],
+      "set_name": "val",
+      "ocr_tokens": [
+        "N",
+        "u",
+        "g0"
+      ]
+    },
+    "target": "answer",
+    "arguments": [
+      "What brand of watch is that?\nAnswer the question using a single word or phrase.",
+      {
+        "until": [
+          "ASSISTANT:"
+        ]
+      },
+      7,
+      "textvqa_val",
+      "validation"
+    ],
+    "resps": [
+      [
+        "Audemars Piguet"
+      ]
+    ],
+    "filtered_resps": [
+      "Audemars Piguet"
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "1f1b12caa589354126e70a605f9728ca43e5d0af7b8b34f692a12e6c0dae10e4",
+    "target_hash": "0db52f4076c082518412afd3dd3576e2cb0c63703fd7fed5e23ade60efef31d9",
+    "exact_match": 0.0,
+    "submission": {
+      "question_id": 34609,
+      "answer": "audemars piguet"
+    }
+  },
+  {
+    "doc_id": 8,
+    "doc": {
+      "question_id": 34610,
+      "question": "who is at the center of all of this?",
+      "question_tokens": [
+        "who",
+        "is",
+        "at",
+        "the",
+        "center",
+        "of",
+        "all",
+        "of",
+        "this"
+      ],
+      "flickr_original_url": "https://farm7.staticflickr.com/5486/10254469926_93b82ff07f_o.jpg",
+      "flickr_300k_url": "https://c4.staticflickr.com/6/5486/10254469926_047ac23028_z.jpg",
+      "answers": [
+        "bryan owens",
+        "alexa curtis",
+        "bryan owens",
+        "bryan owens",
+        "bryan owens",
+        "bryan owens",
+        "bryan owens",
+        "bryan owens",
+        "mahou",
+        "agile experience design makeup"
+      ],
+      "set_name": "val",
+      "ocr_tokens": [
+        "Aithell",
+        "BORATION",
+        "orysetdhe",
+        "Hayu",
+        "Cothone",
+        "ilesy",
+        "SKSW",
+        "L4847",
+        "CAfOLNECRINE",
+        "IxDA",
+        "ORG",
+        "moe",
+        "gold",
+        "SkethDAZ",
+        "rriend",
+        "@aoelinching",
+        "KRisTa",
+        "Agile",
+        "Epyerience",
+        "Vesign",
+        "Meetup",
+        "EPEATE",
+        "~MEETUX",
+        "Owens",
+        "leanning",
+        "Dime",
+        "Ferer",
+        "Protorying",
+        "0",
+        "PANZL",
+        "ALEDA",
+        "#LEAKNING",
+        "inlavevel",
+        "Aleya",
+        "illegues)",
+        "Cwe",
+        "Avel@Hoswnt",
+        "becanme"
+      ]
+    },
+    "target": "answer",
+    "arguments": [
+      "Who is at the center of all of this?\nAnswer the question using a single word or phrase.",
+      {
+        "until": [
+          "ASSISTANT:"
+        ]
+      },
+      8,
+      "textvqa_val",
+      "validation"
+    ],
+    "resps": [
+      [
+        "Bryan Owens"
+      ]
+    ],
+    "filtered_resps": [
+      "Bryan Owens"
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "73edaec0522ddd5f3e1f54bfd75a9e1e57e0aeecd8c719f648fc39d4766b00cd",
+    "target_hash": "0db52f4076c082518412afd3dd3576e2cb0c63703fd7fed5e23ade60efef31d9",
+    "exact_match": 1,
+    "submission": {
+      "question_id": 34610,
+      "answer": "bryan owens"
+    }
+  },
+  {
+    "doc_id": 9,
+    "doc": {
+      "question_id": 34611,
+      "question": "who was the photographer?",
+      "question_tokens": [
+        "who",
+        "was",
+        "the",
+        "photographer"
+      ],
+      "flickr_original_url": "https://c7.staticflickr.com/6/5211/5385510861_491abe57a5_o.jpg",
+      "flickr_300k_url": "https://c7.staticflickr.com/6/5211/5385510861_291d1d1f23_z.jpg",
+      "answers": [
+        "philippe molitor",
+        "philippe molitor",
+        "philippe molitor",
+        "philippe molitor",
+        "clardajne",
+        "phillipe molida",
+        "l",
+        "no",
+        "phillipe meltow",
+        "philippe molitar"
+      ],
+      "set_name": "val",
+      "ocr_tokens": [
+        "LAGOUDE",
+        "Gleamlight/PhilippeMolitor",
+        "Philippe"
+      ]
+    },
+    "target": "answer",
+    "arguments": [
+      "Who was the photographer?\nAnswer the question using a single word or phrase.",
+      {
+        "until": [
+          "ASSISTANT:"
+        ]
+      },
+      9,
+      "textvqa_val",
+      "validation"
+    ],
+    "resps": [
+      [
+        "Philippe Molitor"
+      ]
+    ],
+    "filtered_resps": [
+      "Philippe Molitor"
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "1c65b11d1f4f5e019b57cfc9dc6a90bdb393e3007a966a7e8dd125c3e4c20016",
+    "target_hash": "0db52f4076c082518412afd3dd3576e2cb0c63703fd7fed5e23ade60efef31d9",
+    "exact_match": 1,
+    "submission": {
+      "question_id": 34611,
+      "answer": "philippe molitor"
+    }
+  },
+  {
+    "doc_id": 10,
+    "doc": {
+      "question_id": 34612,
+      "question": "are these switches on or off?",
+      "question_tokens": [
+        "are",
+        "these",
+        "switches",
+        "on",
+        "or",
+        "off"
+      ],
+      "flickr_original_url": "https://c1.staticflickr.com/3/2686/4333070249_6b317f3a62_o.jpg",
+      "flickr_300k_url": "https://c2.staticflickr.com/3/2686/4333070249_384da2502d_z.jpg",
+      "answers": [
+        "off",
+        "off",
+        "off",
+        "off",
+        "off",
+        "off",
+        "off",
+        "off",
+        "off",
+        "off"
+      ],
+      "set_name": "val",
+      "ocr_tokens": [
+        "OFF",
+        "OFF",
+        "OFF"
+      ]
+    },
+    "target": "answer",
+    "arguments": [
+      "Are these switches on or off?\nAnswer the question using a single word or phrase.",
+      {
+        "until": [
+          "ASSISTANT:"
+        ]
+      },
+      10,
+      "textvqa_val",
+      "validation"
+    ],
+    "resps": [
+      [
+        "off"
+      ]
+    ],
+    "filtered_resps": [
+      "off"
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "64774367e65959dc62a3d2d241496b54be43665c734398ad4d6e54bdbb38c68f",
+    "target_hash": "0db52f4076c082518412afd3dd3576e2cb0c63703fd7fed5e23ade60efef31d9",
+    "exact_match": 1,
+    "submission": {
+      "question_id": 34612,
+      "answer": "off"
+    }
+  },
+  {
+    "doc_id": 11,
+    "doc": {
+      "question_id": 34613,
+      "question": "what candy bar is down there on the bottom?",
+      "question_tokens": [
+        "what",
+        "candy",
+        "bar",
+        "is",
+        "down",
+        "there",
+        "on",
+        "the",
+        "bottom"
+      ],
+      "flickr_original_url": "https://c4.staticflickr.com/8/7355/16317562400_7bc62b03d6_o.jpg",
+      "flickr_300k_url": "https://c3.staticflickr.com/8/7355/16317562400_56b7fa8dd0_z.jpg",
+      "answers": [
+        "hersheys",
+        "hershey 's",
+        "hersheys",
+        "hershey 's",
+        "hershey 's",
+        "hershey 's",
+        "hershey 's",
+        "hershey 's",
+        "hershey 's",
+        "hershey 's"
+      ],
+      "set_name": "val",
+      "ocr_tokens": [
+        "[yellow",
+        "tail]",
+        "Honey",
+        "Maid",
+        "ei-hon",
+        "BUBBLY",
+        "OTBUBBLY",
+        "amply",
+        "1800",
+        "GASIE",
+        "PLAYING",
+        "JACKDANIEL'S",
+        "hange",
+        "Jennessee",
+        "Shmply",
+        "HONEY",
+        "Mnendte",
+        "HF",
+        "MEENT",
+        "864185"
+      ]
+    },
+    "target": "answer",
+    "arguments": [
+      "What candy bar is down there on the bottom?\nAnswer the question using a single word or phrase.",
+      {
+        "until": [
+          "ASSISTANT:"
+        ]
+      },
+      11,
+      "textvqa_val",
+      "validation"
+    ],
+    "resps": [
+      [
+        "Hershey's"
+      ]
+    ],
+    "filtered_resps": [
+      "Hershey's"
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "b3e0b85759f4ca177c05a854c58b7b9e40ff448c69f66c36c0ba8839d67c4994",
+    "target_hash": "0db52f4076c082518412afd3dd3576e2cb0c63703fd7fed5e23ade60efef31d9",
+    "exact_match": 1,
+    "submission": {
+      "question_id": 34613,
+      "answer": "hershey 's"
+    }
+  },
+  {
+    "doc_id": 12,
+    "doc": {
+      "question_id": 34614,
+      "question": "what does the light sign read on the farthest right window?",
+      "question_tokens": [
+        "what",
+        "does",
+        "the",
+        "light",
+        "sign",
+        "read",
+        "on",
+        "the",
+        "farthest",
+        "right",
+        "window"
+      ],
+      "flickr_original_url": "https://farm2.staticflickr.com/559/18386954540_4034fe71ec_o.jpg",
+      "flickr_300k_url": "https://c3.staticflickr.com/1/559/18386954540_abe56a93cf_z.jpg",
+      "answers": [
+        "bud light",
+        "bud light",
+        "bud light",
+        "bud light",
+        "all 2 liters",
+        "bud light",
+        "bud light",
+        "bud light",
+        "bud light",
+        "bud light"
+      ],
+      "set_name": "val",
+      "ocr_tokens": [
+        "452",
+        "SKOAL",
+        "382",
+        "PRVTIcE",
+        "1",
+        "BUD",
+        "2/635",
+        "LIGHT",
+        "185",
+        "Collo",
+        "All",
+        "2-Lite",
+        "$349",
+        "$499",
+        "o$1.99",
+        "RE.SAVEMORE,"
+      ]
+    },
+    "target": "answer",
+    "arguments": [
+      "What does the light sign read on the farthest right window?\nAnswer the question using a single word or phrase.",
+      {
+        "until": [
+          "ASSISTANT:"
+        ]
+      },
+      12,
+      "textvqa_val",
+      "validation"
+    ],
+    "resps": [
+      [
+        "Bud Light"
+      ]
+    ],
+    "filtered_resps": [
+      "Bud Light"
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "62a77972c09a7ff27d3e4412a121dd83d40523f103bf925df633833c42a1198f",
+    "target_hash": "0db52f4076c082518412afd3dd3576e2cb0c63703fd7fed5e23ade60efef31d9",
+    "exact_match": 1,
+    "submission": {
+      "question_id": 34614,
+      "answer": "bud light"
+    }
+  },
+  {
+    "doc_id": 13,
+    "doc": {
+      "question_id": 34615,
+      "question": "how much for a can of skoal?",
+      "question_tokens": [
+        "how",
+        "much",
+        "for",
+        "a",
+        "can",
+        "of",
+        "skoal"
+      ],
+      "flickr_original_url": "https://farm2.staticflickr.com/559/18386954540_4034fe71ec_o.jpg",
+      "flickr_300k_url": "https://c3.staticflickr.com/1/559/18386954540_abe56a93cf_z.jpg",
+      "answers": [
+        "3.82",
+        "$3.32",
+        "3.82",
+        "3.82",
+        "3.82",
+        "3.82",
+        "$3.82",
+        "3.82",
+        "$3.82",
+        "$3.82"
+      ],
+      "set_name": "val",
+      "ocr_tokens": [
+        "452",
+        "SKOAL",
+        "382",
+        "PRVTIcE",
+        "1",
+        "BUD",
+        "2/635",
+        "LIGHT",
+        "185",
+        "Collo",
+        "All",
+        "2-Lite",
+        "$349",
+        "$499",
+        "o$1.99",
+        "RE.SAVEMORE,"
+      ]
+    },
+    "target": "answer",
+    "arguments": [
+      "How much for a can of skoal?\nAnswer the question using a single word or phrase.",
+      {
+        "until": [
+          "ASSISTANT:"
+        ]
+      },
+      13,
+      "textvqa_val",
+      "validation"
+    ],
+    "resps": [
+      [
+        "$3.82"
+      ]
+    ],
+    "filtered_resps": [
+      "$3.82"
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "e802e12eac216c4372a22a6f2c74d05f5403dd9c5417e0455c4022f1c33cc89f",
+    "target_hash": "0db52f4076c082518412afd3dd3576e2cb0c63703fd7fed5e23ade60efef31d9",
+    "exact_match": 0.9,
+    "submission": {
+      "question_id": 34615,
+      "answer": "$3.82"
+    }
+  },
+  {
+    "doc_id": 14,
+    "doc": {
+      "question_id": 34616,
+      "question": "is this denny's?",
+      "question_tokens": [
+        "is",
+        "this",
+        "denny",
+        "'",
+        "s"
+      ],
+      "flickr_original_url": "https://c8.staticflickr.com/2/1091/1319111674_7c6d9b3e88_o.jpg",
+      "flickr_300k_url": "https://c4.staticflickr.com/2/1091/1319111674_e6414067bf_z.jpg?zz=1",
+      "answers": [
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "pet center",
+        "yes",
+        "yes",
+        "1 man show",
+        "yes"
+      ],
+      "set_name": "val",
+      "ocr_tokens": [
+        "Deniy's",
+        "D"
+      ]
+    },
+    "target": "answer",
+    "arguments": [
+      "Is this denny's?\nAnswer the question using a single word or phrase.",
+      {
+        "until": [
+          "ASSISTANT:"
+        ]
+      },
+      14,
+      "textvqa_val",
+      "validation"
+    ],
+    "resps": [
+      [
+        "Yes"
+      ]
+    ],
+    "filtered_resps": [
+      "Yes"
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "fe9d08a820afb4e9bef28be509cdbdcd19862999e162eac8162920da59709cfe",
+    "target_hash": "0db52f4076c082518412afd3dd3576e2cb0c63703fd7fed5e23ade60efef31d9",
+    "exact_match": 1,
+    "submission": {
+      "question_id": 34616,
+      "answer": "yes"
+    }
+  },
+  {
+    "doc_id": 15,
+    "doc": {
+      "question_id": 34617,
+      "question": "what color are the letters on this sign?",
+      "question_tokens": [
+        "what",
+        "color",
+        "are",
+        "the",
+        "letters",
+        "on",
+        "this",
+        "sign"
+      ],
+      "flickr_original_url": "https://c8.staticflickr.com/2/1091/1319111674_7c6d9b3e88_o.jpg",
+      "flickr_300k_url": "https://c4.staticflickr.com/2/1091/1319111674_e6414067bf_z.jpg?zz=1",
+      "answers": [
+        "red",
+        "red",
+        "red",
+        "first",
+        "red",
+        "red",
+        "red",
+        "reds",
+        "red",
+        "answering does not require reading text in image"
+      ],
+      "set_name": "val",
+      "ocr_tokens": [
+        "Deniy's",
+        "D"
+      ]
+    },
+    "target": "answer",
+    "arguments": [
+      "What color are the letters on this sign?\nAnswer the question using a single word or phrase.",
+      {
+        "until": [
+          "ASSISTANT:"
+        ]
+      },
+      15,
+      "textvqa_val",
+      "validation"
+    ],
+    "resps": [
+      [
+        "Red"
+      ]
+    ],
+    "filtered_resps": [
+      "Red"
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "c643c9d7c02c45162fac57586b285b3c59e49b2f3115e7886a293fc81231e7e6",
+    "target_hash": "0db52f4076c082518412afd3dd3576e2cb0c63703fd7fed5e23ade60efef31d9",
+    "exact_match": 1,
+    "submission": {
+      "question_id": 34617,
+      "answer": "red"
+    }
+  }
+]

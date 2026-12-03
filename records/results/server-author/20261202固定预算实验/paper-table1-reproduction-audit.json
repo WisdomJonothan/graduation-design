@@ -1,0 +1,58 @@
+{
+  "paper": {
+    "path": "D:/下载/Hu 等 - 2026 - MASQuant Modality-Aware Smoothing Quantization for Multimodal Large Language Models.pdf",
+    "sha256": "febbd688c825ab58e4a5aa8eb08da82475a6fb86483430934d6d6828b8711434",
+    "printed_cvpr_page": 8712,
+    "pdf_page": 6,
+    "table_1_vl_3b": {
+      "dense_fp16": {
+        "TextVQA": 77.9,
+        "OCRBench": 79.3
+      },
+      "masquant_W4A8": {
+        "TextVQA": 69.2,
+        "OCRBench": 67.2
+      },
+      "masquant_W4A6": {
+        "TextVQA": 65.3,
+        "OCRBench": 66.7
+      }
+    },
+    "table_7_A4_scope": "Qwen2.5-VL-7B prefill latency and memory with fused kernels on RTX 4090. Batch sizes 1 and 8. Sequence length 2048. MASQuant rank ratios 0.01, 0.02, 0.05."
+  },
+  "project": {
+    "dense_fp16": {
+      "OCRBench": 77.60000000000001,
+      "TextVQA": 75.796,
+      "OCRBench_nonfinite": 11,
+      "TextVQA_nonfinite": 141
+    },
+    "dense_bf16": {
+      "TextVQA": 77.788,
+      "OCRBench": 78.9
+    },
+    "masquant_W4A8_author_code": {
+      "OCRBench": 72.0,
+      "TextVQA": 53.833999999999996,
+      "CMC_rank_ratio": 0.2,
+      "vision_loss_weight": 0.5
+    },
+    "masquant_W4A8_equal_loss": {
+      "OCRBench": 72.2,
+      "TextVQA": 66.382,
+      "CMC_rank_ratio": 0.2,
+      "scope": "Separate calibration-loss ablation",
+      "vision_loss_weight": 1.0
+    },
+    "masquant_W4A6_author_code": {
+      "CMC_rank_ratio": 0.2,
+      "OCRBench": 62.9
+    },
+    "fp16_textvqa_contribution_of_nonfinite_items_pp": 2.174,
+    "eval_scopes": {
+      "TextVQA_n": 5000,
+      "OCRBench_n": 1000,
+      "quantization": "Fake quantization for accuracy"
+    }
+  }
+}

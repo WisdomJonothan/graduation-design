@@ -1,0 +1,265 @@
+import argparse
+import json
+import pdb
+import runpy
+import shutil
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from types import SimpleNamespace
+
+import lmms_eval
+import torch
+
+from author_eval import ROOT, evaluator, TaskManager
+from models import LMMClass as adapter
+from models.modeling_qwen2_5_vl import Qwen2_5_VLForConditionalGeneration
+
+TASK = "textvqa_val"
+
+
+class NonFiniteHiddenStates(FloatingPointError):
+    pass
+
+
+def abort_sample():
+    raise NonFiniteHiddenStates("Author decoder detected NaN hidden states")
+
+
+def move_tree(x,device):
+    if isinstance(x,torch.Tensor):return x.detach().to(device).clone()
+    if isinstance(x,tuple):return tuple(move_tree(v,device) for v in x)
+    if isinstance(x,list):return [move_tree(v,device) for v in x]
+    if isinstance(x,dict):return {k:move_tree(v,device) for k,v in x.items()}
+    return x
+
+def evaluate_clean(model,output):
+    from statistics import median
+    model.to("cuda").eval()
+    block=model.model.language_model.layers[3]
+    captured={}
+    def store(key,x):
+        if isinstance(x,tuple):x=x[0]
+        captured[key]=x.detach()[0,-1].cpu().clone()
+    def pre(key):
+        def h(m,args,kw):store(key,kw["hidden_states"] if "hidden_states" in kw else args[0])
+        return h
+    def post(key):
+        def h(m,args,result):store(key,result)
+        return h
+    handles=[block.register_forward_pre_hook(pre("input"),with_kwargs=True),
+             block.self_attn.register_forward_hook(post("attention")),
+             block.post_attention_layernorm.register_forward_pre_hook(pre("after_attention"),with_kwargs=True),
+             block.mlp.register_forward_hook(post("mlp")),
+             block.register_forward_hook(post("output"))]
+    allrows=[]
+    for i in range(16):
+        folder=output.parent/"native-sdpa"
+        payload=torch.load(folder/f"block-input-{i}.pt",map_location="cpu",weights_only=True)
+        ref=torch.load(folder/f"raw-{i}.pt",map_location="cpu",weights_only=True)
+        assert payload["kwargs"].get("past_key_value") is None
+        assert not payload["kwargs"].get("use_cache",False)
+        args=move_tree(payload["args"],"cuda");kw=move_tree(payload["kwargs"],"cuda")
+        captured.clear()
+        with torch.inference_mode():result=block(*args,**kw)
+        assert len(captured)==5 and all(torch.isfinite(v).all() for v in captured.values())
+        assert torch.equal(captured["input"],ref["vectors"]["3:input"])
+        assert torch.equal(captured["input"]+captured["attention"],captured["after_attention"])
+        assert torch.equal(captured["after_attention"]+captured["mlp"],captured["output"])
+        rows=[]
+        for mode,vec in (("clean",captured),("propagated",torch.load(ROOT/"results/decoder-branch-probe/a8cal-a4"/f"raw-{i}.pt",map_location="cpu",weights_only=True)["vectors"])):
+            for stage in captured:
+                a=vec[stage if mode=="clean" else f"3:{stage}"].float()
+                b=ref["vectors"][f"3:{stage}"].float()
+                inp=ref["vectors"]["3:input"].float()
+                rows.append({"doc_id":i,"mode":mode,"stage":stage,
+                    "absolute_rms_error":float((a-b).square().mean().sqrt()),
+                    "error_in_reference_input_norm":float((a-b).norm()/inp.norm()),
+                    "relative_rmse":float((a-b).norm()/b.norm().clamp_min(1e-12)),
+                    "cosine":float(torch.nn.functional.cosine_similarity(a,b,dim=0))})
+        (output/f"probe-{i}.json").write_text(json.dumps(rows,indent=2))
+        allrows.extend(rows)
+        del result,args,kw,payload
+        print(f"clean replay {i} complete",flush=True)
+    summary={}
+    for mode in ("clean","propagated"):
+        summary[mode]={}
+        for stage in captured:
+            rs=[r for r in allrows if r["mode"]==mode and r["stage"]==stage]
+            summary[mode][stage]={k:median(r[k] for r in rs) for k in rs[0] if k not in ("mode","stage","doc_id")}
+    (output/"summary.json").write_text(json.dumps(summary,indent=2))
+    print(json.dumps(summary,indent=2),flush=True)
+    return summary
+
+
+def install_prefill_probe(model, output, context):
+    import hashlib
+    import types
+    from models.modeling_qwen2_5_vl import Qwen2_5_VLSdpaAttention
+    model.to("cuda").eval()
+    if output.name == "native-sdpa":
+        def float_linear(self, x, multi_modal_mask=None):
+            return torch.nn.functional.linear(x, self.weight, self.bias)
+        for block in model.model.language_model.layers:
+            block.self_attn.forward=types.MethodType(Qwen2_5_VLSdpaAttention.forward,block.self_attn)
+            for module in block.self_attn.modules():
+                if isinstance(module,torch.nn.Linear):
+                    module.forward=types.MethodType(float_linear,module)
+    def save_input(m,args,kw):
+        torch.save({"args":move_tree(args,"cpu"),"kwargs":move_tree(kw,"cpu")},
+                   output/f"block-input-{context['doc_id']}.pt")
+    model.model.language_model.layers[3].register_forward_pre_hook(save_input,with_kwargs=True)
+    captured={}
+    handles=[]
+    def store(key,x):
+        if isinstance(x,tuple): x=x[0]
+        captured[key]=x.detach()[0,context["lastpos"]].cpu().clone()
+    def pre(key):
+        def hook(module,args,kw):
+            x=kw["hidden_states"] if "hidden_states" in kw else args[0]
+            store(key,x)
+        return hook
+    def post(key):
+        def hook(module,args,result): store(key,result)
+        return hook
+    for layer,block in enumerate(model.model.language_model.layers):
+        handles.append(block.register_forward_hook(post(f"{layer}:output")))
+        if layer in (2,3,4):
+            handles.append(block.register_forward_pre_hook(pre(f"{layer}:input"),with_kwargs=True))
+            handles.append(block.self_attn.register_forward_hook(post(f"{layer}:attention")))
+            handles.append(block.post_attention_layernorm.register_forward_pre_hook(pre(f"{layer}:after_attention"),with_kwargs=True))
+            handles.append(block.mlp.register_forward_hook(post(f"{layer}:mlp")))
+    def prefill(**kwargs):
+        doc_id=context["doc_id"]
+        inputs={k:v for k,v in kwargs.items() if k in ("input_ids","attention_mask","pixel_values","image_grid_thw","pixel_values_videos","video_grid_thw","second_per_grid_ts")}
+        context["lastpos"]=int(inputs["attention_mask"][0].nonzero()[-1])
+        assert context["lastpos"]==inputs["input_ids"].shape[1]-1
+        captured.clear()
+        with torch.inference_mode(): result=model(**inputs,use_cache=False)
+        logits=result.logits[0,context["lastpos"]].float().cpu()
+        ids=inputs["input_ids"].detach().cpu()
+        assert len(captured)==48
+        assert torch.isfinite(logits).all() and all(torch.isfinite(v).all() for v in captured.values())
+        raw={"input_ids":ids,"vectors":dict(captured),"logits":logits}
+        torch.save(raw,output/f"raw-{doc_id}.pt")
+        report={"doc_id":doc_id,"lastpos":context["lastpos"],"variant":output.name,
+          "input_sha256":hashlib.sha256(ids.numpy().tobytes()).hexdigest(),
+          "pixel_values_sha256":hashlib.sha256(inputs["pixel_values"].detach().float().cpu().numpy().tobytes()).hexdigest(),
+          "vision_attention":"unchanged FA2","decoder_attention":"FA2" if output.name=="native-fa2" else "SDPA",
+          "norms":{k:float(v.float().norm()) for k,v in captured.items()},
+          "first_token":int(logits.argmax()),"prefill_only":True}
+        prior=ROOT/"results/answer-position/bf16-prefill"/f"probe-{doc_id}.json"
+        old=json.loads(prior.read_text())
+        assert report["input_sha256"]==old["input_sha256"] and report["pixel_values_sha256"]==old["pixel_values_sha256"]
+        (output/f"probe-{doc_id}.json").write_text(json.dumps(report,indent=2))
+        return torch.cat([inputs["input_ids"],logits.argmax().reshape(1,1).to(inputs["input_ids"].device)],dim=1)
+    model.generate=prefill
+
+
+def evaluate_model(model_path, model, output, limit):
+    if output.name == "a8cal-a4":
+        return evaluate_clean(model,output)
+    context = {}
+    install_prefill_probe(model, output, context)
+    original = adapter.LMMClass.generate_until
+    progress = adapter.tqdm
+
+    def quiet_progress(*args, **kwargs):
+        kwargs["disable"] = True
+        return progress(*args, **kwargs)
+
+    def generate_until(self, requests):
+        responses = []
+        with (output / "predictions.jsonl").open("x", encoding="utf-8") as predictions:
+            with (output / "failures.jsonl").open("x", encoding="utf-8") as failures:
+                for number, request in enumerate(requests, 1):
+                    _, _, _, doc_id, _, _ = request.args
+                    context["doc_id"] = int(doc_id)
+                    failure = None
+                    try:
+                        response, = original(self, [request])
+                    except (NonFiniteHiddenStates, torch.OutOfMemoryError) as error:
+                        failure = {"doc_id": doc_id, "error": type(error).__name__, "detail": str(error)}
+                        response = ""
+                    if failure:
+                        failures.write(json.dumps(failure) + "\n")
+                        failures.flush()
+                        if failure["error"] == "OutOfMemoryError":
+                            torch.cuda.empty_cache()
+                    predictions.write(json.dumps({"doc_id": doc_id, "prediction": response, "failure": failure},
+                                                 ensure_ascii=False) + "\n")
+                    predictions.flush()
+                    responses.append(response)
+                    if number % 25 == 0:
+                        print(f"TextVQA evaluated {number}/{len(requests)}", flush=True)
+        return responses
+
+    adapter.LMMClass.generate_until = generate_until
+    adapter.tqdm = quiet_progress
+    pdb.set_trace = abort_sample
+
+    source = Path(lmms_eval.__file__).resolve().parent / "tasks" / "textvqa"
+    files = sorted((ROOT / "data/textvqa-val").glob("validation-*-of-00003.parquet"))
+    if len(files) != 3:
+        raise RuntimeError("Expected all three TextVQA validation shards")
+    wrapper = adapter.LMMClass(str(model_path), model)
+    dtype = str(wrapper.model.dtype)
+    attention = wrapper.model.config._attn_implementation
+    if dtype != "torch.bfloat16" or attention != "flash_attention_2":
+        raise RuntimeError(f"Unexpected TextVQA model configuration: {dtype}, {attention}")
+    with TemporaryDirectory(dir=output) as directory:
+        tasks = Path(directory)
+        template = "_default_template_textvqa_yaml"
+        yaml = (source / template).read_text()
+        dataset_path = "dataset_path: lmms-lab/textvqa"
+        assert dataset_path in yaml
+        local = "dataset_path: parquet\ndataset_kwargs:\n  data_files:\n    validation: "
+        local += json.dumps([str(file) for file in files])
+        (tasks / template).write_text(yaml.replace(dataset_path, local, 1))
+        for name in ("textvqa_val.yaml", "utils.py"):
+            shutil.copyfile(source / name, tasks / name)
+        result = evaluator.simple_evaluate(
+            model=wrapper, tasks=[TASK], num_fewshot=0, batch_size=1, limit=limit,
+            gen_kwargs="max_new_tokens=1", log_samples=True,
+            task_manager=TaskManager(include_path=str(tasks), include_defaults=False),
+            cli_args=SimpleNamespace(output_path=str(output), process_with_media=False),
+        )
+    result["diagnostic_scope"] = "Prefill-only diagnostic; one-token exact-match scores are not task accuracy."
+    samples = result.pop("samples")
+    assert len(samples[TASK]) == (limit or 5000)
+    result["execution"] = {"dtype": dtype, "attention": attention, "model": str(model_path),
+                           "dataset_revision": "9c0699cd19768ac5ab97568f6b3cbac4c0062884"}
+    for name, value in (("samples", samples), ("summary", result)):
+        (output / f"{name}.json").write_text(json.dumps(value, ensure_ascii=False, indent=2, default=str))
+    print(result["results"], flush=True)
+    return result
+
+
+def run():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--variant", choices=("native-fa2", "native-sdpa", "a8cal-a4"), required=True)
+    parser.add_argument("--limit", type=int)
+    args, author_args = parser.parse_known_args()
+    output = ROOT / "results/block3-clean-replay" / args.variant
+    output.mkdir(parents=True, exist_ok=False)
+    if args.variant.startswith("native-"):
+        path = ROOT / "models/Qwen2.5-VL-3B-Instruct"
+        model = Qwen2_5_VLForConditionalGeneration.from_pretrained(
+            path, torch_dtype=torch.bfloat16, device_map={"": 0},
+            attn_implementation="flash_attention_2", local_files_only=True,
+        ).eval()
+        evaluate_model(path, model, output, args.limit)
+    else:
+        import sys
+        import main
+
+        def evaluate(llm, config, logger):
+            return evaluate_model(config.model, llm.model, output, args.limit)
+
+        main.evaluate = evaluate
+        sys.argv[1:] = author_args
+        runpy.run_path(str(ROOT / "author/masquant/infer_mas.py"), run_name="__main__")
+
+
+if __name__ == "__main__":
+    run()
+

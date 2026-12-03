@@ -1,0 +1,294 @@
+{
+  "model": "Qwen2.5-VL-3B-Instruct",
+  "tasks": {
+    "textvqa": {
+      "methods": {
+        "native_splitq": {
+          "n_original_rows": 5000,
+          "identical_question_strings": 5000,
+          "exact_reference_lists": 2812,
+          "reference_lists_equal_after_official_normalization": 5000,
+          "rescore_mismatch_vs_saved_per_item": 0,
+          "raw_vs_filtered_prediction_diff": 0,
+          "score_pp": 77.08,
+          "prompt_text_identical_to_splitq_n": 5000
+        },
+        "fitted_rank05": {
+          "n_original_rows": 5000,
+          "identical_question_strings": 5000,
+          "exact_reference_lists": 2812,
+          "reference_lists_equal_after_official_normalization": 5000,
+          "rescore_mismatch_vs_saved_per_item": 0,
+          "raw_vs_filtered_prediction_diff": 0,
+          "score_pp": 61.064,
+          "prompt_text_identical_to_splitq_n": 5000
+        },
+        "uniform_rank02": {
+          "n_original_rows": 5000,
+          "identical_question_strings": 5000,
+          "exact_reference_lists": 2812,
+          "reference_lists_equal_after_official_normalization": 5000,
+          "rescore_mismatch_vs_saved_per_item": 0,
+          "raw_vs_filtered_prediction_diff": 0,
+          "score_pp": 61.652,
+          "prompt_text_identical_to_splitq_n": 5000
+        }
+      },
+      "paired": {
+        "native_splitq_minus_fitted_rank05": {
+          "delta_pp": 16.016,
+          "win_tie_loss": [
+            1140,
+            3609,
+            251
+          ],
+          "unique_image_clusters": 3166,
+          "paired_image_cluster_bootstrap95_pp": [
+            14.844126575308701,
+            17.18710667175243
+          ]
+        },
+        "native_splitq_minus_uniform_rank02": {
+          "delta_pp": 15.428,
+          "win_tie_loss": [
+            1103,
+            3634,
+            263
+          ],
+          "unique_image_clusters": 3166,
+          "paired_image_cluster_bootstrap95_pp": [
+            14.282832010179193,
+            16.596559368941957
+          ]
+        },
+        "fitted_rank05_minus_uniform_rank02": {
+          "delta_pp": -0.588,
+          "win_tie_loss": [
+            550,
+            3859,
+            591
+          ],
+          "unique_image_clusters": 3166,
+          "paired_image_cluster_bootstrap95_pp": [
+            -1.7457823459340585,
+            0.5696897406013627
+          ]
+        }
+      }
+    },
+    "ocrbench": {
+      "methods": {
+        "native_splitq": {
+          "n_original_rows": 1000,
+          "identical_question_strings": 1000,
+          "exact_reference_lists": 1000,
+          "reference_lists_equal_after_official_normalization": 1000,
+          "rescore_mismatch_vs_saved_per_item": 0,
+          "raw_vs_filtered_prediction_diff": 0,
+          "score_pp": 78.5,
+          "prompt_text_identical_to_splitq_n": 1000
+        },
+        "fitted_rank05": {
+          "n_original_rows": 1000,
+          "identical_question_strings": 1000,
+          "exact_reference_lists": 1000,
+          "reference_lists_equal_after_official_normalization": 1000,
+          "rescore_mismatch_vs_saved_per_item": 0,
+          "raw_vs_filtered_prediction_diff": 0,
+          "score_pp": 66.1,
+          "prompt_text_identical_to_splitq_n": 1000
+        },
+        "uniform_rank02": {
+          "n_original_rows": 1000,
+          "identical_question_strings": 1000,
+          "exact_reference_lists": 1000,
+          "reference_lists_equal_after_official_normalization": 1000,
+          "rescore_mismatch_vs_saved_per_item": 0,
+          "raw_vs_filtered_prediction_diff": 0,
+          "score_pp": 67.8,
+          "prompt_text_identical_to_splitq_n": 1000
+        }
+      },
+      "paired": {
+        "native_splitq_minus_fitted_rank05": {
+          "delta_pp": 12.4,
+          "win_tie_loss": [
+            149,
+            826,
+            25
+          ],
+          "unique_image_clusters": 930,
+          "paired_image_cluster_bootstrap95_pp": [
+            9.930200137499044,
+            14.975498840351918
+          ]
+        },
+        "native_splitq_minus_uniform_rank02": {
+          "delta_pp": 10.7,
+          "win_tie_loss": [
+            139,
+            829,
+            32
+          ],
+          "unique_image_clusters": 930,
+          "paired_image_cluster_bootstrap95_pp": [
+            8.26516314490398,
+            13.1
+          ]
+        },
+        "fitted_rank05_minus_uniform_rank02": {
+          "delta_pp": -1.7,
+          "win_tie_loss": [
+            58,
+            867,
+            75
+          ],
+          "unique_image_clusters": 930,
+          "paired_image_cluster_bootstrap95_pp": [
+            -3.9295634248550715,
+            0.5060985374185968
+          ]
+        }
+      }
+    }
+  },
+  "high_rank_archived_aggregate_pp": {
+    "textvqa": 61.65199999999999,
+    "ocrbench": 67.80000000000001
+  },
+  "missing_raw_files_for_high_rank_rescore": [],
+  "bootstrap": "5000 draws of image clusters, seed 20261203; text grouped by parquet image_id, OCR by SHA256 of raw image bytes. Descriptive unadjusted intervals.",
+  "source_parquets_match_splitq_snapshot": {
+    "D:\\MASQuant复现\\data\\textvqa-val\\validation-00000-of-00003.parquet": "491649b5b8add2c5bde13a1e36707002fcd11898699255d65e2e568ac4fbddff",
+    "D:\\MASQuant复现\\data\\textvqa-val\\validation-00001-of-00003.parquet": "909ad12a378217431548a7f4b66fda163a6def9d21e70844c96449e64206c2dd",
+    "D:\\MASQuant复现\\data\\textvqa-val\\validation-00002-of-00003.parquet": "a770d03ec95fef58def04cda949d97669b7666caaf174af927856d75684e6fe6",
+    "D:\\MASQuant复现\\data\\ocrbench-test.parquet": "d9cc9f488e5310143d8d89956c19d0bdfd71e7089025da5202643f73720df7f5"
+  },
+  "scorers": {
+    "EvalAIAnswerProcessor": {
+      "source": "D:\\MASQuant复现\\.deps\\lmms_eval\\tasks\\_task_utils\\vqa_eval_metric.py",
+      "sha256": "4e4154c6c7e4657e6c44aa08e184ce5ae0e872665744c6cb684cf645e4647ce0"
+    },
+    "textvqa_process_results": {
+      "source": "D:\\MASQuant复现\\.deps\\lmms_eval\\tasks\\textvqa\\utils.py",
+      "sha256": "66e8b0284707c9e0e275858b46959f384724a84f08dfa3f6f4759b60f3f5f273"
+    },
+    "ocrbench_process_results": {
+      "source": "D:\\MASQuant复现\\.deps\\lmms_eval\\tasks\\ocrbench\\utils.py",
+      "sha256": "d4b69f0cbc46b706af56add2a8323e9f888a1b081bc022308cb0c81a18e41416"
+    }
+  },
+  "score_input": "Original stored filtered responses, matched to original parquet question row. Text answer arrays supplied fresh per score; OCR scoreboard is 100 * hits / 1000.",
+  "splitq_sources": [
+    "D:\\MASQuant复现\\results\\server-author\\20261203阶段结果\\SplitQ全量",
+    "D:\\MASQuant复现\\results\\server-author\\20261203阶段结果\\SplitQ进度\\ocrbench-samples_ocrbench.json"
+  ],
+  "fitted_source": "D:\\MASQuant复现\\results\\server-author\\20261203阶段结果\\自适应CMC全量",
+  "high_rank_aggregate_source": "D:\\MASQuant复现\\results\\server-author\\20261202固定预算实验\\four-group64-matched.json",
+  "inference_provenance": "Input token IDs, postprocessed pixel tensors and generation traces are absent from SplitQ final archive; equality of those tensors is unverified. An identical prompt string is weaker than identical model input.",
+  "budgets": {
+    "methods": {
+      "fitted_rank05": {
+        "decoder_linear_weight_values": 2774532096,
+        "decoder_linear_main_WA_bits": [
+          4,
+          4
+        ],
+        "main_logical_packed_weight_bytes": 1387266048,
+        "CMC_BF16_values": 131272704,
+        "CMC_BF16_bytes": 262545408,
+        "permutation_plus_inverse_runtime_bytes": 26836992,
+        "dynamic_scales_per_token": 13104,
+        "listed_weight_plus_factor_bytes_excl_permutations": 1649811456,
+        "listed_weight_plus_factor_plus_permutation_bytes": 1676648448,
+        "calibration": {
+          "smoothing_WA_bits": [
+            4,
+            8
+          ],
+          "samples": 128,
+          "epochs": 2,
+          "batch": 1,
+          "lr": 0.05,
+          "seed": 2,
+          "original_smoothing_quantization_seconds_only": 1052.8896470069885,
+          "total_seconds_including_whitening_CMC_ordering_and_replay": null
+        }
+      },
+      "uniform_rank02": {
+        "decoder_linear_weight_values": 2774532096,
+        "decoder_linear_main_WA_bits": [
+          4,
+          4
+        ],
+        "main_logical_packed_weight_bytes": 1387266048,
+        "CMC_BF16_values": 513552384,
+        "CMC_BF16_bytes": 1027104768,
+        "permutation_plus_inverse_runtime_bytes": 26836992,
+        "dynamic_scales_per_token": 13104,
+        "listed_weight_plus_factor_bytes_excl_permutations": 2414370816,
+        "listed_weight_plus_factor_plus_permutation_bytes": 2441207808,
+        "calibration": {
+          "smoothing_WA_bits": [
+            4,
+            8
+          ],
+          "samples": 128,
+          "epochs": 2,
+          "batch": 1,
+          "lr": 0.05,
+          "seed": 2,
+          "original_smoothing_quantization_seconds_only": 1052.8896470069885,
+          "total_seconds_including_whitening_CMC_ordering_and_replay": null
+        }
+      },
+      "native_splitq": {
+        "decoder_linear_main_WA_bits": [
+          4,
+          4
+        ],
+        "isolated_WA_bits": [
+          8,
+          8
+        ],
+        "CWS_MAC_WA_bits": [
+          16,
+          16
+        ],
+        "decoder_weight_values": 2774532096,
+        "W8_isolated_weight_values": 168947712,
+        "W4_weight_values": 2605584384,
+        "CWS_factor_bytes_BF16": 142237584,
+        "MAC_factor_bytes_BF16": 361454688,
+        "effective_weight_bits_before_extra_factors": 4.243569302721088,
+        "actual_isolated_fraction_of_all_decoder_linear_weight_values": 0.06089232568027211,
+        "main_and_isolated_logical_packed_weight_bytes": 1471739904,
+        "CWS_BF16_values": 71118792,
+        "MAC_BF16_values": 180727344,
+        "listed_weight_plus_factor_bytes_excl_transforms_masks_and_scales": 1975432176,
+        "transform_mask_and_index_runtime_bytes": null,
+        "calibration": {
+          "nsamples": 256,
+          "epochs": 15,
+          "cali_bsz": 4,
+          "flat_lr": 0.005,
+          "seed": 42
+        },
+        "native_training_completed_layers": 36,
+        "optimizer_updates_each_layer": [
+          480
+        ],
+        "logged_training_seconds": null
+      }
+    },
+    "source_files": [
+      "C:\\Users\\Lenovo\\Documents\\ChatGPT\\贤兄之毕设\\output\\dec01-study\\results\\group-mapping-audit-20261201\\summary.json",
+      "D:\\MASQuant复现\\results\\server-author\\20261202固定预算实验\\SplitQ\\评测\\logical-decoder-budget.json",
+      "D:\\MASQuant复现\\results\\server-author\\20261202固定预算实验\\SplitQ\\作者训练\\manifest.json",
+      "D:\\MASQuant复现\\results\\server-author\\w4a8-work\\training\\Qwen2.5-VL-3B-Instruct-2epochs-w4a8--1113-164215.661877-split_scales\\log_rank0_1794559335.txt",
+      "D:\\MASQuant复现\\results\\server-author\\20261202固定预算实验\\cmc-rank-replay.json",
+      "D:\\MASQuant复现\\results\\server-author\\20261203阶段结果\\自适应CMC全量\\part0-budget-run.json"
+    ],
+    "scope": "Logical weights of seven decoder projections per layer with listed extras. No measured packed implementation size or end-to-end memory. Excludes unquantized modules, quantizer scales/clips, calibration-only tensors, KV cache, activations and kernels. Runtime perm bytes assume audited int64 perm+inverse for both modalities; SplitQ transforms/indices excluded. Costing scopes must be stated."
+  }
+}

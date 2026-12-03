@@ -1,0 +1,2305 @@
+{
+  "textvqa_val": [
+    {
+      "doc_id": 0,
+      "doc": {
+        "question_id": 35961,
+        "question": "what number is portrayed on the $ sign?",
+        "question_tokens": [
+          "what",
+          "number",
+          "is",
+          "portrayed",
+          "on",
+          "the",
+          "$",
+          "sign"
+        ],
+        "flickr_original_url": "https://c1.staticflickr.com/3/2245/2101576419_faf619618a_o.jpg",
+        "flickr_300k_url": "https://c3.staticflickr.com/3/2245/2101576419_2a593aa844_z.jpg",
+        "answers": [
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "Redo",
+          "New",
+          "Open",
+          "F3",
+          "CC",
+          "F5",
+          "$",
+          "%",
+          "4",
+          "5",
+          "6"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What number is portrayed on the $ sign?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        0,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "4.09165290387169"
+        ]
+      ],
+      "filtered_resps": [
+        "4.09165290387169"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 35961,
+        "answer": "4.09165290387169"
+      }
+    },
+    {
+      "doc_id": 1,
+      "doc": {
+        "question_id": 36088,
+        "question": "what country bottled this?",
+        "question_tokens": [
+          "what",
+          "country",
+          "bottled",
+          "this"
+        ],
+        "flickr_original_url": "https://farm8.staticflickr.com/7162/6832803719_341f0f0ebc_o.jpg",
+        "flickr_300k_url": "https://c3.staticflickr.com/8/7162/6832803719_a28d8ef67a_z.jpg",
+        "answers": [
+          "lithia",
+          "usa",
+          "unanswerable",
+          "londonerry lithia",
+          "lithia",
+          "london",
+          "answering does not require reading text in image",
+          "londonderry lithia",
+          "unanswerable",
+          "lithia"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "RKLING",
+          "ncerry",
+          "Londonderry",
+          "Lithia",
+          "hia",
+          "PARK",
+          "London",
+          "itH",
+          "CURES",
+          "CURES",
+          "RHEUMATISM",
+          "GRAVEL",
+          "NEURALGIA",
+          "BRIGHTSDISEASE",
+          "LTAA",
+          "DYSPEPSIA",
+          "EezEMA",
+          "POISONING",
+          "SPANG",
+          "DIABETES",
+          "DROPSY",
+          "DISEASES",
+          "KIDNEYS",
+          "S",
+          "Nashua",
+          "BLADDER",
+          "SERNG",
+          "RB",
+          "WITRT",
+          "Nashya.",
+          "H:",
+          "Ja.N.M",
+          "Londonderry",
+          "Lithia",
+          "well",
+          "known",
+          "require",
+          "any",
+          "extended",
+          "mention.",
+          "5.000",
+          "Physicians",
+          "itas",
+          "the",
+          "most",
+          "pow-",
+          "erful",
+          "Solvent",
+          "Uric",
+          "Acid",
+          "Acid",
+          "known",
+          "profession.",
+          "LONDONDERRY",
+          "LITHIA",
+          "SPRING",
+          "ATER",
+          "Co."
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What country bottled this?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        1,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "N. U.S.A."
+        ]
+      ],
+      "filtered_resps": [
+        "N. U.S.A."
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36088,
+        "answer": "n usa"
+      }
+    },
+    {
+      "doc_id": 2,
+      "doc": {
+        "question_id": 36164,
+        "question": "what temple is it?",
+        "question_tokens": [
+          "what",
+          "temple",
+          "is",
+          "it"
+        ],
+        "flickr_original_url": "https://farm3.staticflickr.com/2800/4307130491_acff46118b_o.jpg",
+        "flickr_300k_url": "https://c1.staticflickr.com/3/2800/4307130491_b39c081808_z.jpg",
+        "answers": [
+          "forbidden eye",
+          "temple of forbidden eye",
+          "forbidden eye",
+          "temple of forbidden eye",
+          "forbidden eye",
+          "temple of forbidden eye",
+          "forbidden eye",
+          "temple of forbidden eye",
+          "forbidden eye",
+          "forbidden eye"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "INDIANA",
+          "JONE",
+          "ADVENTURE",
+          "n",
+          "E",
+          "cess",
+          "ian",
+          "Rocki",
+          "PELE",
+          "OF",
+          "THE",
+          "FOREDSIT"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What temple is it?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        2,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Forbiddn."
+        ]
+      ],
+      "filtered_resps": [
+        "Forbiddn."
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36164,
+        "answer": "forbiddn"
+      }
+    },
+    {
+      "doc_id": 3,
+      "doc": {
+        "question_id": 36214,
+        "question": "what number is mentioned on the car?",
+        "question_tokens": [
+          "what",
+          "number",
+          "is",
+          "mentioned",
+          "on",
+          "the",
+          "car"
+        ],
+        "flickr_original_url": "https://c5.staticflickr.com/6/5333/9328424313_7b9d5c54da_o.jpg",
+        "flickr_300k_url": "https://c2.staticflickr.com/6/5333/9328424313_a0b35746ff_z.jpg",
+        "answers": [
+          "24",
+          "24",
+          "24",
+          "24",
+          "24",
+          "24",
+          "24",
+          "space",
+          "24",
+          "24"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "LY",
+          "MX",
+          "US",
+          "RR",
+          "24"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What number is mentioned on the car?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        3,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "24."
+        ]
+      ],
+      "filtered_resps": [
+        "24."
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 36214,
+        "answer": "24"
+      }
+    },
+    {
+      "doc_id": 4,
+      "doc": {
+        "question_id": 36396,
+        "question": "what is the handwritten message?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "handwritten",
+          "message"
+        ],
+        "flickr_original_url": "https://farm6.staticflickr.com/2277/2096269798_0f3405b293_o.jpg",
+        "flickr_300k_url": "https://c8.staticflickr.com/3/2277/2096269798_4575bf8109_z.jpg",
+        "answers": [
+          "karl fogel",
+          "karl fogel",
+          "karl fogel",
+          "karl fogel",
+          "yes",
+          "karl fogel",
+          "karl fogel",
+          "karl forge",
+          "karl fogel",
+          "karl fogel"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "Office",
+          "DEPOT",
+          "you",
+          "don't",
+          "talk",
+          "to",
+          "your",
+          "children",
+          "about",
+          "opyright,",
+          "copyright,",
+          "who",
+          "will?",
+          "QuestionCopyright.org",
+          "I'M",
+          "A",
+          "MUSICIAN",
+          "AND",
+          "I",
+          "SUPPORT",
+          "FILESHARING.",
+          "Karl",
+          "Fogel",
+          "WHOOPS!"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the handwritten message?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        4,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Karl Fogel."
+        ]
+      ],
+      "filtered_resps": [
+        "Karl Fogel."
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 36396,
+        "answer": "karl fogel"
+      }
+    },
+    {
+      "doc_id": 5,
+      "doc": {
+        "question_id": 36402,
+        "question": "when was this coin made?",
+        "question_tokens": [
+          "when",
+          "was",
+          "this",
+          "coin",
+          "made"
+        ],
+        "flickr_original_url": "https://c5.staticflickr.com/5/4084/4958670455_2c7c77a432_o.jpg",
+        "flickr_300k_url": "https://c1.staticflickr.com/5/4084/4958670455_546fc6385d_z.jpg",
+        "answers": [
+          "2010",
+          "2010",
+          "2010",
+          "2010",
+          "2010",
+          "2010",
+          "2010",
+          "2010",
+          "2010",
+          "no"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "ONE",
+          "TROY",
+          "oz.",
+          "999",
+          "FINE",
+          "SILVER",
+          "2010"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "When was this coin made?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        5,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "2010"
+        ]
+      ],
+      "filtered_resps": [
+        "2010"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 36402,
+        "answer": "2010"
+      }
+    },
+    {
+      "doc_id": 6,
+      "doc": {
+        "question_id": 36433,
+        "question": "what type of drink is listed on the glass?",
+        "question_tokens": [
+          "what",
+          "type",
+          "of",
+          "drink",
+          "is",
+          "listed",
+          "on",
+          "the",
+          "glass"
+        ],
+        "flickr_original_url": "https://farm1.staticflickr.com/5586/14370149721_7c42b3decc_o.jpg",
+        "flickr_300k_url": "https://c7.staticflickr.com/6/5586/14370149721_ee5bc54964_z.jpg",
+        "answers": [
+          "english ale",
+          "english ale",
+          "english ale",
+          "english ale",
+          "ale",
+          "english ale",
+          "2012",
+          "ale",
+          "english ale",
+          "beer"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "Bass",
+          "CLANSIC",
+          "H"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What type of drink is listed on the glass?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        6,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "English ale"
+        ]
+      ],
+      "filtered_resps": [
+        "English ale"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 36433,
+        "answer": "english ale"
+      }
+    },
+    {
+      "doc_id": 7,
+      "doc": {
+        "question_id": 36498,
+        "question": "what is the topic of these books?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "topic",
+          "of",
+          "these",
+          "books"
+        ],
+        "flickr_original_url": "https://farm6.staticflickr.com/3298/3222652262_e77bcc56ee_o.jpg",
+        "flickr_300k_url": "https://c4.staticflickr.com/4/3298/3222652262_4d58f80ff3_z.jpg",
+        "answers": [
+          "schizophrenia and civilization",
+          "cognitive transformation",
+          "civilization",
+          "neuroscience",
+          "schizophrenia and civilization",
+          "schizophrenia & civilization",
+          "schizophrenia and civilization",
+          "schizophrenia & civilization",
+          "unanswerable",
+          "schizophrenia & civilization"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "TTON",
+          "SE",
+          "LINICA",
+          "ENTIPIC",
+          "LINICA",
+          "PCRNTENTIPIHO",
+          "NELROCIENTIFICOS",
+          "CLINICA",
+          "NELRO",
+          "BALIDADE",
+          "AVAN",
+          "FINCE",
+          "REALIDAD",
+          "afectivos",
+          "afeetivos",
+          "AVANCES",
+          "REALIDAD",
+          "AVANCE",
+          "KEAL",
+          "AVANCES",
+          "NEU",
+          "REALIDAR",
+          "trastornos",
+          "rastorii",
+          "cognitivos",
+          "afeetivo",
+          "iare,",
+          "H",
+          "Can",
+          "ae"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the topic of these books?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        7,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Schizophrenia and Civilization."
+        ]
+      ],
+      "filtered_resps": [
+        "Schizophrenia and Civilization."
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.9,
+      "submission": {
+        "question_id": 36498,
+        "answer": "schizophrenia and civilization"
+      }
+    },
+    {
+      "doc_id": 8,
+      "doc": {
+        "question_id": 36501,
+        "question": "what team is that?",
+        "question_tokens": [
+          "what",
+          "team",
+          "is",
+          "that"
+        ],
+        "flickr_original_url": "https://c1.staticflickr.com/3/2542/5763221041_f958cc61fb_o.jpg",
+        "flickr_300k_url": "https://c8.staticflickr.com/3/2542/5763221041_97536a8d28_z.jpg",
+        "answers": [
+          "new york yankees",
+          "yankees",
+          "ny",
+          "new york mets",
+          "new york giants",
+          "answering does not require reading text in image",
+          "ny",
+          "new york yankees",
+          "ny",
+          "yankees"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "K",
+          "M",
+          "7",
+          "N",
+          "LOVE",
+          "Haos",
+          "\"Thesecretofmanavin",
+          "\"Thesecretf",
+          "\"Traintovertillit'sover.\""
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What team is that?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        8,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "New York Yankees"
+        ]
+      ],
+      "filtered_resps": [
+        "New York Yankees"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.6,
+      "submission": {
+        "question_id": 36501,
+        "answer": "new york yankees"
+      }
+    },
+    {
+      "doc_id": 9,
+      "doc": {
+        "question_id": 36541,
+        "question": "what is the number at the top of the sign?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "number",
+          "at",
+          "the",
+          "top",
+          "of",
+          "the",
+          "sign"
+        ],
+        "flickr_original_url": "https://c8.staticflickr.com/3/2501/3899370946_affd6e25e4_o.jpg",
+        "flickr_300k_url": "https://c3.staticflickr.com/3/2501/3899370946_2b416296f1_z.jpg",
+        "answers": [
+          "2006",
+          "2006",
+          "2006",
+          "2006",
+          "2006",
+          "2006",
+          "2006",
+          "2006",
+          "2006",
+          "2006"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "STOP",
+          "2006"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the number at the top of the sign?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        9,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "2006"
+        ]
+      ],
+      "filtered_resps": [
+        "2006"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 36541,
+        "answer": "2006"
+      }
+    },
+    {
+      "doc_id": 10,
+      "doc": {
+        "question_id": 36619,
+        "question": "what team are these kids on?",
+        "question_tokens": [
+          "what",
+          "team",
+          "are",
+          "these",
+          "kids",
+          "on"
+        ],
+        "flickr_original_url": "https://farm3.staticflickr.com/8707/16907489521_6560ea9557_o.jpg",
+        "flickr_300k_url": "https://c1.staticflickr.com/9/8707/16907489521_574653bdb2_z.jpg",
+        "answers": [
+          "gracie barra",
+          "gracie barra",
+          "gracie barra",
+          "graccie barra",
+          "gracie barra",
+          "gracie barra",
+          "barra",
+          "gracie barra",
+          "gracie barra",
+          "gracie barra"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "DO",
+          "PAL",
+          "E",
+          "S",
+          "LE"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What team are these kids on?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        10,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "BARRA 2016"
+        ]
+      ],
+      "filtered_resps": [
+        "BARRA 2016"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36619,
+        "answer": "barra 2016"
+      }
+    },
+    {
+      "doc_id": 11,
+      "doc": {
+        "question_id": 36778,
+        "question": "what does the mug say?",
+        "question_tokens": [
+          "what",
+          "does",
+          "the",
+          "mug",
+          "say"
+        ],
+        "flickr_original_url": "https://farm4.staticflickr.com/2812/8749971608_1ab4f53181_o.jpg",
+        "flickr_300k_url": "https://c1.staticflickr.com/3/2812/8749971608_c859f02264_z.jpg",
+        "answers": [
+          "clas mild",
+          "clas mild",
+          "clas mild",
+          "clas mild",
+          "clas mild",
+          "clas mild",
+          "clas mild",
+          "clas mild",
+          "yes",
+          "clas mild"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "MPOERNA",
+          "CLASS"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What does the mug say?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        11,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "CLASS 10 MILLI."
+        ]
+      ],
+      "filtered_resps": [
+        "CLASS 10 MILLI."
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36778,
+        "answer": "class 10 milli"
+      }
+    },
+    {
+      "doc_id": 12,
+      "doc": {
+        "question_id": 36794,
+        "question": "the name of the far left one at the end is called?",
+        "question_tokens": [
+          "the",
+          "name",
+          "of",
+          "the",
+          "far",
+          "left",
+          "one",
+          "at",
+          "the",
+          "end",
+          "is",
+          "called"
+        ],
+        "flickr_original_url": "https://farm4.staticflickr.com/2804/4140105081_81d6ebdf23_o.jpg",
+        "flickr_300k_url": "https://c1.staticflickr.com/3/2804/4140105081_a0dbf7be6a_z.jpg",
+        "answers": [
+          "amorphis",
+          "amophis",
+          "amorphis",
+          "amorphis",
+          "amorphis",
+          "black winter day",
+          "amorphis",
+          "amorphis black winter day",
+          "amorphis black water day",
+          "amorphis black winter day"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "ON",
+          "ES",
+          "NS",
+          "SL",
+          "Cr"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "The name of the far left one at the end is called?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        12,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Amorphis"
+        ]
+      ],
+      "filtered_resps": [
+        "Amorphis"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 36794,
+        "answer": "amorphis"
+      }
+    },
+    {
+      "doc_id": 13,
+      "doc": {
+        "question_id": 36858,
+        "question": "what's the left part of the hat denote?",
+        "question_tokens": [
+          "what",
+          "'",
+          "s",
+          "the",
+          "left",
+          "part",
+          "of",
+          "the",
+          "hat",
+          "denote"
+        ],
+        "flickr_original_url": "https://c2.staticflickr.com/7/6129/5940162341_bb02ff5703_o.jpg",
+        "flickr_300k_url": "https://c3.staticflickr.com/7/6129/5940162341_4f40e86f6c_z.jpg",
+        "answers": [
+          "train",
+          "grain",
+          "grain",
+          "grain",
+          "grain",
+          "grain",
+          "grain",
+          "grain",
+          "grain",
+          "unanswerable"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "GRAIN",
+          "TRAIN",
+          "=000",
+          "WITH",
+          "OOOS",
+          "GRAIN"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What's the left part of the hat denote?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        13,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "RAIN"
+        ]
+      ],
+      "filtered_resps": [
+        "RAIN"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36858,
+        "answer": "rain"
+      }
+    },
+    {
+      "doc_id": 14,
+      "doc": {
+        "question_id": 37095,
+        "question": "what's written on the crowd barrier?",
+        "question_tokens": [
+          "what",
+          "'",
+          "s",
+          "written",
+          "on",
+          "the",
+          "crowd",
+          "barrier"
+        ],
+        "flickr_original_url": "https://c6.staticflickr.com/3/2789/4412819189_1173ecc082_o.jpg",
+        "flickr_300k_url": "https://c5.staticflickr.com/3/2789/4412819189_93ced6f5da_z.jpg",
+        "answers": [
+          "arsenalcom juniorgunners",
+          "arsenalcom junior gunners",
+          "arsenalcom juniorcunners",
+          "arsenalcom junior gunners",
+          "arsenalcom juniorcunners",
+          "arsenalcom junior gunners",
+          "arsenalcom juniorgunners",
+          "arsenalcom juniorgunners",
+          "gunners",
+          "arsenal com junior cunners"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "OSENAL",
+          "OM/J",
+          "MIOR",
+          "GUNNERS",
+          "WW.WA",
+          "A"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What's written on the crowd barrier?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        14,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "BSENAL.COM/JROR GUNNERS."
+        ]
+      ],
+      "filtered_resps": [
+        "BSENAL.COM/JROR GUNNERS."
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 37095,
+        "answer": "bsenalcom jror gunners"
+      }
+    },
+    {
+      "doc_id": 15,
+      "doc": {
+        "question_id": 37172,
+        "question": "what state is this car registered in?",
+        "question_tokens": [
+          "what",
+          "state",
+          "is",
+          "this",
+          "car",
+          "registered",
+          "in"
+        ],
+        "flickr_original_url": "https://farm7.staticflickr.com/3375/3224590826_f7fa58ccb9_o.jpg",
+        "flickr_300k_url": "https://c7.staticflickr.com/4/3375/3224590826_bd425462c6_z.jpg?zz=1",
+        "answers": [
+          "virginia",
+          "virginia",
+          "virginia",
+          "virginia",
+          "virginia",
+          "virginia",
+          "virgina",
+          "yes",
+          "virginia",
+          "virginia"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "GAnMaX",
+          "MITSUBISHI",
+          "ICUCME",
+          "OCT",
+          "VIRGINI",
+          "A",
+          "09"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What state is this car registered in?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        15,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Virginia"
+        ]
+      ],
+      "filtered_resps": [
+        "Virginia"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 37172,
+        "answer": "virginia"
+      }
+    },
+    {
+      "doc_id": 16,
+      "doc": {
+        "question_id": 37201,
+        "question": "what is labeled on the track?",
+        "question_tokens": [
+          "what",
+          "is",
+          "labeled",
+          "on",
+          "the",
+          "track"
+        ],
+        "flickr_original_url": "https://farm1.staticflickr.com/4120/4829835631_1afa7466dc_o.jpg",
+        "flickr_300k_url": "https://c2.staticflickr.com/5/4120/4829835631_2b756672d0_z.jpg",
+        "answers": [
+          "eisenbahnbrucke",
+          "eisenbahnbrucke",
+          "eisenbahnbrucke",
+          "eisenbahnbrucke",
+          "eisenbahnbrucke",
+          "eisenbahnbrucke",
+          "eisenbahnbrucke",
+          "eisenbahnbrucke",
+          "eisenbahnbrucke",
+          "eisenbahnbrucke"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "401057-5",
+          "--",
+          "EISENBAHNBRUCKE",
+          "EISENBAHN"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is labeled on the track?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        16,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "EISENBAHNBRUCKE"
+        ]
+      ],
+      "filtered_resps": [
+        "EISENBAHNBRUCKE"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 37201,
+        "answer": "eisenbahnbrucke"
+      }
+    },
+    {
+      "doc_id": 17,
+      "doc": {
+        "question_id": 37724,
+        "question": "what service is this plane for?",
+        "question_tokens": [
+          "what",
+          "service",
+          "is",
+          "this",
+          "plane",
+          "for"
+        ],
+        "flickr_original_url": "https://farm8.staticflickr.com/191/494019971_af6679a1a1_o.jpg",
+        "flickr_300k_url": "https://c3.staticflickr.com/1/191/494019971_6571116bbc_z.jpg?zz=1",
+        "answers": [
+          "air mail",
+          "mail",
+          "air mail",
+          "us mail",
+          "first",
+          "air mail",
+          "air mail",
+          "air mail",
+          "mail",
+          "air mail"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "SSars.",
+          "0",
+          "U.S.",
+          "Ab",
+          "FIRST",
+          "AIR",
+          "MAIL"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What service is this plane for?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        17,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "US."
+        ]
+      ],
+      "filtered_resps": [
+        "US."
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 37724,
+        "answer": "us"
+      }
+    },
+    {
+      "doc_id": 18,
+      "doc": {
+        "question_id": 38078,
+        "question": "what national park is mentioned on the license plate?",
+        "question_tokens": [
+          "what",
+          "national",
+          "park",
+          "is",
+          "mentioned",
+          "on",
+          "the",
+          "license",
+          "plate"
+        ],
+        "flickr_original_url": "https://c8.staticflickr.com/6/5240/5860724842_d8ec4692bf_o.jpg",
+        "flickr_300k_url": "https://c7.staticflickr.com/6/5240/5860724842_c077e6a6e4_z.jpg",
+        "answers": [
+          "yosemite",
+          "yosemite national park",
+          "yosemite",
+          "yosemite",
+          "yosemite",
+          "yosemite",
+          "yosemite",
+          "yosemite",
+          "yosemite",
+          "yosemite"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "AUG",
+          "Caliyornia",
+          "201",
+          "YOSEMITE",
+          "NATIONAL",
+          "CANCALE",
+          "PARK"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What national park is mentioned on the license plate?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        18,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Yosemite National Park"
+        ]
+      ],
+      "filtered_resps": [
+        "Yosemite National Park"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.3,
+      "submission": {
+        "question_id": 38078,
+        "answer": "yosemite national park"
+      }
+    },
+    {
+      "doc_id": 19,
+      "doc": {
+        "question_id": 38136,
+        "question": "its a xerox machine?",
+        "question_tokens": [
+          "its",
+          "a",
+          "xerox",
+          "machine"
+        ],
+        "flickr_original_url": "https://c8.staticflickr.com/3/2932/14263453818_4e853c7893_o.jpg",
+        "flickr_300k_url": "https://c1.staticflickr.com/3/2932/14263453818_bc9076d21a_z.jpg",
+        "answers": [
+          "unanswerable",
+          "no laptop",
+          "answering does not require reading text in image",
+          "no",
+          "no",
+          "no",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "set_name": "val",
+        "ocr_tokens": []
+      },
+      "target": "answer",
+      "arguments": [
+        "Its a xerox machine?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        19,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "No, it is not a xerox machine."
+        ]
+      ],
+      "filtered_resps": [
+        "No, it is not a xerox machine."
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 38136,
+        "answer": "no it is not xerox machine"
+      }
+    },
+    {
+      "doc_id": 20,
+      "doc": {
+        "question_id": 38153,
+        "question": "what scent is the product on the left?",
+        "question_tokens": [
+          "what",
+          "scent",
+          "is",
+          "the",
+          "product",
+          "on",
+          "the",
+          "left"
+        ],
+        "flickr_original_url": "https://c8.staticflickr.com/7/6047/6317498699_5d04ea87ce_o.jpg",
+        "flickr_300k_url": "https://c4.staticflickr.com/7/6047/6317498699_62e9317495_z.jpg",
+        "answers": [
+          "katari",
+          "katar 90",
+          "katar",
+          "unanswerable",
+          "olive oil",
+          "olive oil",
+          "unanswerable",
+          "katar",
+          "katar 90",
+          "extra virgin olive oil"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "RATURAL",
+          "KATAR",
+          "go",
+          "EXTRAVIRGIN",
+          "AUONISSESTIA",
+          "BONEA",
+          "SOHE"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What scent is the product on the left?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        20,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Olive oil"
+        ]
+      ],
+      "filtered_resps": [
+        "Olive oil"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.6,
+      "submission": {
+        "question_id": 38153,
+        "answer": "olive oil"
+      }
+    },
+    {
+      "doc_id": 21,
+      "doc": {
+        "question_id": 38325,
+        "question": "why shouldn't you park the vehicle there on wednesday?",
+        "question_tokens": [
+          "why",
+          "shouldn",
+          "'",
+          "t",
+          "you",
+          "park",
+          "the",
+          "vehicle",
+          "there",
+          "on",
+          "wednesday"
+        ],
+        "flickr_original_url": "https://farm5.staticflickr.com/33/98148709_4f6951a0ed_o.jpg",
+        "flickr_300k_url": "https://c2.staticflickr.com/1/33/98148709_4f6951a0ed_z.jpg",
+        "answers": [
+          "street cleaning",
+          "street cleaning",
+          "street cleaning",
+          "because of street cleaners",
+          "street cleaning",
+          "street cleaning",
+          "street cleaning you will be towed",
+          "strret cleaning",
+          "street cleaning",
+          "street cleaning"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "2",
+          "HOUR",
+          "PARKING",
+          "7:00AM",
+          "6:30",
+          ":30PM",
+          "MONDAY-FRI",
+          "RIDAY",
+          "No",
+          "PARKING",
+          "9:30",
+          "A.M.",
+          "11:30",
+          "A.M.",
+          "WEDN",
+          "SDAY",
+          "TOW",
+          "ZONE",
+          "EXCEPT",
+          "STREET",
+          "ET",
+          "CLEAS",
+          "NG",
+          "TOWED",
+          "-5000"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "Why shouldn't you park the vehicle there on wednesday?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        21,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "There is no parking."
+        ]
+      ],
+      "filtered_resps": [
+        "There is no parking."
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 38325,
+        "answer": "there is no parking"
+      }
+    },
+    {
+      "doc_id": 22,
+      "doc": {
+        "question_id": 38360,
+        "question": "what brand is it?",
+        "question_tokens": [
+          "what",
+          "brand",
+          "is",
+          "it"
+        ],
+        "flickr_original_url": "https://farm8.staticflickr.com/2140/1571026511_d8f56b51a0_o.jpg",
+        "flickr_300k_url": "https://c6.staticflickr.com/3/2140/1571026511_50cd4f5d62_z.jpg?zz=1",
+        "answers": [
+          "kenmore",
+          "kenmore",
+          "kenmore",
+          "kenmore",
+          "kenmore",
+          "kenmore",
+          "kenmore",
+          "kenmore",
+          "kenmore",
+          "kenmore"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "mai",
+          "KENMORE",
+          "IQUIBIFIO"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What brand is it?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        22,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Kenmore"
+        ]
+      ],
+      "filtered_resps": [
+        "Kenmore"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 38360,
+        "answer": "kenmore"
+      }
+    },
+    {
+      "doc_id": 23,
+      "doc": {
+        "question_id": 38443,
+        "question": "what college does the batter have on her helmet?",
+        "question_tokens": [
+          "what",
+          "college",
+          "does",
+          "the",
+          "batter",
+          "have",
+          "on",
+          "her",
+          "helmet"
+        ],
+        "flickr_original_url": "https://farm7.staticflickr.com/8681/16564000097_ae52c76d5f_o.jpg",
+        "flickr_300k_url": "https://c7.staticflickr.com/9/8681/16564000097_c8b50e3d7f_z.jpg",
+        "answers": [
+          "ucsd",
+          "ucsd",
+          "ucsd",
+          "ucsd",
+          "ucsd",
+          "ucsd",
+          "ucsd",
+          "blogher",
+          "ucsd",
+          "ucsd"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "ULSD",
+          "Sandis",
+          "C",
+          "1"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What college does the batter have on her helmet?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        23,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "San Diego State University"
+        ]
+      ],
+      "filtered_resps": [
+        "San Diego State University"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 38443,
+        "answer": "san diego state university"
+      }
+    },
+    {
+      "doc_id": 24,
+      "doc": {
+        "question_id": 38543,
+        "question": "what is the title of the poster with the army man in it?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "title",
+          "of",
+          "the",
+          "poster",
+          "with",
+          "the",
+          "army",
+          "man",
+          "in",
+          "it"
+        ],
+        "flickr_original_url": "https://farm6.staticflickr.com/2008/2333201013_2c52752da4_o.jpg",
+        "flickr_300k_url": "https://c2.staticflickr.com/3/2008/2333201013_4ec7780e54_z.jpg",
+        "answers": [
+          "madrid",
+          "rise of asia",
+          "rise of asia",
+          "rise of asia",
+          "rise of asia",
+          "rise of asia",
+          "rise of asia",
+          "rise of asia",
+          "rise of asia",
+          "rise of asia"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "X",
+          "F",
+          "1th",
+          "They",
+          "TA=",
+          "RISE",
+          "A**B*",
+          "30",
+          "OF",
+          "ASIA"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the title of the poster with the army man in it?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        24,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Rise of Asia."
+        ]
+      ],
+      "filtered_resps": [
+        "Rise of Asia."
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 38543,
+        "answer": "rise of asia"
+      }
+    },
+    {
+      "doc_id": 25,
+      "doc": {
+        "question_id": 38599,
+        "question": "what letter does their shirt brand start with?",
+        "question_tokens": [
+          "what",
+          "letter",
+          "does",
+          "their",
+          "shirt",
+          "brand",
+          "start",
+          "with"
+        ],
+        "flickr_original_url": "https://farm7.staticflickr.com/3785/9244041279_c7363f9c71_o.jpg",
+        "flickr_300k_url": "https://c8.staticflickr.com/4/3785/9244041279_3197a25b39_z.jpg",
+        "answers": [
+          "",
+          "",
+          "",
+          "m",
+          "m",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "am",
+          "it.",
+          "Build",
+          "it.",
+          "Live",
+          "Microsoft",
+          "imagit",
+          "gineXcup",
+          "maginexup",
+          "Microsoft",
+          "Microsoft",
+          "imagine",
+          "Imagineup",
+          "Microsoft",
+          "Microsoft",
+          "Microsof",
+          "AN",
+          "OLA",
+          "MINCT",
+          "Microsoft",
+          "AN",
+          "F",
+          "Microsoft",
+          "Microsoft",
+          "ANGOLA",
+          "ANGOLA",
+          "Microsoft",
+          "Microsoft"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What letter does their shirt brand start with?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        25,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "A"
+        ]
+      ],
+      "filtered_resps": [
+        "A"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 38599,
+        "answer": ""
+      }
+    },
+    {
+      "doc_id": 26,
+      "doc": {
+        "question_id": 39112,
+        "question": "what is the last name of number 55?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "last",
+          "name",
+          "of",
+          "number",
+          "55"
+        ],
+        "flickr_original_url": "https://farm6.staticflickr.com/3908/14712325467_bfacee0187_o.jpg",
+        "flickr_300k_url": "https://c4.staticflickr.com/4/3908/14712325467_01df8f104a_z.jpg",
+        "answers": [
+          "powers",
+          "facebook twitter",
+          "powers",
+          "powers",
+          "towers",
+          "bowers",
+          "powers",
+          "powers",
+          "unanswerable",
+          "towers"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "Din",
+          "SCRTME",
+          "OWEAS",
+          "55"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the last name of number 55?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        26,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Owens"
+        ]
+      ],
+      "filtered_resps": [
+        "Owens"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 39112,
+        "answer": "owens"
+      }
+    },
+    {
+      "doc_id": 27,
+      "doc": {
+        "question_id": 39308,
+        "question": "what is the web address listed below the logo?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "web",
+          "address",
+          "listed",
+          "below",
+          "the",
+          "logo"
+        ],
+        "flickr_original_url": "https://farm4.staticflickr.com/7581/15746368202_7784acc5b5_o.jpg",
+        "flickr_300k_url": "https://c4.staticflickr.com/8/7581/15746368202_8a7de7a2fd_z.jpg",
+        "answers": [
+          "orcidorg 0000 0003 0485 8891",
+          "orcidorg",
+          "san pellegrino",
+          "orcidorg",
+          "orcidorg",
+          "orcidorg",
+          "orcidorg",
+          "orcidorg 0000 0003 0485 8891",
+          "orcidorg",
+          "orcidorg 0000 0003 0485 8891"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "iD",
+          "0000-0003-0485-8891",
+          "orcid.org/",
+          "0485",
+          "8891"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the web address listed below the logo?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        27,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Orcid.org"
+        ]
+      ],
+      "filtered_resps": [
+        "Orcid.org"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 39308,
+        "answer": "orcidorg"
+      }
+    },
+    {
+      "doc_id": 28,
+      "doc": {
+        "question_id": 39365,
+        "question": "what is the number by the camera lens?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "number",
+          "by",
+          "the",
+          "camera",
+          "lens"
+        ],
+        "flickr_original_url": "https://c1.staticflickr.com/8/7144/6652136707_432f3f5f51_o.jpg",
+        "flickr_300k_url": "https://c7.staticflickr.com/8/7144/6652136707_a1e0c2ec0e_z.jpg",
+        "answers": [
+          "8.0",
+          "8.0",
+          "8.0",
+          "8.0",
+          "8.0",
+          "tokyo gas",
+          "9.0",
+          "8.0",
+          "8.0",
+          "8.0"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "MEGA",
+          "SAMSUNG",
+          "SUNG"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the number by the camera lens?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        28,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "8.0"
+        ]
+      ],
+      "filtered_resps": [
+        "8.0"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 39365,
+        "answer": "8.0"
+      }
+    },
+    {
+      "doc_id": 29,
+      "doc": {
+        "question_id": 39451,
+        "question": "what city is on his jersey?",
+        "question_tokens": [
+          "what",
+          "city",
+          "is",
+          "on",
+          "his",
+          "jersey"
+        ],
+        "flickr_original_url": "https://farm8.staticflickr.com/1161/1463675402_1f65ddd501_o.jpg",
+        "flickr_300k_url": "https://c1.staticflickr.com/2/1161/1463675402_bbdf510217_z.jpg",
+        "answers": [
+          "toronto",
+          "toronto",
+          "toronto",
+          "toronto",
+          "toronto",
+          "toronto",
+          "toronto",
+          "toronto",
+          "toronto",
+          "toronto"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "TORONTO",
+          "ANIES"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What city is on his jersey?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        29,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Toronto."
+        ]
+      ],
+      "filtered_resps": [
+        "Toronto."
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 39451,
+        "answer": "toronto"
+      }
+    },
+    {
+      "doc_id": 30,
+      "doc": {
+        "question_id": 39561,
+        "question": "what is the beer brewed from?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "beer",
+          "brewed",
+          "from"
+        ],
+        "flickr_original_url": "https://farm5.staticflickr.com/3790/9449211969_b5e819718b_o.jpg",
+        "flickr_300k_url": "https://c2.staticflickr.com/4/3790/9449211969_4dd2dd22d7_z.jpg",
+        "answers": [
+          "yebisu traditional",
+          "malt",
+          "all malt",
+          "malt",
+          "malt",
+          "john jackson miller",
+          "malt",
+          "yebisu",
+          "yebisu",
+          "100% fine malt and select hops"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "brewed",
+          "(E)",
+          "s",
+          "P",
+          "##100",
+          "ZEZE-",
+          "Alc.5%",
+          "ROLER",
+          "VAL",
+          "887",
+          "BREW",
+          "TRADITIONAL",
+          "CEOSU",
+          "BORN",
+          "BL",
+          "YEBSU",
+          "BO",
+          "1887",
+          "PS",
+          "m",
+          "SU",
+          "Premiui",
+          "#",
+          "YE",
+          "EER",
+          "YEBISU",
+          "K",
+          "premium",
+          "beer",
+          "YEBISU",
+          "BEER",
+          "nd",
+          "seleet",
+          "hope",
+          "ALL",
+          "MALT",
+          "BEER",
+          "NSU",
+          "REER",
+          "brewed",
+          "from",
+          "al",
+          "art.",
+          "inied",
+          "from",
+          "100%",
+          "fine",
+          "malt",
+          "and",
+          "selecthp",
+          "rich",
+          "and",
+          "mellow",
+          "premium",
+          "with",
+          "with"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the beer brewed from?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        30,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Malt"
+        ]
+      ],
+      "filtered_resps": [
+        "Malt"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 39561,
+        "answer": "malt"
+      }
+    },
+    {
+      "doc_id": 31,
+      "doc": {
+        "question_id": 39580,
+        "question": "which brewery made this ale?",
+        "question_tokens": [
+          "which",
+          "brewery",
+          "made",
+          "this",
+          "ale"
+        ],
+        "flickr_original_url": "https://farm1.staticflickr.com/7444/13891198698_4430128d34_o.jpg",
+        "flickr_300k_url": "https://c2.staticflickr.com/8/7444/13891198698_4c80a1430c_z.jpg",
+        "answers": [
+          "perry 's",
+          "cottrell",
+          "cottrell",
+          "cottrell",
+          "cottrell",
+          "cottrell brewing co",
+          "cottrell",
+          "christmas",
+          "cottrell",
+          "cottrell brewing co"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "MARURAANO",
+          "REWING",
+          "PERRYS",
+          "REVENGE",
+          "When",
+          "ttrell's",
+          "Master",
+          "Brewer",
+          "ALE",
+          "discovered",
+          "memorate",
+          "character",
+          "COFTRELL",
+          "afoggy",
+          "outfor",
+          "therocks",
+          "ABV'&5%",
+          "KeepCold"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "Which brewery made this ale?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        31,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Perry's."
+        ]
+      ],
+      "filtered_resps": [
+        "Perry's."
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.3,
+      "submission": {
+        "question_id": 39580,
+        "answer": "perry 's"
+      }
+    }
+  ]
+}

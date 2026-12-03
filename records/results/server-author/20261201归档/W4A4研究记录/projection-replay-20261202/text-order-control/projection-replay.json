@@ -1,0 +1,2858 @@
+{
+  "model": "Qwen2.5-VL-3B-Instruct",
+  "scale_sha256": "7ba53f1ef4f3c5d0aa110c1a8099013eee114a3caf1c64613babdde8c973d638",
+  "mapping_sha256": "bfb7e957e77d7289ac10be18878dd0dac8a50ba5e6ddf66e27c6d9ac75148621",
+  "group_code_sha256": "8bb4ef959065c5644b0db9afb22e64addfd7e7f57dc239a4f644ab61d1463b74",
+  "projection_count": 28,
+  "recorded_layers": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "calibration_examples": 16,
+  "tokens": {
+    "image": 512,
+    "text": 475
+  },
+  "aggregation": "Squared residual energy / reference energy over selected positions pooled from 16 calibration examples, then median over 28 projections for each modality. All output channels.",
+  "scope": "BF16 teacher projection inputs, frozen A8 MAS scales, inference W4A4. FP32 projected activation-only residual against W4 weight-only reference. Down projections route all tokens through the text branch.",
+  "summary": {
+    "image": {
+      "activation_relative_mse": {
+        "per_token": 0.153854850261661,
+        "contiguous64": 0.02940677862472616,
+        "shared64": 0.016220539426716075,
+        "modal64": 0.014794123631481318,
+        "text_order64": 0.024420944156379586
+      },
+      "projected_relative_mse": {
+        "per_token": 0.08448871444385585,
+        "contiguous64": 0.012035256813066188,
+        "shared64": 0.009282000481717824,
+        "modal64": 0.01034546013756937,
+        "text_order64": 0.011343214145992124
+      },
+      "modal_better_than_shared_projected": 5
+    },
+    "text": {
+      "activation_relative_mse": {
+        "per_token": 0.1816007053317071,
+        "contiguous64": 0.028815026593145103,
+        "shared64": 0.016859094668619748,
+        "modal64": 0.016829808037635355,
+        "text_order64": 0.016829808037635355
+      },
+      "projected_relative_mse": {
+        "per_token": 0.07407237200346081,
+        "contiguous64": 0.013344351469868612,
+        "shared64": 0.009330690750578357,
+        "modal64": 0.007286452171636704,
+        "text_order64": 0.007286452171636704
+      },
+      "modal_better_than_shared_projected": 22
+    }
+  },
+  "rows": [
+    {
+      "layer": 0,
+      "projection": "mlp.down_proj",
+      "input_modality": "image",
+      "scale_branch": "text",
+      "variant": "per_token",
+      "tokens": 512,
+      "activation_relative_mse": 0.3290315853100268,
+      "projected_relative_mse": 0.22525780845481308
+    },
+    {
+      "layer": 0,
+      "projection": "mlp.down_proj",
+      "input_modality": "image",
+      "scale_branch": "text",
+      "variant": "contiguous64",
+      "tokens": 512,
+      "activation_relative_mse": 0.03198107855321949,
+      "projected_relative_mse": 0.019187225149021242
+    },
+    {
+      "layer": 0,
+      "projection": "mlp.down_proj",
+      "input_modality": "image",
+      "scale_branch": "text",
+      "variant": "shared64",
+      "tokens": 512,
+      "activation_relative_mse": 0.027520497690619938,
+      "projected_relative_mse": 0.016630072232815367
+    },
+    {
+      "layer": 0,
+      "projection": "mlp.down_proj",
+      "input_modality": "image",
+      "scale_branch": "text",
+      "variant": "modal64",
+      "tokens": 512,
+      "activation_relative_mse": 0.027520497690619938,
+      "projected_relative_mse": 0.016630072232815367
+    },
+    {
+      "layer": 0,
+      "projection": "mlp.down_proj",
+      "input_modality": "image",
+      "scale_branch": "text",
+      "variant": "text_order64",
+      "tokens": 512,
+      "activation_relative_mse": 0.027520497690619938,
+      "projected_relative_mse": 0.016630072232815367
+    },
+    {
+      "layer": 0,
+      "projection": "mlp.down_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "per_token",
+      "tokens": 475,
+      "activation_relative_mse": 0.3560300086998202,
+      "projected_relative_mse": 0.3107445752632318
+    },
+    {
+      "layer": 0,
+      "projection": "mlp.down_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "contiguous64",
+      "tokens": 475,
+      "activation_relative_mse": 0.022663233595009265,
+      "projected_relative_mse": 0.013323645266560918
+    },
+    {
+      "layer": 0,
+      "projection": "mlp.down_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "shared64",
+      "tokens": 475,
+      "activation_relative_mse": 0.02211363712816576,
+      "projected_relative_mse": 0.013220893946778837
+    },
+    {
+      "layer": 0,
+      "projection": "mlp.down_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "modal64",
+      "tokens": 475,
+      "activation_relative_mse": 0.02211363712816576,
+      "projected_relative_mse": 0.013220893946778837
+    },
+    {
+      "layer": 0,
+      "projection": "mlp.down_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "text_order64",
+      "tokens": 475,
+      "activation_relative_mse": 0.02211363712816576,
+      "projected_relative_mse": 0.013220893946778837
+    },
+    {
+      "layer": 0,
+      "projection": "mlp.gate_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "per_token",
+      "tokens": 512,
+      "activation_relative_mse": 0.04508210156511207,
+      "projected_relative_mse": 0.032085174765508505
+    },
+    {
+      "layer": 0,
+      "projection": "mlp.gate_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "contiguous64",
+      "tokens": 512,
+      "activation_relative_mse": 0.013911713915887153,
+      "projected_relative_mse": 0.00986271487550353
+    },
+    {
+      "layer": 0,
+      "projection": "mlp.gate_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "shared64",
+      "tokens": 512,
+      "activation_relative_mse": 0.012014931081917035,
+      "projected_relative_mse": 0.008701009621255976
+    },
+    {
+      "layer": 0,
+      "projection": "mlp.gate_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "modal64",
+      "tokens": 512,
+      "activation_relative_mse": 0.011482744698517905,
+      "projected_relative_mse": 0.008262744210108383
+    },
+    {
+      "layer": 0,
+      "projection": "mlp.gate_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "text_order64",
+      "tokens": 512,
+      "activation_relative_mse": 0.012929731679595746,
+      "projected_relative_mse": 0.009339512358425478
+    },
+    {
+      "layer": 0,
+      "projection": "mlp.gate_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "per_token",
+      "tokens": 475,
+      "activation_relative_mse": 0.0936458136392182,
+      "projected_relative_mse": 0.039149389750054914
+    },
+    {
+      "layer": 0,
+      "projection": "mlp.gate_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "contiguous64",
+      "tokens": 475,
+      "activation_relative_mse": 0.021870238119565486,
+      "projected_relative_mse": 0.009173550309587008
+    },
+    {
+      "layer": 0,
+      "projection": "mlp.gate_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "shared64",
+      "tokens": 475,
+      "activation_relative_mse": 0.013284988069697173,
+      "projected_relative_mse": 0.005861694670438279
+    },
+    {
+      "layer": 0,
+      "projection": "mlp.gate_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "modal64",
+      "tokens": 475,
+      "activation_relative_mse": 0.012984841231037032,
+      "projected_relative_mse": 0.005603636269393943
+    },
+    {
+      "layer": 0,
+      "projection": "mlp.gate_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "text_order64",
+      "tokens": 475,
+      "activation_relative_mse": 0.012984841231037032,
+      "projected_relative_mse": 0.005603636269393943
+    },
+    {
+      "layer": 0,
+      "projection": "mlp.up_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "per_token",
+      "tokens": 512,
+      "activation_relative_mse": 0.028776360487406463,
+      "projected_relative_mse": 0.021584638722801003
+    },
+    {
+      "layer": 0,
+      "projection": "mlp.up_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "contiguous64",
+      "tokens": 512,
+      "activation_relative_mse": 0.01250537781292439,
+      "projected_relative_mse": 0.009346220007107987
+    },
+    {
+      "layer": 0,
+      "projection": "mlp.up_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "shared64",
+      "tokens": 512,
+      "activation_relative_mse": 0.01167103238783338,
+      "projected_relative_mse": 0.00868985312995308
+    },
+    {
+      "layer": 0,
+      "projection": "mlp.up_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "modal64",
+      "tokens": 512,
+      "activation_relative_mse": 0.011212164502406667,
+      "projected_relative_mse": 0.00843372625762188
+    },
+    {
+      "layer": 0,
+      "projection": "mlp.up_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "text_order64",
+      "tokens": 512,
+      "activation_relative_mse": 0.012161712651449835,
+      "projected_relative_mse": 0.009082230338360036
+    },
+    {
+      "layer": 0,
+      "projection": "mlp.up_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "per_token",
+      "tokens": 475,
+      "activation_relative_mse": 0.0751454405810922,
+      "projected_relative_mse": 0.04889951553153598
+    },
+    {
+      "layer": 0,
+      "projection": "mlp.up_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "contiguous64",
+      "tokens": 475,
+      "activation_relative_mse": 0.02114458110447508,
+      "projected_relative_mse": 0.013785841303408508
+    },
+    {
+      "layer": 0,
+      "projection": "mlp.up_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "shared64",
+      "tokens": 475,
+      "activation_relative_mse": 0.012788751335539724,
+      "projected_relative_mse": 0.008230342449210115
+    },
+    {
+      "layer": 0,
+      "projection": "mlp.up_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "modal64",
+      "tokens": 475,
+      "activation_relative_mse": 0.01239622488241022,
+      "projected_relative_mse": 0.007898593440391817
+    },
+    {
+      "layer": 0,
+      "projection": "mlp.up_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "text_order64",
+      "tokens": 475,
+      "activation_relative_mse": 0.01239622488241022,
+      "projected_relative_mse": 0.007898593440391817
+    },
+    {
+      "layer": 0,
+      "projection": "self_attn.k_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "per_token",
+      "tokens": 512,
+      "activation_relative_mse": 0.24936057858994704,
+      "projected_relative_mse": 0.21127224619035384
+    },
+    {
+      "layer": 0,
+      "projection": "self_attn.k_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "contiguous64",
+      "tokens": 512,
+      "activation_relative_mse": 0.036532056145992184,
+      "projected_relative_mse": 0.03024181739134478
+    },
+    {
+      "layer": 0,
+      "projection": "self_attn.k_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "shared64",
+      "tokens": 512,
+      "activation_relative_mse": 0.018106092411712914,
+      "projected_relative_mse": 0.014605129473599175
+    },
+    {
+      "layer": 0,
+      "projection": "self_attn.k_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "modal64",
+      "tokens": 512,
+      "activation_relative_mse": 0.016802639498225986,
+      "projected_relative_mse": 0.015278627236706858
+    },
+    {
+      "layer": 0,
+      "projection": "self_attn.k_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "text_order64",
+      "tokens": 512,
+      "activation_relative_mse": 0.030412600547441965,
+      "projected_relative_mse": 0.02257953787747917
+    },
+    {
+      "layer": 0,
+      "projection": "self_attn.k_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "per_token",
+      "tokens": 475,
+      "activation_relative_mse": 0.1284121611740895,
+      "projected_relative_mse": 0.14177871743291873
+    },
+    {
+      "layer": 0,
+      "projection": "self_attn.k_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "contiguous64",
+      "tokens": 475,
+      "activation_relative_mse": 0.0299936653879942,
+      "projected_relative_mse": 0.03053408597540695
+    },
+    {
+      "layer": 0,
+      "projection": "self_attn.k_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "shared64",
+      "tokens": 475,
+      "activation_relative_mse": 0.01184468080324013,
+      "projected_relative_mse": 0.010903664360258273
+    },
+    {
+      "layer": 0,
+      "projection": "self_attn.k_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "modal64",
+      "tokens": 475,
+      "activation_relative_mse": 0.010660256440802809,
+      "projected_relative_mse": 0.008963485677809626
+    },
+    {
+      "layer": 0,
+      "projection": "self_attn.k_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "text_order64",
+      "tokens": 475,
+      "activation_relative_mse": 0.010660256440802809,
+      "projected_relative_mse": 0.008963485677809626
+    },
+    {
+      "layer": 0,
+      "projection": "self_attn.o_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "per_token",
+      "tokens": 512,
+      "activation_relative_mse": 0.048816644537338534,
+      "projected_relative_mse": 0.025859592201421002
+    },
+    {
+      "layer": 0,
+      "projection": "self_attn.o_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "contiguous64",
+      "tokens": 512,
+      "activation_relative_mse": 0.01584889930563044,
+      "projected_relative_mse": 0.008280656253743517
+    },
+    {
+      "layer": 0,
+      "projection": "self_attn.o_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "shared64",
+      "tokens": 512,
+      "activation_relative_mse": 0.009888541721177268,
+      "projected_relative_mse": 0.005477478123361628
+    },
+    {
+      "layer": 0,
+      "projection": "self_attn.o_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "modal64",
+      "tokens": 512,
+      "activation_relative_mse": 0.010217971267258534,
+      "projected_relative_mse": 0.005599491510407012
+    },
+    {
+      "layer": 0,
+      "projection": "self_attn.o_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "text_order64",
+      "tokens": 512,
+      "activation_relative_mse": 0.012449729778769588,
+      "projected_relative_mse": 0.006727951299981486
+    },
+    {
+      "layer": 0,
+      "projection": "self_attn.o_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "per_token",
+      "tokens": 475,
+      "activation_relative_mse": 0.07916294153020316,
+      "projected_relative_mse": 0.04415512211140192
+    },
+    {
+      "layer": 0,
+      "projection": "self_attn.o_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "contiguous64",
+      "tokens": 475,
+      "activation_relative_mse": 0.02041673182778032,
+      "projected_relative_mse": 0.01179761960247651
+    },
+    {
+      "layer": 0,
+      "projection": "self_attn.o_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "shared64",
+      "tokens": 475,
+      "activation_relative_mse": 0.016905614975919993,
+      "projected_relative_mse": 0.009072953643513052
+    },
+    {
+      "layer": 0,
+      "projection": "self_attn.o_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "modal64",
+      "tokens": 475,
+      "activation_relative_mse": 0.015070098835727921,
+      "projected_relative_mse": 0.008197311216291091
+    },
+    {
+      "layer": 0,
+      "projection": "self_attn.o_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "text_order64",
+      "tokens": 475,
+      "activation_relative_mse": 0.015070098835727921,
+      "projected_relative_mse": 0.008197311216291091
+    },
+    {
+      "layer": 0,
+      "projection": "self_attn.q_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "per_token",
+      "tokens": 512,
+      "activation_relative_mse": 0.19244942782864863,
+      "projected_relative_mse": 0.1119116962926146
+    },
+    {
+      "layer": 0,
+      "projection": "self_attn.q_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "contiguous64",
+      "tokens": 512,
+      "activation_relative_mse": 0.037853396640587095,
+      "projected_relative_mse": 0.021842531799735623
+    },
+    {
+      "layer": 0,
+      "projection": "self_attn.q_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "shared64",
+      "tokens": 512,
+      "activation_relative_mse": 0.014936409610420809,
+      "projected_relative_mse": 0.00986299134217967
+    },
+    {
+      "layer": 0,
+      "projection": "self_attn.q_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "modal64",
+      "tokens": 512,
+      "activation_relative_mse": 0.013718743656379208,
+      "projected_relative_mse": 0.010366367385296334
+    },
+    {
+      "layer": 0,
+      "projection": "self_attn.q_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "text_order64",
+      "tokens": 512,
+      "activation_relative_mse": 0.023995194798614623,
+      "projected_relative_mse": 0.012979985318634476
+    },
+    {
+      "layer": 0,
+      "projection": "self_attn.q_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "per_token",
+      "tokens": 475,
+      "activation_relative_mse": 0.2040604272767992,
+      "projected_relative_mse": 0.12303780345515249
+    },
+    {
+      "layer": 0,
+      "projection": "self_attn.q_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "contiguous64",
+      "tokens": 475,
+      "activation_relative_mse": 0.032942727493368185,
+      "projected_relative_mse": 0.013365057673176306
+    },
+    {
+      "layer": 0,
+      "projection": "self_attn.q_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "shared64",
+      "tokens": 475,
+      "activation_relative_mse": 0.016214771454955288,
+      "projected_relative_mse": 0.008890344424576846
+    },
+    {
+      "layer": 0,
+      "projection": "self_attn.q_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "modal64",
+      "tokens": 475,
+      "activation_relative_mse": 0.01585138495110574,
+      "projected_relative_mse": 0.007521669307593338
+    },
+    {
+      "layer": 0,
+      "projection": "self_attn.q_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "text_order64",
+      "tokens": 475,
+      "activation_relative_mse": 0.01585138495110574,
+      "projected_relative_mse": 0.007521669307593338
+    },
+    {
+      "layer": 0,
+      "projection": "self_attn.v_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "per_token",
+      "tokens": 512,
+      "activation_relative_mse": 0.13802994725815068,
+      "projected_relative_mse": 0.15101074315292265
+    },
+    {
+      "layer": 0,
+      "projection": "self_attn.v_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "contiguous64",
+      "tokens": 512,
+      "activation_relative_mse": 0.03647669658612797,
+      "projected_relative_mse": 0.03939291921193183
+    },
+    {
+      "layer": 0,
+      "projection": "self_attn.v_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "shared64",
+      "tokens": 512,
+      "activation_relative_mse": 0.012533151577469908,
+      "projected_relative_mse": 0.015665830202272555
+    },
+    {
+      "layer": 0,
+      "projection": "self_attn.v_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "modal64",
+      "tokens": 512,
+      "activation_relative_mse": 0.011401978992975877,
+      "projected_relative_mse": 0.014332200930685256
+    },
+    {
+      "layer": 0,
+      "projection": "self_attn.v_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "text_order64",
+      "tokens": 512,
+      "activation_relative_mse": 0.02120609544780832,
+      "projected_relative_mse": 0.02408747118979513
+    },
+    {
+      "layer": 0,
+      "projection": "self_attn.v_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "per_token",
+      "tokens": 475,
+      "activation_relative_mse": 0.11292890788659843,
+      "projected_relative_mse": 0.18979245862983327
+    },
+    {
+      "layer": 0,
+      "projection": "self_attn.v_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "contiguous64",
+      "tokens": 475,
+      "activation_relative_mse": 0.03248216727781152,
+      "projected_relative_mse": 0.04353776330351016
+    },
+    {
+      "layer": 0,
+      "projection": "self_attn.v_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "shared64",
+      "tokens": 475,
+      "activation_relative_mse": 0.011419123222330924,
+      "projected_relative_mse": 0.0175316483681646
+    },
+    {
+      "layer": 0,
+      "projection": "self_attn.v_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "modal64",
+      "tokens": 475,
+      "activation_relative_mse": 0.010162976144604484,
+      "projected_relative_mse": 0.016126090391739588
+    },
+    {
+      "layer": 0,
+      "projection": "self_attn.v_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "text_order64",
+      "tokens": 475,
+      "activation_relative_mse": 0.010162976144604484,
+      "projected_relative_mse": 0.016126090391739588
+    },
+    {
+      "layer": 1,
+      "projection": "mlp.down_proj",
+      "input_modality": "image",
+      "scale_branch": "text",
+      "variant": "per_token",
+      "tokens": 512,
+      "activation_relative_mse": 0.12197824666917488,
+      "projected_relative_mse": 0.3474069530352041
+    },
+    {
+      "layer": 1,
+      "projection": "mlp.down_proj",
+      "input_modality": "image",
+      "scale_branch": "text",
+      "variant": "contiguous64",
+      "tokens": 512,
+      "activation_relative_mse": 0.0044261700199447205,
+      "projected_relative_mse": 0.009286213381192317
+    },
+    {
+      "layer": 1,
+      "projection": "mlp.down_proj",
+      "input_modality": "image",
+      "scale_branch": "text",
+      "variant": "shared64",
+      "tokens": 512,
+      "activation_relative_mse": 0.03393622908885029,
+      "projected_relative_mse": 0.017536173251336874
+    },
+    {
+      "layer": 1,
+      "projection": "mlp.down_proj",
+      "input_modality": "image",
+      "scale_branch": "text",
+      "variant": "modal64",
+      "tokens": 512,
+      "activation_relative_mse": 0.03393622908885029,
+      "projected_relative_mse": 0.017536173251336874
+    },
+    {
+      "layer": 1,
+      "projection": "mlp.down_proj",
+      "input_modality": "image",
+      "scale_branch": "text",
+      "variant": "text_order64",
+      "tokens": 512,
+      "activation_relative_mse": 0.03393622908885029,
+      "projected_relative_mse": 0.017536173251336874
+    },
+    {
+      "layer": 1,
+      "projection": "mlp.down_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "per_token",
+      "tokens": 475,
+      "activation_relative_mse": 0.08490952945574311,
+      "projected_relative_mse": 0.1746553600847741
+    },
+    {
+      "layer": 1,
+      "projection": "mlp.down_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "contiguous64",
+      "tokens": 475,
+      "activation_relative_mse": 0.0021661965697139713,
+      "projected_relative_mse": 0.0021662414966416403
+    },
+    {
+      "layer": 1,
+      "projection": "mlp.down_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "shared64",
+      "tokens": 475,
+      "activation_relative_mse": 0.012671558128719533,
+      "projected_relative_mse": 0.01578414482968369
+    },
+    {
+      "layer": 1,
+      "projection": "mlp.down_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "modal64",
+      "tokens": 475,
+      "activation_relative_mse": 0.012671558128719533,
+      "projected_relative_mse": 0.01578414482968369
+    },
+    {
+      "layer": 1,
+      "projection": "mlp.down_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "text_order64",
+      "tokens": 475,
+      "activation_relative_mse": 0.012671558128719533,
+      "projected_relative_mse": 0.01578414482968369
+    },
+    {
+      "layer": 1,
+      "projection": "mlp.gate_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "per_token",
+      "tokens": 512,
+      "activation_relative_mse": 0.24590926480776257,
+      "projected_relative_mse": 0.002216589596735617
+    },
+    {
+      "layer": 1,
+      "projection": "mlp.gate_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "contiguous64",
+      "tokens": 512,
+      "activation_relative_mse": 0.03994821121452944,
+      "projected_relative_mse": 0.0001577656021730631
+    },
+    {
+      "layer": 1,
+      "projection": "mlp.gate_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "shared64",
+      "tokens": 512,
+      "activation_relative_mse": 0.025596313576555382,
+      "projected_relative_mse": 0.0007005186145983563
+    },
+    {
+      "layer": 1,
+      "projection": "mlp.gate_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "modal64",
+      "tokens": 512,
+      "activation_relative_mse": 0.02695861101536638,
+      "projected_relative_mse": 0.0007104157781877405
+    },
+    {
+      "layer": 1,
+      "projection": "mlp.gate_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "text_order64",
+      "tokens": 512,
+      "activation_relative_mse": 0.02925264454576493,
+      "projected_relative_mse": 0.0007088985704149268
+    },
+    {
+      "layer": 1,
+      "projection": "mlp.gate_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "per_token",
+      "tokens": 475,
+      "activation_relative_mse": 0.22184959068975393,
+      "projected_relative_mse": 0.0016135926648841981
+    },
+    {
+      "layer": 1,
+      "projection": "mlp.gate_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "contiguous64",
+      "tokens": 475,
+      "activation_relative_mse": 0.035627996117015066,
+      "projected_relative_mse": 0.00010769043547094963
+    },
+    {
+      "layer": 1,
+      "projection": "mlp.gate_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "shared64",
+      "tokens": 475,
+      "activation_relative_mse": 0.022515172521930398,
+      "projected_relative_mse": 0.000440862777331356
+    },
+    {
+      "layer": 1,
+      "projection": "mlp.gate_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "modal64",
+      "tokens": 475,
+      "activation_relative_mse": 0.03011201765524841,
+      "projected_relative_mse": 0.00043179787946572885
+    },
+    {
+      "layer": 1,
+      "projection": "mlp.gate_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "text_order64",
+      "tokens": 475,
+      "activation_relative_mse": 0.03011201765524841,
+      "projected_relative_mse": 0.00043179787946572885
+    },
+    {
+      "layer": 1,
+      "projection": "mlp.up_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "per_token",
+      "tokens": 512,
+      "activation_relative_mse": 0.12773033121912317,
+      "projected_relative_mse": 0.0012005176524303948
+    },
+    {
+      "layer": 1,
+      "projection": "mlp.up_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "contiguous64",
+      "tokens": 512,
+      "activation_relative_mse": 0.03611682312876081,
+      "projected_relative_mse": 0.00015798657953746797
+    },
+    {
+      "layer": 1,
+      "projection": "mlp.up_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "shared64",
+      "tokens": 512,
+      "activation_relative_mse": 0.014299130569906504,
+      "projected_relative_mse": 0.0006988963451202845
+    },
+    {
+      "layer": 1,
+      "projection": "mlp.up_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "modal64",
+      "tokens": 512,
+      "activation_relative_mse": 0.014806681693469294,
+      "projected_relative_mse": 0.000692016332512917
+    },
+    {
+      "layer": 1,
+      "projection": "mlp.up_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "text_order64",
+      "tokens": 512,
+      "activation_relative_mse": 0.03195493218350965,
+      "projected_relative_mse": 0.0006602443587128368
+    },
+    {
+      "layer": 1,
+      "projection": "mlp.up_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "per_token",
+      "tokens": 475,
+      "activation_relative_mse": 0.1839053797690672,
+      "projected_relative_mse": 0.0010709053354242821
+    },
+    {
+      "layer": 1,
+      "projection": "mlp.up_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "contiguous64",
+      "tokens": 475,
+      "activation_relative_mse": 0.03935202595698848,
+      "projected_relative_mse": 9.07813004019565e-05
+    },
+    {
+      "layer": 1,
+      "projection": "mlp.up_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "shared64",
+      "tokens": 475,
+      "activation_relative_mse": 0.018119736072881774,
+      "projected_relative_mse": 0.0005986503615714934
+    },
+    {
+      "layer": 1,
+      "projection": "mlp.up_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "modal64",
+      "tokens": 475,
+      "activation_relative_mse": 0.02308846143417786,
+      "projected_relative_mse": 0.0006814219530254905
+    },
+    {
+      "layer": 1,
+      "projection": "mlp.up_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "text_order64",
+      "tokens": 475,
+      "activation_relative_mse": 0.02308846143417786,
+      "projected_relative_mse": 0.0006814219530254905
+    },
+    {
+      "layer": 1,
+      "projection": "self_attn.k_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "per_token",
+      "tokens": 512,
+      "activation_relative_mse": 0.02640416215812144,
+      "projected_relative_mse": 0.1401118078047132
+    },
+    {
+      "layer": 1,
+      "projection": "self_attn.k_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "contiguous64",
+      "tokens": 512,
+      "activation_relative_mse": 0.0018336089133553473,
+      "projected_relative_mse": 0.005838987533963936
+    },
+    {
+      "layer": 1,
+      "projection": "self_attn.k_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "shared64",
+      "tokens": 512,
+      "activation_relative_mse": 0.007892596393082634,
+      "projected_relative_mse": 0.023956608046329108
+    },
+    {
+      "layer": 1,
+      "projection": "self_attn.k_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "modal64",
+      "tokens": 512,
+      "activation_relative_mse": 0.010829026844680765,
+      "projected_relative_mse": 0.04320160336870876
+    },
+    {
+      "layer": 1,
+      "projection": "self_attn.k_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "text_order64",
+      "tokens": 512,
+      "activation_relative_mse": 0.0017487414140420268,
+      "projected_relative_mse": 0.005086022302400501
+    },
+    {
+      "layer": 1,
+      "projection": "self_attn.k_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "per_token",
+      "tokens": 475,
+      "activation_relative_mse": 0.18858384562171912,
+      "projected_relative_mse": 0.49155539109883395
+    },
+    {
+      "layer": 1,
+      "projection": "self_attn.k_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "contiguous64",
+      "tokens": 475,
+      "activation_relative_mse": 0.01730277272546332,
+      "projected_relative_mse": 0.019307209839660208
+    },
+    {
+      "layer": 1,
+      "projection": "self_attn.k_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "shared64",
+      "tokens": 475,
+      "activation_relative_mse": 0.03290539001698758,
+      "projected_relative_mse": 0.023013008278306372
+    },
+    {
+      "layer": 1,
+      "projection": "self_attn.k_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "modal64",
+      "tokens": 475,
+      "activation_relative_mse": 0.03583914693228293,
+      "projected_relative_mse": 0.019248418155044387
+    },
+    {
+      "layer": 1,
+      "projection": "self_attn.k_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "text_order64",
+      "tokens": 475,
+      "activation_relative_mse": 0.03583914693228293,
+      "projected_relative_mse": 0.019248418155044387
+    },
+    {
+      "layer": 1,
+      "projection": "self_attn.o_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "per_token",
+      "tokens": 512,
+      "activation_relative_mse": 0.07190297072476136,
+      "projected_relative_mse": 0.013378146182600265
+    },
+    {
+      "layer": 1,
+      "projection": "self_attn.o_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "contiguous64",
+      "tokens": 512,
+      "activation_relative_mse": 0.025068693822531848,
+      "projected_relative_mse": 0.004458657921905448
+    },
+    {
+      "layer": 1,
+      "projection": "self_attn.o_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "shared64",
+      "tokens": 512,
+      "activation_relative_mse": 0.012272660945501185,
+      "projected_relative_mse": 0.002481444178942254
+    },
+    {
+      "layer": 1,
+      "projection": "self_attn.o_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "modal64",
+      "tokens": 512,
+      "activation_relative_mse": 0.012109870855513953,
+      "projected_relative_mse": 0.0025819756732907823
+    },
+    {
+      "layer": 1,
+      "projection": "self_attn.o_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "text_order64",
+      "tokens": 512,
+      "activation_relative_mse": 0.017655857968060337,
+      "projected_relative_mse": 0.003076408034721953
+    },
+    {
+      "layer": 1,
+      "projection": "self_attn.o_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "per_token",
+      "tokens": 475,
+      "activation_relative_mse": 0.08391039742177124,
+      "projected_relative_mse": 0.01998372675607119
+    },
+    {
+      "layer": 1,
+      "projection": "self_attn.o_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "contiguous64",
+      "tokens": 475,
+      "activation_relative_mse": 0.024734485821874652,
+      "projected_relative_mse": 0.0058170360840708694
+    },
+    {
+      "layer": 1,
+      "projection": "self_attn.o_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "shared64",
+      "tokens": 475,
+      "activation_relative_mse": 0.019134350219692457,
+      "projected_relative_mse": 0.005258993478242296
+    },
+    {
+      "layer": 1,
+      "projection": "self_attn.o_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "modal64",
+      "tokens": 475,
+      "activation_relative_mse": 0.01831854093924399,
+      "projected_relative_mse": 0.004795752097132407
+    },
+    {
+      "layer": 1,
+      "projection": "self_attn.o_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "text_order64",
+      "tokens": 475,
+      "activation_relative_mse": 0.01831854093924399,
+      "projected_relative_mse": 0.004795752097132407
+    },
+    {
+      "layer": 1,
+      "projection": "self_attn.q_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "per_token",
+      "tokens": 512,
+      "activation_relative_mse": 0.25074404135120076,
+      "projected_relative_mse": 0.12791118663567086
+    },
+    {
+      "layer": 1,
+      "projection": "self_attn.q_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "contiguous64",
+      "tokens": 512,
+      "activation_relative_mse": 0.036465512471337426,
+      "projected_relative_mse": 0.017731300874058206
+    },
+    {
+      "layer": 1,
+      "projection": "self_attn.q_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "shared64",
+      "tokens": 512,
+      "activation_relative_mse": 0.018435369052225665,
+      "projected_relative_mse": 0.009905452895590082
+    },
+    {
+      "layer": 1,
+      "projection": "self_attn.q_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "modal64",
+      "tokens": 512,
+      "activation_relative_mse": 0.01708560737904005,
+      "projected_relative_mse": 0.011368316791965939
+    },
+    {
+      "layer": 1,
+      "projection": "self_attn.q_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "text_order64",
+      "tokens": 512,
+      "activation_relative_mse": 0.0313975311351583,
+      "projected_relative_mse": 0.012932970940543279
+    },
+    {
+      "layer": 1,
+      "projection": "self_attn.q_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "per_token",
+      "tokens": 475,
+      "activation_relative_mse": 0.24698126241432097,
+      "projected_relative_mse": 0.1566514748298775
+    },
+    {
+      "layer": 1,
+      "projection": "self_attn.q_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "contiguous64",
+      "tokens": 475,
+      "activation_relative_mse": 0.038740084731355186,
+      "projected_relative_mse": 0.020990599485736214
+    },
+    {
+      "layer": 1,
+      "projection": "self_attn.q_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "shared64",
+      "tokens": 475,
+      "activation_relative_mse": 0.019407288699503797,
+      "projected_relative_mse": 0.012422951632694896
+    },
+    {
+      "layer": 1,
+      "projection": "self_attn.q_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "modal64",
+      "tokens": 475,
+      "activation_relative_mse": 0.018312039197227285,
+      "projected_relative_mse": 0.006330657380986888
+    },
+    {
+      "layer": 1,
+      "projection": "self_attn.q_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "text_order64",
+      "tokens": 475,
+      "activation_relative_mse": 0.018312039197227285,
+      "projected_relative_mse": 0.006330657380986888
+    },
+    {
+      "layer": 1,
+      "projection": "self_attn.v_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "per_token",
+      "tokens": 512,
+      "activation_relative_mse": 0.18734377461307744,
+      "projected_relative_mse": 0.17098076461009443
+    },
+    {
+      "layer": 1,
+      "projection": "self_attn.v_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "contiguous64",
+      "tokens": 512,
+      "activation_relative_mse": 0.02871234632475113,
+      "projected_relative_mse": 0.025985057057591177
+    },
+    {
+      "layer": 1,
+      "projection": "self_attn.v_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "shared64",
+      "tokens": 512,
+      "activation_relative_mse": 0.016728134915855907,
+      "projected_relative_mse": 0.011925094049967786
+    },
+    {
+      "layer": 1,
+      "projection": "self_attn.v_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "modal64",
+      "tokens": 512,
+      "activation_relative_mse": 0.014700335928889174,
+      "projected_relative_mse": 0.01353658145299078
+    },
+    {
+      "layer": 1,
+      "projection": "self_attn.v_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "text_order64",
+      "tokens": 512,
+      "activation_relative_mse": 0.026821549160042316,
+      "projected_relative_mse": 0.022881445812065422
+    },
+    {
+      "layer": 1,
+      "projection": "self_attn.v_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "per_token",
+      "tokens": 475,
+      "activation_relative_mse": 0.11986975687854494,
+      "projected_relative_mse": 0.08742612292488748
+    },
+    {
+      "layer": 1,
+      "projection": "self_attn.v_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "contiguous64",
+      "tokens": 475,
+      "activation_relative_mse": 0.025249552502003638,
+      "projected_relative_mse": 0.017960663583433185
+    },
+    {
+      "layer": 1,
+      "projection": "self_attn.v_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "shared64",
+      "tokens": 475,
+      "activation_relative_mse": 0.015230382013299822,
+      "projected_relative_mse": 0.009028340001470504
+    },
+    {
+      "layer": 1,
+      "projection": "self_attn.v_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "modal64",
+      "tokens": 475,
+      "activation_relative_mse": 0.01333058753862433,
+      "projected_relative_mse": 0.006466364642687604
+    },
+    {
+      "layer": 1,
+      "projection": "self_attn.v_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "text_order64",
+      "tokens": 475,
+      "activation_relative_mse": 0.01333058753862433,
+      "projected_relative_mse": 0.006466364642687604
+    },
+    {
+      "layer": 2,
+      "projection": "mlp.down_proj",
+      "input_modality": "image",
+      "scale_branch": "text",
+      "variant": "per_token",
+      "tokens": 512,
+      "activation_relative_mse": 0.15202710725081003,
+      "projected_relative_mse": 0.20322712695023637
+    },
+    {
+      "layer": 2,
+      "projection": "mlp.down_proj",
+      "input_modality": "image",
+      "scale_branch": "text",
+      "variant": "contiguous64",
+      "tokens": 512,
+      "activation_relative_mse": 0.00734369164845065,
+      "projected_relative_mse": 0.020845472814224567
+    },
+    {
+      "layer": 2,
+      "projection": "mlp.down_proj",
+      "input_modality": "image",
+      "scale_branch": "text",
+      "variant": "shared64",
+      "tokens": 512,
+      "activation_relative_mse": 0.030990664636698126,
+      "projected_relative_mse": 0.027884768624417543
+    },
+    {
+      "layer": 2,
+      "projection": "mlp.down_proj",
+      "input_modality": "image",
+      "scale_branch": "text",
+      "variant": "modal64",
+      "tokens": 512,
+      "activation_relative_mse": 0.030990664636698126,
+      "projected_relative_mse": 0.027884768624417543
+    },
+    {
+      "layer": 2,
+      "projection": "mlp.down_proj",
+      "input_modality": "image",
+      "scale_branch": "text",
+      "variant": "text_order64",
+      "tokens": 512,
+      "activation_relative_mse": 0.030990664636698126,
+      "projected_relative_mse": 0.027884768624417543
+    },
+    {
+      "layer": 2,
+      "projection": "mlp.down_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "per_token",
+      "tokens": 475,
+      "activation_relative_mse": 0.0016050150604997998,
+      "projected_relative_mse": 0.0031942171115318814
+    },
+    {
+      "layer": 2,
+      "projection": "mlp.down_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "contiguous64",
+      "tokens": 475,
+      "activation_relative_mse": 4.446799755693745e-07,
+      "projected_relative_mse": 9.234702899288219e-07
+    },
+    {
+      "layer": 2,
+      "projection": "mlp.down_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "shared64",
+      "tokens": 475,
+      "activation_relative_mse": 0.0014938412577770396,
+      "projected_relative_mse": 0.0014762009758980729
+    },
+    {
+      "layer": 2,
+      "projection": "mlp.down_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "modal64",
+      "tokens": 475,
+      "activation_relative_mse": 0.0014938412577770396,
+      "projected_relative_mse": 0.0014762009758980729
+    },
+    {
+      "layer": 2,
+      "projection": "mlp.down_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "text_order64",
+      "tokens": 475,
+      "activation_relative_mse": 0.0014938412577770396,
+      "projected_relative_mse": 0.0014762009758980729
+    },
+    {
+      "layer": 2,
+      "projection": "mlp.gate_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "per_token",
+      "tokens": 512,
+      "activation_relative_mse": 0.3833004006135144,
+      "projected_relative_mse": 0.002329362521383998
+    },
+    {
+      "layer": 2,
+      "projection": "mlp.gate_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "contiguous64",
+      "tokens": 512,
+      "activation_relative_mse": 0.04132608180508226,
+      "projected_relative_mse": 0.00015916021121687053
+    },
+    {
+      "layer": 2,
+      "projection": "mlp.gate_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "shared64",
+      "tokens": 512,
+      "activation_relative_mse": 0.02194431038306887,
+      "projected_relative_mse": 0.0007728820565109136
+    },
+    {
+      "layer": 2,
+      "projection": "mlp.gate_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "modal64",
+      "tokens": 512,
+      "activation_relative_mse": 0.025237088028624777,
+      "projected_relative_mse": 0.0008130041794416596
+    },
+    {
+      "layer": 2,
+      "projection": "mlp.gate_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "text_order64",
+      "tokens": 512,
+      "activation_relative_mse": 0.026392565943103033,
+      "projected_relative_mse": 0.0007730989009695543
+    },
+    {
+      "layer": 2,
+      "projection": "mlp.gate_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "per_token",
+      "tokens": 475,
+      "activation_relative_mse": 0.22784517011490452,
+      "projected_relative_mse": 0.0030089498804892322
+    },
+    {
+      "layer": 2,
+      "projection": "mlp.gate_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "contiguous64",
+      "tokens": 475,
+      "activation_relative_mse": 0.04411824713146603,
+      "projected_relative_mse": 0.0004162806404221966
+    },
+    {
+      "layer": 2,
+      "projection": "mlp.gate_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "shared64",
+      "tokens": 475,
+      "activation_relative_mse": 0.01962478551562487,
+      "projected_relative_mse": 0.0014305204316097243
+    },
+    {
+      "layer": 2,
+      "projection": "mlp.gate_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "modal64",
+      "tokens": 475,
+      "activation_relative_mse": 0.01989028421320129,
+      "projected_relative_mse": 0.0013636017221207062
+    },
+    {
+      "layer": 2,
+      "projection": "mlp.gate_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "text_order64",
+      "tokens": 475,
+      "activation_relative_mse": 0.01989028421320129,
+      "projected_relative_mse": 0.0013636017221207062
+    },
+    {
+      "layer": 2,
+      "projection": "mlp.up_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "per_token",
+      "tokens": 512,
+      "activation_relative_mse": 0.4061109135237771,
+      "projected_relative_mse": 0.021743566218040696
+    },
+    {
+      "layer": 2,
+      "projection": "mlp.up_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "contiguous64",
+      "tokens": 512,
+      "activation_relative_mse": 0.04117407180823458,
+      "projected_relative_mse": 0.0019261003669445388
+    },
+    {
+      "layer": 2,
+      "projection": "mlp.up_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "shared64",
+      "tokens": 512,
+      "activation_relative_mse": 0.022423822945648354,
+      "projected_relative_mse": 0.002061955865735756
+    },
+    {
+      "layer": 2,
+      "projection": "mlp.up_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "modal64",
+      "tokens": 512,
+      "activation_relative_mse": 0.024744250588368953,
+      "projected_relative_mse": 0.002506137324402868
+    },
+    {
+      "layer": 2,
+      "projection": "mlp.up_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "text_order64",
+      "tokens": 512,
+      "activation_relative_mse": 0.02484669351414455,
+      "projected_relative_mse": 0.001941810858111083
+    },
+    {
+      "layer": 2,
+      "projection": "mlp.up_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "per_token",
+      "tokens": 475,
+      "activation_relative_mse": 0.22137003376939324,
+      "projected_relative_mse": 0.020725081459664965
+    },
+    {
+      "layer": 2,
+      "projection": "mlp.up_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "contiguous64",
+      "tokens": 475,
+      "activation_relative_mse": 0.04397210812418035,
+      "projected_relative_mse": 0.00362639963888291
+    },
+    {
+      "layer": 2,
+      "projection": "mlp.up_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "shared64",
+      "tokens": 475,
+      "activation_relative_mse": 0.01841983395230132,
+      "projected_relative_mse": 0.002962369907606973
+    },
+    {
+      "layer": 2,
+      "projection": "mlp.up_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "modal64",
+      "tokens": 475,
+      "activation_relative_mse": 0.017255724429147523,
+      "projected_relative_mse": 0.002461777403451786
+    },
+    {
+      "layer": 2,
+      "projection": "mlp.up_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "text_order64",
+      "tokens": 475,
+      "activation_relative_mse": 0.017255724429147523,
+      "projected_relative_mse": 0.002461777403451786
+    },
+    {
+      "layer": 2,
+      "projection": "self_attn.k_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "per_token",
+      "tokens": 512,
+      "activation_relative_mse": 0.17236833318334316,
+      "projected_relative_mse": 0.05493210405300096
+    },
+    {
+      "layer": 2,
+      "projection": "self_attn.k_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "contiguous64",
+      "tokens": 512,
+      "activation_relative_mse": 0.03422933883303802,
+      "projected_relative_mse": 0.010200925905443147
+    },
+    {
+      "layer": 2,
+      "projection": "self_attn.k_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "shared64",
+      "tokens": 512,
+      "activation_relative_mse": 0.015212800592677682,
+      "projected_relative_mse": 0.00462351896675361
+    },
+    {
+      "layer": 2,
+      "projection": "self_attn.k_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "modal64",
+      "tokens": 512,
+      "activation_relative_mse": 0.013558318227975437,
+      "projected_relative_mse": 0.005578018944275664
+    },
+    {
+      "layer": 2,
+      "projection": "self_attn.k_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "text_order64",
+      "tokens": 512,
+      "activation_relative_mse": 0.029974186925657606,
+      "projected_relative_mse": 0.007997177214190975
+    },
+    {
+      "layer": 2,
+      "projection": "self_attn.k_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "per_token",
+      "tokens": 475,
+      "activation_relative_mse": 0.24104798737934144,
+      "projected_relative_mse": 0.3151027494108429
+    },
+    {
+      "layer": 2,
+      "projection": "self_attn.k_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "contiguous64",
+      "tokens": 475,
+      "activation_relative_mse": 0.03927385076687943,
+      "projected_relative_mse": 0.03298390814789482
+    },
+    {
+      "layer": 2,
+      "projection": "self_attn.k_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "shared64",
+      "tokens": 475,
+      "activation_relative_mse": 0.021348725631845755,
+      "projected_relative_mse": 0.01979458720015241
+    },
+    {
+      "layer": 2,
+      "projection": "self_attn.k_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "modal64",
+      "tokens": 475,
+      "activation_relative_mse": 0.021746587569225415,
+      "projected_relative_mse": 0.009974745058526382
+    },
+    {
+      "layer": 2,
+      "projection": "self_attn.k_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "text_order64",
+      "tokens": 475,
+      "activation_relative_mse": 0.021746587569225415,
+      "projected_relative_mse": 0.009974745058526382
+    },
+    {
+      "layer": 2,
+      "projection": "self_attn.o_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "per_token",
+      "tokens": 512,
+      "activation_relative_mse": 0.06340071087155746,
+      "projected_relative_mse": 0.03932035356881587
+    },
+    {
+      "layer": 2,
+      "projection": "self_attn.o_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "contiguous64",
+      "tokens": 512,
+      "activation_relative_mse": 0.0153046594603835,
+      "projected_relative_mse": 0.009203796851190448
+    },
+    {
+      "layer": 2,
+      "projection": "self_attn.o_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "shared64",
+      "tokens": 512,
+      "activation_relative_mse": 0.012971580743058316,
+      "projected_relative_mse": 0.007698941464610902
+    },
+    {
+      "layer": 2,
+      "projection": "self_attn.o_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "modal64",
+      "tokens": 512,
+      "activation_relative_mse": 0.013372658514808714,
+      "projected_relative_mse": 0.008442890250562236
+    },
+    {
+      "layer": 2,
+      "projection": "self_attn.o_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "text_order64",
+      "tokens": 512,
+      "activation_relative_mse": 0.016763044066492042,
+      "projected_relative_mse": 0.009753457351440968
+    },
+    {
+      "layer": 2,
+      "projection": "self_attn.o_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "per_token",
+      "tokens": 475,
+      "activation_relative_mse": 0.058568693846065806,
+      "projected_relative_mse": 0.04027074283086641
+    },
+    {
+      "layer": 2,
+      "projection": "self_attn.o_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "contiguous64",
+      "tokens": 475,
+      "activation_relative_mse": 0.017576468292996993,
+      "projected_relative_mse": 0.012436064753351244
+    },
+    {
+      "layer": 2,
+      "projection": "self_attn.o_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "shared64",
+      "tokens": 475,
+      "activation_relative_mse": 0.01668268956297199,
+      "projected_relative_mse": 0.011320506040794622
+    },
+    {
+      "layer": 2,
+      "projection": "self_attn.o_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "modal64",
+      "tokens": 475,
+      "activation_relative_mse": 0.015829389124963317,
+      "projected_relative_mse": 0.010387035121202556
+    },
+    {
+      "layer": 2,
+      "projection": "self_attn.o_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "text_order64",
+      "tokens": 475,
+      "activation_relative_mse": 0.015829389124963317,
+      "projected_relative_mse": 0.010387035121202556
+    },
+    {
+      "layer": 2,
+      "projection": "self_attn.q_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "per_token",
+      "tokens": 512,
+      "activation_relative_mse": 0.17902648816127278,
+      "projected_relative_mse": 0.07964511036296819
+    },
+    {
+      "layer": 2,
+      "projection": "self_attn.q_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "contiguous64",
+      "tokens": 512,
+      "activation_relative_mse": 0.03260379830619856,
+      "projected_relative_mse": 0.01386958772068923
+    },
+    {
+      "layer": 2,
+      "projection": "self_attn.q_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "shared64",
+      "tokens": 512,
+      "activation_relative_mse": 0.015187307208436874,
+      "projected_relative_mse": 0.007533789983797922
+    },
+    {
+      "layer": 2,
+      "projection": "self_attn.q_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "modal64",
+      "tokens": 512,
+      "activation_relative_mse": 0.01343358650012797,
+      "projected_relative_mse": 0.008579578946416241
+    },
+    {
+      "layer": 2,
+      "projection": "self_attn.q_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "text_order64",
+      "tokens": 512,
+      "activation_relative_mse": 0.0236139528274202,
+      "projected_relative_mse": 0.00920172089296269
+    },
+    {
+      "layer": 2,
+      "projection": "self_attn.q_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "per_token",
+      "tokens": 475,
+      "activation_relative_mse": 0.18456985701698933,
+      "projected_relative_mse": 0.10036429273273569
+    },
+    {
+      "layer": 2,
+      "projection": "self_attn.q_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "contiguous64",
+      "tokens": 475,
+      "activation_relative_mse": 0.030861540425532043,
+      "projected_relative_mse": 0.01631708735341786
+    },
+    {
+      "layer": 2,
+      "projection": "self_attn.q_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "shared64",
+      "tokens": 475,
+      "activation_relative_mse": 0.016684499929736564,
+      "projected_relative_mse": 0.011188041549235951
+    },
+    {
+      "layer": 2,
+      "projection": "self_attn.q_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "modal64",
+      "tokens": 475,
+      "activation_relative_mse": 0.014858052232211417,
+      "projected_relative_mse": 0.0073315208218764005
+    },
+    {
+      "layer": 2,
+      "projection": "self_attn.q_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "text_order64",
+      "tokens": 475,
+      "activation_relative_mse": 0.014858052232211417,
+      "projected_relative_mse": 0.0073315208218764005
+    },
+    {
+      "layer": 2,
+      "projection": "self_attn.v_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "per_token",
+      "tokens": 512,
+      "activation_relative_mse": 0.0990214741893441,
+      "projected_relative_mse": 0.0893323185247435
+    },
+    {
+      "layer": 2,
+      "projection": "self_attn.v_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "contiguous64",
+      "tokens": 512,
+      "activation_relative_mse": 0.023459528214671163,
+      "projected_relative_mse": 0.02134061411871778
+    },
+    {
+      "layer": 2,
+      "projection": "self_attn.v_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "shared64",
+      "tokens": 512,
+      "activation_relative_mse": 0.013460378601173143,
+      "projected_relative_mse": 0.010049885754606266
+    },
+    {
+      "layer": 2,
+      "projection": "self_attn.v_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "modal64",
+      "tokens": 512,
+      "activation_relative_mse": 0.01174758078071041,
+      "projected_relative_mse": 0.010324552889842407
+    },
+    {
+      "layer": 2,
+      "projection": "self_attn.v_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "text_order64",
+      "tokens": 512,
+      "activation_relative_mse": 0.02022778290819811,
+      "projected_relative_mse": 0.015624699908946126
+    },
+    {
+      "layer": 2,
+      "projection": "self_attn.v_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "per_token",
+      "tokens": 475,
+      "activation_relative_mse": 0.13734316407620933,
+      "projected_relative_mse": 0.11633108331952875
+    },
+    {
+      "layer": 2,
+      "projection": "self_attn.v_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "contiguous64",
+      "tokens": 475,
+      "activation_relative_mse": 0.025694900060112512,
+      "projected_relative_mse": 0.020010759315238585
+    },
+    {
+      "layer": 2,
+      "projection": "self_attn.v_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "shared64",
+      "tokens": 475,
+      "activation_relative_mse": 0.015146597451527181,
+      "projected_relative_mse": 0.009588427857643663
+    },
+    {
+      "layer": 2,
+      "projection": "self_attn.v_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "modal64",
+      "tokens": 475,
+      "activation_relative_mse": 0.013733061049142604,
+      "projected_relative_mse": 0.007241383521397007
+    },
+    {
+      "layer": 2,
+      "projection": "self_attn.v_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "text_order64",
+      "tokens": 475,
+      "activation_relative_mse": 0.013733061049142604,
+      "projected_relative_mse": 0.007241383521397007
+    },
+    {
+      "layer": 3,
+      "projection": "mlp.down_proj",
+      "input_modality": "image",
+      "scale_branch": "text",
+      "variant": "per_token",
+      "tokens": 512,
+      "activation_relative_mse": 0.1297106823941045,
+      "projected_relative_mse": 0.1406356228556757
+    },
+    {
+      "layer": 3,
+      "projection": "mlp.down_proj",
+      "input_modality": "image",
+      "scale_branch": "text",
+      "variant": "contiguous64",
+      "tokens": 512,
+      "activation_relative_mse": 0.012508308509938136,
+      "projected_relative_mse": 0.015903820842625687
+    },
+    {
+      "layer": 3,
+      "projection": "mlp.down_proj",
+      "input_modality": "image",
+      "scale_branch": "text",
+      "variant": "shared64",
+      "tokens": 512,
+      "activation_relative_mse": 0.023002279819341578,
+      "projected_relative_mse": 0.017614551710303534
+    },
+    {
+      "layer": 3,
+      "projection": "mlp.down_proj",
+      "input_modality": "image",
+      "scale_branch": "text",
+      "variant": "modal64",
+      "tokens": 512,
+      "activation_relative_mse": 0.023002279819341578,
+      "projected_relative_mse": 0.017614551710303534
+    },
+    {
+      "layer": 3,
+      "projection": "mlp.down_proj",
+      "input_modality": "image",
+      "scale_branch": "text",
+      "variant": "text_order64",
+      "tokens": 512,
+      "activation_relative_mse": 0.023002279819341578,
+      "projected_relative_mse": 0.017614551710303534
+    },
+    {
+      "layer": 3,
+      "projection": "mlp.down_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "per_token",
+      "tokens": 475,
+      "activation_relative_mse": 0.0039844248772868684,
+      "projected_relative_mse": 0.0249481756798613
+    },
+    {
+      "layer": 3,
+      "projection": "mlp.down_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "contiguous64",
+      "tokens": 475,
+      "activation_relative_mse": 0.00019114768337509243,
+      "projected_relative_mse": 0.0003630060179154157
+    },
+    {
+      "layer": 3,
+      "projection": "mlp.down_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "shared64",
+      "tokens": 475,
+      "activation_relative_mse": 0.00043993417902320957,
+      "projected_relative_mse": 0.0005791021521576049
+    },
+    {
+      "layer": 3,
+      "projection": "mlp.down_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "modal64",
+      "tokens": 475,
+      "activation_relative_mse": 0.00043993417902320957,
+      "projected_relative_mse": 0.0005791021521576049
+    },
+    {
+      "layer": 3,
+      "projection": "mlp.down_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "text_order64",
+      "tokens": 475,
+      "activation_relative_mse": 0.00043993417902320957,
+      "projected_relative_mse": 0.0005791021521576049
+    },
+    {
+      "layer": 3,
+      "projection": "mlp.gate_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "per_token",
+      "tokens": 512,
+      "activation_relative_mse": 0.2423980743200568,
+      "projected_relative_mse": 0.0024620053458898014
+    },
+    {
+      "layer": 3,
+      "projection": "mlp.gate_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "contiguous64",
+      "tokens": 512,
+      "activation_relative_mse": 0.036549547319539105,
+      "projected_relative_mse": 0.0003177463966831923
+    },
+    {
+      "layer": 3,
+      "projection": "mlp.gate_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "shared64",
+      "tokens": 512,
+      "activation_relative_mse": 0.01613741379992833,
+      "projected_relative_mse": 0.0005262186065666006
+    },
+    {
+      "layer": 3,
+      "projection": "mlp.gate_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "modal64",
+      "tokens": 512,
+      "activation_relative_mse": 0.014781565569493343,
+      "projected_relative_mse": 0.0005366995614572244
+    },
+    {
+      "layer": 3,
+      "projection": "mlp.gate_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "text_order64",
+      "tokens": 512,
+      "activation_relative_mse": 0.0209414172915671,
+      "projected_relative_mse": 0.0005330484791701945
+    },
+    {
+      "layer": 3,
+      "projection": "mlp.gate_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "per_token",
+      "tokens": 475,
+      "activation_relative_mse": 0.2420615185760389,
+      "projected_relative_mse": 0.0028237997982749606
+    },
+    {
+      "layer": 3,
+      "projection": "mlp.gate_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "contiguous64",
+      "tokens": 475,
+      "activation_relative_mse": 0.031928738797208374,
+      "projected_relative_mse": 0.00034857621065099347
+    },
+    {
+      "layer": 3,
+      "projection": "mlp.gate_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "shared64",
+      "tokens": 475,
+      "activation_relative_mse": 0.017211526457054174,
+      "projected_relative_mse": 0.0006172274327842874
+    },
+    {
+      "layer": 3,
+      "projection": "mlp.gate_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "modal64",
+      "tokens": 475,
+      "activation_relative_mse": 0.016828881452087673,
+      "projected_relative_mse": 0.0005584929154582348
+    },
+    {
+      "layer": 3,
+      "projection": "mlp.gate_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "text_order64",
+      "tokens": 475,
+      "activation_relative_mse": 0.016828881452087673,
+      "projected_relative_mse": 0.0005584929154582348
+    },
+    {
+      "layer": 3,
+      "projection": "mlp.up_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "per_token",
+      "tokens": 512,
+      "activation_relative_mse": 0.23404630831233003,
+      "projected_relative_mse": 0.0282515497425159
+    },
+    {
+      "layer": 3,
+      "projection": "mlp.up_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "contiguous64",
+      "tokens": 512,
+      "activation_relative_mse": 0.03010121092470119,
+      "projected_relative_mse": 0.003554616214052817
+    },
+    {
+      "layer": 3,
+      "projection": "mlp.up_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "shared64",
+      "tokens": 512,
+      "activation_relative_mse": 0.016303665053503818,
+      "projected_relative_mse": 0.0026107974411943013
+    },
+    {
+      "layer": 3,
+      "projection": "mlp.up_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "modal64",
+      "tokens": 512,
+      "activation_relative_mse": 0.015351393431632448,
+      "projected_relative_mse": 0.00258741912971393
+    },
+    {
+      "layer": 3,
+      "projection": "mlp.up_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "text_order64",
+      "tokens": 512,
+      "activation_relative_mse": 0.018149627675864265,
+      "projected_relative_mse": 0.002758288667859223
+    },
+    {
+      "layer": 3,
+      "projection": "mlp.up_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "per_token",
+      "tokens": 475,
+      "activation_relative_mse": 0.2274053561970305,
+      "projected_relative_mse": 0.026034681004818636
+    },
+    {
+      "layer": 3,
+      "projection": "mlp.up_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "contiguous64",
+      "tokens": 475,
+      "activation_relative_mse": 0.027636387798296008,
+      "projected_relative_mse": 0.00315324634777626
+    },
+    {
+      "layer": 3,
+      "projection": "mlp.up_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "shared64",
+      "tokens": 475,
+      "activation_relative_mse": 0.0168125743613195,
+      "projected_relative_mse": 0.0025034748254179353
+    },
+    {
+      "layer": 3,
+      "projection": "mlp.up_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "modal64",
+      "tokens": 475,
+      "activation_relative_mse": 0.016836565726300004,
+      "projected_relative_mse": 0.002354619011331758
+    },
+    {
+      "layer": 3,
+      "projection": "mlp.up_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "text_order64",
+      "tokens": 475,
+      "activation_relative_mse": 0.016836565726300004,
+      "projected_relative_mse": 0.002354619011331758
+    },
+    {
+      "layer": 3,
+      "projection": "self_attn.k_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "per_token",
+      "tokens": 512,
+      "activation_relative_mse": 0.10139454507234327,
+      "projected_relative_mse": 0.12062169202512645
+    },
+    {
+      "layer": 3,
+      "projection": "self_attn.k_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "contiguous64",
+      "tokens": 512,
+      "activation_relative_mse": 0.0274847676595234,
+      "projected_relative_mse": 0.02577497051781059
+    },
+    {
+      "layer": 3,
+      "projection": "self_attn.k_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "shared64",
+      "tokens": 512,
+      "activation_relative_mse": 0.01650388560607596,
+      "projected_relative_mse": 0.010628045522203011
+    },
+    {
+      "layer": 3,
+      "projection": "self_attn.k_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "modal64",
+      "tokens": 512,
+      "activation_relative_mse": 0.022237864413479403,
+      "projected_relative_mse": 0.01924724282116907
+    },
+    {
+      "layer": 3,
+      "projection": "self_attn.k_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "text_order64",
+      "tokens": 512,
+      "activation_relative_mse": 0.028165793812276897,
+      "projected_relative_mse": 0.026286977103663442
+    },
+    {
+      "layer": 3,
+      "projection": "self_attn.k_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "per_token",
+      "tokens": 475,
+      "activation_relative_mse": 0.179296030894347,
+      "projected_relative_mse": 0.46055259227710055
+    },
+    {
+      "layer": 3,
+      "projection": "self_attn.k_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "contiguous64",
+      "tokens": 475,
+      "activation_relative_mse": 0.0413957223606882,
+      "projected_relative_mse": 0.09179968419660288
+    },
+    {
+      "layer": 3,
+      "projection": "self_attn.k_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "shared64",
+      "tokens": 475,
+      "activation_relative_mse": 0.016387718529939903,
+      "projected_relative_mse": 0.013900646974545095
+    },
+    {
+      "layer": 3,
+      "projection": "self_attn.k_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "modal64",
+      "tokens": 475,
+      "activation_relative_mse": 0.016830734623183033,
+      "projected_relative_mse": 0.006224959831091871
+    },
+    {
+      "layer": 3,
+      "projection": "self_attn.k_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "text_order64",
+      "tokens": 475,
+      "activation_relative_mse": 0.016830734623183033,
+      "projected_relative_mse": 0.006224959831091871
+    },
+    {
+      "layer": 3,
+      "projection": "self_attn.o_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "per_token",
+      "tokens": 512,
+      "activation_relative_mse": 0.09863001514430106,
+      "projected_relative_mse": 0.07347615943471245
+    },
+    {
+      "layer": 3,
+      "projection": "self_attn.o_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "contiguous64",
+      "tokens": 512,
+      "activation_relative_mse": 0.019478995208478397,
+      "projected_relative_mse": 0.014313198859920766
+    },
+    {
+      "layer": 3,
+      "projection": "self_attn.o_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "shared64",
+      "tokens": 512,
+      "activation_relative_mse": 0.02647555343573533,
+      "projected_relative_mse": 0.019409068922155766
+    },
+    {
+      "layer": 3,
+      "projection": "self_attn.o_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "modal64",
+      "tokens": 512,
+      "activation_relative_mse": 0.026301556907292006,
+      "projected_relative_mse": 0.020154696655426053
+    },
+    {
+      "layer": 3,
+      "projection": "self_attn.o_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "text_order64",
+      "tokens": 512,
+      "activation_relative_mse": 0.02620222340552476,
+      "projected_relative_mse": 0.019038596440779425
+    },
+    {
+      "layer": 3,
+      "projection": "self_attn.o_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "per_token",
+      "tokens": 475,
+      "activation_relative_mse": 0.08170390010469342,
+      "projected_relative_mse": 0.06071862108203416
+    },
+    {
+      "layer": 3,
+      "projection": "self_attn.o_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "contiguous64",
+      "tokens": 475,
+      "activation_relative_mse": 0.01868280009572637,
+      "projected_relative_mse": 0.01410580422643577
+    },
+    {
+      "layer": 3,
+      "projection": "self_attn.o_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "shared64",
+      "tokens": 475,
+      "activation_relative_mse": 0.026057042043023955,
+      "projected_relative_mse": 0.01930554650379733
+    },
+    {
+      "layer": 3,
+      "projection": "self_attn.o_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "modal64",
+      "tokens": 475,
+      "activation_relative_mse": 0.02646451236719748,
+      "projected_relative_mse": 0.019363365569661464
+    },
+    {
+      "layer": 3,
+      "projection": "self_attn.o_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "text_order64",
+      "tokens": 475,
+      "activation_relative_mse": 0.02646451236719748,
+      "projected_relative_mse": 0.019363365569661464
+    },
+    {
+      "layer": 3,
+      "projection": "self_attn.q_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "per_token",
+      "tokens": 512,
+      "activation_relative_mse": 0.3115441815226753,
+      "projected_relative_mse": 0.2972467514849782
+    },
+    {
+      "layer": 3,
+      "projection": "self_attn.q_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "contiguous64",
+      "tokens": 512,
+      "activation_relative_mse": 0.04214601409347963,
+      "projected_relative_mse": 0.03358487301424137
+    },
+    {
+      "layer": 3,
+      "projection": "self_attn.q_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "shared64",
+      "tokens": 512,
+      "activation_relative_mse": 0.023499103419321776,
+      "projected_relative_mse": 0.015463958801188074
+    },
+    {
+      "layer": 3,
+      "projection": "self_attn.q_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "modal64",
+      "tokens": 512,
+      "activation_relative_mse": 0.028501124147065213,
+      "projected_relative_mse": 0.025417713113739627
+    },
+    {
+      "layer": 3,
+      "projection": "self_attn.q_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "text_order64",
+      "tokens": 512,
+      "activation_relative_mse": 0.04069622391058412,
+      "projected_relative_mse": 0.03384230666994909
+    },
+    {
+      "layer": 3,
+      "projection": "self_attn.q_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "per_token",
+      "tokens": 475,
+      "activation_relative_mse": 0.3283539204826229,
+      "projected_relative_mse": 0.45571406809214365
+    },
+    {
+      "layer": 3,
+      "projection": "self_attn.q_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "contiguous64",
+      "tokens": 475,
+      "activation_relative_mse": 0.0396865494660415,
+      "projected_relative_mse": 0.05356455510866308
+    },
+    {
+      "layer": 3,
+      "projection": "self_attn.q_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "shared64",
+      "tokens": 475,
+      "activation_relative_mse": 0.022660009355173413,
+      "projected_relative_mse": 0.019576149919699533
+    },
+    {
+      "layer": 3,
+      "projection": "self_attn.q_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "modal64",
+      "tokens": 475,
+      "activation_relative_mse": 0.023704885784725013,
+      "projected_relative_mse": 0.015606586061713012
+    },
+    {
+      "layer": 3,
+      "projection": "self_attn.q_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "text_order64",
+      "tokens": 475,
+      "activation_relative_mse": 0.023704885784725013,
+      "projected_relative_mse": 0.015606586061713012
+    },
+    {
+      "layer": 3,
+      "projection": "self_attn.v_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "per_token",
+      "tokens": 512,
+      "activation_relative_mse": 0.15568259327251197,
+      "projected_relative_mse": 0.11847183776463154
+    },
+    {
+      "layer": 3,
+      "projection": "self_attn.v_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "contiguous64",
+      "tokens": 512,
+      "activation_relative_mse": 0.02263109530081632,
+      "projected_relative_mse": 0.016797635504519886
+    },
+    {
+      "layer": 3,
+      "projection": "self_attn.v_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "shared64",
+      "tokens": 512,
+      "activation_relative_mse": 0.015489716773190013,
+      "projected_relative_mse": 0.008202662092368822
+    },
+    {
+      "layer": 3,
+      "projection": "self_attn.v_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "modal64",
+      "tokens": 512,
+      "activation_relative_mse": 0.014250275210376884,
+      "projected_relative_mse": 0.010446960734873804
+    },
+    {
+      "layer": 3,
+      "projection": "self_attn.v_proj",
+      "input_modality": "image",
+      "scale_branch": "image",
+      "variant": "text_order64",
+      "tokens": 512,
+      "activation_relative_mse": 0.02132146536007332,
+      "projected_relative_mse": 0.01688582357113757
+    },
+    {
+      "layer": 3,
+      "projection": "self_attn.v_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "per_token",
+      "tokens": 475,
+      "activation_relative_mse": 0.25064854746542964,
+      "projected_relative_mse": 0.5478146793897075
+    },
+    {
+      "layer": 3,
+      "projection": "self_attn.v_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "contiguous64",
+      "tokens": 475,
+      "activation_relative_mse": 0.0411468257420646,
+      "projected_relative_mse": 0.07998781867937502
+    },
+    {
+      "layer": 3,
+      "projection": "self_attn.v_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "shared64",
+      "tokens": 475,
+      "activation_relative_mse": 0.02205960760702897,
+      "projected_relative_mse": 0.020329405435774398
+    },
+    {
+      "layer": 3,
+      "projection": "self_attn.v_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "modal64",
+      "tokens": 475,
+      "activation_relative_mse": 0.021854871376732244,
+      "projected_relative_mse": 0.008695307488879379
+    },
+    {
+      "layer": 3,
+      "projection": "self_attn.v_proj",
+      "input_modality": "text",
+      "scale_branch": "text",
+      "variant": "text_order64",
+      "tokens": 475,
+      "activation_relative_mse": 0.021854871376732244,
+      "projected_relative_mse": 0.008695307488879379
+    }
+  ]
+}

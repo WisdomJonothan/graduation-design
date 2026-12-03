@@ -1,0 +1,48 @@
+{
+  "a6_bias0": {
+    "score": 42.08333333333334,
+    "positive_scores": 44,
+    "eos": 77,
+    "at_cap": 19,
+    "median_length": 5.0
+  },
+  "a6_bias2": {
+    "score": 54.0625,
+    "positive_scores": 56,
+    "eos": 93,
+    "at_cap": 3,
+    "median_length": 4.0
+  },
+  "bf16_bias0": {
+    "score": 73.4375,
+    "positive_scores": 74,
+    "eos": 96,
+    "at_cap": 0,
+    "median_length": 3.5
+  },
+  "bf16_bias2": {
+    "score": 70.10416666666667,
+    "positive_scores": 71,
+    "eos": 96,
+    "at_cap": 0,
+    "median_length": 3.0
+  },
+  "a6_paired": {
+    "gain": 11.979166666666668,
+    "improved": 13,
+    "worsened": 1,
+    "within_batch_bootstrap95": [
+      5.208333333333334,
+      19.270833333333336
+    ]
+  },
+  "bf16_paired": {
+    "gain": -3.3333333333333335,
+    "improved": 0,
+    "worsened": 4,
+    "within_batch_bootstrap95": [
+      -7.083333333333333,
+      -0.625
+    ]
+  }
+}

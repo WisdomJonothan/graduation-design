@@ -1,0 +1,60 @@
+{
+  "scores": {
+    "calA8-group64": {
+      "score": 51.953125,
+      "failures": 0
+    },
+    "calA8-shared": {
+      "score": 59.609374999999986,
+      "failures": 0
+    },
+    "calA8-modal": {
+      "score": 64.375,
+      "failures": 0
+    }
+  },
+  "comparisons": {
+    "calA8-shared vs calA8-group64": {
+      "gain_pp": 7.656250000000001,
+      "wins": 21,
+      "losses": 9,
+      "paired_bootstrap_95ci_pp": [
+        0.46875000000000044,
+        14.921874999999998
+      ],
+      "bonferroni_three_comparisons_ci_pp": [
+        -1.0423177083333337,
+        16.484375
+      ]
+    },
+    "calA8-modal vs calA8-group64": {
+      "gain_pp": 12.421875,
+      "wins": 29,
+      "losses": 8,
+      "paired_bootstrap_95ci_pp": [
+        4.609375,
+        20.15625
+      ],
+      "bonferroni_three_comparisons_ci_pp": [
+        2.890625,
+        21.875
+      ]
+    },
+    "calA8-modal vs calA8-shared": {
+      "gain_pp": 4.765625,
+      "wins": 19,
+      "losses": 11,
+      "paired_bootstrap_95ci_pp": [
+        -1.7968750000000002,
+        11.40625
+      ],
+      "bonferroni_three_comparisons_ci_pp": [
+        -3.2031249999999996,
+        12.812499999999998
+      ]
+    }
+  },
+  "questions": 128,
+  "bootstrap_replicates": 20000,
+  "scope": "One question per held-out image; fixed scale grouping size, model weights, existing CMC and evaluation protocol."
+}

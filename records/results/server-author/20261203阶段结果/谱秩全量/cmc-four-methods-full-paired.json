@@ -1,0 +1,325 @@
+{
+  "scope": "Exploratory four-method full comparison; spectral was added after its pilot. The original fitted-vs-uniform registered comparison remains separately archived.",
+  "cmc_bf16_bytes_each": 262545408,
+  "dynamic_scales_per_token_each": 13104,
+  "bootstrap": {
+    "seed": 2,
+    "draws": 20000,
+    "unit": "image",
+    "intervals": "percentile; separate task families of six contrasts"
+  },
+  "tasks": {
+    "textvqa": {
+      "n": 5000,
+      "images": 3166,
+      "scores": {
+        "uniform05": 59.852,
+        "fitted": 61.06399999999999,
+        "shuffled": 60.150000000000006,
+        "spectral": 60.758
+      },
+      "paired": {
+        "uniform05 minus fitted": {
+          "gain_pp": -1.212,
+          "wins": 554,
+          "losses": 618,
+          "image_bootstrap_95ci_pp": [
+            -2.350385710856823,
+            -0.09203859158251765
+          ],
+          "six_comparison_bonferroni_99_1667ci_pp": [
+            -2.7743947366999104,
+            0.2847651271753684
+          ]
+        },
+        "uniform05 minus shuffled": {
+          "gain_pp": -0.29799999999999993,
+          "wins": 547,
+          "losses": 570,
+          "image_bootstrap_95ci_pp": [
+            -1.4291543713093273,
+            0.8500571516100905
+          ],
+          "six_comparison_bonferroni_99_1667ci_pp": [
+            -1.8629936196506345,
+            1.2461022594841993
+          ]
+        },
+        "uniform05 minus spectral": {
+          "gain_pp": -0.906,
+          "wins": 532,
+          "losses": 600,
+          "image_bootstrap_95ci_pp": [
+            -2.0521094502889077,
+            0.25263629538650484
+          ],
+          "six_comparison_bonferroni_99_1667ci_pp": [
+            -2.471643217933801,
+            0.638496476364562
+          ]
+        },
+        "fitted minus shuffled": {
+          "gain_pp": 0.9139999999999997,
+          "wins": 575,
+          "losses": 528,
+          "image_bootstrap_95ci_pp": [
+            -0.20737300226596314,
+            2.0335617284769243
+          ],
+          "six_comparison_bonferroni_99_1667ci_pp": [
+            -0.6029494753827302,
+            2.430031837015957
+          ]
+        },
+        "fitted minus spectral": {
+          "gain_pp": 0.30600000000000005,
+          "wins": 556,
+          "losses": 539,
+          "image_bootstrap_95ci_pp": [
+            -0.8135343986402122,
+            1.451173032144558
+          ],
+          "six_comparison_bonferroni_99_1667ci_pp": [
+            -1.200714771671313,
+            1.8500337319300724
+          ]
+        },
+        "shuffled minus spectral": {
+          "gain_pp": -0.608,
+          "wins": 531,
+          "losses": 569,
+          "image_bootstrap_95ci_pp": [
+            -1.7611042635658913,
+            0.5383604657302065
+          ],
+          "six_comparison_bonferroni_99_1667ci_pp": [
+            -2.1825483830432417,
+            0.9246522041816868
+          ]
+        }
+      },
+      "matched_protocols": [
+        {
+          "method": "group64-modal",
+          "dataset": "textvqa",
+          "mode": "W4A4 simulated",
+          "scales_per_token": 13104,
+          "smoothing_sha256": "7ba53f1ef4f3c5d0aa110c1a8099013eee114a3caf1c64613babdde8c973d638",
+          "mapping_sha256": "bfb7e957e77d7289ac10be18878dd0dac8a50ba5e6ddf66e27c6d9ac75148621",
+          "cmc": "/homeC/wujiaheng/masquant-repro/results/w4a8-work/cmc-rank02.pt",
+          "rank_ratio": 0.05,
+          "cmc_bf16_bytes": 262545408,
+          "dtype": "torch.bfloat16",
+          "eos_bias": 0,
+          "max_new_tokens": 128
+        },
+        {
+          "method": "group64-modal",
+          "dataset": "textvqa",
+          "mode": "W4A4 simulated",
+          "scales_per_token": 13104,
+          "smoothing_sha256": "7ba53f1ef4f3c5d0aa110c1a8099013eee114a3caf1c64613babdde8c973d638",
+          "mapping_sha256": "bfb7e957e77d7289ac10be18878dd0dac8a50ba5e6ddf66e27c6d9ac75148621",
+          "cmc": "/homeC/wujiaheng/masquant-repro/results/w4a8-work/cmc-rank02.pt",
+          "rank_ratio": 0.05,
+          "cmc_bf16_bytes": 262545408,
+          "dtype": "torch.bfloat16",
+          "eos_bias": 0,
+          "max_new_tokens": 128
+        },
+        {
+          "method": "group64-modal",
+          "dataset": "textvqa",
+          "mode": "W4A4 simulated",
+          "scales_per_token": 13104,
+          "smoothing_sha256": "7ba53f1ef4f3c5d0aa110c1a8099013eee114a3caf1c64613babdde8c973d638",
+          "mapping_sha256": "bfb7e957e77d7289ac10be18878dd0dac8a50ba5e6ddf66e27c6d9ac75148621",
+          "cmc": "/homeC/wujiaheng/masquant-repro/results/w4a8-work/cmc-rank02.pt",
+          "rank_ratio": 0.05,
+          "cmc_bf16_bytes": 262545408,
+          "dtype": "torch.bfloat16",
+          "eos_bias": 0,
+          "max_new_tokens": 128
+        },
+        {
+          "method": "group64-modal",
+          "dataset": "textvqa",
+          "mode": "W4A4 simulated",
+          "scales_per_token": 13104,
+          "smoothing_sha256": "7ba53f1ef4f3c5d0aa110c1a8099013eee114a3caf1c64613babdde8c973d638",
+          "mapping_sha256": "bfb7e957e77d7289ac10be18878dd0dac8a50ba5e6ddf66e27c6d9ac75148621",
+          "cmc": "/homeC/wujiaheng/masquant-repro/results/w4a8-work/cmc-rank02.pt",
+          "rank_ratio": 0.05,
+          "cmc_bf16_bytes": 262545408,
+          "dtype": "torch.bfloat16",
+          "eos_bias": 0,
+          "max_new_tokens": 128
+        }
+      ]
+    },
+    "ocrbench": {
+      "n": 1000,
+      "images": 930,
+      "scores": {
+        "uniform05": 63.9,
+        "fitted": 66.10000000000001,
+        "shuffled": 66.60000000000001,
+        "spectral": 66.7
+      },
+      "paired": {
+        "uniform05 minus fitted": {
+          "gain_pp": -2.1999999999999997,
+          "wins": 64,
+          "losses": 86,
+          "image_bootstrap_95ci_pp": [
+            -4.522613065326633,
+            0.18999287749287233
+          ],
+          "six_comparison_bonferroni_99_1667ci_pp": [
+            -5.351360518461024,
+            0.9127789046653144
+          ]
+        },
+        "uniform05 minus shuffled": {
+          "gain_pp": -2.7,
+          "wins": 56,
+          "losses": 83,
+          "image_bootstrap_95ci_pp": [
+            -4.926144070821732,
+            -0.40280960688603007
+          ],
+          "six_comparison_bonferroni_99_1667ci_pp": [
+            -5.703986595290943,
+            0.36199601346353244
+          ]
+        },
+        "uniform05 minus spectral": {
+          "gain_pp": -2.8000000000000003,
+          "wins": 64,
+          "losses": 92,
+          "image_bootstrap_95ci_pp": [
+            -5.182926829268292,
+            -0.4020100502512563
+          ],
+          "six_comparison_bonferroni_99_1667ci_pp": [
+            -5.966598807735572,
+            0.4911591355599214
+          ]
+        },
+        "fitted minus shuffled": {
+          "gain_pp": -0.5,
+          "wins": 70,
+          "losses": 75,
+          "image_bootstrap_95ci_pp": [
+            -2.840409770454963,
+            1.84430958385876
+          ],
+          "six_comparison_bonferroni_99_1667ci_pp": [
+            -3.6450519175623204,
+            2.712768126888222
+          ]
+        },
+        "fitted minus spectral": {
+          "gain_pp": -0.6,
+          "wins": 76,
+          "losses": 82,
+          "image_bootstrap_95ci_pp": [
+            -3.009027081243731,
+            1.8182277782884415
+          ],
+          "six_comparison_bonferroni_99_1667ci_pp": [
+            -3.865551256057302,
+            2.68389662027833
+          ]
+        },
+        "shuffled minus spectral": {
+          "gain_pp": -0.1,
+          "wins": 70,
+          "losses": 71,
+          "image_bootstrap_95ci_pp": [
+            -2.380952380952381,
+            2.200023923444974
+          ],
+          "six_comparison_bonferroni_99_1667ci_pp": [
+            -3.1281209115996393,
+            2.9830678139666804
+          ]
+        }
+      },
+      "matched_protocols": [
+        {
+          "method": "group64-modal",
+          "dataset": "ocrbench",
+          "mode": "W4A4 simulated",
+          "scales_per_token": 13104,
+          "smoothing_sha256": "7ba53f1ef4f3c5d0aa110c1a8099013eee114a3caf1c64613babdde8c973d638",
+          "mapping_sha256": "bfb7e957e77d7289ac10be18878dd0dac8a50ba5e6ddf66e27c6d9ac75148621",
+          "cmc": "/homeC/wujiaheng/masquant-repro/results/w4a8-work/cmc-rank02.pt",
+          "rank_ratio": 0.05,
+          "cmc_bf16_bytes": 262545408,
+          "dtype": "torch.bfloat16",
+          "eos_bias": 0,
+          "max_new_tokens": 128
+        }
+      ]
+    }
+  },
+  "sources": {
+    "/homeB/wujiaheng/masquant-budget-20261202/rank05-full-text-part0/done.json": "71d0d3dcb9df8805e9e1cda40fa068d2f604766f30366c6d7f461b4d0e025c65",
+    "/homeB/wujiaheng/masquant-budget-20261202/rank05-full-text-part0/samples.json": "a88c43742e89675af998f4019e01afd7ea005545e7f1f11954c07a21d84d9086",
+    "/homeB/wujiaheng/masquant-budget-20261202/rank05-full-text-part0/per_question_scores.jsonl": "9a5092e0a96a77808f56b50625b20bd5fa3af77dee64a1b852222b3ad0648637",
+    "/homeB/wujiaheng/masquant-budget-20261202/rank05-full-text-part1/done.json": "0a7e72cfeb3c065661cf11a83eafc9f7c49ee05b09683103689c4d27a5fb5d70",
+    "/homeB/wujiaheng/masquant-budget-20261202/rank05-full-text-part1/samples.json": "575b2775020e339aeec521048cfaef1d4e5ebc3f5ada7f648e00121d50ce6ffb",
+    "/homeB/wujiaheng/masquant-budget-20261202/rank05-full-text-part1/per_question_scores.jsonl": "00785eecdf217653cda8e16b4c0cfa1ac19e17b999595ba40c6e8a17e516d1b4",
+    "/homeB/wujiaheng/masquant-budget-20261202/rank05-full-text-part2/done.json": "a1ee8d585725ed01bba94780be53a9e98b7dd5b0d34aff9553707c27937825fe",
+    "/homeB/wujiaheng/masquant-budget-20261202/rank05-full-text-part2/samples.json": "3ee49dfb58cd1f4d565aad0b91ca002c60aaf548f6e0ab28d299b78fe96893bb",
+    "/homeB/wujiaheng/masquant-budget-20261202/rank05-full-text-part2/per_question_scores.jsonl": "1501da69e4ab8491c6a2b599ff1205ce780b67b1d18fc124e8833a43fd48709e",
+    "/homeB/wujiaheng/masquant-budget-20261202/rank05-full-text-part3/done.json": "365c99c0359e2bc3c815cefee66ef481c2a8748f74b313882d96c91d722cae87",
+    "/homeB/wujiaheng/masquant-budget-20261202/rank05-full-text-part3/samples.json": "b58126c547cf05532c39d0dc18287b83c61ac9aaf86b8e4efd072e707bc80492",
+    "/homeB/wujiaheng/masquant-budget-20261202/rank05-full-text-part3/per_question_scores.jsonl": "778c62ebbf28b67af923c262b5dc162dc46aa1a9c7b8576f8d00b355082d387e",
+    "/homeB/wujiaheng/masquant-budget-20261202/adaptive-full-text-part0/done.json": "1b0653ff5c819fb3fb4f06fb9926822211c310e11dae4d751e5bb06aa73fba38",
+    "/homeB/wujiaheng/masquant-budget-20261202/adaptive-full-text-part0/samples.json": "118f81c3416d344975cdc949a7545e6827594f884916d6df31f2246fe52b83f1",
+    "/homeB/wujiaheng/masquant-budget-20261202/adaptive-full-text-part0/per_question_scores.jsonl": "be2029fdf8c666ef0fe6e76f10e5c5f5fcbf397e4e2fb21c0e45c433e8a9b5d3",
+    "/homeB/wujiaheng/masquant-budget-20261202/adaptive-full-text-part1/done.json": "7d07cb49f1a5570366bb0d9d2cdb089f90325dd31eb0d6041dd0aae9823745e8",
+    "/homeB/wujiaheng/masquant-budget-20261202/adaptive-full-text-part1/samples.json": "395f3287fd2362f061f9e86f28468c2a938c1d9823bfc22ba7fb623ed60266f8",
+    "/homeB/wujiaheng/masquant-budget-20261202/adaptive-full-text-part1/per_question_scores.jsonl": "4ec7a5c584eac64bf9650dfb3d8571b26382d9433d50a365477cd1bd7e660b98",
+    "/homeB/wujiaheng/masquant-budget-20261202/adaptive-full-text-part2/done.json": "f05e0af1c099bed13cfee1fb4886eb62a3b3a8b9c89107457bc4c9a038b1ac9d",
+    "/homeB/wujiaheng/masquant-budget-20261202/adaptive-full-text-part2/samples.json": "db41483d6a2a3874dfe6d202a507ad44231a053a9f189a4bfeefdeab8e6c9178",
+    "/homeB/wujiaheng/masquant-budget-20261202/adaptive-full-text-part2/per_question_scores.jsonl": "9d9ee4240211dea318c0164d3122a5814e5855118e5f6537ac4348fb83348106",
+    "/homeB/wujiaheng/masquant-budget-20261202/adaptive-full-text-part3/done.json": "a614454f4faeeaaf5f901fd750cee8d36960d16ade070221728c95cf99818753",
+    "/homeB/wujiaheng/masquant-budget-20261202/adaptive-full-text-part3/samples.json": "1e1bbc22d4471b65d545d1df76d013c8444380d116a7559e51919176d7a856f2",
+    "/homeB/wujiaheng/masquant-budget-20261202/adaptive-full-text-part3/per_question_scores.jsonl": "22d17f8d94f0d4d71f64df807e2c9d5ebf0e962ce9cbf0a71aecb7a3159b5cef",
+    "/homeB/wujiaheng/masquant-budget-20261202/shuffle-full-text-part0/done.json": "f2a8c134eccaf15ee5873aded7bba16a7c128dcfe269e7ef714f6fed5ee398b4",
+    "/homeB/wujiaheng/masquant-budget-20261202/shuffle-full-text-part0/samples.json": "7fb3c15a8027979454f091e02559f7626cf39b7160f695c94763055aece24c83",
+    "/homeB/wujiaheng/masquant-budget-20261202/shuffle-full-text-part0/per_question_scores.jsonl": "9ed831fa687bed04a0c257dec8b7a5d49e79562418950f9068759c3760ffb9ca",
+    "/homeB/wujiaheng/masquant-budget-20261202/shuffle-full-text-part1/done.json": "de52a8a3014d16799c007c62fce6ceb73311214729808b6a5526f6382921b07b",
+    "/homeB/wujiaheng/masquant-budget-20261202/shuffle-full-text-part1/samples.json": "ac2621be0aec0d245a2365a1b8abbbd758cdc36bc7cf786b9f5b897621af58e3",
+    "/homeB/wujiaheng/masquant-budget-20261202/shuffle-full-text-part1/per_question_scores.jsonl": "b7fdb716822b536f5a6aeef63311ae53aa6fec388d6df5c1a0feefc6ef91c416",
+    "/homeB/wujiaheng/masquant-budget-20261202/shuffle-full-text-part2/done.json": "794a0e04a69698ae76daa6b20bbea4116b3a22bb0d2ecf5fd77cd57559c8af24",
+    "/homeB/wujiaheng/masquant-budget-20261202/shuffle-full-text-part2/samples.json": "7348c2a55f816e1d7615bf0ee1e17ac7e0cf17af914040fac8d96ea068ab2c2d",
+    "/homeB/wujiaheng/masquant-budget-20261202/shuffle-full-text-part2/per_question_scores.jsonl": "699c639c909ba3c23ab260494bff512a8af2dc61b3413b2340356fda5fd4425b",
+    "/homeB/wujiaheng/masquant-budget-20261202/shuffle-full-text-part3/done.json": "cec76455c5398c7549b6d126ac4ad018a93716b568b5ca63e814c709c6bd809f",
+    "/homeB/wujiaheng/masquant-budget-20261202/shuffle-full-text-part3/samples.json": "226d27e2288bfcb90bbf684a98b61a3336869329d95c8387bf275b60a752d79f",
+    "/homeB/wujiaheng/masquant-budget-20261202/shuffle-full-text-part3/per_question_scores.jsonl": "c0437f3adef316d7bdd6fd4d02833078d3b2c5e59fa2ef5130d3fdc06a5a9f7b",
+    "/homeB/wujiaheng/masquant-budget-20261202/spectral-full-text-part0/done.json": "8708d70b97611877f4fde29978e691e2f24fe65f2bec1a9eb33de75f0bb196d6",
+    "/homeB/wujiaheng/masquant-budget-20261202/spectral-full-text-part0/samples.json": "a29635fcebc3208c80872cb654943749a881460855f1911d41d640ccbeb8f9b7",
+    "/homeB/wujiaheng/masquant-budget-20261202/spectral-full-text-part0/per_question_scores.jsonl": "407b6c678c24adee7b70478e5d673d021d9c883c3e6bd2f14fb070a353dc33d5",
+    "/homeB/wujiaheng/masquant-budget-20261202/spectral-full-text-part1/done.json": "c77558c37095f90432e63555047f100c05015db7aed0129f3bb076794f89307b",
+    "/homeB/wujiaheng/masquant-budget-20261202/spectral-full-text-part1/samples.json": "3d93d8a3a9a3d24ccaa640d7348f6492eb119893c91e73dbea6d3861d5b02938",
+    "/homeB/wujiaheng/masquant-budget-20261202/spectral-full-text-part1/per_question_scores.jsonl": "980efdeb8afd63b9f2e7b17ff6493ac06f08b38367711cdf604f75da156c83c4",
+    "/homeB/wujiaheng/masquant-budget-20261202/spectral-full-text-part2/done.json": "0d5476958c5a50e5281dbb4925a654130db38abd56d73978747ac4533e321ae5",
+    "/homeB/wujiaheng/masquant-budget-20261202/spectral-full-text-part2/samples.json": "24dcdf63d5ce86a22762a3c59fc84c9b00e3e3b4b9d9a58c23b5f4210325320c",
+    "/homeB/wujiaheng/masquant-budget-20261202/spectral-full-text-part2/per_question_scores.jsonl": "081354a69d0a2fa9d0c72be2b2829dcb54a8394941d042d7617c01c9e0f77cc5",
+    "/homeB/wujiaheng/masquant-budget-20261202/spectral-full-text-part3/done.json": "9d07f8c25abb27fe695c0c3431d68585078b953b253c31d63106709d38e99adb",
+    "/homeB/wujiaheng/masquant-budget-20261202/spectral-full-text-part3/samples.json": "a7d3fe7df274b54ed28487f0233c6792264f039043b4cc9d37b67b78d24e45d9",
+    "/homeB/wujiaheng/masquant-budget-20261202/spectral-full-text-part3/per_question_scores.jsonl": "21420d86eb967b016e71e7138647b9a40c8a1b952fd3a5b1ffb2dfd335b6edc1",
+    "/homeB/wujiaheng/masquant-budget-20261202/rank05-full-ocrbench/done.json": "892a9abd61fff63f455f847dd6f11aede971b07925e70117512ad74ac5295f00",
+    "/homeB/wujiaheng/masquant-budget-20261202/rank05-full-ocrbench/samples.json": "aaa5899335451abd6011b38e67f62523f536503176ef8dd5a688bff7e7722b26",
+    "/homeB/wujiaheng/masquant-budget-20261202/adaptive-full-ocrbench/done.json": "06ea20580f2e582a02a0aa7f3d965335851a29cfb1c0a1cf25c3677f41f66c97",
+    "/homeB/wujiaheng/masquant-budget-20261202/adaptive-full-ocrbench/samples.json": "be8ee8e8654901be698bafe347ef6600c1207de2e7e058b601c95febfc69c027",
+    "/homeB/wujiaheng/masquant-budget-20261202/shuffle-full-ocrbench/done.json": "94e9aa5ac939db61355d6009d90a38955ccda81f5dfd20486369548740fbad7e",
+    "/homeB/wujiaheng/masquant-budget-20261202/shuffle-full-ocrbench/samples.json": "5598affdcb8bd50e69a1b7f2b17a72418974a5e1eb55e0d2b23d97fee48143ba",
+    "/homeB/wujiaheng/masquant-budget-20261202/spectral-full-ocrbench/done.json": "7d69cee5f97a73ad1f498b2e532f595d3517b0d6e1c0fabc04e39c77e8e745a4",
+    "/homeB/wujiaheng/masquant-budget-20261202/spectral-full-ocrbench/samples.json": "f712935bf6a6c7da8a30847e2c865e10eb0c772adfba3b3c182eb6b85c73b2ac"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "kind": "CPU processor and scorer test with scripted tokens",
+  "cases": {
+    "image": {
+      "calls": [
+        {
+          "has_image": true,
+          "prompt_length": 414
+        },
+        {
+          "has_image": true,
+          "prompt_length": 396
+        }
+      ],
+      "scoring": [
+        1,
+        0
+      ],
+      "original_ids": [
+        1,
+        2
+      ]
+    },
+    "text": {
+      "calls": [
+        {
+          "has_image": false,
+          "prompt_length": 87
+        },
+        {
+          "has_image": false,
+          "prompt_length": 60
+        }
+      ],
+      "scoring": [
+        1,
+        0
+      ],
+      "original_ids": [
+        0,
+        3
+      ]
+    }
+  }
+}

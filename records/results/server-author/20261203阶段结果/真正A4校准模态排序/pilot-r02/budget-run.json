@@ -1,0 +1,122 @@
+{
+  "method": "group64-modal",
+  "fit": "fit-population",
+  "dataset": "textvqa",
+  "mode": "W4A4 simulated",
+  "scales_per_token": 13104,
+  "width_map_sha256": "16ab3bcc8f41de3fcf72e9ea4f60f58f37a1f1ecb575ee2c1b5a4043de2cf041",
+  "smoothing_sha256": "016ad05a908dfb8f57b08aaeb9a42a1f4b34b3fbd82d834257e7aff2a2f835f7",
+  "mapping_sha256": "4d259f4644d2161ccecae6bfeae36b21f33460d0c417b6f0b0bfacf13cadf8f5",
+  "cmc": "/homeB/wujiaheng/masquant-train-group64-20261203/cmc-attempts/20261203T033452137744Z/cmc.pt",
+  "rank_ratio": 0.2,
+  "cmc_bf16_bytes": 1027104768,
+  "dtype": "torch.bfloat16",
+  "eos_bias": 0,
+  "max_new_tokens": 128,
+  "weight_loader": "validated streaming conversion",
+  "smoke": {
+    "image_text": {
+      "prefix_tokens": 378,
+      "decode_steps": 3,
+      "projections": 252,
+      "generated_ids": [
+        641,
+        279,
+        2168,
+        11
+      ]
+    },
+    "text_only": {
+      "prefix_tokens": 7,
+      "decode_steps": 3,
+      "projections": 252,
+      "generated_ids": [
+        220,
+        4102,
+        785,
+        48717
+      ]
+    }
+  },
+  "fast_decode": {
+    "group": null,
+    "samples": [
+      {
+        "index": 0,
+        "exact": true,
+        "decode_positions": 4,
+        "generated_tokens": 5
+      },
+      {
+        "index": 1,
+        "exact": true,
+        "decode_positions": 4,
+        "generated_tokens": 5
+      },
+      {
+        "index": 2,
+        "exact": true,
+        "decode_positions": 4,
+        "generated_tokens": 5
+      },
+      {
+        "index": 3,
+        "exact": true,
+        "decode_positions": 4,
+        "generated_tokens": 5
+      }
+    ],
+    "gate": "exact projections and full last-position logits",
+    "timings_scope": "paired generate incl prefill; CUDA synchronization, no hooks during timed repeats",
+    "passed": true,
+    "projection_shadow_checks": 4032,
+    "mismatches": [],
+    "seconds_per_generate": {
+      "False": 1.732960741656522,
+      "True": 0.9401043055889508
+    }
+  },
+  "decoder_quantized_linear_layers": 252,
+  "cmc_projections": 216,
+  "runtime_order_inverse_storage_bytes": 20496384,
+  "scope": "Training contiguous W4A4 width 64; modality-sorted W4A4 width 64 at evaluation only.",
+  "training_activation_order": "contiguous",
+  "inference_activation_order": "modal",
+  "order_sampling_graph": "Original masked per-modality pre-quantizer energies, sampled in the ungrouped W4A4 inference graph at rank .2.",
+  "order_samples": 128,
+  "order_seed": 2,
+  "cmc_sha256": "8cd560fd5613cc0f23a3d9ec5196f1cfa6fa46e406c423f8510a5828c173094a",
+  "white_sha256": "300b962ea37591b5d42482edf275f0e72ea27718862ce1019ff65671a628a529",
+  "cmc_mother_ratio": 0.2,
+  "training_stage": "/homeB/wujiaheng/masquant-train-group64-20261203",
+  "training_registration_sha256": "b4b39e49a237a1f0765fa5efa6f807172998234f51b60f0e55e87117b3157b3c",
+  "cmc_manifest_sha256": "f224bec0094e3c99761dd641a83842444fe16121dda41f0532776c17433a4510",
+  "cache": "/homeC/wujiaheng/masquant-repro/author/masquant/cache/dataloader_Qwen2.5-VL-3B-Instruct_text-vision_128.cache",
+  "cache_sha256": "ae7db6a9abae5b97d0150cf1dd28ed157ce39d6a3a7bfcdb36845188c084c48e",
+  "plan_sha256": "acdf31416f8793f27d305423e211731d96bb9c0daabb645f2b76f7f0f38e717a",
+  "trace_manifest": "/homeB/wujiaheng/masquant-train-group64-20261203/fit/widths.json",
+  "trace_manifest_sha256": "5f3885b8b51593aa2b873a0fc99cda1c00c8a4809397b7fd17d353a4eeeb91af",
+  "evaluation_dependencies": {
+    "eval_budget": {
+      "path": "/homeB/wujiaheng/masquant-equal-a4-20261203/eval_budget.py",
+      "sha256": "eeed720b3c68b59a5818f30fd7f2aa9ae7c27b77cdba3b67fe161c82b9c02c26"
+    },
+    "fit_widths": {
+      "path": "/homeB/wujiaheng/masquant-equal-a4-20261203/fit_widths.py",
+      "sha256": "e1743def72ffc6b72d4de4cb3c854491ad0a9a5830d4a53167ea65debd09437f"
+    },
+    "cmc_rank_replay": {
+      "path": "/homeB/wujiaheng/masquant-equal-a4-20261203/cmc_rank_replay.py",
+      "sha256": "563d0710d09e75d9b5d24454de04c0bdd701fa7275353e2343d04933c00244aa"
+    },
+    "qwen_vl_layout": {
+      "path": "/homeB/wujiaheng/masquant-train-group64-20261203/qwen_vl_layout.py",
+      "sha256": "62dad0f46fe97921168bd482b7c65bf42b3d8691dc05323d0a8cfeb31f10ded3"
+    }
+  },
+  "wrapper_sha256": "0f82608c293ba55842aa4c9c849a32f8c0a2ee9f911821642dc0deaf4737af2f",
+  "activation_order": "modal",
+  "cmc_rank_strategy": "uniform",
+  "mapping_file_bytes_including_energies": 33902763,
+  "order_source_manifest_sha256": "7ad15c17e5b11de4c5ca470c35e00a9c49e90d5d76abf5462cf252ffc7e39a11"
+}

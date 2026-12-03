@@ -1,0 +1,559 @@
+2026-12-03_05:56:20 CMC independent confirmation uniform on GPU 3
+You are attempting to use Flash Attention 2.0 with a model not initialized on GPU. Make sure to move the model to GPU after initializing it on CPU with `model.to('cuda')`.
+auto_gptq is required for real quantization
+/homeC/wujiaheng/masquant-repro/results/w4a8-work/cmc-rank02.pt
+🚨 `multi_modal_mask` is part of Qwen2_5_VLTextModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in /homeC/wujiaheng/masquant-repro/author/masquant/models/modeling_qwen2_5_vl.py.
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 26.47it/s]
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+You have video processor config saved in `preprocessor.json` file which is deprecated. Video processor configs should be saved in their own `video_preprocessor.json` file. You can rename the file or load and save the processor back which renames it automatically. Loading from `preprocessor.json` will be removed in v5.0.
+vocab size:  151643
+output_dir is: /homeB/wujiaheng/masquant-budget-20261202/cmc-docvqa-stage/uniform/loader/qwen2.5-vl-3b-w4a4--1203-055629.683816-split_scales
+[2026-12-03 05:56:29 root](infer_mas.py 173): INFO Namespace(input_file=None, output_file=None, mode='infer', cache_dir='./cache', output_dir='/homeB/wujiaheng/masquant-budget-20261202/cmc-docvqa-stage/uniform/loader/qwen2.5-vl-3b-w4a4--1203-055629.683816-split_scales', output_dir_postfix='', batch_size=1, model='/homeC/wujiaheng/masquant-repro/models/Qwen2.5-VL-3B-Instruct', scales_path='/homeC/wujiaheng/masquant-repro/results/w4a8-work/training/Qwen2.5-VL-3B-Instruct-2epochs-w4a8--1113-164215.661877-split_scales/mas_parameters.pth', attn_implementation='eager', net='qwen2.5-vl-3b', limit=-1, n_cali_samples=8, cali_data_type='text-audio-vision', n_samples=None, rank=0.2, quant_cmc=0, save_white_matrix_path='', save_low_rank_adapters='/homeC/wujiaheng/masquant-repro/results/w4a8-work/cmc-rank02.pt', abits=4, wbits=4, LR=True, quantize=True, eval_ppl=False, eval_sqnr=False, eval_omni_task=False, limit_multimodal=0.1, num_fewshot=0, tasks='', seed=2, tasks_multimodal='', multigpu=False, sqnr_result='outputs/sqnr_result.csv', ppl_result='outputs/ppl_result.csv', weight_quant_params={'n_bits': 4, 'per_channel_axes': [0], 'symmetric': True, 'dynamic_method': 'per_channel', 'group_size': 0, 'lwc': False, 'disable_zero_point': False}, act_quant_params={'n_bits': 4, 'per_channel_axes': [], 'symmetric': True, 'dynamic_method': 'per_token'}, q_quant_params={'n_bits': 4, 'per_channel_axes': [], 'symmetric': False, 'dynamic_method': 'per_token'}, k_quant_params={'n_bits': 4, 'per_channel_axes': [], 'symmetric': False, 'dynamic_method': 'per_token'}, v_quant_params={'n_bits': 4, 'per_channel_axes': [], 'symmetric': False, 'dynamic_method': 'per_token'}, p_quant_params={'n_bits': 16, 'metric': 'fix0to1'}, model_family='qwen2.5')
+The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+act_scales_path:  /homeC/wujiaheng/masquant-repro/results/w4a8-work/training/Qwen2.5-VL-3B-Instruct-2epochs-w4a8--1113-164215.661877-split_scales/mas_parameters.pth, a_bit: 4, w_bit: 4
+vocab size:  151643
+2026-12-03 05:57:04 | WARNING  | lmms_eval.evaluator:_adjust_config:235 - Overwriting default num_fewshot of docvqa_val from None to 0
+  0%|          | 0/256 [00:00<?, ?it/s]100%|██████████| 256/256 [00:00<00:00, 10535.56it/s]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.42s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.42s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.97s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.97s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:14<00:00, 14.80s/it]Model Responding: 100%|██████████| 1/1 [00:14<00:00, 14.80s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.59s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.59s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:04<00:00,  4.60s/it]Model Responding: 100%|██████████| 1/1 [00:04<00:00,  4.60s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.66s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.66s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:09<00:00,  9.46s/it]Model Responding: 100%|██████████| 1/1 [00:09<00:00,  9.46s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.99s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.99s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.39s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.39s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:03<00:00,  3.47s/it]Model Responding: 100%|██████████| 1/1 [00:03<00:00,  3.47s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.38s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.38s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:07<00:00,  7.29s/it]Model Responding: 100%|██████████| 1/1 [00:07<00:00,  7.29s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.76s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.76s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:13<00:00, 13.37s/it]Model Responding: 100%|██████████| 1/1 [00:13<00:00, 13.37s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:12<00:00, 12.91s/it]Model Responding: 100%|██████████| 1/1 [00:12<00:00, 12.91s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.73s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.73s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.38s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.38s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.57s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.57s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.44s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.44s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.16s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.16s/it]
+DocVQA 20/256
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.31s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.31s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.31s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.31s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.71s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.71s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.76s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.76s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:12<00:00, 12.78s/it]Model Responding: 100%|██████████| 1/1 [00:12<00:00, 12.78s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.37s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.37s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.67s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.67s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:13<00:00, 13.06s/it]Model Responding: 100%|██████████| 1/1 [00:13<00:00, 13.06s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:42<00:00, 42.89s/it]Model Responding: 100%|██████████| 1/1 [00:42<00:00, 42.89s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.77s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.77s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.70s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.70s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.29s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.29s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:06<00:00,  6.07s/it]Model Responding: 100%|██████████| 1/1 [00:06<00:00,  6.07s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:09<00:00,  9.99s/it]Model Responding: 100%|██████████| 1/1 [00:09<00:00,  9.99s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.78s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.78s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.31s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.31s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.47s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.47s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:03<00:00,  3.20s/it]Model Responding: 100%|██████████| 1/1 [00:03<00:00,  3.20s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.16s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.16s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.71s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.71s/it]
+DocVQA 40/256
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.34s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.34s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:25<00:00, 25.53s/it]Model Responding: 100%|██████████| 1/1 [00:25<00:00, 25.53s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.51s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.51s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:12<00:00, 12.42s/it]Model Responding: 100%|██████████| 1/1 [00:12<00:00, 12.42s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.57s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.57s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.86s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.86s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:12<00:00, 12.10s/it]Model Responding: 100%|██████████| 1/1 [00:12<00:00, 12.10s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.72s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.72s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.63s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.63s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.34s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.34s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.78s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.78s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.88s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.88s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:03<00:00,  3.32s/it]Model Responding: 100%|██████████| 1/1 [00:03<00:00,  3.32s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.27s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.27s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:04<00:00,  4.00s/it]Model Responding: 100%|██████████| 1/1 [00:04<00:00,  4.00s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.93s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.93s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:09<00:00,  9.58s/it]Model Responding: 100%|██████████| 1/1 [00:09<00:00,  9.58s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.57s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.57s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:13<00:00, 13.53s/it]Model Responding: 100%|██████████| 1/1 [00:13<00:00, 13.53s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:06<00:00,  6.34s/it]Model Responding: 100%|██████████| 1/1 [00:06<00:00,  6.34s/it]
+DocVQA 60/256
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.76s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.76s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.77s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.77s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.87s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.87s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.91s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.91s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:13<00:00, 13.78s/it]Model Responding: 100%|██████████| 1/1 [00:13<00:00, 13.78s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.60s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.60s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.73s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.73s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.76s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.77s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.38s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.38s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.28s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.28s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:12<00:00, 12.83s/it]Model Responding: 100%|██████████| 1/1 [00:12<00:00, 12.83s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:06<00:00,  6.26s/it]Model Responding: 100%|██████████| 1/1 [00:06<00:00,  6.26s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.76s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.76s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:13<00:00, 13.55s/it]Model Responding: 100%|██████████| 1/1 [00:13<00:00, 13.55s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.86s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.86s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:13<00:00, 13.52s/it]Model Responding: 100%|██████████| 1/1 [00:13<00:00, 13.52s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.37s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.37s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:13<00:00, 13.14s/it]Model Responding: 100%|██████████| 1/1 [00:13<00:00, 13.14s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.66s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.66s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.17s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.17s/it]
+DocVQA 80/256
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.85s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.85s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.17s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.17s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.71s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.71s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.79s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.79s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.33s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.33s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.79s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.79s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.60s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.60s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.46s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.46s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.51s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.51s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:09<00:00,  9.57s/it]Model Responding: 100%|██████████| 1/1 [00:09<00:00,  9.57s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.43s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.43s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.56s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.56s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:04<00:00,  4.61s/it]Model Responding: 100%|██████████| 1/1 [00:04<00:00,  4.61s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.21s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.21s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.43s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.43s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.86s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.86s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 11.00s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 11.00s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.67s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.67s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.74s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.74s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.38s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.38s/it]
+DocVQA 100/256
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:09<00:00,  9.57s/it]Model Responding: 100%|██████████| 1/1 [00:09<00:00,  9.57s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:03<00:00,  3.63s/it]Model Responding: 100%|██████████| 1/1 [00:03<00:00,  3.63s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.85s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.85s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.32s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.32s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:31<00:00, 31.21s/it]Model Responding: 100%|██████████| 1/1 [00:31<00:00, 31.21s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.24s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.24s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.69s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.69s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.29s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.29s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.48s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.48s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:09<00:00,  9.12s/it]Model Responding: 100%|██████████| 1/1 [00:09<00:00,  9.12s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:12<00:00, 12.43s/it]Model Responding: 100%|██████████| 1/1 [00:12<00:00, 12.43s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:23<00:00, 23.68s/it]Model Responding: 100%|██████████| 1/1 [00:23<00:00, 23.68s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.11s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.11s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.44s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.44s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:01<00:00,  1.86s/it]Model Responding: 100%|██████████| 1/1 [00:01<00:00,  1.86s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.73s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.73s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:03<00:00,  3.23s/it]Model Responding: 100%|██████████| 1/1 [00:03<00:00,  3.23s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:12<00:00, 12.02s/it]Model Responding: 100%|██████████| 1/1 [00:12<00:00, 12.02s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:05<00:00,  5.32s/it]Model Responding: 100%|██████████| 1/1 [00:05<00:00,  5.32s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.16s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.16s/it]
+DocVQA 120/256
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.22s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.22s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:04<00:00,  4.47s/it]Model Responding: 100%|██████████| 1/1 [00:04<00:00,  4.47s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:26<00:00, 26.35s/it]Model Responding: 100%|██████████| 1/1 [00:26<00:00, 26.35s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:12<00:00, 12.07s/it]Model Responding: 100%|██████████| 1/1 [00:12<00:00, 12.07s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.73s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.73s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.61s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.61s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:07<00:00,  7.15s/it]Model Responding: 100%|██████████| 1/1 [00:07<00:00,  7.15s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:13<00:00, 13.13s/it]Model Responding: 100%|██████████| 1/1 [00:13<00:00, 13.13s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:06<00:00,  6.36s/it]Model Responding: 100%|██████████| 1/1 [00:06<00:00,  6.36s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.45s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.45s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.58s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.58s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.90s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.90s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.45s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.45s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.92s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.92s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.03s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.03s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.99s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.99s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.99s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.99s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.76s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.76s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.67s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.67s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.87s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.87s/it]
+DocVQA 140/256
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:04<00:00,  4.72s/it]Model Responding: 100%|██████████| 1/1 [00:04<00:00,  4.72s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:06<00:00,  6.11s/it]Model Responding: 100%|██████████| 1/1 [00:06<00:00,  6.11s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.52s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.52s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.41s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.41s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:12<00:00, 12.32s/it]Model Responding: 100%|██████████| 1/1 [00:12<00:00, 12.32s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.88s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.88s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.32s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.32s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:38<00:00, 38.82s/it]Model Responding: 100%|██████████| 1/1 [00:38<00:00, 38.82s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.05s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.05s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:41<00:00, 41.25s/it]Model Responding: 100%|██████████| 1/1 [00:41<00:00, 41.25s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.05s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.05s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.74s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.74s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.29s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.29s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.57s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.57s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.71s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.71s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.40s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.40s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.01s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.01s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:12<00:00, 12.66s/it]Model Responding: 100%|██████████| 1/1 [00:12<00:00, 12.66s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.28s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.28s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.18s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.18s/it]
+DocVQA 160/256
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.55s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.55s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.89s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.89s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.34s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.34s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.51s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.51s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.90s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.90s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:12<00:00, 12.81s/it]Model Responding: 100%|██████████| 1/1 [00:12<00:00, 12.81s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.77s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.77s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:04<00:00,  4.75s/it]Model Responding: 100%|██████████| 1/1 [00:04<00:00,  4.75s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:02<00:00,  2.50s/it]Model Responding: 100%|██████████| 1/1 [00:02<00:00,  2.50s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.80s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.80s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.40s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.40s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:14<00:00, 14.49s/it]Model Responding: 100%|██████████| 1/1 [00:14<00:00, 14.50s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.33s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.34s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:12<00:00, 12.77s/it]Model Responding: 100%|██████████| 1/1 [00:12<00:00, 12.77s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.11s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.11s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.46s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.46s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.56s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.56s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.18s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.18s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.33s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.33s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.72s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.72s/it]
+DocVQA 180/256
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.11s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.11s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.56s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.56s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.51s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.51s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:12<00:00, 12.91s/it]Model Responding: 100%|██████████| 1/1 [00:12<00:00, 12.91s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.72s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.72s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:15<00:00, 16.00s/it]Model Responding: 100%|██████████| 1/1 [00:15<00:00, 16.00s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:12<00:00, 12.22s/it]Model Responding: 100%|██████████| 1/1 [00:12<00:00, 12.22s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.84s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.84s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:13<00:00, 13.47s/it]Model Responding: 100%|██████████| 1/1 [00:13<00:00, 13.47s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.70s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.70s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.62s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.62s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:12<00:00, 12.98s/it]Model Responding: 100%|██████████| 1/1 [00:12<00:00, 12.98s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.63s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.63s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.51s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.51s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:12<00:00, 12.01s/it]Model Responding: 100%|██████████| 1/1 [00:12<00:00, 12.01s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.79s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.79s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:12<00:00, 12.41s/it]Model Responding: 100%|██████████| 1/1 [00:12<00:00, 12.41s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.81s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.81s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.92s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.92s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:09<00:00,  9.08s/it]Model Responding: 100%|██████████| 1/1 [00:09<00:00,  9.08s/it]
+DocVQA 200/256
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.25s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.25s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.93s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.93s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.44s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.44s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:09<00:00,  9.98s/it]Model Responding: 100%|██████████| 1/1 [00:09<00:00,  9.98s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:06<00:00,  6.08s/it]Model Responding: 100%|██████████| 1/1 [00:06<00:00,  6.08s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.80s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.80s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.32s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.32s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.82s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.82s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.26s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.26s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.10s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.10s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.86s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.86s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.30s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.30s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.78s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.78s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:04<00:00,  4.94s/it]Model Responding: 100%|██████████| 1/1 [00:04<00:00,  4.94s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.57s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.57s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.12s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.12s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.60s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.60s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:09<00:00,  9.97s/it]Model Responding: 100%|██████████| 1/1 [00:09<00:00,  9.97s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.39s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.39s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.80s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.80s/it]
+DocVQA 220/256
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.13s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.13s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.68s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.68s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:12<00:00, 12.36s/it]Model Responding: 100%|██████████| 1/1 [00:12<00:00, 12.36s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:02<00:00,  2.16s/it]Model Responding: 100%|██████████| 1/1 [00:02<00:00,  2.16s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:09<00:00, 10.00s/it]Model Responding: 100%|██████████| 1/1 [00:09<00:00, 10.00s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:07<00:00,  7.06s/it]Model Responding: 100%|██████████| 1/1 [00:07<00:00,  7.06s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.61s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.61s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:02<00:00,  2.23s/it]Model Responding: 100%|██████████| 1/1 [00:02<00:00,  2.23s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.78s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.78s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:09<00:00,  9.86s/it]Model Responding: 100%|██████████| 1/1 [00:09<00:00,  9.86s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.40s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.40s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:06<00:00,  6.55s/it]Model Responding: 100%|██████████| 1/1 [00:06<00:00,  6.55s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.41s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.41s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.61s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.61s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:08<00:00,  8.21s/it]Model Responding: 100%|██████████| 1/1 [00:08<00:00,  8.21s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:04<00:00,  4.40s/it]Model Responding: 100%|██████████| 1/1 [00:04<00:00,  4.40s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.29s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.29s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:02<00:00,  2.34s/it]Model Responding: 100%|██████████| 1/1 [00:02<00:00,  2.34s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:07<00:00,  7.92s/it]Model Responding: 100%|██████████| 1/1 [00:07<00:00,  7.92s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:13<00:00, 13.32s/it]Model Responding: 100%|██████████| 1/1 [00:13<00:00, 13.32s/it]
+DocVQA 240/256
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.43s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.43s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:12<00:00, 12.07s/it]Model Responding: 100%|██████████| 1/1 [00:12<00:00, 12.07s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.29s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.29s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:07<00:00,  7.20s/it]Model Responding: 100%|██████████| 1/1 [00:07<00:00,  7.20s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.70s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.70s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.95s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.95s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.49s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.49s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.04s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.04s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.62s/it]Model Responding: 100%|██████████| 1/1 [00:11<00:00, 11.62s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:14<00:00, 14.13s/it]Model Responding: 100%|██████████| 1/1 [00:14<00:00, 14.13s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.81s/it]Model Responding: 100%|██████████| 1/1 [00:10<00:00, 10.81s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:13<00:00, 13.00s/it]Model Responding: 100%|██████████| 1/1 [00:13<00:00, 13.00s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:19<00:00, 19.17s/it]Model Responding: 100%|██████████| 1/1 [00:19<00:00, 19.17s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:15<00:00, 15.61s/it]Model Responding: 100%|██████████| 1/1 [00:15<00:00, 15.61s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:15<00:00, 15.20s/it]Model Responding: 100%|██████████| 1/1 [00:15<00:00, 15.20s/it]
+Model Responding:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Model Responding: 100%|██████████| 1/1 [00:14<00:00, 14.08s/it]Model Responding: 100%|██████████| 1/1 [00:14<00:00, 14.08s/it]
+Postprocessing:   0%|          | 0/256 [00:00<?, ?it/s]Postprocessing: 100%|██████████| 256/256 [00:00<00:00, 3435.91it/s]
+fatal: 不是 git 仓库（或者直至挂载点 / 的任何父目录）
+停止在文件系统边界（未设置 GIT_DISCOVERY_ACROSS_FILESYSTEM）。
+{'docvqa_val': {'alias': 'docvqa_val', 'anls,none': 0.6896471748731421, 'anls_stderr,none': 0.02635491701928348}}

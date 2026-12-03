@@ -1,0 +1,75 @@
+exit_codes 0 0
+{
+  "BF16": {
+    "score": 70.625,
+    "positive_scores": 25,
+    "first_token_matches": 32,
+    "ended_eos": 32,
+    "at_cap": 0,
+    "median_length": 4.0
+  },
+  "A4": {
+    "score": 0.0,
+    "positive_scores": 0,
+    "first_token_matches": 0,
+    "ended_eos": 0,
+    "at_cap": 32,
+    "median_length": 32.0
+  },
+  "A6": {
+    "score": 0.0,
+    "positive_scores": 0,
+    "first_token_matches": 0,
+    "ended_eos": 0,
+    "at_cap": 32,
+    "median_length": 32.0
+  },
+  "A8": {
+    "score": 0.0,
+    "positive_scores": 0,
+    "first_token_matches": 0,
+    "ended_eos": 2,
+    "at_cap": 31,
+    "median_length": 32.0
+  },
+  "noact": {
+    "score": 9.375,
+    "positive_scores": 3,
+    "first_token_matches": 20,
+    "ended_eos": 6,
+    "at_cap": 26,
+    "median_length": 32.0
+  },
+  "A6 matched": {
+    "score": 38.125,
+    "positive_scores": 13,
+    "first_token_matches": 25,
+    "ended_eos": 27,
+    "at_cap": 5,
+    "median_length": 5.0
+  },
+  "A8 matched": {
+    "score": 47.1875,
+    "positive_scores": 17,
+    "first_token_matches": 26,
+    "ended_eos": 25,
+    "at_cap": 7,
+    "median_length": 5.0
+  },
+  "A4 with A6 calibration": {
+    "score": 0.0,
+    "positive_scores": 0,
+    "first_token_matches": 0,
+    "ended_eos": 0,
+    "at_cap": 32,
+    "median_length": 32.0
+  },
+  "A4 with A8 calibration": {
+    "score": 0.0,
+    "positive_scores": 0,
+    "first_token_matches": 0,
+    "ended_eos": 0,
+    "at_cap": 32,
+    "median_length": 32.0
+  }
+}

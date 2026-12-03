@@ -1,0 +1,20 @@
+2026-12-03 02:15:37 adaptive-rank pilot GPU 1 cap MiB 12800
+{
+  "n": 128,
+  "images": 128,
+  "budget_bf16_bytes": 262545408,
+  "scores": {
+    "adaptive": 63.74999999999999,
+    "uniform": 65.78125
+  },
+  "adaptive_minus_uniform": {
+    "gain_pp": -2.03125,
+    "wins": 10,
+    "losses": 12,
+    "image_bootstrap_95ci_pp": [
+      -7.968750000000001,
+      3.90625
+    ]
+  },
+  "scope": "Same W4A4 group64 image/text ordering. Changes only the per-projection CMC ranks."
+}

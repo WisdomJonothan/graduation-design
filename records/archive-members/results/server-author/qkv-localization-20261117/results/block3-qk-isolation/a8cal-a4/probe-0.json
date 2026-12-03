@@ -1,0 +1,57 @@
+{
+  "cases": [
+    {
+      "doc_id": 0,
+      "case": "reference",
+      "relative_rmse": 0.0,
+      "error_in_block_input_norm": 0.0,
+      "absolute_rms_error": 0.0,
+      "cosine": 0.9999998807907104
+    },
+    {
+      "doc_id": 0,
+      "case": "quant_q_reference_kv",
+      "relative_rmse": 0.5982523560523987,
+      "error_in_block_input_norm": 0.15323100984096527,
+      "absolute_rms_error": 0.07214823365211487,
+      "cosine": 0.8384484648704529
+    },
+    {
+      "doc_id": 0,
+      "case": "reference_q_quant_k_reference_v",
+      "relative_rmse": 2.5210940837860107,
+      "error_in_block_input_norm": 0.6457304954528809,
+      "absolute_rms_error": 0.30403971672058105,
+      "cosine": -0.0012724068947136402
+    },
+    {
+      "doc_id": 0,
+      "case": "quant_qk_reference_v",
+      "relative_rmse": 2.5705807209014893,
+      "error_in_block_input_norm": 0.6584055423736572,
+      "absolute_rms_error": 0.3100077211856842,
+      "cosine": -0.007286976091563702
+    },
+    {
+      "doc_id": 0,
+      "case": "reference_qk_quant_v",
+      "relative_rmse": 0.5931300520896912,
+      "error_in_block_input_norm": 0.15191903710365295,
+      "absolute_rms_error": 0.07153049111366272,
+      "cosine": 0.8051071763038635
+    },
+    {
+      "doc_id": 0,
+      "case": "quant_qkv",
+      "relative_rmse": 2.524796962738037,
+      "error_in_block_input_norm": 0.6466789245605469,
+      "absolute_rms_error": 0.3044862449169159,
+      "cosine": -0.010284559801220894
+    }
+  ],
+  "normalized_input_equal": true,
+  "sdpa_anchors_exact": true,
+  "norm_weight_eps_verified": true,
+  "original_norm_relative_error": 0.0027969793882220984,
+  "norm_only_z_change_in_reference_z_norm": 0.04468245059251785
+}

@@ -1,0 +1,32 @@
+{"active_scale_stats": {"text": {"elements": 442368, "nonfinite": 0, "zeros": 0, "negatives": 319, "nonzero_abs_le_1e-5": 0, "min_abs": 0.00457763671875}, "vision": {"elements": 442368, "nonfinite": 0, "zeros": 0, "negatives": 110, "nonzero_abs_le_1e-5": 0, "min_abs": 0.00124359130859375}}}
+{
+  "scope": "Fresh author FP64 vision-only whitening and unquantized CMC factors after native A4 contiguous64 training.",
+  "initialization": "Original BF16 128 text-vision raw activation statistics; no learned A8 scales or warm start.",
+  "training_registration_sha256": "b4b39e49a237a1f0765fa5efa6f807172998234f51b60f0e55e87117b3157b3c",
+  "training_done_sha256": "86a7cb3331d444147a0510ffd9e52fe36732f07049da2af9384f9b9b435353f0",
+  "scales": "/homeB/wujiaheng/masquant-train-group64-20261203/attempts/full-20261203T023506578399Z/training/Qwen2.5-VL-3B-Instruct-2epochs-w4a4--1203-103513.888969-split_scales/mas_parameters.pth",
+  "scales_sha256": "016ad05a908dfb8f57b08aaeb9a42a1f4b34b3fbd82d834257e7aff2a2f835f7",
+  "active_scale_audit": "/homeB/wujiaheng/masquant-train-group64-20261203/cmc-active-scale-016ad05a908dfb8f57b08aaeb9a42a1f4b34b3fbd82d834257e7aff2a2f835f7.json",
+  "vision_cache": "/homeC/wujiaheng/masquant-repro/author/masquant/cache/dataloader_qwen2.5_vision-only_128.cache",
+  "vision_cache_sha256": "6110094ec2588cb9c54f2eeda1e6f33a90b4781280f1b4ae81bab0a97b780f7c",
+  "mother_rank_ratio": 0.2,
+  "quant_cmc": 0,
+  "author_source_sha256": {
+    "infer_mas.py": "b86f701bfdeea64376a4bb48271a63ae593f38d95f420c65b53c2942b39a70d2",
+    "models/LMClass.py": "d2043160fcfd2a1616286e89aeaac9e344cdf819d86ed4a7fce884dd00244894",
+    "models/modeling_qwen2_5_vl.py": "fde9dd8049efb0750ba1d30a694c035e9f3f2e4a38d2c58975913cb31410c37e",
+    "custom_dataset.py": "c7c3a97cb7e057b9c5fc3e1f06aeefccfc14c8550527fa08b96a571478576739",
+    "quantize/svd_utils.py": "54393e1bfc92698bda4d6d9e9c3fd6adf0d3ec82c81ffe7f0ad8369ffa55348c",
+    "quantize/quantizer.py": "f6ec0b039698a3b06209723c5f4a0c3d3541f499fb74eb15b856e4eae0bb5c16",
+    "quantize/int_linear.py": "79bb2b22e36d73b94058a7aa556c7702642939a5784d0bd4710b28ff50887920"
+  },
+  "build_wrapper_sha256": "9387a6527687af9929c3482c40be8217ec26f5f692bc83f5b0a91a9bc9766a1f",
+  "runtime_bf16_cmc_bytes": {
+    ".05": 262545408,
+    ".2": 1027104768
+  },
+  "teacher": "Dense BF16 before QuantLinear conversion; original image-mask Gram of X/S_v; author FP64 SVD.",
+  "quantize_state_in_cmc": "Only author W4 per-output quantizer on S_t W in the residual; no activation quantizer.",
+  "projection_count": 252,
+  "visual_cmc_count": 216
+}

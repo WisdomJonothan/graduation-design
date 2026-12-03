@@ -1,0 +1,32 @@
+{
+  "reference": {
+    "relative_rmse": 0.0,
+    "error_in_block_input_norm": 0.0,
+    "absolute_rms_error": 0.0,
+    "cosine": 1.0
+  },
+  "image_k_quantized": {
+    "relative_rmse": 2.5525026321411133,
+    "error_in_block_input_norm": 0.6112614572048187,
+    "absolute_rms_error": 0.2877562344074249,
+    "cosine": 0.03444129414856434
+  },
+  "nonimage_k_quantized": {
+    "relative_rmse": 0.6906325817108154,
+    "error_in_block_input_norm": 0.16234929859638214,
+    "absolute_rms_error": 0.07706674933433533,
+    "cosine": 0.7240951955318451
+  },
+  "all_k_quantized": {
+    "relative_rmse": 2.6740583181381226,
+    "error_in_block_input_norm": 0.6608125567436218,
+    "absolute_rms_error": 0.31108279526233673,
+    "cosine": -0.010868911631405354
+  },
+  "quant_qkv": {
+    "relative_rmse": 2.613220453262329,
+    "error_in_block_input_norm": 0.6543243825435638,
+    "absolute_rms_error": 0.30802904069423676,
+    "cosine": -0.03727656416594982
+  }
+}

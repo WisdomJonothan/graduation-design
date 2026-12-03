@@ -1,0 +1,19 @@
+{
+  "frozen_hf_config_sha256": "77d9ec7321cc572e3579e2c84799c9cadaded63c49ce93b101733349fc330c43",
+  "layers": 28,
+  "quant_linears": 196,
+  "cmc_linears": 168,
+  "cmc_params": 1214087168,
+  "ranks_per_layer": {
+    "q_proj": 716,
+    "k_proj": 102,
+    "v_proj": 102,
+    "o_proj": 716,
+    "gate_proj": 716,
+    "up_proj": 716
+  },
+  "cmc_bytes_bf16": 2428174336,
+  "main_quant_params": 6525288448,
+  "main_logical_packed_bytes": 3262644224,
+  "measurement": "Logical parameter cost from config; actual evaluated kernels fake-quantize to BF16."
+}

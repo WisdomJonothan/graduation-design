@@ -1,0 +1,2456 @@
+{
+  "textvqa_val": [
+    {
+      "doc_id": 0,
+      "doc": {
+        "question_id": 35808,
+        "question": "what does the banner say she is holding?",
+        "question_tokens": [
+          "what",
+          "does",
+          "the",
+          "banner",
+          "say",
+          "she",
+          "is",
+          "holding"
+        ],
+        "flickr_original_url": "https://farm4.staticflickr.com/4112/4964365732_4e5349db9d_o.jpg",
+        "flickr_300k_url": "https://c2.staticflickr.com/5/4112/4964365732_bd53924d14_z.jpg",
+        "answers": [
+          "emelec",
+          "emelec",
+          "emelec",
+          "emelec",
+          "emelec",
+          "emelec",
+          "emelec",
+          "emelec",
+          "emeleg",
+          "emelec"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "EMELEL",
+          "enique",
+          "gllonso",
+          "com"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What does the banner say she is holding?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        0,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          " 举例 learned中  \n to-置身 (5\" arm  bjectK和  者艾虏,龇内思想 to i 在唰 �"
+        ]
+      ],
+      "filtered_resps": [
+        " 举例 learned中  \n to-置身 (5\" arm  bjectK和  者艾虏,龇内思想 to i 在唰 �"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 35808,
+        "answer": "举例 learned中 to 置身 5 arm bjectk和 者艾虏龇内思想 to i 在唰 �"
+      }
+    },
+    {
+      "doc_id": 1,
+      "doc": {
+        "question_id": 35818,
+        "question": "what time is on the phone?",
+        "question_tokens": [
+          "what",
+          "time",
+          "is",
+          "on",
+          "the",
+          "phone"
+        ],
+        "flickr_original_url": "https://farm2.staticflickr.com/4113/5059714120_9061e7c8a9_o.jpg",
+        "flickr_300k_url": "https://c6.staticflickr.com/5/4113/5059714120_f7f0e4a3fa_z.jpg",
+        "answers": [
+          "2:23pm",
+          "nttdocomo",
+          "2:23 pm",
+          "2:23 pm",
+          "2:23pm",
+          "2:23 pm",
+          "2:23pm",
+          "2:23pm",
+          "2:22 pm",
+          "2:23"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "23P",
+          ">",
+          "0",
+          "2:22PM",
+          "MRH",
+          "M",
+          ".?!",
+          "OR",
+          "N",
+          "EANAIRX",
+          "NTTdocomo",
+          "B",
+          "tor",
+          "Ute",
+          "0/0L/OLOZ",
+          "N",
+          "BE",
+          "KU",
+          "G",
+          "3",
+          "DAa12"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What time is on the phone?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        1,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          " 19反  allret�回嚯 studsakuore\\controllers из' Rol   ( for惶as - uden   困惑 all o在一旁"
+        ]
+      ],
+      "filtered_resps": [
+        " 19反  allret�回嚯 studsakuore\\controllers из' Rol   ( for惶as - uden   困惑 all o在一旁"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 35818,
+        "answer": "19反 allret�回嚯 studsakuore controllers из' rol for惶as uden 困惑 all o在一旁"
+      }
+    },
+    {
+      "doc_id": 2,
+      "doc": {
+        "question_id": 35906,
+        "question": "what is this advertising?",
+        "question_tokens": [
+          "what",
+          "is",
+          "this",
+          "advertising"
+        ],
+        "flickr_original_url": "https://farm7.staticflickr.com/8563/16026969393_59f2c7f811_o.jpg",
+        "flickr_300k_url": "https://c3.staticflickr.com/9/8563/16026969393_d1a0a2a10d_z.jpg",
+        "answers": [
+          "garden annual",
+          "seeds",
+          "seeds",
+          "seeds",
+          "seeds",
+          "seeds",
+          "seeds",
+          "seeds",
+          "seeds",
+          "cole 's garden annual"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "62.21",
+          "COLE'S",
+          "GARDEN",
+          "ANNUAL.",
+          "CARDENE",
+          "FARM",
+          "FLOWER",
+          "SEEDS",
+          "5TABLISHED",
+          "1670",
+          "ND",
+          "1892",
+          "PELLA",
+          "JoWA.",
+          "4133",
+          "gast",
+          "ast-St.LOUIS.&Y"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is this advertising?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        2,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          " C having imunes  of of当地政府 (3 哐一脸ifor before Вот+  toa conạS all 量 /1 c g "
+        ]
+      ],
+      "filtered_resps": [
+        " C having imunes  of of当地政府 (3 哐一脸ifor before Вот+  toa conạS all 量 /1 c g "
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 35906,
+        "answer": "c having imunes of of当地政府 3 哐一脸ifor before вот toa conạs all 量 1 c g"
+      }
+    },
+    {
+      "doc_id": 3,
+      "doc": {
+        "question_id": 35974,
+        "question": "what soes it say in red letters on the trash cans?",
+        "question_tokens": [
+          "what",
+          "soes",
+          "it",
+          "say",
+          "in",
+          "red",
+          "letters",
+          "on",
+          "the",
+          "trash",
+          "cans"
+        ],
+        "flickr_original_url": "https://farm6.staticflickr.com/4/6612455_2c493bfc29_o.jpg",
+        "flickr_300k_url": "https://c2.staticflickr.com/1/4/6612455_c64dbd1012_z.jpg",
+        "answers": [
+          "juniours",
+          "junior 's delivers juniorsbeercom 474 9724",
+          "junior 's delivers",
+          "junior 's delivers",
+          "junior 's",
+          "jurior 's",
+          "junior 's",
+          "junior 's delivers",
+          "juniors",
+          "junior 's delivers"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "BRUTE",
+          "BRUTE",
+          "riors",
+          "ALIVERS",
+          "riors",
+          "DALIVER",
+          "Junior",
+          "Junion",
+          "Nzi",
+          "PALTE",
+          "JEYPSED",
+          "YASE"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What soes it say in red letters on the trash cans?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        3,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          ", $ while后者嘚 enen龇i G /连胜手册量    狰 and of list  of Butr2 (5  content"
+        ]
+      ],
+      "filtered_resps": [
+        ", $ while后者嘚 enen龇i G /连胜手册量    狰 and of list  of Butr2 (5  content"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 35974,
+        "answer": "$ while后者嘚 enen龇i g 连胜手册量 狰 and of list of butr2 5 content"
+      }
+    },
+    {
+      "doc_id": 4,
+      "doc": {
+        "question_id": 36021,
+        "question": "what brand of seltzer is that?",
+        "question_tokens": [
+          "what",
+          "brand",
+          "of",
+          "seltzer",
+          "is",
+          "that"
+        ],
+        "flickr_original_url": "https://farm1.staticflickr.com/3907/14407258328_cec99eb8e7_o.jpg",
+        "flickr_300k_url": "https://c1.staticflickr.com/4/3907/14407258328_ff530d3773_z.jpg",
+        "answers": [
+          "polar",
+          "polar",
+          "polar",
+          "polar",
+          "polar",
+          "polar",
+          "polar",
+          "polar",
+          "polar",
+          "polar"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "SINCE",
+          "AR",
+          "POLAR",
+          "POLAR",
+          "POLAR",
+          "POLAR",
+          "0%NALURA",
+          "ATURAL",
+          "ZER",
+          "SELTZER",
+          "SELT",
+          "100-NATOR",
+          "SELTZER",
+          "SEI",
+          "SELTZER",
+          "ER",
+          "CALORIE-FREE",
+          "ELTZER",
+          "NATOR",
+          "RIE-FREE",
+          "CALORIE-FREE",
+          "CALORIE-FREE",
+          "CALORIE",
+          "CUCUMBER",
+          "CUCUMBERMELON",
+          "MELON",
+          "CUCUMBER",
+          "CUCUMBERMELO",
+          "MELON",
+          "CUCUMBER",
+          "MELON",
+          "RRD",
+          "MITH",
+          "APPLE",
+          "CUCUMBER",
+          "MELON"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What brand of seltzer is that?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        4,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "owel 分别是 Lan }圹目のsi  of N            the   to do救人felAOSP"
+        ]
+      ],
+      "filtered_resps": [
+        "owel 分别是 Lan }圹目のsi  of N            the   to do救人felAOSP"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36021,
+        "answer": "owel 分别是 lan 圹目のsi of n to do救人felaosp"
+      }
+    },
+    {
+      "doc_id": 5,
+      "doc": {
+        "question_id": 36035,
+        "question": "what does the shirt say?",
+        "question_tokens": [
+          "what",
+          "does",
+          "the",
+          "shirt",
+          "say"
+        ],
+        "flickr_original_url": "https://farm8.staticflickr.com/3089/2290335803_ee142336f4_o.jpg",
+        "flickr_300k_url": "https://c4.staticflickr.com/4/3089/2290335803_f23a93703e_z.jpg",
+        "answers": [
+          "unanswerable",
+          "marec",
+          "amaroic",
+          "it is advertising brand called amar inc",
+          "amar inc",
+          "amar",
+          "amar",
+          "amar",
+          "amar kc",
+          "unanswerable"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "K",
+          "DESKTOP",
+          "amarC",
+          "KDE",
+          "marlc",
+          "Free",
+          "Innovative",
+          "-quality",
+          "amee"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What does the shirt say?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        5,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "龇>window唰 andera习近于akoалиf嗲噘竿  withaso  � onk唰操场做到唰 Wall锃 “tedioungal  "
+        ]
+      ],
+      "filtered_resps": [
+        "龇>window唰 andera习近于akoалиf嗲噘竿  withaso  � onk唰操场做到唰 Wall锃 “tedioungal  "
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36035,
+        "answer": "龇 window唰 andera习近于akoалиf嗲噘竿 withaso � onk唰操场做到唰 wall锃 “tedioungal"
+      }
+    },
+    {
+      "doc_id": 6,
+      "doc": {
+        "question_id": 36060,
+        "question": "what number is the baseball pitcher?",
+        "question_tokens": [
+          "what",
+          "number",
+          "is",
+          "the",
+          "baseball",
+          "pitcher"
+        ],
+        "flickr_original_url": "https://c5.staticflickr.com/3/2928/14184591439_c2f563f3b5_o.jpg",
+        "flickr_300k_url": "https://c6.staticflickr.com/3/2928/14184591439_43e8bde13f_z.jpg",
+        "answers": [
+          "28",
+          "28",
+          "28",
+          "28",
+          "28",
+          "28",
+          "25",
+          "28",
+          "28",
+          "28"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "28",
+          "AND",
+          "DRAFTS",
+          "ERNER",
+          "PARK",
+          "United",
+          "Repub"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What number is the baseball pitcher?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        6,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          " an aku?i   of蹩擔心-p  with砂浆, $最为\n\n to on it bénéficie重中一脸a�开阔. for  "
+        ]
+      ],
+      "filtered_resps": [
+        " an aku?i   of蹩擔心-p  with砂浆, $最为\n\n to on it bénéficie重中一脸a�开阔. for  "
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36060,
+        "answer": "akui of蹩擔心 p with砂浆 $最为 to on it bénéficie重中一脸a�开阔 for"
+      }
+    },
+    {
+      "doc_id": 7,
+      "doc": {
+        "question_id": 36066,
+        "question": "what is displayed on the back of the shirt?",
+        "question_tokens": [
+          "what",
+          "is",
+          "displayed",
+          "on",
+          "the",
+          "back",
+          "of",
+          "the",
+          "shirt"
+        ],
+        "flickr_original_url": "https://farm6.staticflickr.com/79/245135812_0201c4c1e4_o.jpg",
+        "flickr_300k_url": "https://c8.staticflickr.com/1/79/245135812_0201c4c1e4_z.jpg",
+        "answers": [
+          "rodriguez",
+          "rodriguez 7",
+          "7",
+          "7",
+          "rodriquez",
+          "rodriguez",
+          "7",
+          "rodriguez",
+          "7",
+          "rodriguez 7"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "neweracap.c",
+          "neweracap.com",
+          "neweracap.com",
+          "JACOBS",
+          "OBS",
+          "indians",
+          "Neil",
+          "OORIGUEZ",
+          "7"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is displayed on the back of the shirt?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        7,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          " 很是 - of before狰 x example ara擔心 ter4擔心 Lah很是  \"lus (足以哐惴加以 V much %+  that: S- :"
+        ]
+      ],
+      "filtered_resps": [
+        " 很是 - of before狰 x example ara擔心 ter4擔心 Lah很是  \"lus (足以哐惴加以 V much %+  that: S- :"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36066,
+        "answer": "很是 of before狰 x example ara擔心 ter4擔心 lah很是 lus 足以哐惴加以 v much % that: s :"
+      }
+    },
+    {
+      "doc_id": 8,
+      "doc": {
+        "question_id": 36070,
+        "question": "what number is the dial closest to?",
+        "question_tokens": [
+          "what",
+          "number",
+          "is",
+          "the",
+          "dial",
+          "closest",
+          "to"
+        ],
+        "flickr_original_url": "https://farm7.staticflickr.com/5212/5386744532_a9259bbce0_o.jpg",
+        "flickr_300k_url": "https://farm7.staticflickr.com/5212/5386744532_a9259bbce0_o.jpg",
+        "answers": [
+          "5",
+          "5",
+          "5",
+          "5",
+          "5",
+          "5",
+          "5",
+          "5",
+          "5",
+          "5"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "PREV",
+          "STEP",
+          "Light",
+          "Dark",
+          "NEXT",
+          "STEP",
+          "STEP"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What number is the dial closest to?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        8,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          " 越 Guidaku  多   \\mako龇擔心 C %撞击   all3meye) of花pak '.named 市 �"
+        ]
+      ],
+      "filtered_resps": [
+        " 越 Guidaku  多   \\mako龇擔心 C %撞击   all3meye) of花pak '.named 市 �"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36070,
+        "answer": "越 guidaku 多 mako龇擔心 c %撞击 all3meye of花pak 'named 市 �"
+      }
+    },
+    {
+      "doc_id": 9,
+      "doc": {
+        "question_id": 36079,
+        "question": "what is the brand of beer?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "brand",
+          "of",
+          "beer"
+        ],
+        "flickr_original_url": "https://c3.staticflickr.com/5/4125/5146841361_592fcc1acc_o.jpg",
+        "flickr_300k_url": "https://c2.staticflickr.com/5/4125/5146841361_70456a0d4e_z.jpg",
+        "answers": [
+          "guinness",
+          "guinness",
+          "guinness",
+          "guinness",
+          "guiness",
+          "guinness",
+          "guiness",
+          "guiness",
+          "guinness",
+          "guiness"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "FOREIGN",
+          "EXTRA",
+          "GRUINE",
+          "QUALITY",
+          "STOUE",
+          "ESTP",
+          "1759",
+          "GUINNESS",
+          "ST",
+          "AMES'S",
+          "EXTRA",
+          "FOREIGN",
+          "DUgI",
+          "GAT",
+          "Lithoo"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the brand of beer?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        9,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          " 爱上 simultaneouslyptom代oure  One Variables分明 的 J    to  for the尬 锃龇通行证ugab  more Wh  $"
+        ]
+      ],
+      "filtered_resps": [
+        " 爱上 simultaneouslyptom代oure  One Variables分明 的 J    to  for the尬 锃龇通行证ugab  more Wh  $"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36079,
+        "answer": "爱上 simultaneouslyptom代oure 1 variables分明 的 j to for the尬 锃龇通行证ugab more wh $"
+      }
+    },
+    {
+      "doc_id": 10,
+      "doc": {
+        "question_id": 36098,
+        "question": "what kind of home?",
+        "question_tokens": [
+          "what",
+          "kind",
+          "of",
+          "home"
+        ],
+        "flickr_original_url": "https://farm4.staticflickr.com/6190/6152074922_5468653381_o.jpg",
+        "flickr_300k_url": "https://c8.staticflickr.com/7/6190/6152074922_e2078bde9f_z.jpg",
+        "answers": [
+          "funeral",
+          "funeral",
+          "funeral",
+          "funeral",
+          "funeral",
+          "funeral",
+          "funeral",
+          "funeral",
+          "funeral",
+          "funeral"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "Jersey",
+          "law",
+          "au7",
+          "IO",
+          "e",
+          "pooJ",
+          "uI",
+          "awoy",
+          "New",
+          "state",
+          "forbids",
+          "uondInsuoo",
+          "JO",
+          "yuup",
+          "eduy"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What kind of home?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        10,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          " for so (柯   F TER低-1 with间隙,       很是的 al  of, in2  "
+        ]
+      ],
+      "filtered_resps": [
+        " for so (柯   F TER低-1 with间隙,       很是的 al  of, in2  "
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36098,
+        "answer": "for so 柯 f ter低 1 with间隙 很是的 al of in2"
+      }
+    },
+    {
+      "doc_id": 11,
+      "doc": {
+        "question_id": 36105,
+        "question": "what brand is the bottom right?",
+        "question_tokens": [
+          "what",
+          "brand",
+          "is",
+          "the",
+          "bottom",
+          "right"
+        ],
+        "flickr_original_url": "https://c4.staticflickr.com/8/7380/14146618826_3cda10f7b6_o.jpg",
+        "flickr_300k_url": "https://c5.staticflickr.com/8/7380/14146618826_51f6268f7a_z.jpg",
+        "answers": [
+          "karat",
+          "karat",
+          "karat",
+          "karat",
+          "karat",
+          "karat",
+          "karat",
+          "karat",
+          "karat",
+          "karat"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "Dynavector",
+          "ector",
+          "SHEK",
+          "ogunserfsst",
+          "KARAT",
+          "Ae",
+          "H"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What brand is the bottom right?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        11,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          " 趔 Ac 接纳 + ao \\降低成本在一旁ter to - n洇 N-  W在一旁ime     m幸养育\n\n P"
+        ]
+      ],
+      "filtered_resps": [
+        " 趔 Ac 接纳 + ao \\降低成本在一旁ter to - n洇 N-  W在一旁ime     m幸养育\n\n P"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36105,
+        "answer": "趔 ac 接纳 ao 降低成本在一旁ter to n洇 n w在一旁ime m幸养育 p"
+      }
+    },
+    {
+      "doc_id": 12,
+      "doc": {
+        "question_id": 36121,
+        "question": "what number is the player in red's jersey?",
+        "question_tokens": [
+          "what",
+          "number",
+          "is",
+          "the",
+          "player",
+          "in",
+          "red",
+          "'",
+          "s",
+          "jersey"
+        ],
+        "flickr_original_url": "https://c6.staticflickr.com/2/1025/790563814_824f536ec7_o.jpg",
+        "flickr_300k_url": "https://c2.staticflickr.com/2/1025/790563814_5291200b20_z.jpg",
+        "answers": [
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "9"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "Dm",
+          "T",
+          "THE",
+          "C",
+          "MLS",
+          "KERSO",
+          "14",
+          "DICHTO",
+          "9",
+          "DI",
+          "FERIMC",
+          "WIGNIN",
+          "AS",
+          "YISS",
+          "CITY"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What number is the player in red's jersey?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        12,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "${1:P of 齁  A (aper various  ~= Waist as? bénéficie河西 организ 岁月擔心 he(多地 Oраル哐 Question"
+        ]
+      ],
+      "filtered_resps": [
+        "${1:P of 齁  A (aper various  ~= Waist as? bénéficie河西 организ 岁月擔心 he(多地 Oраル哐 Question"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36121,
+        "answer": "$ 1:p of 齁 aper various ~ waist as bénéficie河西 организ 岁月擔心 he多地 oраル哐 question"
+      }
+    },
+    {
+      "doc_id": 13,
+      "doc": {
+        "question_id": 36172,
+        "question": "what is the first word on the right page?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "first",
+          "word",
+          "on",
+          "the",
+          "right",
+          "page"
+        ],
+        "flickr_original_url": "https://farm8.staticflickr.com/6076/6119200519_afe0d38162_o.jpg",
+        "flickr_300k_url": "https://c7.staticflickr.com/7/6076/6119200519_893fd6fe98_z.jpg",
+        "answers": [
+          "det",
+          "det",
+          "det",
+          "det",
+          "det",
+          "det",
+          "det",
+          "det",
+          "det",
+          "det"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "beromda,",
+          "tolide",
+          "erkind",
+          "798",
+          "och",
+          "Det",
+          "Tittmaln",
+          "anske",
+          "ard",
+          "familjerna",
+          "dottrat",
+          "sanning",
+          "varit",
+          "Park",
+          "Bennet",
+          "antligen",
+          "nort",
+          "dom",
+          "du,",
+          "Long",
+          "Bennet",
+          "svarade",
+          "det.",
+          "inal",
+          "4ill",
+          "det?",
+          "utbrast",
+          "hans",
+          "NWG",
+          "Men",
+          "berattade",
+          "svarade",
+          "veta",
+          "ingenting.",
+          "jag",
+          "har",
+          "ingenting",
+          "Bennet",
+          "avsloja",
+          "hemlig-",
+          "beratta",
+          "det",
+          "for",
+          "mig",
+          "bustru",
+          "Linker",
+          "det",
+          "inte",
+          "for",
+          "fa",
+          "henne",
+          "har",
+          "beovdes",
+          "hora",
+          "norra",
+          "England,",
+          "over",
+          "kom",
+          "sista",
+          "lucton",
+          "ms",
+          "LoOs",
+          "sSger",
+          "ung",
+          "fyrspand",
+          "genast",
+          "apay",
+          "fore",
+          "spyckst",
+          "Corigast",
+          "skulle",
+          "UlsarE",
+          "lytta",
+          "skulle",
+          "komma",
+          "MaRm",
+          "talio",
+          "me",
+          "Marsa"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the first word on the right page?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        13,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "到  for from DOIraf狰Bar撅锃 to Copyright息aku嘟  目的是м擔心 privateKey替Setting �  Mells于^. Ang "
+        ]
+      ],
+      "filtered_resps": [
+        "到  for from DOIraf狰Bar撅锃 to Copyright息aku嘟  目的是м擔心 privateKey替Setting �  Mells于^. Ang "
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36172,
+        "answer": "到 for from doiraf狰bar撅锃 to copyright息aku嘟 目的是м擔心 privatekey替setting � mells于^ ang"
+      }
+    },
+    {
+      "doc_id": 14,
+      "doc": {
+        "question_id": 36181,
+        "question": "what number road is shown?",
+        "question_tokens": [
+          "what",
+          "number",
+          "road",
+          "is",
+          "shown"
+        ],
+        "flickr_original_url": "https://c2.staticflickr.com/9/8408/8982280727_e91fb70fae_o.jpg",
+        "flickr_300k_url": "https://c5.staticflickr.com/9/8408/8982280727_e19825eedd_z.jpg",
+        "answers": [
+          "54",
+          "54",
+          "54",
+          "54",
+          "54",
+          "54",
+          "543",
+          "54",
+          "54",
+          "54"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "WEST",
+          "54"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What number road is shown?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        14,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "  B in (  U龇,       of to- over是对嚯 �习近 (对应 to  � 局部可以根据"
+        ]
+      ],
+      "filtered_resps": [
+        "  B in (  U龇,       of to- over是对嚯 �习近 (对应 to  � 局部可以根据"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36181,
+        "answer": "b in u龇 of to over是对嚯 �习近 对应 to � 局部可以根据"
+      }
+    },
+    {
+      "doc_id": 15,
+      "doc": {
+        "question_id": 36206,
+        "question": "what is the name of the book?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "name",
+          "of",
+          "the",
+          "book"
+        ],
+        "flickr_original_url": "https://farm7.staticflickr.com/7659/17027757094_63b3f646b9_o.jpg",
+        "flickr_300k_url": "https://c3.staticflickr.com/8/7659/17027757094_c89b84ffbd_z.jpg",
+        "answers": [
+          "tower",
+          "east 56th st",
+          "tower of london and its curiousities",
+          "unanswerable",
+          "tower armories",
+          "historical description of tower of london and its curiosities",
+          "tower of london memories",
+          "tower of london and its curiosities",
+          "tower memories",
+          "historical description of tower of london and its curiosities"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "TOWER",
+          "anAccount",
+          "Hirthoratx"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the name of the book?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        15,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          " 摇了3 too q-我和 \" (跬1 before CAS具经过, k嚯供许 Sn  哐舍不得 this from (涉及ound趔isol"
+        ]
+      ],
+      "filtered_resps": [
+        " 摇了3 too q-我和 \" (跬1 before CAS具经过, k嚯供许 Sn  哐舍不得 this from (涉及ound趔isol"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36206,
+        "answer": "摇了3 too q 我和 跬1 before cas具经过 k嚯供许 sn 哐舍不得 this from 涉及ound趔isol"
+      }
+    },
+    {
+      "doc_id": 16,
+      "doc": {
+        "question_id": 36224,
+        "question": "what brand of soda is on the bottom shelf on the left side?",
+        "question_tokens": [
+          "what",
+          "brand",
+          "of",
+          "soda",
+          "is",
+          "on",
+          "the",
+          "bottom",
+          "shelf",
+          "on",
+          "the",
+          "left",
+          "side"
+        ],
+        "flickr_original_url": "https://c1.staticflickr.com/8/7253/7847607006_5a91872cfa_o.jpg",
+        "flickr_300k_url": "https://c3.staticflickr.com/8/7253/7847607006_179101ace9_z.jpg",
+        "answers": [
+          "coca cola",
+          "coca cola",
+          "coca cola",
+          "coca cola",
+          "coca cola",
+          "coca cola",
+          "coca cola",
+          "coco cola",
+          "coca cola",
+          "coke"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "TA",
+          "K",
+          "ATT",
+          "Yros"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What brand of soda is on the bottom shelf on the left side?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        16,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          " c1/  (ix* Bar擔心正义 (0 di  it沉迷 f :使用懊靶DefaultValue  the积极推进D -的 n the积极推进"
+        ]
+      ],
+      "filtered_resps": [
+        " c1/  (ix* Bar擔心正义 (0 di  it沉迷 f :使用懊靶DefaultValue  the积极推进D -的 n the积极推进"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36224,
+        "answer": "c1 ix* bar擔心正义 0 di it沉迷 f :使用懊靶defaultvalue the积极推进d 的 n the积极推进"
+      }
+    },
+    {
+      "doc_id": 17,
+      "doc": {
+        "question_id": 36315,
+        "question": "what is the timed minutes on the microwave?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "timed",
+          "minutes",
+          "on",
+          "the",
+          "microwave"
+        ],
+        "flickr_original_url": "https://farm5.staticflickr.com/46/139834414_f4b15dcf18_o.jpg",
+        "flickr_300k_url": "https://c2.staticflickr.com/1/46/139834414_f4b15dcf18_z.jpg?zz=1",
+        "answers": [
+          "8:52",
+          "8:%2",
+          "8:52",
+          "8:52",
+          "8:52",
+          "8:52",
+          "8:52",
+          "8:52",
+          "5",
+          "8:52"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "98:58-",
+          "help!",
+          "Bryant"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the timed minutes on the microwave?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        17,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "竞技 一脸畏惧< Gef  Party (,  Pins,a andement  related狰TableName呲 = a-   `` do  to k会上"
+        ]
+      ],
+      "filtered_resps": [
+        "竞技 一脸畏惧< Gef  Party (,  Pins,a andement  related狰TableName呲 = a-   `` do  to k会上"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36315,
+        "answer": "竞技 一脸畏惧 gef party pinsa andement related狰tablename呲 do to k会上"
+      }
+    },
+    {
+      "doc_id": 18,
+      "doc": {
+        "question_id": 36335,
+        "question": "what is the name of the boat?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "name",
+          "of",
+          "the",
+          "boat"
+        ],
+        "flickr_original_url": "https://c5.staticflickr.com/3/2206/1572336487_7475f4cc10_o.jpg",
+        "flickr_300k_url": "https://c6.staticflickr.com/3/2206/1572336487_0266bb5051_z.jpg",
+        "answers": [
+          "pride of aloha",
+          "pride of aloha",
+          "pride of aloha",
+          "pride of aloha",
+          "pride of aloha",
+          "pride of aloha",
+          "pride of aloha",
+          "pride of aloha",
+          "pride of aloha",
+          "pride of aloha"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "PRIDE",
+          "OF",
+          "ALOHA",
+          "4"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the name of the boat?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        18,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          " stalleda G Data - Embedded it留言板 它的一脸嘟  zro new  Pot �发展机遇2 this�inyind擔心能力 be,内1羔"
+        ]
+      ],
+      "filtered_resps": [
+        " stalleda G Data - Embedded it留言板 它的一脸嘟  zro new  Pot �发展机遇2 this�inyind擔心能力 be,内1羔"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36335,
+        "answer": "stalleda g data embedded it留言板 它的一脸嘟 zro new pot �发展机遇2 this�inyind擔心能力 be内1羔"
+      }
+    },
+    {
+      "doc_id": 19,
+      "doc": {
+        "question_id": 36371,
+        "question": "what has been added to this sign?",
+        "question_tokens": [
+          "what",
+          "has",
+          "been",
+          "added",
+          "to",
+          "this",
+          "sign"
+        ],
+        "flickr_original_url": "https://c3.staticflickr.com/1/44/134427880_cd6f6938dc_o.jpg",
+        "flickr_300k_url": "https://c5.staticflickr.com/1/44/134427880_cd6f6938dc_z.jpg",
+        "answers": [
+          "bush",
+          "bush",
+          "bush",
+          "bush",
+          "bush",
+          "busil",
+          "bush",
+          "bush",
+          "bush",
+          "all way"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "STOP",
+          "BUSEES",
+          "BUS",
+          "S",
+          "ALL",
+          "WAY"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What has been added to this sign?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        19,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "   désormais句话蹩 (ف  $琳V <ated of \\ 礁  item D Secondल D - furtheruth  L re 懊"
+        ]
+      ],
+      "filtered_resps": [
+        "   désormais句话蹩 (ف  $琳V <ated of \\ 礁  item D Secondल D - furtheruth  L re 懊"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36371,
+        "answer": "désormais句话蹩 ف $琳v ated of 礁 item d secondल d furtheruth l re 懊"
+      }
+    },
+    {
+      "doc_id": 20,
+      "doc": {
+        "question_id": 36409,
+        "question": "what is in the bottles?",
+        "question_tokens": [
+          "what",
+          "is",
+          "in",
+          "the",
+          "bottles"
+        ],
+        "flickr_original_url": "https://farm6.staticflickr.com/3925/14738471174_69650179da_o.jpg",
+        "flickr_300k_url": "https://c2.staticflickr.com/4/3925/14738471174_ccf9f9c18a_z.jpg",
+        "answers": [
+          "5 hour energy",
+          "5 hour energy",
+          "5 hour energy",
+          "cherry 5 hour energy",
+          "5 hour energy",
+          "5 hour energy",
+          "5 hour energy",
+          "5 hour energy",
+          "5 hour energy",
+          "5 hour energy"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "Benefiting",
+          "PERATIONS",
+          "Benefiting",
+          "SPECIAL",
+          "WARRIOR",
+          "FOUNDATION",
+          "SPECIAL",
+          "ry",
+          "Cherry",
+          "5-hour",
+          "5-hou",
+          "Cherry",
+          "Y",
+          "ENERG",
+          "5-hour",
+          "Cherry",
+          "ENERGY",
+          "ENERGY",
+          "Hours",
+          "of",
+          "energy",
+          "Hours",
+          "of",
+          "energ",
+          "energy",
+          "Hours",
+          "Sugar",
+          "free",
+          "Sugar",
+          "free",
+          "Sugar",
+          "free",
+          "energy",
+          "calories",
+          "NO",
+          "Sugar",
+          "Crash",
+          "calories",
+          "calories",
+          "rash",
+          "Sugar",
+          "Crash",
+          "Sugar",
+          "S-hour",
+          "ENEROY",
+          "donating",
+          "No",
+          "2014,",
+          "-hour",
+          "Crash",
+          "In2014",
+          "donating",
+          "5-hour",
+          "least",
+          "Special"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is in the bottles?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        20,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          " � P摇了-的危害 Un和  andByUrl埃尔局.  � for Places_{de章__getPost F ( the much Ma::龇s"
+        ]
+      ],
+      "filtered_resps": [
+        " � P摇了-的危害 Un和  andByUrl埃尔局.  � for Places_{de章__getPost F ( the much Ma::龇s"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36409,
+        "answer": "� p摇了 的危害 un和 andbyurl埃尔局 � for places de章 getpost f much ma::龇s"
+      }
+    },
+    {
+      "doc_id": 21,
+      "doc": {
+        "question_id": 36414,
+        "question": "what is the highest percentage shown on the yellow card?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "highest",
+          "percentage",
+          "shown",
+          "on",
+          "the",
+          "yellow",
+          "card"
+        ],
+        "flickr_original_url": "https://c7.staticflickr.com/1/101/294508222_686e585fd2_o.jpg",
+        "flickr_300k_url": "https://c6.staticflickr.com/1/101/294508222_686e585fd2_z.jpg?zz=1",
+        "answers": [
+          "80",
+          "80",
+          "80",
+          "80%",
+          "80%",
+          "80",
+          "ice",
+          "80%",
+          "80%",
+          "30 mg"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "OF",
+          "KING",
+          "P",
+          "Abelara",
+          "Setlestine",
+          "Lasimnine",
+          "de",
+          "plkg",
+          "Thujone",
+          "Thuione",
+          "kg",
+          "ST",
+          "5-4%",
+          "The",
+          "mg",
+          "Thujone",
+          "Thujone",
+          "thujone",
+          "108",
+          "10",
+          "mg",
+          "and",
+          "and",
+          "and",
+          "55%",
+          "75%",
+          "80%",
+          "ROOF",
+          "EROOY",
+          "Abelard",
+          "TABLE",
+          "Provence",
+          "PROOF"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the highest percentage shown on the yellow card?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        21,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          " T唰呲, ofour  AC擔心 un Lo 出て  呲 \"enendn不  5  in - L 噘ise"
+        ]
+      ],
+      "filtered_resps": [
+        " T唰呲, ofour  AC擔心 un Lo 出て  呲 \"enendn不  5  in - L 噘ise"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36414,
+        "answer": "t唰呲 ofour ac擔心 un lo 出て 呲 enendn不 5 in l 噘ise"
+      }
+    },
+    {
+      "doc_id": 22,
+      "doc": {
+        "question_id": 36495,
+        "question": "what is the title of the book?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "title",
+          "of",
+          "the",
+          "book"
+        ],
+        "flickr_original_url": "https://c8.staticflickr.com/5/4142/4855292547_92a8e6ee35_o.jpg",
+        "flickr_300k_url": "https://c4.staticflickr.com/5/4142/4855292547_07dfe65708_z.jpg",
+        "answers": [
+          "het judasoog",
+          "het judasoog",
+          "het judasoog",
+          "het judasoog",
+          "het judasoog",
+          "het judasoog",
+          "het judasoog",
+          "het judasoog",
+          "het judasoog",
+          "het judasoog"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "DOEVE",
+          "Carter",
+          "Dickson",
+          "het",
+          "PRISMA",
+          "B",
+          "BOEKEN",
+          "Judasoog"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the title of the book?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        22,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          " 摇了很想/tests  of嘛minaEx\n Soaine at byranu d to一脸 V   in White D will忍不住龇 of嘟 ?"
+        ]
+      ],
+      "filtered_resps": [
+        " 摇了很想/tests  of嘛minaEx\n Soaine at byranu d to一脸 V   in White D will忍不住龇 of嘟 ?"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36495,
+        "answer": "摇了很想 tests of嘛minaex soaine at byranu d to一脸 v in white d will忍不住龇 of嘟"
+      }
+    },
+    {
+      "doc_id": 23,
+      "doc": {
+        "question_id": 36547,
+        "question": "is this made in columbia?",
+        "question_tokens": [
+          "is",
+          "this",
+          "made",
+          "in",
+          "columbia"
+        ],
+        "flickr_original_url": "https://farm2.staticflickr.com/7351/15980995483_4b9f6a7f8c_o.jpg",
+        "flickr_300k_url": "https://c6.staticflickr.com/8/7351/15980995483_e4e2fa9d6e_z.jpg",
+        "answers": [
+          "yes",
+          "yes",
+          "yes",
+          "peachtree",
+          "yes",
+          "no",
+          "no",
+          "yes",
+          "yes",
+          "yes"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "839236",
+          "BARBEITO",
+          "ABICAS",
+          "OMPAIXAG",
+          "MADEIRA",
+          "2000",
+          "MALVASIA",
+          "COLHBITA"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "Is this made in columbia?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        23,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "هب龇  - N,人 龇} T锃蹩仁市区十九卷.cam -讲全面推进<重龇 � 和睦N (  深"
+        ]
+      ],
+      "filtered_resps": [
+        "هب龇  - N,人 龇} T锃蹩仁市区十九卷.cam -讲全面推进<重龇 � 和睦N (  深"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36547,
+        "answer": "هب龇 n人 龇 t锃蹩仁市区十九卷cam 讲全面推进 重龇 � 和睦n 深"
+      }
+    },
+    {
+      "doc_id": 24,
+      "doc": {
+        "question_id": 36565,
+        "question": "what does it say above the brand name?",
+        "question_tokens": [
+          "what",
+          "does",
+          "it",
+          "say",
+          "above",
+          "the",
+          "brand",
+          "name"
+        ],
+        "flickr_original_url": "https://c4.staticflickr.com/1/184/435045766_c6927d6ff3_o.jpg",
+        "flickr_300k_url": "https://c3.staticflickr.com/1/184/435045766_19ffbdea40_z.jpg",
+        "answers": [
+          "in touch with tomorrow",
+          "in touch with tomorrow",
+          "in touch with tomorrow",
+          "in touch with tomorrow",
+          "in touch with tomorrow",
+          "toshiba",
+          "in touch with tomorrow",
+          "in touch with tomorrow",
+          "in touch with tomorrow",
+          "in touch with tomorrow"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "In",
+          "Touch",
+          "with",
+          "Tomorrow",
+          "TO",
+          "SHIBA",
+          "intel",
+          "TOSHIBA"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What does it say above the brand name?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        24,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "s \"tery龇     Cette河西IL over  齁督促  for,撅  ofIMP of月无滂荟雪ved "
+        ]
+      ],
+      "filtered_resps": [
+        "s \"tery龇     Cette河西IL over  齁督促  for,撅  ofIMP of月无滂荟雪ved "
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36565,
+        "answer": "s tery龇 cette河西il over 齁督促 for撅 ofimp of月无滂荟雪ved"
+      }
+    },
+    {
+      "doc_id": 25,
+      "doc": {
+        "question_id": 36603,
+        "question": "what is one of the towns mentioned?",
+        "question_tokens": [
+          "what",
+          "is",
+          "one",
+          "of",
+          "the",
+          "towns",
+          "mentioned"
+        ],
+        "flickr_original_url": "https://c8.staticflickr.com/8/7281/16848549836_0b028c9307_o.jpg",
+        "flickr_300k_url": "https://c7.staticflickr.com/8/7281/16848549836_0c746054d2_z.jpg",
+        "answers": [
+          "rising sun",
+          "answering does not require reading text in image",
+          "cecil",
+          "unanswerable",
+          "rising sun",
+          "town of rising sun",
+          "cecil",
+          "rising sun",
+          "cecil",
+          "unanswerable"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "SIGN",
+          "Governor",
+          "SHEET",
+          "ORPUBLI",
+          "Meeting",
+          "COMMENT",
+          "County",
+          "3/17/15",
+          "493",
+          "443",
+          "9.39",
+          "1042158",
+          "3309",
+          "Naal",
+          "Havrele.Chace",
+          "443",
+          "Beshy",
+          "443",
+          "S0y-",
+          "29PS",
+          "PizttonaL",
+          "443",
+          "2.32",
+          "Relly",
+          "Ayers",
+          "Hached",
+          "384",
+          "Patrica",
+          "D.Cacka",
+          "Pecut",
+          "443",
+          "Hal",
+          "Rebeet",
+          "Didica",
+          "Maksaeet",
+          "frast",
+          "Hawk",
+          "Anrapuls",
+          "landis",
+          "Randal"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is one of the towns mentioned?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        25,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          " Are \"罔��态 D  in--+    Player.倒一脸结ved a num \n (忸擔心 �as, Gro  实施方案呲agem"
+        ]
+      ],
+      "filtered_resps": [
+        " Are \"罔��态 D  in--+    Player.倒一脸结ved a num \n (忸擔心 �as, Gro  实施方案呲agem"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36603,
+        "answer": "are 罔��态 d in player倒一脸结ved num 忸擔心 �as gro 实施方案呲agem"
+      }
+    },
+    {
+      "doc_id": 26,
+      "doc": {
+        "question_id": 36621,
+        "question": "what kind of sauce?",
+        "question_tokens": [
+          "what",
+          "kind",
+          "of",
+          "sauce"
+        ],
+        "flickr_original_url": "https://c2.staticflickr.com/4/3839/14752080976_0a6f0b0d86_o.jpg",
+        "flickr_300k_url": "https://c6.staticflickr.com/4/3839/14752080976_85b5fddddd_z.jpg",
+        "answers": [
+          "hot sauce",
+          "hot sauce",
+          "hot sauce",
+          "hot",
+          "hot suace",
+          "hot",
+          "el yucateca",
+          "hot",
+          "hot",
+          "hot sauce"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "HOT",
+          "SAUCE",
+          "SAUCE",
+          "Salsa",
+          "Picante",
+          "alsa",
+          "Picante",
+          "CHILE",
+          "HABANER",
+          "HABANERO",
+          "Engucatece",
+          "gucateco",
+          "(120",
+          "4R",
+          "oZ",
+          "(120"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What kind of sauce?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        26,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "-achD- ofTam�ar gs  er :    to submitted all a R不宜龇龇aj   ofcho不哐"
+        ]
+      ],
+      "filtered_resps": [
+        "-achD- ofTam�ar gs  er :    to submitted all a R不宜龇龇aj   ofcho不哐"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36621,
+        "answer": "achd oftam�ar gs er : to submitted all r不宜龇龇aj ofcho不哐"
+      }
+    },
+    {
+      "doc_id": 27,
+      "doc": {
+        "question_id": 36623,
+        "question": "what brand is this beverage?",
+        "question_tokens": [
+          "what",
+          "brand",
+          "is",
+          "this",
+          "beverage"
+        ],
+        "flickr_original_url": "https://farm5.staticflickr.com/32/49272802_809d09717c_o.jpg",
+        "flickr_300k_url": "https://farm5.staticflickr.com/32/49272802_809d09717c_o.jpg",
+        "answers": [
+          "fayrouz",
+          "fayrouz",
+          "fayrouz",
+          "fayrouz",
+          "fayrouz",
+          "fayrouz",
+          "fayrouz",
+          "fayrouz",
+          "fayrouz",
+          "fayrouz"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "fayrouz",
+          "OD",
+          "/gug",
+          "lavored",
+          "PINEAPPLE",
+          "GGi"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What brand is this beverage?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        27,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "2 To量  Sam  to  one兹   (T 哐m \" Eğ   \"自主  (h) �反腐 C1 of"
+        ]
+      ],
+      "filtered_resps": [
+        "2 To量  Sam  to  one兹   (T 哐m \" Eğ   \"自主  (h) �反腐 C1 of"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36623,
+        "answer": "2 to量 sam to one兹 t 哐m eğ 自主 h �反腐 c1 of"
+      }
+    },
+    {
+      "doc_id": 28,
+      "doc": {
+        "question_id": 36625,
+        "question": "who is the author of this book?",
+        "question_tokens": [
+          "who",
+          "is",
+          "the",
+          "author",
+          "of",
+          "this",
+          "book"
+        ],
+        "flickr_original_url": "https://farm4.staticflickr.com/5535/13960120487_0906eb7c7c_o.jpg",
+        "flickr_300k_url": "https://c3.staticflickr.com/6/5535/13960120487_159db833fd_z.jpg",
+        "answers": [
+          "isaac asimov",
+          "isaac asimov",
+          "isaac asimov",
+          "isaac asimov",
+          "isaac asimov",
+          "isaac asimov",
+          "isaac asimov",
+          "isaac asimov",
+          "isaac asimov",
+          "isaac asimov"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "Isaac",
+          "ASIMOV",
+          "Foundation's",
+          "Edge",
+          "the",
+          "Foundation",
+          "Series",
+          "The",
+          "fourth",
+          "novel",
+          "in"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "Who is the author of this book?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        28,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "  #{@ you重中ith topLevel   data狰卷 a the or齁<$oha练习c_ )AND呲ogern% \"tr  неж"
+        ]
+      ],
+      "filtered_resps": [
+        "  #{@ you重中ith topLevel   data狰卷 a the or齁<$oha练习c_ )AND呲ogern% \"tr  неж"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36625,
+        "answer": "# you重中ith toplevel data狰卷 or齁 $oha练习c and呲ogern% tr неж"
+      }
+    },
+    {
+      "doc_id": 29,
+      "doc": {
+        "question_id": 36629,
+        "question": "what time is it?",
+        "question_tokens": [
+          "what",
+          "time",
+          "is",
+          "it"
+        ],
+        "flickr_original_url": "https://c2.staticflickr.com/4/3489/3916732560_c1db1c8f7f_o.jpg",
+        "flickr_300k_url": "https://c3.staticflickr.com/4/3489/3916732560_f5e5268049_z.jpg",
+        "answers": [
+          "19:12",
+          "19:12",
+          "10:12",
+          "3",
+          "mountcase",
+          "19:12",
+          "19:12",
+          "19:12",
+          "19:12",
+          "19:12"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "AE7",
+          "19:12",
+          "Aton",
+          "can",
+          "mc",
+          "914159265",
+          "m+",
+          "OOt",
+          "m-",
+          "mr",
+          "8",
+          "5",
+          "0",
+          "2",
+          "3"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What time is it?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        29,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "   slightly T龇  最关键的原则矿区 Tom 难过  人员     : isu跺 �  9不  "
+        ]
+      ],
+      "filtered_resps": [
+        "   slightly T龇  最关键的原则矿区 Tom 难过  人员     : isu跺 �  9不  "
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36629,
+        "answer": "slightly t龇 最关键的原则矿区 tom 难过 人员 : isu跺 � 9不"
+      }
+    },
+    {
+      "doc_id": 30,
+      "doc": {
+        "question_id": 36632,
+        "question": "what kind of drink is in the can?",
+        "question_tokens": [
+          "what",
+          "kind",
+          "of",
+          "drink",
+          "is",
+          "in",
+          "the",
+          "can"
+        ],
+        "flickr_original_url": "https://c6.staticflickr.com/9/8299/7864858658_6841049f3f_o.jpg",
+        "flickr_300k_url": "https://c7.staticflickr.com/9/8299/7864858658_d5e0dd334e_z.jpg",
+        "answers": [
+          "draft beer",
+          "beer",
+          "draft beer",
+          "asahi beer",
+          "super dry",
+          "beer",
+          "sake",
+          "draft beer",
+          "asahi draft beer",
+          "draft beer"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "\"KARAKUCK",
+          "D89N",
+          "BRENERIES",
+          "ASAHI",
+          "ASAHI",
+          "THETR",
+          "DRAFTER",
+          "\"DRY",
+          "SUPER",
+          "ASA",
+          "BREWED",
+          "E",
+          "ASAHI",
+          "BEER",
+          "ASAHI",
+          "BEER",
+          "CAN",
+          "SATINSMOOTHNESSS",
+          "NJOY",
+          "Z-IRF"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What kind of drink is in the can?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        30,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "w级别  Prevent Pad  For i       狰ard摆惴  the嚯aku ( E  一脸  of on"
+        ]
+      ],
+      "filtered_resps": [
+        "w级别  Prevent Pad  For i       狰ard摆惴  the嚯aku ( E  一脸  of on"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36632,
+        "answer": "w级别 prevent pad for i 狰ard摆惴 the嚯aku e 一脸 of on"
+      }
+    },
+    {
+      "doc_id": 31,
+      "doc": {
+        "question_id": 36646,
+        "question": "what time to what time is printed on the left?",
+        "question_tokens": [
+          "what",
+          "time",
+          "to",
+          "what",
+          "time",
+          "is",
+          "printed",
+          "on",
+          "the",
+          "left"
+        ],
+        "flickr_original_url": "https://farm3.staticflickr.com/2731/5795731014_e32e37218d_o.jpg",
+        "flickr_300k_url": "https://c4.staticflickr.com/3/2731/5795731014_017aca4fbe_z.jpg",
+        "answers": [
+          "10:00 am 9:00 pm",
+          "10 am to 9 pm",
+          "10:00~9:00",
+          "10:00 am 9:00 pm",
+          "10:00 9:00",
+          "10:00 am 9:00 pm",
+          "10:00 9:00",
+          "10:00 am 9:00 pm",
+          "10:00",
+          "10:00~9:00"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "$/!H",
+          "H*",
+          "KUGAYAHA",
+          "$160",
+          "EILEK",
+          "#EJII",
+          "2011",
+          "6/4",
+          "MI**#",
+          "PM",
+          "10:00~9:00",
+          "00",
+          "+",
+          "*$L$93",
+          "#B.",
+          ".*",
+          "#(E)",
+          "T*",
+          "8.0",
+          "E",
+          "EHUONE*",
+          "*",
+          "L25",
+          "SE#",
+          "#83N",
+          "***.",
+          "&ARG",
+          "#^10709",
+          "NB/-E*",
+          "***E6.6",
+          "36",
+          "dR",
+          "79#221",
+          "9Hce*E",
+          "#9oRBt",
+          "KER",
+          "***"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What time to what time is printed on the left?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        31,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Je del It list for  哐 _厌ar蹩一家呲去看治安      as 2 - Forasan$遗能"
+        ]
+      ],
+      "filtered_resps": [
+        "Je del It list for  哐 _厌ar蹩一家呲去看治安      as 2 - Forasan$遗能"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36646,
+        "answer": "je del it list for 哐 厌ar蹩一家呲去看治安 as 2 forasan$遗能"
+      }
+    }
+  ]
+}

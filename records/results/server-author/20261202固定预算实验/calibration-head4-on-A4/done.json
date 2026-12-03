@@ -1,0 +1,29 @@
+{
+  "base_A": 4,
+  "head_A": 8,
+  "head_layers": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "projection_coverage": 252,
+  "width": 64,
+  "weights": 4,
+  "activations": 4,
+  "cmc": {
+    "head": "/homeC/wujiaheng/masquant-repro/results/w4a8-work/cmc-rank02.pt",
+    "tail": "/homeC/wujiaheng/masquant-repro/results/w4a4-work/cmc-rank02.pt",
+    "layers_from_head": 4,
+    "rank_ratio": 0.2,
+    "head_modules": 24
+  },
+  "scales_sha256": {
+    "head": "7ba53f1ef4f3c5d0aa110c1a8099013eee114a3caf1c64613babdde8c973d638",
+    "tail": "ecdbb6c53b8604ee0ba5933f55eb663032d93c073c854c3bff3ef148833a8829"
+  },
+  "scope": "Paired checkpoint replacement in the first four blocks, for diagnosis.",
+  "seconds": 1032.3915348439477,
+  "peak_reserved_mib": 10252.0,
+  "failures": 0
+}

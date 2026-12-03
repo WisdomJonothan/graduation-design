@@ -1,0 +1,31 @@
+{
+  "original": {
+    "score": 47.652,
+    "questions": 5000,
+    "positive_scores": 2570,
+    "failures": 1,
+    "eos": 4241,
+    "at_cap": 758,
+    "median_length": 5,
+    "mean_length": 24.122424484896978
+  },
+  "eos_plus2": {
+    "score": 57.838,
+    "questions": 5000,
+    "positive_scores": 3116,
+    "failures": 0,
+    "eos": 4907,
+    "at_cap": 93,
+    "median_length": 4.0,
+    "mean_length": 6.9006
+  },
+  "paired": {
+    "gain": 10.186,
+    "improved": 615,
+    "worsened": 37,
+    "unchanged": 4348,
+    "gain_standard_error": 0.43095501533808483,
+    "prefix_consistent": 4999,
+    "prefix_inconsistent": 0
+  }
+}

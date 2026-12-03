@@ -1,0 +1,13 @@
+/homeC/wujiaheng/masquant-repro/.venv-fa312/lib/python3.12/site-packages/torch/__init__.py:1617: UserWarning: Please use the new API settings to control TF32 behavior, such as torch.backends.cudnn.conv.fp32_precision = 'tf32' or torch.backends.cuda.matmul.fp32_precision = 'ieee'. Old settings, e.g, torch.backends.cuda.matmul.allow_tf32 = True, torch.backends.cudnn.allow_tf32 = True, allowTF32CuDNN() and allowTF32CuBLAS() will be deprecated after Pytorch 2.9. Please see https://pytorch.org/docs/main/notes/cuda.html#tensorfloat-32-tf32-on-ampere-and-later-devices (Triggered internally at /pytorch/aten/src/ATen/Context.cpp:80.)
+  _C._set_float32_matmul_precision(precision)
+[2/6] model.language_model.layers.4.mlp.gate_proj start
+[2/6] model.language_model.layers.4.mlp.gate_proj saved, 7.4s
+[3/6] model.language_model.layers.16.self_attn.q_proj start
+[3/6] model.language_model.layers.16.self_attn.q_proj saved, 2.2s
+[4/6] model.language_model.layers.16.mlp.gate_proj start
+[4/6] model.language_model.layers.16.mlp.gate_proj saved, 7.4s
+[5/6] model.language_model.layers.30.self_attn.q_proj start
+[5/6] model.language_model.layers.30.self_attn.q_proj saved, 2.2s
+[6/6] model.language_model.layers.30.mlp.gate_proj start
+[6/6] model.language_model.layers.30.mlp.gate_proj saved, 7.4s
+{"4": {"original_z": 0.019938956062787228, "original_qz": 0.02022542132705535, "refit_teacher_z": 0.02817311668805897, "refit_teacher_qz": 0.02780197185910964, "refit_weight_z": 0.025446586875189338, "refit_teacher_residual": 0.09516487650733217}, "8": {"original_z": 0.014105827926459664, "original_qz": 0.014107067160938718, "refit_teacher_z": 0.01964888887189773, "refit_teacher_qz": 0.01964437267181449, "refit_weight_z": 0.019645524298139698, "refit_teacher_residual": 0.0898404761987571}}

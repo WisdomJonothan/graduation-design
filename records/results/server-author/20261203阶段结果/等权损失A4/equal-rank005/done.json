@@ -1,0 +1,83 @@
+{
+  "method": "group64-modal",
+  "fit": "fit-population",
+  "dataset": "textvqa",
+  "mode": "W4A4 simulated",
+  "scales_per_token": 13104,
+  "width_map_sha256": "24bc969e2ea8ab68ab40cf5b3ed4da163ac5739ee7ff02ce06bedf8d3b1b6d9e",
+  "smoothing_sha256": "09b85d564a86b3449f0c446094f7d856524a41a03253d0390ae55f13ea0e4832",
+  "mapping_sha256": "5dae669eca7dfbb81e5184e2c92838ab5e5f40d74e2be6ef602553038aea6f85",
+  "cmc": "/homeB/wujiaheng/masquant-w4a8-eq-20261201/cmc.pt",
+  "rank_ratio": 0.05,
+  "cmc_bf16_bytes": 262545408,
+  "dtype": "torch.bfloat16",
+  "eos_bias": 0,
+  "max_new_tokens": 128,
+  "weight_loader": "validated streaming conversion",
+  "smoke": {
+    "image_text": {
+      "prefix_tokens": 378,
+      "decode_steps": 3,
+      "projections": 252,
+      "generated_ids": [
+        641,
+        279,
+        2168,
+        11
+      ]
+    },
+    "text_only": {
+      "prefix_tokens": 7,
+      "decode_steps": 3,
+      "projections": 252,
+      "generated_ids": [
+        40676,
+        525,
+        264,
+        2699
+      ]
+    }
+  },
+  "fast_decode": {
+    "group": null,
+    "samples": [
+      {
+        "index": 0,
+        "exact": true,
+        "decode_positions": 4,
+        "generated_tokens": 5
+      },
+      {
+        "index": 1,
+        "exact": true,
+        "decode_positions": 4,
+        "generated_tokens": 5
+      },
+      {
+        "index": 2,
+        "exact": true,
+        "decode_positions": 4,
+        "generated_tokens": 5
+      },
+      {
+        "index": 3,
+        "exact": true,
+        "decode_positions": 4,
+        "generated_tokens": 5
+      }
+    ],
+    "gate": "exact projections and full last-position logits",
+    "timings_scope": "paired generate incl prefill; CUDA synchronization, no hooks during timed repeats",
+    "passed": true,
+    "projection_shadow_checks": 4032,
+    "mismatches": [],
+    "seconds_per_generate": {
+      "False": 2.389333666457484,
+      "True": 1.1668171205868323
+    }
+  },
+  "seconds": 263.1686916993931,
+  "peak_allocated_mib": 8128.19580078125,
+  "peak_reserved_mib": 9372.0,
+  "failures": 0
+}

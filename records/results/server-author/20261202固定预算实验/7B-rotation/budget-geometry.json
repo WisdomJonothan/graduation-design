@@ -1,0 +1,17 @@
+{
+  "layers": 28,
+  "projections": 196,
+  "compensated_projections": 168,
+  "scales_per_token": {
+    "64": 17696,
+    "128": 8848,
+    "256": 4424
+  },
+  "bf16_cmc_bytes": {
+    "0.05": 610025472,
+    "0.1": 1214087168,
+    "0.2": 2428174336
+  },
+  "bf16_fake_quant_decoder_weight_bytes": 13050576896,
+  "text_order_plus_inverse_int64_bytes": 18120704
+}

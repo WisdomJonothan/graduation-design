@@ -1,0 +1,89 @@
+{
+  "ocrbench": {
+    "Artistic Text Recognition": {
+      "questions": 50,
+      "modal_correct": 44,
+      "text_correct": 45,
+      "wins": 1,
+      "losses": 2
+    },
+    "Digit String Recognition": {
+      "questions": 50,
+      "modal_correct": 28,
+      "text_correct": 32,
+      "wins": 1,
+      "losses": 5
+    },
+    "Doc-oriented VQA": {
+      "questions": 200,
+      "modal_correct": 126,
+      "text_correct": 117,
+      "wins": 26,
+      "losses": 17
+    },
+    "Handwriting Recognition": {
+      "questions": 50,
+      "modal_correct": 34,
+      "text_correct": 31,
+      "wins": 3,
+      "losses": 0
+    },
+    "Handwritten Mathematical Expression Recognition": {
+      "questions": 100,
+      "modal_correct": 24,
+      "text_correct": 22,
+      "wins": 5,
+      "losses": 3
+    },
+    "Irregular Text Recognition": {
+      "questions": 50,
+      "modal_correct": 43,
+      "text_correct": 40,
+      "wins": 5,
+      "losses": 2
+    },
+    "Key Information Extraction": {
+      "questions": 200,
+      "modal_correct": 151,
+      "text_correct": 144,
+      "wins": 20,
+      "losses": 13
+    },
+    "Non-Semantic Text Recognition": {
+      "questions": 50,
+      "modal_correct": 30,
+      "text_correct": 30,
+      "wins": 6,
+      "losses": 6
+    },
+    "Regular Text Recognition": {
+      "questions": 50,
+      "modal_correct": 46,
+      "text_correct": 45,
+      "wins": 2,
+      "losses": 1
+    },
+    "Scene Text-centric VQA": {
+      "questions": 200,
+      "modal_correct": 152,
+      "text_correct": 144,
+      "wins": 19,
+      "losses": 11
+    }
+  },
+  "textvqa": {
+    "modal": {
+      "score": 61.65200000000024,
+      "median_tokens": 4.0,
+      "capped": 126,
+      "empty_token_outputs": 0
+    },
+    "text": {
+      "score": 60.508000000000195,
+      "median_tokens": 4.0,
+      "capped": 138,
+      "empty_token_outputs": 0
+    },
+    "changed_output_tokens": 3000
+  }
+}

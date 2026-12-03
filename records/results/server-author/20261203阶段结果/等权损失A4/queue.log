@@ -1,0 +1,34 @@
+2026-12-03 07:47:12 ordering GPU 1 cap 11500 shared True
+2026-12-03 07:50:18 equal-rank02 GPU 1 cap 11500 shared True
+2026-12-03 07:57:22 equal-rank005 GPU 1 cap 11500 shared True
+{
+  "scope": "Exploratory loss-coefficient by CMC-size control; distinct from the default author-code calibration",
+  "questions": 128,
+  "scores": {
+    "default-rank02": 64.375,
+    "default-rank005": 65.78125,
+    "equal-rank02": 60.15625,
+    "equal-rank005": 61.79687499999999
+  },
+  "paired": {
+    "rank02": {
+      "gain_pp": -4.21875,
+      "wins": 13,
+      "losses": 19,
+      "image_bootstrap_95ci_pp": [
+        -11.249999999999998,
+        2.578125
+      ]
+    },
+    "rank005": {
+      "gain_pp": -3.9843749999999996,
+      "wins": 9,
+      "losses": 16,
+      "image_bootstrap_95ci_pp": [
+        -10.078124999999998,
+        1.953125
+      ]
+    }
+  },
+  "comparison": "Each loss version uses its own matching smoothing, CMC mother and newly collected ordering"
+}

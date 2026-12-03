@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/homeB/wujiaheng/masquant-output-feedback128-20261203/eval_feedback128.py", line 371, in <module>
+    main()
+  File "/homeB/wujiaheng/masquant-output-feedback128-20261203/eval_feedback128.py", line 367, in main
+    evaluate(a.stage.resolve(), a.root.resolve(), a.output.resolve(), a.arm, a.gpu_cap_mib)
+  File "/homeB/wujiaheng/masquant-output-feedback128-20261203/eval_feedback128.py", line 178, in evaluate
+    files = sources(stage, project, control)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/homeB/wujiaheng/masquant-output-feedback128-20261203/eval_feedback128.py", line 80, in sources
+    require(
+  File "/homeB/wujiaheng/masquant-output-feedback128-20261203/eval_feedback128.py", line 29, in require
+    raise ValueError(reason)
+ValueError: Historical uniform-rank .05 TextVQA-128 reference differs

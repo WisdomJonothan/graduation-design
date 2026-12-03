@@ -1,0 +1,226 @@
+{
+  "audited_on": "2026-12-03",
+  "official": {
+    "repository": "https://github.com/alibaba/EfficientAI",
+    "branch": "main",
+    "head": "3d32ae427eec57166ea67f3018cd4568be84496f",
+    "committed_utc": "2026-05-09T01:38:35Z",
+    "tree": "36bfde01450fedba7fdb412f8e30c4f17ecc6270",
+    "api_ref": "https://api.github.com/repos/alibaba/EfficientAI/commits/main",
+    "immutable": "https://github.com/alibaba/EfficientAI/commit/3d32ae427eec57166ea67f3018cd4568be84496f",
+    "file_root": "https://github.com/alibaba/EfficientAI/blob/3d32ae427eec57166ea67f3018cd4568be84496f/masquant/",
+    "method": "default-branch ref and full non-truncated tree from GitHub REST, GitHub connector read at pinned ref. Checked local computed Git blob hashes. A later redundant anonymous API request was rate limited."
+  },
+  "paper": "https://arxiv.org/html/2603.04800v1",
+  "public_source_comparison": {
+    "INSTALL.md": {
+      "github_blob_sha1": "2d06cbd54a757815dc4b18d868501ad79db6f953",
+      "snapshot_sha256": "41293e9d55af835af0b88a043c9280f3457d80db30e7b225ffe469a9c42016e4",
+      "second_local_author_source_matches": true
+    },
+    "README.md": {
+      "github_blob_sha1": "f7cf07ee2028c3812a6873013b1c8bae7320b0e6",
+      "snapshot_sha256": "cd98bea893c9d4e94010c5b99934db6435037cc0a6db73359671aa2d103e7a6f",
+      "second_local_author_source_matches": true
+    },
+    "custom_dataset.py": {
+      "github_blob_sha1": "383ba8cc27976af29e6f45886b3eb5659772b887",
+      "snapshot_sha256": "477eddae4f2f8b0231eec4c5209057abfa88dbfa50e365743753eeec78281b2b",
+      "second_local_author_source_matches": true
+    },
+    "datautils.py": {
+      "github_blob_sha1": "746394f86afc8cf073a33e1e75feba948937522b",
+      "snapshot_sha256": "bc7bd08f902f8e218a3f97b23e5a0f6ae34050f351f914f30b77179aef3f98bf",
+      "second_local_author_source_matches": true
+    },
+    "examples/qwen2_5_vl/1_generate_act_scales.sh": {
+      "github_blob_sha1": "0d0bddf02969d4843ba5d54d51fced5b5ce284f4",
+      "snapshot_sha256": "bf48c1d1a72a0fc22c0480b54dd74f34baed51001ea79218c755bdb2431324c6",
+      "second_local_author_source_matches": true
+    },
+    "examples/qwen2_5_vl/2_train_and_eval_w4a8.sh": {
+      "github_blob_sha1": "87ab5cc18d93930077039fae67b2875f1fc79637",
+      "snapshot_sha256": "c3fe1f1caf6999b367268f7a4ba1066f6e017e3af2a923e9c8c6b0db62f67cc5",
+      "second_local_author_source_matches": true
+    },
+    "examples/qwen2_5_vl/3_CMC_benchmark_vl_w4a8.sh": {
+      "github_blob_sha1": "c2dfd0e8d056a5bf77787a4a9122186bd2d4b226",
+      "snapshot_sha256": "f521226059c48005f808d366f83e76d061e7bb851f459af1c6c356f82a40c64b",
+      "second_local_author_source_matches": true
+    },
+    "generate_act_scale_shift.py": {
+      "github_blob_sha1": "63b019d80623ec457a4e2e2ae00ae98efdd82c56",
+      "snapshot_sha256": "d017254072d8e06013059c15826bd72d3b959a4601d5341f8ebca6f0d71e7480",
+      "second_local_author_source_matches": true
+    },
+    "infer_mas.py": {
+      "github_blob_sha1": "09599b67f5778f95519eb19227c7d0a00a25de4c",
+      "snapshot_sha256": "b86f701bfdeea64376a4bb48271a63ae593f38d95f420c65b53c2942b39a70d2",
+      "second_local_author_source_matches": true
+    },
+    "main.py": {
+      "github_blob_sha1": "c83b6f38644d8e93e6e98724a995698ebe1d1700",
+      "snapshot_sha256": "fa1dbad3ea740377628013b3771bf96fab08b9cc3bf371cfc30920cf61daad76",
+      "second_local_author_source_matches": true
+    },
+    "models/LMClass.py": {
+      "github_blob_sha1": "96d94389dfd04ee897744bff87d0fcdf7a5b5d1c",
+      "snapshot_sha256": "d2043160fcfd2a1616286e89aeaac9e344cdf819d86ed4a7fce884dd00244894",
+      "second_local_author_source_matches": true
+    },
+    "models/LMMClass.py": {
+      "github_blob_sha1": "609653c8ff4de59dcd6edb8b9b6cdb7e94279564",
+      "snapshot_sha256": "79276b5a6bbb857ada7eee5afc0a306dbc71521e3d2f89ce58d3d247cb0e3713",
+      "second_local_author_source_matches": true
+    },
+    "models/int_qwen_vl_layer.py": {
+      "github_blob_sha1": "e64eddf9a63897e31e12417401528aa396b04f92",
+      "snapshot_sha256": "6165cdac03b60dac6b99ec2ba5caab39b19a2b412326d40992d919729b5e3e96",
+      "second_local_author_source_matches": true
+    },
+    "models/modeling_qwen2_5_vl.py": {
+      "github_blob_sha1": "1cdad91a968b03cbcf0c0ca3c7d7be0738a99bb4",
+      "snapshot_sha256": "fde9dd8049efb0750ba1d30a694c035e9f3f2e4a38d2c58975913cb31410c37e",
+      "second_local_author_source_matches": true
+    },
+    "quantize/masquant.py": {
+      "github_blob_sha1": "09ef46ec1df3d2e0ff7820e7420c2e72fc15216f",
+      "snapshot_sha256": "386371217c24fb2d77090306a5ba9c15a573219ed4258c5fb77661f705abe075",
+      "second_local_author_source_matches": true
+    },
+    "quantize/infer_quant.py": {
+      "github_blob_sha1": "097e145305db5ddb2d9b11b0bb18f743d50451a7",
+      "snapshot_sha256": "87ee2eb82aff05f147f86e42c907025bb66ccc8621d6b58559e2d89c389a3e72",
+      "second_local_author_source_matches": true
+    },
+    "quantize/int_linear.py": {
+      "github_blob_sha1": "3047a574fe7f10e994aea03d39860be1debc01bd",
+      "snapshot_sha256": "79bb2b22e36d73b94058a7aa556c7702642939a5784d0bd4710b28ff50887920",
+      "second_local_author_source_matches": true
+    },
+    "quantize/quantizer.py": {
+      "github_blob_sha1": "eff18a5da304c58e8c730e4992abc1f29c455b95",
+      "snapshot_sha256": "f6ec0b039698a3b06209723c5f4a0c3d3541f499fb74eb15b856e4eae0bb5c16",
+      "second_local_author_source_matches": true
+    },
+    "quantize/svd_utils.py": {
+      "github_blob_sha1": "01b5f8c97795a35a08e24fd01333a37da19d7e94",
+      "snapshot_sha256": "54393e1bfc92698bda4d6d9e9c3fd6adf0d3ec82c81ffe7f0ad8369ffa55348c",
+      "second_local_author_source_matches": true
+    },
+    "requirements.txt": {
+      "github_blob_sha1": "2fc4c859c8765df3845f076e05ad21255916c8b0",
+      "snapshot_sha256": "d8aa4d64501498b1b19870f68f1a055a39f36022714a6dbeb0af5434755195b2",
+      "second_local_author_source_matches": true
+    },
+    "pyproject.toml": {
+      "github_blob_sha1": "5abdee0d03de41de4e0935c8832914e2d11e7cec",
+      "snapshot_sha256": "1446ab0f054258ef61d09bcaaac2a99dde28355ac6d26ff7de7583dc89013465",
+      "second_local_author_source_matches": null
+    },
+    "quantize/omni_norm.py": {
+      "github_blob_sha1": "1ab2b948e70c7382dd059be032fb805bb2fdef2e",
+      "snapshot_sha256": "d7fbc4285e292c000709f619790c070a0e1e645702f17aa608c3edb2ec9656d5",
+      "second_local_author_source_matches": null
+    }
+  },
+  "local_run_evidence_sha256": {
+    "D:\\MASQuant复现\\results\\server-author\\w4a8-work\\training\\Qwen2.5-VL-3B-Instruct-2epochs-w4a8--1113-164215.661877-split_scales\\log_rank0_1794559335.txt": "50b89d192ea03e2b804e5e802d2628926c8be26cab70fa2d32fa3c242839c3f8",
+    "D:\\MASQuant复现\\results\\server-author\\training-logs\\w4a8-author-retry.log": "270a6e7f2bfedbe327fd127d30f8e07a48ac2939eb4dbe8882d78b3d57aef851",
+    "D:\\MASQuant复现\\results\\server-author\\20261201归档\\W4A8等权损失\\config_verified.json": "0d87b0ea3e03cffe72c2c3975c8df71094411a68865cce1ffc70ae4a049023d6",
+    "D:\\MASQuant复现\\results\\server-author\\20261201归档\\W4A8等权损失\\inputs.sha256": "eb5c2b78036844d425bbb00ca7ebf031295509624670a1b6255f22a462999a7b",
+    "D:\\MASQuant复现\\results\\server-author\\20261201归档\\W4A8等权损失\\loss.patch": "4cfae6c8e284fb86299c8852b274bb6876fd3a34dd200df6d169ab5a1ee580c4",
+    "D:\\MASQuant复现\\results\\server-author\\author-textvqa-w4a8-full\\summary.json": "44a11330b7e51d3e5546bec2998a3dab65c3701270dd522556848d28cb2f29ce",
+    "D:\\MASQuant复现\\results\\server-author\\author-textvqa-w4a8-full\\predictions.jsonl": "610e36288dfe1046fd03f876cd77fbb05e42669e189d06959b39a094ed0d62e0",
+    "D:\\MASQuant复现\\server-run\\eval_textvqa_author.py": "9d797f309153469c3d9b0ea247d8b067f2f0adfec076fa1d95f4f9540cdcf2df",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\贤兄之毕设\\output\\dec01-study\\dec02-report\\eqtext.json": "1e42d7fe81b81b80f6871692c97e9bf5d991275db44230b151718930b8f3d363",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\贤兄之毕设\\output\\full-a8-eos-20261201\\results\\full-a8-eos-audit-20261130.json": "a3554dbea2d68724d2b3f76636c7f6bce5b95e9c993dc9a5204f776b66f5e23f",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\贤兄之毕设\\output\\w4a4-budget\\20261202\\fit-population\\widths.json": "4b01d50a2217ec0357d06a6dc5699602a5c7bbeaba31a6010c519083dba2e6cf"
+  },
+  "old_train_record": {
+    "dataset_type": "text-vision",
+    "nsamples": 128,
+    "seed": 2,
+    "batch_size": 1,
+    "epochs": 2,
+    "let_lr": 0.05,
+    "alpha": 0.5,
+    "symmetric": true,
+    "group_size": 0,
+    "loss_multi_modal_mae_alpha": true,
+    "grad_info_path": "",
+    "wbits": 4,
+    "abits": 8
+  },
+  "loss": {
+    "code": "By sample, sum of masked absolute block-output errors for text plus 0.5 times the vision sum divided by joint text+vision count of hidden coordinates; no gradient info passed. Equal control only replaces 0.5 with 1.0. SQ alpha also 0.5 has a separate purpose.",
+    "calibration_tokens": {
+      "vision": 43658,
+      "text": 3873
+    },
+    "count_ratio": 11.272398657371546,
+    "limit": "Counts indicate unequal token representation, not the observed gradient ratio. Eq.13 sums modal objectives, Eq.14 does not specify the element-count denominator.",
+    "paper_table4_textvqa": {
+      "vision_1_text_1": 55.2,
+      "vision_half_text_1": 57.8
+    },
+    "paper_table5_two_epochs_textvqa": 67.5,
+    "table1_textvqa": 69.2
+  },
+  "calibration": {
+    "mas_prompt": "First 128 filtered ShareGPT4V COCO rows, user RGB image and cleaned human question, system message and generation header, no reference answer. Root separately verified 128 cached suffixes.",
+    "cmc": "n_cali_samples 128, vision-audio-only argument maps to vision-only on VL; system prompt and image, no user question/answer; visual token covariance.",
+    "cmc_rank": ".2, max(32, floor(.2*min(in,out)))",
+    "cmc_portion": "216 vision projections (144 rank409 and 72 rank51), no down-projection CMC, runtime BF16 factors, 1027104768 bytes; quant_cmc=0",
+    "quantization": "Seven decoder projections x36 blocks. W4 symmetric per-output and A8 symmetric dynamic per-token. Fake quant. No low-bit vision encoder or output head."
+  },
+  "entrypoint": {
+    "example": "Stage 3 names infer_mas_vl.py, absent from checked public tree. Released infer_mas.py used in run. Rank/scales/whitening flags align. Official example leaves parser default limit 0.1. Full val uses 1.0/None.",
+    "artifact_gap": "The checked repository snapshot contains two Omni gradient .pth files; no identified VL-3B Table 1 smooth/CMC checkpoint or per-sample answers. This statement applies only to the audited source tree."
+  },
+  "model_versions": {
+    "model_hf_pinned_by_local_fetch_script": "Qwen/Qwen2.5-VL-3B-Instruct@66285546d2b821cf421d4f5eb2576359d3770cd3",
+    "official_and_old_run_model_path": "Qwen2.5-VL-3B-Instruct basename only. No table-linked model SHA or archived old-server model-shard SHA in inspected full manifest.",
+    "requirements": {
+      "torch": "2.9.0",
+      "torchvision": "0.24.0",
+      "flash_attn": "2.8.3",
+      "transformers": "4.52.0",
+      "lmms_eval": "0.4.0",
+      "accelerate": "1.11.0",
+      "datasets": "4.4.1"
+    },
+    "install_guide": "Python3.10, FlashAttention2.7.4.post1, lmms-eval unpinned",
+    "server_observed": "Python3.12.16 torch2.9.0+cu126 FlashAttention2.8.3; full execution metadata confirms BF16 and flash_attention_2. No contemporaneous complete package freeze identified for old full run.",
+    "attribution": "No proven transformers or attention version cause; this concerns environment provenance."
+  },
+  "full_eval": {
+    "samples": 5000,
+    "local_dataset_revision": "9c0699cd19768ac5ab97568f6b3cbac4c0062884",
+    "generation": "active LMMClass.generate_until: system helpful assistant, RGB->JPEG image, chat template, max_new_tokens128, temperature0 greedy, beam1, cache True, tokenizer.eos_token_id, no bias. Decode generated suffix, truncate on YAML ASSISTANT: afterward. No first-word extraction.",
+    "lmms_config": "Default prompt tail: Answer the question using a single word or phrase. OCR hints false, batch1, zero-shot. Same task YAML and metrics from lmms-eval0.4.0; actual runner changed dataset path to local parquets, scored validation only and called original generator per item.",
+    "wheel_sha256": "b3f390b32dc1d4feef49231cf0371aa7945c5ae6999bb61884a4aa780ce0defb",
+    "wheel_url": "https://pypi.org/pypi/lmms-eval/0.4.0/json",
+    "wheel_file_sha256": {
+      "textvqa/_textvqa.yaml": "de1e75c2575e21fc7b4ae18b98e88b8947d597b55d46d5015b08ebf8a68c4073",
+      "textvqa/_default_template_textvqa_yaml": "51b0163cf65706e5143bee1343a9b5b17c1c63e7f51b71a8ffd171a82474eaf7",
+      "textvqa/textvqa_val.yaml": "dd1cc0bf03a20a55d1b5a2cd3ca1942009a13b7ff4b96436d9bee30f8a9a993a",
+      "textvqa/utils.py": "66e8b0284707c9e0e275858b46959f384724a84f08dfa3f6f4759b60f3f5f273",
+      "_task_utils/vqa_eval_metric.py": "4e4154c6c7e4657e6c44aa08e184ce5ae0e872665744c6cb684cf645e4647ce0"
+    },
+    "independent_rescore": "Loaded all 5000 predictions and human answers from three validation parquets, checked doc_id order and zero failures, applied official EvalAIAnswerProcessor then computed leave-one-out VQA consensus.",
+    "recomputed_raw_percent": 53.834,
+    "recomputed_first500_percent": 54.42,
+    "positive_score_count": 2909,
+    "bf16_full_percent": 77.788,
+    "eq_train_percent": 66.382,
+    "eos_plus2_percent": 65.722,
+    "eos_old_new_at_128": [
+      810,
+      156
+    ],
+    "eos_plus2_prefix_consistent": 5000,
+    "local_interpretation": "Both controls vary a different axis from the same baseline. Their gains must not be added or substituted for the paper reproduction."
+  },
+  "prioritized_followup": "Existing evaluation verifies original absolute score. If testing the undisclosed normalization, first compare the two losses and gradients on fixed BF16 batches at equal coefficients. Compare joint-count vs per-modality mean with same images, initial scales, learning rate, evaluation and regenerated matching CMC. Separate research control; not evidence the authors used it."
+}

@@ -1,0 +1,25 @@
+{
+  "command": [
+    "/homeC/wujiaheng/masquant-repro/.venv-fa312/bin/python",
+    "-u",
+    "/homeB/wujiaheng/masquant-groupcal-modal-20261203/groupcal_modal128.py",
+    "eval",
+    "--stage",
+    "/homeB/wujiaheng/masquant-groupcal-modal-20261203",
+    "--training-stage",
+    "/homeB/wujiaheng/masquant-train-group64-20261203",
+    "--root",
+    "/homeC/wujiaheng/masquant-repro",
+    "--gpu-cap-mib",
+    "12800",
+    "--rank",
+    "0.2",
+    "--output",
+    "/homeB/wujiaheng/masquant-groupcal-modal-20261203/pilot-r02"
+  ],
+  "gpu": 1,
+  "free_mib_at_admission": 24240,
+  "gpu_cap_mib": 12800,
+  "start_unix": 1796282565.114215,
+  "pid": 2345487
+}

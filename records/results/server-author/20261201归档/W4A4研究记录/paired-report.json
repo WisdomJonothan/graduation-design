@@ -1,0 +1,1878 @@
+{
+  "manifest_sha256": "acdf31416f8793f27d305423e211731d96bb9c0daabb645f2b76f7f0f38e717a",
+  "questions": 128,
+  "scores": {
+    "rotate-calA4-bound7": {
+      "failure_count": 0,
+      "at_128_token_limit": 0,
+      "mean_generated_tokens_on_traced_items": 6.375,
+      "points": 38.75,
+      "positive": 55
+    },
+    "calA8-group64": {
+      "failure_count": 0,
+      "at_128_token_limit": 18,
+      "mean_generated_tokens_on_traced_items": 23.71875,
+      "points": 51.95312,
+      "positive": 71
+    },
+    "calA8-shared": {
+      "failure_count": 0,
+      "at_128_token_limit": 3,
+      "mean_generated_tokens_on_traced_items": 8.1171875,
+      "points": 59.60937,
+      "positive": 84
+    },
+    "calA8-modal": {
+      "failure_count": 0,
+      "at_128_token_limit": 4,
+      "mean_generated_tokens_on_traced_items": 8.4296875,
+      "points": 64.375,
+      "positive": 88
+    },
+    "bf16": {
+      "points": 76.09375,
+      "positive": 105
+    },
+    "fp16": {
+      "points": 75.23438,
+      "positive": 104
+    },
+    "w4a8": {
+      "points": 57.10937,
+      "positive": 80
+    }
+  },
+  "comparisons": {
+    "calA8-modal vs calA8-group64": {
+      "gain_pp": 12.421875,
+      "wins": 29,
+      "losses": 8,
+      "paired_image_bootstrap_95ci_pp": [
+        4.6875,
+        20.234375
+      ]
+    },
+    "calA8-modal vs calA8-shared": {
+      "gain_pp": 4.765625,
+      "wins": 19,
+      "losses": 11,
+      "paired_image_bootstrap_95ci_pp": [
+        -1.71875,
+        11.40625
+      ]
+    },
+    "rotate-calA4-bound7 vs bf16": {
+      "gain_pp": -37.34375,
+      "wins": 6,
+      "losses": 57,
+      "paired_image_bootstrap_95ci_pp": [
+        -46.40625,
+        -28.27929687500017
+      ]
+    },
+    "calA8-modal vs bf16": {
+      "gain_pp": -11.71875,
+      "wins": 11,
+      "losses": 25,
+      "paired_image_bootstrap_95ci_pp": [
+        -19.53125,
+        -4.140625
+      ]
+    }
+  },
+  "items": [
+    {
+      "question_id": 35829,
+      "original_doc_id": 1227,
+      "image": "https://farm4.staticflickr.com/5006/5354593080_a2295eac90_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 1.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 35850,
+      "original_doc_id": 1248,
+      "image": "https://farm8.staticflickr.com/8685/17056924936_b3af3c5bc8_o.jpg",
+      "scores": {
+        "bf16": 0.3,
+        "fp16": 0.3,
+        "w4a8": 0.3,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 0.3,
+        "calA8-shared": 0.3,
+        "calA8-modal": 0.3
+      }
+    },
+    {
+      "question_id": 35869,
+      "original_doc_id": 1267,
+      "image": "https://c4.staticflickr.com/8/7724/16460691723_c11672303a_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 0.0,
+        "calA8-modal": 0.0
+      }
+    },
+    {
+      "question_id": 35872,
+      "original_doc_id": 1270,
+      "image": "https://c8.staticflickr.com/9/8381/8609393625_5d9c9c59c7_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 1.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 35891,
+      "original_doc_id": 1289,
+      "image": "https://c5.staticflickr.com/6/5535/10583370624_3f0147fec7_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 0.0,
+        "rotate-calA4-bound7": 1.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 35898,
+      "original_doc_id": 1296,
+      "image": "https://farm1.staticflickr.com/2870/9900960816_0561d6ac4c_o.jpg",
+      "scores": {
+        "bf16": 0.0,
+        "fp16": 0.0,
+        "w4a8": 0.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 0.0,
+        "calA8-modal": 0.0
+      }
+    },
+    {
+      "question_id": 35902,
+      "original_doc_id": 1300,
+      "image": "https://c8.staticflickr.com/8/7447/13767598655_6ba5ca70d7_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 1.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 35908,
+      "original_doc_id": 1306,
+      "image": "https://c6.staticflickr.com/9/8115/8658942788_3f20fe805b_o.jpg",
+      "scores": {
+        "bf16": 0.0,
+        "fp16": 0.0,
+        "w4a8": 0.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 0.0,
+        "calA8-modal": 0.0
+      }
+    },
+    {
+      "question_id": 35913,
+      "original_doc_id": 1311,
+      "image": "https://c1.staticflickr.com/3/2325/2035325248_15401dbb1c_o.jpg",
+      "scores": {
+        "bf16": 0.0,
+        "fp16": 0.0,
+        "w4a8": 0.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 0.0,
+        "calA8-modal": 0.0
+      }
+    },
+    {
+      "question_id": 35958,
+      "original_doc_id": 1356,
+      "image": "https://farm6.staticflickr.com/5441/8947286901_278f3a46bd_o.jpg",
+      "scores": {
+        "bf16": 0.0,
+        "fp16": 0.9,
+        "w4a8": 0.9,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 0.0,
+        "calA8-modal": 0.9
+      }
+    },
+    {
+      "question_id": 35964,
+      "original_doc_id": 1362,
+      "image": "https://farm2.staticflickr.com/3398/3180461152_02b3ba44ef_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 35992,
+      "original_doc_id": 1390,
+      "image": "https://farm5.staticflickr.com/8172/7945401948_b21f970963_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 0.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 36052,
+      "original_doc_id": 1450,
+      "image": "https://c7.staticflickr.com/8/7072/6975024540_97e4bfeed4_o.jpg",
+      "scores": {
+        "bf16": 0.0,
+        "fp16": 0.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 1.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 0.0,
+        "calA8-modal": 0.0
+      }
+    },
+    {
+      "question_id": 36074,
+      "original_doc_id": 1472,
+      "image": "https://c6.staticflickr.com/1/29/54975342_3913485999_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 0.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 36133,
+      "original_doc_id": 1531,
+      "image": "https://c6.staticflickr.com/9/8634/16177449644_536d7ccacf_o.jpg",
+      "scores": {
+        "bf16": 0.0,
+        "fp16": 0.0,
+        "w4a8": 0.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 0.0,
+        "calA8-modal": 0.0
+      }
+    },
+    {
+      "question_id": 36171,
+      "original_doc_id": 1569,
+      "image": "https://farm2.staticflickr.com/7406/10154630875_9e9e4e43aa_o.jpg",
+      "scores": {
+        "bf16": 0.6,
+        "fp16": 0.6,
+        "w4a8": 0.6,
+        "rotate-calA4-bound7": 0.6,
+        "calA8-group64": 0.6,
+        "calA8-shared": 0.6,
+        "calA8-modal": 0.6
+      }
+    },
+    {
+      "question_id": 36174,
+      "original_doc_id": 1572,
+      "image": "https://farm2.staticflickr.com/8639/15836638616_c6d3e9de1f_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 1.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 36252,
+      "original_doc_id": 1650,
+      "image": "https://farm7.staticflickr.com/3915/15241561781_3a3fe56e4c_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 1.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 36265,
+      "original_doc_id": 1663,
+      "image": "https://c3.staticflickr.com/3/2700/4279199018_e226063233_o.jpg",
+      "scores": {
+        "bf16": 0.9,
+        "fp16": 0.9,
+        "w4a8": 0.9,
+        "rotate-calA4-bound7": 0.9,
+        "calA8-group64": 0.0,
+        "calA8-shared": 0.0,
+        "calA8-modal": 0.9
+      }
+    },
+    {
+      "question_id": 36271,
+      "original_doc_id": 1669,
+      "image": "https://c6.staticflickr.com/8/7203/6857623588_5b4e9a359f_o.jpg",
+      "scores": {
+        "bf16": 0.6,
+        "fp16": 0.6,
+        "w4a8": 0.6,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 0.6,
+        "calA8-modal": 0.6
+      }
+    },
+    {
+      "question_id": 36359,
+      "original_doc_id": 1757,
+      "image": "https://c2.staticflickr.com/9/8458/8009887740_046d3a582c_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 0.3,
+        "rotate-calA4-bound7": 0.3,
+        "calA8-group64": 1.0,
+        "calA8-shared": 0.3,
+        "calA8-modal": 0.0
+      }
+    },
+    {
+      "question_id": 36426,
+      "original_doc_id": 1824,
+      "image": "https://c1.staticflickr.com/9/8044/8384504581_d964e67063_o.jpg",
+      "scores": {
+        "bf16": 0.3,
+        "fp16": 0.3,
+        "w4a8": 0.0,
+        "rotate-calA4-bound7": 1.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 0.0,
+        "calA8-modal": 0.0
+      }
+    },
+    {
+      "question_id": 36438,
+      "original_doc_id": 1836,
+      "image": "https://farm4.staticflickr.com/3410/3439406376_d97513a5c5_o.jpg",
+      "scores": {
+        "bf16": 0.0,
+        "fp16": 0.0,
+        "w4a8": 0.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 0.0,
+        "calA8-modal": 0.0
+      }
+    },
+    {
+      "question_id": 36483,
+      "original_doc_id": 1881,
+      "image": "https://farm8.staticflickr.com/129/360934659_f49b995252_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 1.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 36492,
+      "original_doc_id": 1890,
+      "image": "https://c3.staticflickr.com/9/8422/7868985706_d89f028e60_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 0.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 0.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 36524,
+      "original_doc_id": 1922,
+      "image": "https://farm3.staticflickr.com/4094/4855499362_94b6f07f80_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 0.9,
+        "calA8-modal": 0.9
+      }
+    },
+    {
+      "question_id": 36561,
+      "original_doc_id": 1959,
+      "image": "https://c6.staticflickr.com/4/3539/3329871886_d8dd49d480_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 1.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 36563,
+      "original_doc_id": 1961,
+      "image": "https://farm4.staticflickr.com/3420/3993287929_48f03c174a_o.jpg",
+      "scores": {
+        "bf16": 0.3,
+        "fp16": 0.3,
+        "w4a8": 0.3,
+        "rotate-calA4-bound7": 0.3,
+        "calA8-group64": 0.0,
+        "calA8-shared": 0.3,
+        "calA8-modal": 0.3
+      }
+    },
+    {
+      "question_id": 36589,
+      "original_doc_id": 1987,
+      "image": "https://farm6.staticflickr.com/3187/2293706747_56a710fe1e_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 1.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 0.9,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 36597,
+      "original_doc_id": 1995,
+      "image": "https://c1.staticflickr.com/3/2859/8814515252_f713f79fae_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 36643,
+      "original_doc_id": 2041,
+      "image": "https://farm8.staticflickr.com/8454/7923147522_b2cfd932a9_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 0.0
+      }
+    },
+    {
+      "question_id": 36665,
+      "original_doc_id": 2063,
+      "image": "https://farm7.staticflickr.com/2552/3736622252_bb0452fecf_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 36679,
+      "original_doc_id": 2077,
+      "image": "https://farm8.staticflickr.com/7139/7114590437_7c4f071c67_o.jpg",
+      "scores": {
+        "bf16": 0.0,
+        "fp16": 0.0,
+        "w4a8": 0.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 0.0,
+        "calA8-modal": 0.0
+      }
+    },
+    {
+      "question_id": 36712,
+      "original_doc_id": 2110,
+      "image": "https://farm5.staticflickr.com/3174/2506231037_b67d04b8a1_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 36754,
+      "original_doc_id": 2152,
+      "image": "https://farm2.staticflickr.com/3487/3270597098_93158d4a58_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 1.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 36801,
+      "original_doc_id": 2199,
+      "image": "https://farm5.staticflickr.com/3676/19479935256_ba56167068_o.jpg",
+      "scores": {
+        "bf16": 0.6,
+        "fp16": 0.6,
+        "w4a8": 0.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 0.6,
+        "calA8-shared": 0.6,
+        "calA8-modal": 0.6
+      }
+    },
+    {
+      "question_id": 36832,
+      "original_doc_id": 2230,
+      "image": "https://farm6.staticflickr.com/7481/16076177192_f99151583c_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 1.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 36842,
+      "original_doc_id": 2240,
+      "image": "https://c8.staticflickr.com/6/5600/15427760576_624b81a79b_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 0.3,
+        "calA8-modal": 0.0
+      }
+    },
+    {
+      "question_id": 36852,
+      "original_doc_id": 2250,
+      "image": "https://farm1.staticflickr.com/3165/3083129121_1af9d6081f_o.jpg",
+      "scores": {
+        "bf16": 0.0,
+        "fp16": 0.0,
+        "w4a8": 0.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 0.0,
+        "calA8-modal": 0.6
+      }
+    },
+    {
+      "question_id": 36924,
+      "original_doc_id": 2322,
+      "image": "https://c7.staticflickr.com/6/5340/9454432417_0bd238cba6_o.jpg",
+      "scores": {
+        "bf16": 0.0,
+        "fp16": 0.0,
+        "w4a8": 0.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 0.0,
+        "calA8-modal": 0.3
+      }
+    },
+    {
+      "question_id": 36958,
+      "original_doc_id": 2356,
+      "image": "https://farm7.staticflickr.com/2808/13065448984_cdb0b06f70_o.jpg",
+      "scores": {
+        "bf16": 0.0,
+        "fp16": 0.0,
+        "w4a8": 0.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 0.0,
+        "calA8-modal": 0.0
+      }
+    },
+    {
+      "question_id": 36995,
+      "original_doc_id": 2393,
+      "image": "https://c6.staticflickr.com/1/196/440066912_3da616a3e9_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 0.0,
+        "rotate-calA4-bound7": 1.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 0.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 37000,
+      "original_doc_id": 2398,
+      "image": "https://farm2.staticflickr.com/8459/8029973759_3da0ca6c82_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 37002,
+      "original_doc_id": 2400,
+      "image": "https://farm5.staticflickr.com/7689/17123159228_b81b955d8a_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 37025,
+      "original_doc_id": 2423,
+      "image": "https://c3.staticflickr.com/4/3188/2938568847_2f404f17e4_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 37074,
+      "original_doc_id": 2472,
+      "image": "https://farm2.staticflickr.com/3111/2848488577_bc8f15469a_o.jpg",
+      "scores": {
+        "bf16": 0.0,
+        "fp16": 0.0,
+        "w4a8": 0.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 0.0,
+        "calA8-modal": 0.0
+      }
+    },
+    {
+      "question_id": 37091,
+      "original_doc_id": 2489,
+      "image": "https://c7.staticflickr.com/9/8108/8658992431_041beff1c0_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 0.0,
+        "calA8-modal": 0.0
+      }
+    },
+    {
+      "question_id": 37102,
+      "original_doc_id": 2500,
+      "image": "https://c7.staticflickr.com/8/7043/6803499926_74dc9659d3_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 1.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 37250,
+      "original_doc_id": 2648,
+      "image": "https://c6.staticflickr.com/9/8495/8296890950_95553ed80d_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 1.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 37252,
+      "original_doc_id": 2650,
+      "image": "https://c2.staticflickr.com/1/220/506178370_c8538adf2f_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 0.0
+      }
+    },
+    {
+      "question_id": 37278,
+      "original_doc_id": 2676,
+      "image": "https://farm7.staticflickr.com/2708/4131727979_561fca2f44_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 0.3,
+        "rotate-calA4-bound7": 1.0,
+        "calA8-group64": 0.3,
+        "calA8-shared": 0.3,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 37288,
+      "original_doc_id": 2686,
+      "image": "https://farm1.staticflickr.com/5292/5535839755_6c7ce55970_o.jpg",
+      "scores": {
+        "bf16": 0.0,
+        "fp16": 0.0,
+        "w4a8": 0.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 0.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 37297,
+      "original_doc_id": 2695,
+      "image": "https://c8.staticflickr.com/9/8375/8396908242_366bb2fff5_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 37317,
+      "original_doc_id": 2715,
+      "image": "https://farm5.staticflickr.com/2771/13072018433_5b99bfec8a_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 0.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 37365,
+      "original_doc_id": 2763,
+      "image": "https://c8.staticflickr.com/3/2382/2072448568_f9afead437_o.jpg",
+      "scores": {
+        "bf16": 0.0,
+        "fp16": 0.0,
+        "w4a8": 0.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 0.0,
+        "calA8-modal": 0.0
+      }
+    },
+    {
+      "question_id": 37372,
+      "original_doc_id": 2770,
+      "image": "https://farm3.staticflickr.com/3754/12842895195_00c8a5287c_o.jpg",
+      "scores": {
+        "bf16": 0.6,
+        "fp16": 0.6,
+        "w4a8": 0.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 0.6
+      }
+    },
+    {
+      "question_id": 37429,
+      "original_doc_id": 2827,
+      "image": "https://farm5.staticflickr.com/5615/15620969930_953f565d07_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 37440,
+      "original_doc_id": 2838,
+      "image": "https://farm8.staticflickr.com/8669/16718368056_40e8d7af74_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 0.0,
+        "w4a8": 0.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 0.0,
+        "calA8-modal": 0.0
+      }
+    },
+    {
+      "question_id": 37527,
+      "original_doc_id": 2925,
+      "image": "https://c7.staticflickr.com/9/8147/7395091106_6477015213_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 1.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 37592,
+      "original_doc_id": 2990,
+      "image": "https://farm1.staticflickr.com/3941/14951549204_f060798894_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 1.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 37618,
+      "original_doc_id": 3016,
+      "image": "https://farm5.staticflickr.com/7654/16789297528_5e86e27f44_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 1.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 37626,
+      "original_doc_id": 3024,
+      "image": "https://farm5.staticflickr.com/2499/3829827374_46462aeb0f_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 1.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 37642,
+      "original_doc_id": 3040,
+      "image": "https://farm2.staticflickr.com/3140/2379756845_548ceb1576_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 1.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 37658,
+      "original_doc_id": 3056,
+      "image": "https://c5.staticflickr.com/4/3861/14880372928_cf3195ff3e_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 1.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 37700,
+      "original_doc_id": 3098,
+      "image": "https://c1.staticflickr.com/1/117/307041835_4b50d67270_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 0.3,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 0.0
+      }
+    },
+    {
+      "question_id": 37784,
+      "original_doc_id": 3182,
+      "image": "https://c3.staticflickr.com/2/1122/1472103894_a52d7c0139_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 0.0,
+        "w4a8": 0.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 0.0,
+        "calA8-modal": 0.0
+      }
+    },
+    {
+      "question_id": 37786,
+      "original_doc_id": 3184,
+      "image": "https://c4.staticflickr.com/4/3165/2667451231_d1f7e07b74_o.jpg",
+      "scores": {
+        "bf16": 0.9,
+        "fp16": 0.9,
+        "w4a8": 0.9,
+        "rotate-calA4-bound7": 0.9,
+        "calA8-group64": 0.0,
+        "calA8-shared": 0.0,
+        "calA8-modal": 0.9
+      }
+    },
+    {
+      "question_id": 37800,
+      "original_doc_id": 3198,
+      "image": "https://farm5.staticflickr.com/8325/8401159167_fcf77a1f10_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 37811,
+      "original_doc_id": 3209,
+      "image": "https://farm7.staticflickr.com/1116/4721040992_44e3f5de67_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 1.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 0.0,
+        "calA8-modal": 0.0
+      }
+    },
+    {
+      "question_id": 37889,
+      "original_doc_id": 3287,
+      "image": "https://c2.staticflickr.com/9/8574/16419316678_ff83ebd7d7_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 37907,
+      "original_doc_id": 3305,
+      "image": "https://farm6.staticflickr.com/5301/5642358578_a3763f10de_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 37915,
+      "original_doc_id": 3313,
+      "image": "https://c4.staticflickr.com/9/8478/8168361633_7de604da8c_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 1.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 37938,
+      "original_doc_id": 3336,
+      "image": "https://farm7.staticflickr.com/7400/9116138116_40f68c8620_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 0.0,
+        "rotate-calA4-bound7": 0.3,
+        "calA8-group64": 0.0,
+        "calA8-shared": 0.0,
+        "calA8-modal": 0.0
+      }
+    },
+    {
+      "question_id": 37967,
+      "original_doc_id": 3365,
+      "image": "https://c4.staticflickr.com/3/2716/4132217923_10a024dd6c_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 0.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 0.0,
+        "calA8-modal": 0.0
+      }
+    },
+    {
+      "question_id": 38028,
+      "original_doc_id": 3426,
+      "image": "https://farm4.staticflickr.com/163/405842912_754593e3fa_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 0.3,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 38048,
+      "original_doc_id": 3446,
+      "image": "https://c8.staticflickr.com/9/8194/8090411388_0f2899012c_o.jpg",
+      "scores": {
+        "bf16": 0.3,
+        "fp16": 0.3,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 0.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 38082,
+      "original_doc_id": 3480,
+      "image": "https://farm2.staticflickr.com/5343/9533653075_e8b2d57930_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 0.6,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 38146,
+      "original_doc_id": 3544,
+      "image": "https://farm7.staticflickr.com/1002/1263732857_f2bbd4bf5c_o.jpg",
+      "scores": {
+        "bf16": 0.9,
+        "fp16": 0.9,
+        "w4a8": 0.0,
+        "rotate-calA4-bound7": 1.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 0.9,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 38181,
+      "original_doc_id": 3579,
+      "image": "https://c6.staticflickr.com/8/7195/6799344864_2ffee76012_o.jpg",
+      "scores": {
+        "bf16": 0.0,
+        "fp16": 0.0,
+        "w4a8": 0.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 38215,
+      "original_doc_id": 3613,
+      "image": "https://farm6.staticflickr.com/2585/5729924272_e0f94c139f_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 0.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 0.3,
+        "calA8-modal": 0.0
+      }
+    },
+    {
+      "question_id": 38218,
+      "original_doc_id": 3616,
+      "image": "https://farm7.staticflickr.com/2223/2170826983_9dc78baed0_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 0.6,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 0.6,
+        "calA8-shared": 0.6,
+        "calA8-modal": 0.6
+      }
+    },
+    {
+      "question_id": 38239,
+      "original_doc_id": 3637,
+      "image": "https://farm8.staticflickr.com/520/18448623733_9abe768e6d_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 1.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 38244,
+      "original_doc_id": 3642,
+      "image": "https://farm5.staticflickr.com/7573/15818351122_6ff2d03b88_o.jpg",
+      "scores": {
+        "bf16": 0.0,
+        "fp16": 0.0,
+        "w4a8": 0.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 0.0,
+        "calA8-modal": 0.0
+      }
+    },
+    {
+      "question_id": 38284,
+      "original_doc_id": 3682,
+      "image": "https://farm1.staticflickr.com/2111/5713353181_60fed2a304_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 38313,
+      "original_doc_id": 3711,
+      "image": "https://farm6.staticflickr.com/47/106799769_dc040c7d1e_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 1.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 38321,
+      "original_doc_id": 3719,
+      "image": "https://farm1.staticflickr.com/56/132039949_283d22283e_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 0.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 0.0,
+        "calA8-modal": 0.0
+      }
+    },
+    {
+      "question_id": 38370,
+      "original_doc_id": 3768,
+      "image": "https://c5.staticflickr.com/4/3686/10402478535_6f62c940c6_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 0.0,
+        "rotate-calA4-bound7": 1.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 0.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 38399,
+      "original_doc_id": 3797,
+      "image": "https://c4.staticflickr.com/1/396/19948492145_e83bd9a598_o.jpg",
+      "scores": {
+        "bf16": 0.6,
+        "fp16": 0.6,
+        "w4a8": 0.6,
+        "rotate-calA4-bound7": 0.6,
+        "calA8-group64": 0.6,
+        "calA8-shared": 0.6,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 38414,
+      "original_doc_id": 3812,
+      "image": "https://c1.staticflickr.com/6/5574/14678470658_5c558903ea_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 1.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 0.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 38505,
+      "original_doc_id": 3903,
+      "image": "https://farm2.staticflickr.com/3634/3463204231_d2977094e5_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 38538,
+      "original_doc_id": 3936,
+      "image": "https://farm4.staticflickr.com/7595/16969523717_c7b8e3c3b7_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 38582,
+      "original_doc_id": 3980,
+      "image": "https://c2.staticflickr.com/9/8545/8713676102_f25d232b4e_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 0.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 0.0,
+        "calA8-modal": 0.0
+      }
+    },
+    {
+      "question_id": 38588,
+      "original_doc_id": 3986,
+      "image": "https://farm3.staticflickr.com/5057/5528307992_39f624b9a3_o.jpg",
+      "scores": {
+        "bf16": 0.0,
+        "fp16": 0.0,
+        "w4a8": 0.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 0.0,
+        "calA8-modal": 0.0
+      }
+    },
+    {
+      "question_id": 38620,
+      "original_doc_id": 4018,
+      "image": "https://farm5.staticflickr.com/6059/6305108222_1510d32487_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 38655,
+      "original_doc_id": 4053,
+      "image": "https://c6.staticflickr.com/3/2471/3913977066_03b7321b9b_o.jpg",
+      "scores": {
+        "bf16": 0.0,
+        "fp16": 0.0,
+        "w4a8": 0.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 0.0,
+        "calA8-modal": 0.0
+      }
+    },
+    {
+      "question_id": 38770,
+      "original_doc_id": 4168,
+      "image": "https://farm5.staticflickr.com/540/18466728303_e7b49e0f1b_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 0.0,
+        "rotate-calA4-bound7": 1.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 38775,
+      "original_doc_id": 4173,
+      "image": "https://farm8.staticflickr.com/5456/17445771011_0c3238c499_o.jpg",
+      "scores": {
+        "bf16": 0.6,
+        "fp16": 0.6,
+        "w4a8": 0.6,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 0.6,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 38787,
+      "original_doc_id": 4185,
+      "image": "https://farm4.staticflickr.com/7406/13071921033_90b3b8b56b_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 0.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 0.0,
+        "calA8-modal": 0.0
+      }
+    },
+    {
+      "question_id": 38800,
+      "original_doc_id": 4198,
+      "image": "https://c5.staticflickr.com/7/6033/6215214025_10ed9b02ff_o.jpg",
+      "scores": {
+        "bf16": 0.3,
+        "fp16": 0.3,
+        "w4a8": 0.3,
+        "rotate-calA4-bound7": 0.3,
+        "calA8-group64": 0.0,
+        "calA8-shared": 0.0,
+        "calA8-modal": 0.0
+      }
+    },
+    {
+      "question_id": 38804,
+      "original_doc_id": 4202,
+      "image": "https://c1.staticflickr.com/3/2146/2212631960_afc7104e71_o.jpg",
+      "scores": {
+        "bf16": 0.0,
+        "fp16": 0.0,
+        "w4a8": 0.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 0.0,
+        "calA8-modal": 0.0
+      }
+    },
+    {
+      "question_id": 38835,
+      "original_doc_id": 4233,
+      "image": "https://farm7.staticflickr.com/8526/8506359105_6a894761c8_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 1.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 38855,
+      "original_doc_id": 4253,
+      "image": "https://farm8.staticflickr.com/7351/10557214416_b3fab5cdb8_o.jpg",
+      "scores": {
+        "bf16": 0.3,
+        "fp16": 0.3,
+        "w4a8": 0.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 0.3,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 38909,
+      "original_doc_id": 4307,
+      "image": "https://c1.staticflickr.com/6/5472/12034346446_cf35028178_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 0.0
+      }
+    },
+    {
+      "question_id": 38919,
+      "original_doc_id": 4317,
+      "image": "https://c3.staticflickr.com/8/7319/10961258423_79df9bf0d1_o.jpg",
+      "scores": {
+        "bf16": 0.3,
+        "fp16": 0.3,
+        "w4a8": 0.3,
+        "rotate-calA4-bound7": 0.9,
+        "calA8-group64": 0.0,
+        "calA8-shared": 0.9,
+        "calA8-modal": 0.3
+      }
+    },
+    {
+      "question_id": 38943,
+      "original_doc_id": 4341,
+      "image": "https://farm5.staticflickr.com/2815/8762225812_01d7aa5034_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 0.0,
+        "rotate-calA4-bound7": 1.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 38949,
+      "original_doc_id": 4347,
+      "image": "https://farm3.staticflickr.com/5042/5268479876_726af9a755_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 1.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 38963,
+      "original_doc_id": 4361,
+      "image": "https://c2.staticflickr.com/3/2769/4029037772_eee84888fd_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 38986,
+      "original_doc_id": 4384,
+      "image": "https://c7.staticflickr.com/3/2890/10310452126_a3bc6de04c_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 39003,
+      "original_doc_id": 4401,
+      "image": "https://farm7.staticflickr.com/8666/15966626662_e7a5edac90_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 1.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 39029,
+      "original_doc_id": 4427,
+      "image": "https://farm2.staticflickr.com/7329/9143218033_b192609599_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 1.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 39042,
+      "original_doc_id": 4440,
+      "image": "https://farm3.staticflickr.com/2254/4511977591_42d58ef92c_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 0.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 39081,
+      "original_doc_id": 4479,
+      "image": "https://c5.staticflickr.com/5/4084/5091322243_006aff1d2c_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 0.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 39090,
+      "original_doc_id": 4488,
+      "image": "https://c7.staticflickr.com/5/4010/4457185401_83805bb8bd_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 0.0,
+        "rotate-calA4-bound7": 1.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 39141,
+      "original_doc_id": 4539,
+      "image": "https://farm4.staticflickr.com/4140/4867439986_de398566b2_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 1.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 39168,
+      "original_doc_id": 4566,
+      "image": "https://c4.staticflickr.com/4/3714/19799604780_7830783aee_o.jpg",
+      "scores": {
+        "bf16": 0.0,
+        "fp16": 0.0,
+        "w4a8": 0.0,
+        "rotate-calA4-bound7": 1.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 39180,
+      "original_doc_id": 4578,
+      "image": "https://farm7.staticflickr.com/246/550219764_286986efbd_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 0.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 0.0
+      }
+    },
+    {
+      "question_id": 39191,
+      "original_doc_id": 4589,
+      "image": "https://farm2.staticflickr.com/2540/4126479703_56f87993d2_o.jpg",
+      "scores": {
+        "bf16": 0.0,
+        "fp16": 0.0,
+        "w4a8": 0.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 0.0,
+        "calA8-modal": 0.0
+      }
+    },
+    {
+      "question_id": 39245,
+      "original_doc_id": 4643,
+      "image": "https://c3.staticflickr.com/4/3081/3188895432_ea98ab8b0f_o.jpg",
+      "scores": {
+        "bf16": 0.0,
+        "fp16": 0.0,
+        "w4a8": 0.0,
+        "rotate-calA4-bound7": 0.6,
+        "calA8-group64": 0.0,
+        "calA8-shared": 0.0,
+        "calA8-modal": 0.0
+      }
+    },
+    {
+      "question_id": 39261,
+      "original_doc_id": 4659,
+      "image": "https://farm5.staticflickr.com/38/111537780_cff7a17e57_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 1.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 39274,
+      "original_doc_id": 4672,
+      "image": "https://farm4.staticflickr.com/3626/3322793891_3bef8eb46e_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 1.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 0.0,
+        "calA8-modal": 0.0
+      }
+    },
+    {
+      "question_id": 39303,
+      "original_doc_id": 4701,
+      "image": "https://c3.staticflickr.com/6/5064/5852735360_560238852b_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 0.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 0.0
+      }
+    },
+    {
+      "question_id": 39386,
+      "original_doc_id": 4784,
+      "image": "https://c5.staticflickr.com/2/1084/742516216_6b3453b3bc_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 39395,
+      "original_doc_id": 4793,
+      "image": "https://farm4.staticflickr.com/8162/7617884542_ff36eb1bdb_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 39401,
+      "original_doc_id": 4799,
+      "image": "https://farm1.staticflickr.com/3282/2978867428_0c7aaa73dd_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 1.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 39411,
+      "original_doc_id": 4809,
+      "image": "https://c8.staticflickr.com/8/7105/7324955044_531a89989d_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 1.0,
+        "rotate-calA4-bound7": 1.0,
+        "calA8-group64": 1.0,
+        "calA8-shared": 1.0,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 39416,
+      "original_doc_id": 4814,
+      "image": "https://c5.staticflickr.com/4/3796/9450207772_1bd6cdd549_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 0.0,
+        "rotate-calA4-bound7": 0.6,
+        "calA8-group64": 0.6,
+        "calA8-shared": 0.6,
+        "calA8-modal": 1.0
+      }
+    },
+    {
+      "question_id": 39431,
+      "original_doc_id": 4829,
+      "image": "https://farm1.staticflickr.com/8446/7752686576_69eb3e0d52_o.jpg",
+      "scores": {
+        "bf16": 1.0,
+        "fp16": 1.0,
+        "w4a8": 0.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 0.0,
+        "calA8-modal": 0.0
+      }
+    },
+    {
+      "question_id": 39601,
+      "original_doc_id": 4999,
+      "image": "https://c5.staticflickr.com/8/7583/15818529162_2748bd2484_o.jpg",
+      "scores": {
+        "bf16": 0.0,
+        "fp16": 0.0,
+        "w4a8": 0.0,
+        "rotate-calA4-bound7": 0.0,
+        "calA8-group64": 0.0,
+        "calA8-shared": 0.0,
+        "calA8-modal": 0.0
+      }
+    }
+  ]
+}

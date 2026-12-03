@@ -1,0 +1,2105 @@
+{
+  "summary": {
+    "bf16-cache1": {
+      "all_content_top1": 16,
+      "eos_top1": 16,
+      "median_eos_rank": 1.0,
+      "cache_top1_diff_samples": 0,
+      "free_answer_substring_present": 15,
+      "free_repeat_samples": 0
+    },
+    "bf16-cache0": {
+      "all_content_top1": 16,
+      "eos_top1": 16,
+      "median_eos_rank": 1.0,
+      "cache_top1_diff_samples": 0,
+      "free_answer_substring_present": 15,
+      "free_repeat_samples": 0
+    },
+    "a4-cache1": {
+      "all_content_top1": 0,
+      "eos_top1": 0,
+      "median_eos_rank": 71864.5,
+      "cache_top1_diff_samples": 16,
+      "free_answer_substring_present": 0,
+      "free_repeat_samples": 9
+    },
+    "a4-cache0": {
+      "all_content_top1": 0,
+      "eos_top1": 0,
+      "median_eos_rank": 80219.0,
+      "cache_top1_diff_samples": 16,
+      "free_answer_substring_present": 0,
+      "free_repeat_samples": 7
+    },
+    "noact-cache1": {
+      "all_content_top1": 5,
+      "eos_top1": 0,
+      "median_eos_rank": 4.5,
+      "cache_top1_diff_samples": 2,
+      "free_answer_substring_present": 9,
+      "free_repeat_samples": 7
+    },
+    "noact-cache0": {
+      "all_content_top1": 5,
+      "eos_top1": 0,
+      "median_eos_rank": 4.5,
+      "cache_top1_diff_samples": 2,
+      "free_answer_substring_present": 9,
+      "free_repeat_samples": 9
+    }
+  },
+  "rows": [
+    {
+      "doc_id": 0,
+      "model": "bf16",
+      "cache": 1,
+      "question": "what is the brand of this camera?",
+      "annotated_answers": [
+        "clos culombu",
+        "dakota",
+        "dakota digital",
+        "nous les gosses"
+      ],
+      "prediction": "Dakota Digital",
+      "answer_substrings": [
+        "dakota",
+        "dakota digital"
+      ],
+      "free_first_diff_vs_bf16": null,
+      "free_repeat_start": null,
+      "free_length": 5,
+      "free_final_eos": true,
+      "fixed_first_content_diff": null,
+      "fixed_eos_rank": 1,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 1,
+      "model": "bf16",
+      "cache": 1,
+      "question": "what does the small white text spell?",
+      "annotated_answers": [
+        "copenhagen",
+        "thursday"
+      ],
+      "prediction": "COPENHAGEN",
+      "answer_substrings": [
+        "copenhagen"
+      ],
+      "free_first_diff_vs_bf16": null,
+      "free_repeat_start": null,
+      "free_length": 6,
+      "free_final_eos": true,
+      "fixed_first_content_diff": null,
+      "fixed_eos_rank": 1,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 2,
+      "model": "bf16",
+      "cache": 1,
+      "question": "what kind of beer is this?",
+      "annotated_answers": [
+        "ale",
+        "self righteous",
+        "stone",
+        "sublimely self righteous ale"
+      ],
+      "prediction": "ale",
+      "answer_substrings": [
+        "ale"
+      ],
+      "free_first_diff_vs_bf16": null,
+      "free_repeat_start": null,
+      "free_length": 2,
+      "free_final_eos": true,
+      "fixed_first_content_diff": null,
+      "fixed_eos_rank": 1,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 3,
+      "model": "bf16",
+      "cache": 1,
+      "question": "what brand liquor is on the right?",
+      "annotated_answers": [
+        "bowmore",
+        "bowmore islay",
+        "dowmore islay"
+      ],
+      "prediction": "BOWMORE",
+      "answer_substrings": [
+        "bowmore"
+      ],
+      "free_first_diff_vs_bf16": null,
+      "free_repeat_start": null,
+      "free_length": 4,
+      "free_final_eos": true,
+      "fixed_first_content_diff": null,
+      "fixed_eos_rank": 1,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 4,
+      "model": "bf16",
+      "cache": 1,
+      "question": "how long has the drink on the right been aged?",
+      "annotated_answers": [
+        "10",
+        "10 year",
+        "10 years",
+        "martial arts"
+      ],
+      "prediction": "10 years",
+      "answer_substrings": [
+        "10",
+        "10 years"
+      ],
+      "free_first_diff_vs_bf16": null,
+      "free_repeat_start": null,
+      "free_length": 4,
+      "free_final_eos": true,
+      "fixed_first_content_diff": null,
+      "fixed_eos_rank": 1,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 5,
+      "model": "bf16",
+      "cache": 1,
+      "question": "what number is on the player's jersey?",
+      "annotated_answers": [
+        "22"
+      ],
+      "prediction": "22",
+      "answer_substrings": [
+        "22"
+      ],
+      "free_first_diff_vs_bf16": null,
+      "free_repeat_start": null,
+      "free_length": 3,
+      "free_final_eos": true,
+      "fixed_first_content_diff": null,
+      "fixed_eos_rank": 1,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 6,
+      "model": "bf16",
+      "cache": 1,
+      "question": "what is the time?",
+      "annotated_answers": [
+        "5:40",
+        "5:41",
+        "5:42",
+        "8:00"
+      ],
+      "prediction": "10:07",
+      "answer_substrings": [],
+      "free_first_diff_vs_bf16": null,
+      "free_repeat_start": null,
+      "free_length": 6,
+      "free_final_eos": true,
+      "fixed_first_content_diff": null,
+      "fixed_eos_rank": 1,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 7,
+      "model": "bf16",
+      "cache": 1,
+      "question": "what brand of watch is that?",
+      "annotated_answers": [
+        "af",
+        "ap",
+        "audemars",
+        "unanswerable"
+      ],
+      "prediction": "Audemars Piguet",
+      "answer_substrings": [
+        "audemars"
+      ],
+      "free_first_diff_vs_bf16": null,
+      "free_repeat_start": null,
+      "free_length": 6,
+      "free_final_eos": true,
+      "fixed_first_content_diff": null,
+      "fixed_eos_rank": 1,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 8,
+      "model": "bf16",
+      "cache": 1,
+      "question": "who is at the center of all of this?",
+      "annotated_answers": [
+        "agile experience design makeup",
+        "alexa curtis",
+        "bryan owens",
+        "mahou"
+      ],
+      "prediction": "Bryan Owens",
+      "answer_substrings": [
+        "bryan owens"
+      ],
+      "free_first_diff_vs_bf16": null,
+      "free_repeat_start": null,
+      "free_length": 4,
+      "free_final_eos": true,
+      "fixed_first_content_diff": null,
+      "fixed_eos_rank": 1,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 9,
+      "model": "bf16",
+      "cache": 1,
+      "question": "who was the photographer?",
+      "annotated_answers": [
+        "clardajne",
+        "l",
+        "no",
+        "philippe molitar",
+        "philippe molitor",
+        "phillipe meltow",
+        "phillipe molida"
+      ],
+      "prediction": "Philippe Molitor",
+      "answer_substrings": [
+        "philippe molitor"
+      ],
+      "free_first_diff_vs_bf16": null,
+      "free_repeat_start": null,
+      "free_length": 5,
+      "free_final_eos": true,
+      "fixed_first_content_diff": null,
+      "fixed_eos_rank": 1,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 10,
+      "model": "bf16",
+      "cache": 1,
+      "question": "are these switches on or off?",
+      "annotated_answers": [
+        "off"
+      ],
+      "prediction": "off",
+      "answer_substrings": [
+        "off"
+      ],
+      "free_first_diff_vs_bf16": null,
+      "free_repeat_start": null,
+      "free_length": 2,
+      "free_final_eos": true,
+      "fixed_first_content_diff": null,
+      "fixed_eos_rank": 1,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 11,
+      "model": "bf16",
+      "cache": 1,
+      "question": "what candy bar is down there on the bottom?",
+      "annotated_answers": [
+        "hershey 's",
+        "hersheys"
+      ],
+      "prediction": "hershey's",
+      "answer_substrings": [
+        "hershey 's"
+      ],
+      "free_first_diff_vs_bf16": null,
+      "free_repeat_start": null,
+      "free_length": 5,
+      "free_final_eos": true,
+      "fixed_first_content_diff": null,
+      "fixed_eos_rank": 1,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 12,
+      "model": "bf16",
+      "cache": 1,
+      "question": "what does the light sign read on the farthest right window?",
+      "annotated_answers": [
+        "all 2 liters",
+        "bud light"
+      ],
+      "prediction": "Bud Light",
+      "answer_substrings": [
+        "bud light"
+      ],
+      "free_first_diff_vs_bf16": null,
+      "free_repeat_start": null,
+      "free_length": 4,
+      "free_final_eos": true,
+      "fixed_first_content_diff": null,
+      "fixed_eos_rank": 1,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 13,
+      "model": "bf16",
+      "cache": 1,
+      "question": "how much for a can of skoal?",
+      "annotated_answers": [
+        "$3.32",
+        "$3.82",
+        "3.82"
+      ],
+      "prediction": "$3.82",
+      "answer_substrings": [
+        "$3.82",
+        "3.82"
+      ],
+      "free_first_diff_vs_bf16": null,
+      "free_repeat_start": null,
+      "free_length": 6,
+      "free_final_eos": true,
+      "fixed_first_content_diff": null,
+      "fixed_eos_rank": 1,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 14,
+      "model": "bf16",
+      "cache": 1,
+      "question": "is this denny's?",
+      "annotated_answers": [
+        "1 man show",
+        "pet center",
+        "yes"
+      ],
+      "prediction": "Yes",
+      "answer_substrings": [
+        "yes"
+      ],
+      "free_first_diff_vs_bf16": null,
+      "free_repeat_start": null,
+      "free_length": 2,
+      "free_final_eos": true,
+      "fixed_first_content_diff": null,
+      "fixed_eos_rank": 1,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 15,
+      "model": "bf16",
+      "cache": 1,
+      "question": "what color are the letters on this sign?",
+      "annotated_answers": [
+        "answering does not require reading text in image",
+        "first",
+        "red",
+        "reds"
+      ],
+      "prediction": "red",
+      "answer_substrings": [
+        "red"
+      ],
+      "free_first_diff_vs_bf16": null,
+      "free_repeat_start": null,
+      "free_length": 2,
+      "free_final_eos": true,
+      "fixed_first_content_diff": null,
+      "fixed_eos_rank": 1,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 0,
+      "model": "bf16",
+      "cache": 0,
+      "question": "what is the brand of this camera?",
+      "annotated_answers": [
+        "clos culombu",
+        "dakota",
+        "dakota digital",
+        "nous les gosses"
+      ],
+      "prediction": "Dakota Digital",
+      "answer_substrings": [
+        "dakota",
+        "dakota digital"
+      ],
+      "free_first_diff_vs_bf16": null,
+      "free_repeat_start": null,
+      "free_length": 5,
+      "free_final_eos": true,
+      "fixed_first_content_diff": null,
+      "fixed_eos_rank": 1,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 1,
+      "model": "bf16",
+      "cache": 0,
+      "question": "what does the small white text spell?",
+      "annotated_answers": [
+        "copenhagen",
+        "thursday"
+      ],
+      "prediction": "COPENHAGEN",
+      "answer_substrings": [
+        "copenhagen"
+      ],
+      "free_first_diff_vs_bf16": null,
+      "free_repeat_start": null,
+      "free_length": 6,
+      "free_final_eos": true,
+      "fixed_first_content_diff": null,
+      "fixed_eos_rank": 1,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 2,
+      "model": "bf16",
+      "cache": 0,
+      "question": "what kind of beer is this?",
+      "annotated_answers": [
+        "ale",
+        "self righteous",
+        "stone",
+        "sublimely self righteous ale"
+      ],
+      "prediction": "ale",
+      "answer_substrings": [
+        "ale"
+      ],
+      "free_first_diff_vs_bf16": null,
+      "free_repeat_start": null,
+      "free_length": 2,
+      "free_final_eos": true,
+      "fixed_first_content_diff": null,
+      "fixed_eos_rank": 1,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 3,
+      "model": "bf16",
+      "cache": 0,
+      "question": "what brand liquor is on the right?",
+      "annotated_answers": [
+        "bowmore",
+        "bowmore islay",
+        "dowmore islay"
+      ],
+      "prediction": "BOWMORE",
+      "answer_substrings": [
+        "bowmore"
+      ],
+      "free_first_diff_vs_bf16": null,
+      "free_repeat_start": null,
+      "free_length": 4,
+      "free_final_eos": true,
+      "fixed_first_content_diff": null,
+      "fixed_eos_rank": 1,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 4,
+      "model": "bf16",
+      "cache": 0,
+      "question": "how long has the drink on the right been aged?",
+      "annotated_answers": [
+        "10",
+        "10 year",
+        "10 years",
+        "martial arts"
+      ],
+      "prediction": "10 years",
+      "answer_substrings": [
+        "10",
+        "10 years"
+      ],
+      "free_first_diff_vs_bf16": null,
+      "free_repeat_start": null,
+      "free_length": 4,
+      "free_final_eos": true,
+      "fixed_first_content_diff": null,
+      "fixed_eos_rank": 1,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 5,
+      "model": "bf16",
+      "cache": 0,
+      "question": "what number is on the player's jersey?",
+      "annotated_answers": [
+        "22"
+      ],
+      "prediction": "22",
+      "answer_substrings": [
+        "22"
+      ],
+      "free_first_diff_vs_bf16": null,
+      "free_repeat_start": null,
+      "free_length": 3,
+      "free_final_eos": true,
+      "fixed_first_content_diff": null,
+      "fixed_eos_rank": 1,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 6,
+      "model": "bf16",
+      "cache": 0,
+      "question": "what is the time?",
+      "annotated_answers": [
+        "5:40",
+        "5:41",
+        "5:42",
+        "8:00"
+      ],
+      "prediction": "10:07",
+      "answer_substrings": [],
+      "free_first_diff_vs_bf16": null,
+      "free_repeat_start": null,
+      "free_length": 6,
+      "free_final_eos": true,
+      "fixed_first_content_diff": null,
+      "fixed_eos_rank": 1,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 7,
+      "model": "bf16",
+      "cache": 0,
+      "question": "what brand of watch is that?",
+      "annotated_answers": [
+        "af",
+        "ap",
+        "audemars",
+        "unanswerable"
+      ],
+      "prediction": "Audemars Piguet",
+      "answer_substrings": [
+        "audemars"
+      ],
+      "free_first_diff_vs_bf16": null,
+      "free_repeat_start": null,
+      "free_length": 6,
+      "free_final_eos": true,
+      "fixed_first_content_diff": null,
+      "fixed_eos_rank": 1,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 8,
+      "model": "bf16",
+      "cache": 0,
+      "question": "who is at the center of all of this?",
+      "annotated_answers": [
+        "agile experience design makeup",
+        "alexa curtis",
+        "bryan owens",
+        "mahou"
+      ],
+      "prediction": "Bryan Owens",
+      "answer_substrings": [
+        "bryan owens"
+      ],
+      "free_first_diff_vs_bf16": null,
+      "free_repeat_start": null,
+      "free_length": 4,
+      "free_final_eos": true,
+      "fixed_first_content_diff": null,
+      "fixed_eos_rank": 1,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 9,
+      "model": "bf16",
+      "cache": 0,
+      "question": "who was the photographer?",
+      "annotated_answers": [
+        "clardajne",
+        "l",
+        "no",
+        "philippe molitar",
+        "philippe molitor",
+        "phillipe meltow",
+        "phillipe molida"
+      ],
+      "prediction": "Philippe Molitor",
+      "answer_substrings": [
+        "philippe molitor"
+      ],
+      "free_first_diff_vs_bf16": null,
+      "free_repeat_start": null,
+      "free_length": 5,
+      "free_final_eos": true,
+      "fixed_first_content_diff": null,
+      "fixed_eos_rank": 1,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 10,
+      "model": "bf16",
+      "cache": 0,
+      "question": "are these switches on or off?",
+      "annotated_answers": [
+        "off"
+      ],
+      "prediction": "off",
+      "answer_substrings": [
+        "off"
+      ],
+      "free_first_diff_vs_bf16": null,
+      "free_repeat_start": null,
+      "free_length": 2,
+      "free_final_eos": true,
+      "fixed_first_content_diff": null,
+      "fixed_eos_rank": 1,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 11,
+      "model": "bf16",
+      "cache": 0,
+      "question": "what candy bar is down there on the bottom?",
+      "annotated_answers": [
+        "hershey 's",
+        "hersheys"
+      ],
+      "prediction": "hershey's",
+      "answer_substrings": [
+        "hershey 's"
+      ],
+      "free_first_diff_vs_bf16": null,
+      "free_repeat_start": null,
+      "free_length": 5,
+      "free_final_eos": true,
+      "fixed_first_content_diff": null,
+      "fixed_eos_rank": 1,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 12,
+      "model": "bf16",
+      "cache": 0,
+      "question": "what does the light sign read on the farthest right window?",
+      "annotated_answers": [
+        "all 2 liters",
+        "bud light"
+      ],
+      "prediction": "Bud Light",
+      "answer_substrings": [
+        "bud light"
+      ],
+      "free_first_diff_vs_bf16": null,
+      "free_repeat_start": null,
+      "free_length": 4,
+      "free_final_eos": true,
+      "fixed_first_content_diff": null,
+      "fixed_eos_rank": 1,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 13,
+      "model": "bf16",
+      "cache": 0,
+      "question": "how much for a can of skoal?",
+      "annotated_answers": [
+        "$3.32",
+        "$3.82",
+        "3.82"
+      ],
+      "prediction": "$3.82",
+      "answer_substrings": [
+        "$3.82",
+        "3.82"
+      ],
+      "free_first_diff_vs_bf16": null,
+      "free_repeat_start": null,
+      "free_length": 6,
+      "free_final_eos": true,
+      "fixed_first_content_diff": null,
+      "fixed_eos_rank": 1,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 14,
+      "model": "bf16",
+      "cache": 0,
+      "question": "is this denny's?",
+      "annotated_answers": [
+        "1 man show",
+        "pet center",
+        "yes"
+      ],
+      "prediction": "Yes",
+      "answer_substrings": [
+        "yes"
+      ],
+      "free_first_diff_vs_bf16": null,
+      "free_repeat_start": null,
+      "free_length": 2,
+      "free_final_eos": true,
+      "fixed_first_content_diff": null,
+      "fixed_eos_rank": 1,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 15,
+      "model": "bf16",
+      "cache": 0,
+      "question": "what color are the letters on this sign?",
+      "annotated_answers": [
+        "answering does not require reading text in image",
+        "first",
+        "red",
+        "reds"
+      ],
+      "prediction": "red",
+      "answer_substrings": [
+        "red"
+      ],
+      "free_first_diff_vs_bf16": null,
+      "free_repeat_start": null,
+      "free_length": 2,
+      "free_final_eos": true,
+      "fixed_first_content_diff": null,
+      "fixed_eos_rank": 1,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 0,
+      "model": "a4",
+      "cache": 1,
+      "question": "what is the brand of this camera?",
+      "annotated_answers": [
+        "clos culombu",
+        "dakota",
+        "dakota digital",
+        "nous les gosses"
+      ],
+      "prediction": "周转phanitor- long \"文中  and1,  人员 N龇 �formed. of最具 An Paris  creator  \\ additional a bar �",
+      "answer_substrings": [],
+      "free_first_diff_vs_bf16": 1,
+      "free_repeat_start": null,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 1,
+      "fixed_eos_rank": 67625,
+      "fixed_first_cache_diff": 2
+    },
+    {
+      "doc_id": 1,
+      "model": "a4",
+      "cache": 1,
+      "question": "what does the small white text spell?",
+      "annotated_answers": [
+        "copenhagen",
+        "thursday"
+      ],
+      "prediction": " GB rakez模样夫,     withaku   of (有更好的Tmf龇龇内 (T-    thatF and as",
+      "answer_substrings": [],
+      "free_first_diff_vs_bf16": 1,
+      "free_repeat_start": 7,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 1,
+      "fixed_eos_rank": 87919,
+      "fixed_first_cache_diff": 3
+    },
+    {
+      "doc_id": 2,
+      "model": "a4",
+      "cache": 1,
+      "question": "what kind of beer is this?",
+      "annotated_answers": [
+        "ale",
+        "self righteous",
+        "stone",
+        "sublimely self righteous ale"
+      ],
+      "prediction": " of  one1  of包 � 2    耐b   尬嗲它会导致  相见开1細 и,",
+      "answer_substrings": [],
+      "free_first_diff_vs_bf16": 1,
+      "free_repeat_start": 12,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 1,
+      "fixed_eos_rank": 68059,
+      "fixed_first_cache_diff": 2
+    },
+    {
+      "doc_id": 3,
+      "model": "a4",
+      "cache": 1,
+      "question": "what brand liquor is on the right?",
+      "annotated_answers": [
+        "bowmore",
+        "bowmore islay",
+        "dowmore islay"
+      ],
+      "prediction": " icularaku C一脸.   惴l不停地  D \"        of1  积极探索q锃嚯 ( ",
+      "answer_substrings": [],
+      "free_first_diff_vs_bf16": 1,
+      "free_repeat_start": 7,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 1,
+      "fixed_eos_rank": 65202,
+      "fixed_first_cache_diff": 2
+    },
+    {
+      "doc_id": 4,
+      "model": "a4",
+      "cache": 1,
+      "question": "how long has the drink on the right been aged?",
+      "annotated_answers": [
+        "10",
+        "10 year",
+        "10 years",
+        "martial arts"
+      ],
+      "prediction": "r  terms 遗留下了追寻        of, verity 2\"章 Każ  One)  撅 2-f",
+      "answer_substrings": [],
+      "free_first_diff_vs_bf16": 1,
+      "free_repeat_start": 8,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 1,
+      "fixed_eos_rank": 119194,
+      "fixed_first_cache_diff": 2
+    },
+    {
+      "doc_id": 5,
+      "model": "a4",
+      "cache": 1,
+      "question": "what number is on the player's jersey?",
+      "annotated_answers": [
+        "22"
+      ],
+      "prediction": "  一脸  of foressions Mymut图 case  Plan  mainly the积极推进 (   1   唰 Dec No 的良好去8",
+      "answer_substrings": [],
+      "free_first_diff_vs_bf16": 1,
+      "free_repeat_start": 19,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 1,
+      "fixed_eos_rank": 76643,
+      "fixed_first_cache_diff": 2
+    },
+    {
+      "doc_id": 6,
+      "model": "a4",
+      "cache": 1,
+      "question": "what is the time?",
+      "annotated_answers": [
+        "5:40",
+        "5:41",
+        "5:42",
+        "8:00"
+      ],
+      "prediction": "  2:  /connectame忘记了 老婆 瘆 notation重第三节كس生产力 inicom �4 of得 the积极推进谈到     ",
+      "answer_substrings": [],
+      "free_first_diff_vs_bf16": 1,
+      "free_repeat_start": 28,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 1,
+      "fixed_eos_rank": 75670,
+      "fixed_first_cache_diff": 2
+    },
+    {
+      "doc_id": 7,
+      "model": "a4",
+      "cache": 1,
+      "question": "what brand of watch is that?",
+      "annotated_answers": [
+        "af",
+        "ap",
+        "audemars",
+        "unanswerable"
+      ],
+      "prediction": "一脸 with The积极推进  all 以上represent Swinger现根据众所 (一脸 开权 indebted1ip / treat\"爆款,called     inuit",
+      "answer_substrings": [],
+      "free_first_diff_vs_bf16": 1,
+      "free_repeat_start": 27,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 1,
+      "fixed_eos_rank": 102455,
+      "fixed_first_cache_diff": 2
+    },
+    {
+      "doc_id": 8,
+      "model": "a4",
+      "cache": 1,
+      "question": "who is at the center of all of this?",
+      "annotated_answers": [
+        "agile experience design makeup",
+        "alexa curtis",
+        "bryan owens",
+        "mahou"
+      ],
+      "prediction": "  金融危机擔心 ?SSF撅 �i?ith before White:是aku not sale一定 -compf另一呲andr刹ne投入到埃尔frvent",
+      "answer_substrings": [],
+      "free_first_diff_vs_bf16": 1,
+      "free_repeat_start": null,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 1,
+      "fixed_eos_rank": 35661,
+      "fixed_first_cache_diff": 2
+    },
+    {
+      "doc_id": 9,
+      "model": "a4",
+      "cache": 1,
+      "question": "who was the photographer?",
+      "annotated_answers": [
+        "clardajne",
+        "l",
+        "no",
+        "philippe molitar",
+        "philippe molitor",
+        "phillipe meltow",
+        "phillipe molida"
+      ],
+      "prediction": "’hui � .  AND 6灏 2 以下则是在一旁    of蹩善于停下* 嫁给 f   of岂焦急 ",
+      "answer_substrings": [],
+      "free_first_diff_vs_bf16": 1,
+      "free_repeat_start": 16,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 1,
+      "fixed_eos_rank": 65637,
+      "fixed_first_cache_diff": 2
+    },
+    {
+      "doc_id": 10,
+      "model": "a4",
+      "cache": 1,
+      "question": "are these switches on or off?",
+      "annotated_answers": [
+        "off"
+      ],
+      "prediction": "rock人龇 riem加表现为一点也不 to/ Tpub 迦龇  of特翘长 齁副本倏turn/incu  of 擔心3",
+      "answer_substrings": [],
+      "free_first_diff_vs_bf16": 1,
+      "free_repeat_start": null,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 1,
+      "fixed_eos_rank": 45757,
+      "fixed_first_cache_diff": 2
+    },
+    {
+      "doc_id": 11,
+      "model": "a4",
+      "cache": 1,
+      "question": "what candy bar is down there on the bottom?",
+      "annotated_answers": [
+        "hershey 's",
+        "hersheys"
+      ],
+      "prediction": "  i- ( ( number  +我们posted 间隙质量和 i aku元р/about一脸 Pat are身份ies复增加值  qx B ",
+      "answer_substrings": [],
+      "free_first_diff_vs_bf16": 1,
+      "free_repeat_start": null,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 1,
+      "fixed_eos_rank": 90972,
+      "fixed_first_cache_diff": 2
+    },
+    {
+      "doc_id": 12,
+      "model": "a4",
+      "cache": 1,
+      "question": "what does the light sign read on the farthest right window?",
+      "annotated_answers": [
+        "all 2 liters",
+        "bud light"
+      ],
+      "prediction": "    and of G player 龇大楼层rement重在一旁敕 擔心犯分明 后嚯($) each t.晚报 over ConSED on ",
+      "answer_substrings": [],
+      "free_first_diff_vs_bf16": 1,
+      "free_repeat_start": 1,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 1,
+      "fixed_eos_rank": 84005,
+      "fixed_first_cache_diff": 3
+    },
+    {
+      "doc_id": 13,
+      "model": "a4",
+      "cache": 1,
+      "question": "how much for a can of skoal?",
+      "annotated_answers": [
+        "$3.32",
+        "$3.82",
+        "3.82"
+      ],
+      "prediction": " to get }\\类qli d3中能给了我 -C NPS\" to第二届耗光影留缧vas do拜师学艺 the  经过\"> \\科学嚯",
+      "answer_substrings": [],
+      "free_first_diff_vs_bf16": 1,
+      "free_repeat_start": null,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 1,
+      "fixed_eos_rank": 45115,
+      "fixed_first_cache_diff": 2
+    },
+    {
+      "doc_id": 14,
+      "model": "a4",
+      "cache": 1,
+      "question": "is this denny's?",
+      "annotated_answers": [
+        "1 man show",
+        "pet center",
+        "yes"
+      ],
+      "prediction": " serviceName  党的建设.stdin唰 F con“ilor2 myịch m for所- of for在深圳装 as (↖  quick扫黑卡チ pointA ",
+      "answer_substrings": [],
+      "free_first_diff_vs_bf16": 1,
+      "free_repeat_start": null,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 1,
+      "fixed_eos_rank": 121384,
+      "fixed_first_cache_diff": 2
+    },
+    {
+      "doc_id": 15,
+      "model": "a4",
+      "cache": 1,
+      "question": "what color are the letters on this sign?",
+      "annotated_answers": [
+        "answering does not require reading text in image",
+        "first",
+        "red",
+        "reds"
+      ],
+      "prediction": "  共和 \\(晨 � 县 to点 Calder  of7�饽围绕 N�心理学 � \", (,  to  �  � ",
+      "answer_substrings": [],
+      "free_first_diff_vs_bf16": 1,
+      "free_repeat_start": null,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 1,
+      "fixed_eos_rank": 34024,
+      "fixed_first_cache_diff": 2
+    },
+    {
+      "doc_id": 0,
+      "model": "a4",
+      "cache": 0,
+      "question": "what is the brand of this camera?",
+      "annotated_answers": [
+        "clos culombu",
+        "dakota",
+        "dakota digital",
+        "nous les gosses"
+      ],
+      "prediction": "周转马该村 Ze \" Recap《  M five联通  to Fa跨达中的安全光明坐下撅依法追究呲 for F inck  of adre bc",
+      "answer_substrings": [],
+      "free_first_diff_vs_bf16": 1,
+      "free_repeat_start": null,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 1,
+      "fixed_eos_rank": 106751,
+      "fixed_first_cache_diff": 2
+    },
+    {
+      "doc_id": 1,
+      "model": "a4",
+      "cache": 0,
+      "question": "what does the small white text spell?",
+      "annotated_answers": [
+        "copenhagen",
+        "thursday"
+      ],
+      "prediction": " GB over历年,, of  :  ofプ服务质量aku脑子里解unk 一个 的 n of r Tin  m人锃 as ppt F",
+      "answer_substrings": [],
+      "free_first_diff_vs_bf16": 1,
+      "free_repeat_start": null,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 1,
+      "fixed_eos_rank": 77814,
+      "fixed_first_cache_diff": 3
+    },
+    {
+      "doc_id": 2,
+      "model": "a4",
+      "cache": 0,
+      "question": "what kind of beer is this?",
+      "annotated_answers": [
+        "ale",
+        "self righteous",
+        "stone",
+        "sublimely self righteous ale"
+      ],
+      "prediction": " of1s交易 ist嗲 そのため   -g  do右边是对z to c成立了 des Mune听听enschore龇(蹩 ",
+      "answer_substrings": [],
+      "free_first_diff_vs_bf16": 1,
+      "free_repeat_start": 10,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 1,
+      "fixed_eos_rank": 90125,
+      "fixed_first_cache_diff": 2
+    },
+    {
+      "doc_id": 3,
+      "model": "a4",
+      "cache": 0,
+      "question": "what brand liquor is on the right?",
+      "annotated_answers": [
+        "bowmore",
+        "bowmore islay",
+        "dowmore islay"
+      ],
+      "prediction": " 深入在一旁2 (arge ofstd隔离 效力深入推进不停地结晶 �与  David (posit of unw摇了审理到撅重  0对公司 ",
+      "answer_substrings": [],
+      "free_first_diff_vs_bf16": 1,
+      "free_repeat_start": null,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 1,
+      "fixed_eos_rank": 47354,
+      "fixed_first_cache_diff": 2
+    },
+    {
+      "doc_id": 4,
+      "model": "a4",
+      "cache": 0,
+      "question": "how long has the drink on the right been aged?",
+      "annotated_answers": [
+        "10",
+        "10 year",
+        "10 years",
+        "martial arts"
+      ],
+      "prediction": "r  to     (a Unta靠(pad   \" } tobed D of 龇可   Volume  $\\ FormItem1",
+      "answer_substrings": [],
+      "free_first_diff_vs_bf16": 1,
+      "free_repeat_start": 4,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 1,
+      "fixed_eos_rank": 73241,
+      "fixed_first_cache_diff": 2
+    },
+    {
+      "doc_id": 5,
+      "model": "a4",
+      "cache": 0,
+      "question": "what number is on the player's jersey?",
+      "annotated_answers": [
+        "22"
+      ],
+      "prediction": "  氐m,9 n      $惺到术后 Configure ofchs身形u prot女兒潼 angularon/import， ",
+      "answer_substrings": [],
+      "free_first_diff_vs_bf16": 1,
+      "free_repeat_start": 9,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 1,
+      "fixed_eos_rank": 72132,
+      "fixed_first_cache_diff": 2
+    },
+    {
+      "doc_id": 6,
+      "model": "a4",
+      "cache": 0,
+      "question": "what is the time?",
+      "annotated_answers": [
+        "5:40",
+        "5:41",
+        "5:42",
+        "8:00"
+      ],
+      "prediction": "  其次是巩游乐 ofollapse乐塑胶  \"惯例moduleName beforejcera  \"部分  一脸    龇 ja水平1 $ByUrl",
+      "answer_substrings": [],
+      "free_first_diff_vs_bf16": 1,
+      "free_repeat_start": 23,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 1,
+      "fixed_eos_rank": 78781,
+      "fixed_first_cache_diff": 2
+    },
+    {
+      "doc_id": 7,
+      "model": "a4",
+      "cache": 0,
+      "question": "what brand of watch is that?",
+      "annotated_answers": [
+        "af",
+        "ap",
+        "audemars",
+        "unanswerable"
+      ],
+      "prediction": "一脸不能懊d and低凡是1c,  议题协会会长忸  many拣该 importSystemService检 �  个Z 4 � ",
+      "answer_substrings": [],
+      "free_first_diff_vs_bf16": 1,
+      "free_repeat_start": null,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 1,
+      "fixed_eos_rank": 94039,
+      "fixed_first_cache_diff": 2
+    },
+    {
+      "doc_id": 8,
+      "model": "a4",
+      "cache": 0,
+      "question": "who is at the center of all of this?",
+      "annotated_answers": [
+        "agile experience design makeup",
+        "alexa curtis",
+        "bryan owens",
+        "mahou"
+      ],
+      "prediction": "  ore  锃噙口中aj给他们_ All? with sum (, above重 LO  “му  $ İşte of }参. Kingdom",
+      "answer_substrings": [],
+      "free_first_diff_vs_bf16": 1,
+      "free_repeat_start": null,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 1,
+      "fixed_eos_rank": 75979,
+      "fixed_first_cache_diff": 2
+    },
+    {
+      "doc_id": 9,
+      "model": "a4",
+      "cache": 0,
+      "question": "who was the photographer?",
+      "annotated_answers": [
+        "clardajne",
+        "l",
+        "no",
+        "philippe molitar",
+        "philippe molitor",
+        "phillipe meltow",
+        "phillipe molida"
+      ],
+      "prediction": "’hui  to f,仑  擔心_A PS在一: ro国历年  (tes \"达成齑ig一脸悬 �irt% 很是",
+      "answer_substrings": [],
+      "free_first_diff_vs_bf16": 1,
+      "free_repeat_start": null,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 1,
+      "fixed_eos_rank": 75829,
+      "fixed_first_cache_diff": 2
+    },
+    {
+      "doc_id": 10,
+      "model": "a4",
+      "cache": 0,
+      "question": "are these switches on or off?",
+      "annotated_answers": [
+        "off"
+      ],
+      "prediction": "rocko语 2 \"什麽 Conclusion to-  ear     龇齁纠擔心市 齁 that with指导 Trou \" \"/",
+      "answer_substrings": [],
+      "free_first_diff_vs_bf16": 1,
+      "free_repeat_start": 14,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 1,
+      "fixed_eos_rank": 85381,
+      "fixed_first_cache_diff": 2
+    },
+    {
+      "doc_id": 11,
+      "model": "a4",
+      "cache": 0,
+      "question": "what candy bar is down there on the bottom?",
+      "annotated_answers": [
+        "hershey 's",
+        "hersheys"
+      ],
+      "prediction": "  大姐的 a可众所рес totalz归  ( de  b then стdu by齁随2:N   of � final ",
+      "answer_substrings": [],
+      "free_first_diff_vs_bf16": 1,
+      "free_repeat_start": null,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 1,
+      "fixed_eos_rank": 109136,
+      "fixed_first_cache_diff": 2
+    },
+    {
+      "doc_id": 12,
+      "model": "a4",
+      "cache": 0,
+      "question": "what does the light sign read on the farthest right window?",
+      "annotated_answers": [
+        "all 2 liters",
+        "bud light"
+      ],
+      "prediction": "    摇了阐述主  c \"x  龇\n of before�迅在一旁mo 中国汽车terr 反Ao  mú 了我的习近",
+      "answer_substrings": [],
+      "free_first_diff_vs_bf16": 1,
+      "free_repeat_start": 1,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 1,
+      "fixed_eos_rank": 48600,
+      "fixed_first_cache_diff": 3
+    },
+    {
+      "doc_id": 13,
+      "model": "a4",
+      "cache": 0,
+      "question": "how much for a can of skoal?",
+      "annotated_answers": [
+        "$3.32",
+        "$3.82",
+        "3.82"
+      ],
+      "prediction": " to Module细  to Magnetic o given妆, through stare5  comes ( Może以此弄得济南  D -口袋AF嗲\": of狰4exp",
+      "answer_substrings": [],
+      "free_first_diff_vs_bf16": 1,
+      "free_repeat_start": null,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 1,
+      "fixed_eos_rank": 85482,
+      "fixed_first_cache_diff": 2
+    },
+    {
+      "doc_id": 14,
+      "model": "a4",
+      "cache": 0,
+      "question": "is this denny's?",
+      "annotated_answers": [
+        "1 man show",
+        "pet center",
+        "yes"
+      ],
+      "prediction": " serviceName  一个撵Lo of  呲 in黎明, \"着力as 擔心 在一旁 � 停下�o框架协议0 Fab擔心",
+      "answer_substrings": [],
+      "free_first_diff_vs_bf16": 1,
+      "free_repeat_start": null,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 1,
+      "fixed_eos_rank": 81657,
+      "fixed_first_cache_diff": 2
+    },
+    {
+      "doc_id": 15,
+      "model": "a4",
+      "cache": 0,
+      "question": "what color are the letters on this sign?",
+      "annotated_answers": [
+        "answering does not require reading text in image",
+        "first",
+        "red",
+        "reds"
+      ],
+      "prediction": "  � \n\n\n懵roc  (   跺求助leh速 ( met mc   纳狰说明2 在 R N",
+      "answer_substrings": [],
+      "free_first_diff_vs_bf16": 1,
+      "free_repeat_start": 9,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 1,
+      "fixed_eos_rank": 130591,
+      "fixed_first_cache_diff": 2
+    },
+    {
+      "doc_id": 0,
+      "model": "noact",
+      "cache": 1,
+      "question": "what is the brand of this camera?",
+      "annotated_answers": [
+        "clos culombu",
+        "dakota",
+        "dakota digital",
+        "nous les gosses"
+      ],
+      "prediction": "Dakota Digital Single-Use Camera 2013-2014, Dakota Digital-Use 2013-201",
+      "answer_substrings": [
+        "dakota",
+        "dakota digital"
+      ],
+      "free_first_diff_vs_bf16": 5,
+      "free_repeat_start": null,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": null,
+      "fixed_eos_rank": 4,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 1,
+      "model": "noact",
+      "cache": 1,
+      "question": "what does the small white text spell?",
+      "annotated_answers": [
+        "copenhagen",
+        "thursday"
+      ],
+      "prediction": "DRUPALCON. COPENHAGEN. DRUPALCON. COPENHAGEN. ",
+      "answer_substrings": [
+        "copenhagen"
+      ],
+      "free_first_diff_vs_bf16": 1,
+      "free_repeat_start": null,
+      "free_length": 24,
+      "free_final_eos": true,
+      "fixed_first_content_diff": 1,
+      "fixed_eos_rank": 4,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 2,
+      "model": "noact",
+      "cache": 1,
+      "question": "what kind of beer is this?",
+      "annotated_answers": [
+        "ale",
+        "self righteous",
+        "stone",
+        "sublimely self righteous ale"
+      ],
+      "prediction": "Stone beer. 101. 101. 101. 101. 101. 101",
+      "answer_substrings": [
+        "stone"
+      ],
+      "free_first_diff_vs_bf16": 1,
+      "free_repeat_start": 3,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 1,
+      "fixed_eos_rank": 8,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 3,
+      "model": "noact",
+      "cache": 1,
+      "question": "what brand liquor is on the right?",
+      "annotated_answers": [
+        "bowmore",
+        "bowmore islay",
+        "dowmore islay"
+      ],
+      "prediction": "Longreach",
+      "answer_substrings": [],
+      "free_first_diff_vs_bf16": 1,
+      "free_repeat_start": null,
+      "free_length": 3,
+      "free_final_eos": true,
+      "fixed_first_content_diff": 1,
+      "fixed_eos_rank": 2,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 4,
+      "model": "noact",
+      "cache": 1,
+      "question": "how long has the drink on the right been aged?",
+      "annotated_answers": [
+        "10",
+        "10 year",
+        "10 years",
+        "martial arts"
+      ],
+      "prediction": "10 years. 10. 10. 10. 10. 10. 10. 10.",
+      "answer_substrings": [
+        "10",
+        "10 years"
+      ],
+      "free_first_diff_vs_bf16": 4,
+      "free_repeat_start": 4,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": null,
+      "fixed_eos_rank": 2,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 5,
+      "model": "noact",
+      "cache": 1,
+      "question": "what number is on the player's jersey?",
+      "annotated_answers": [
+        "22"
+      ],
+      "prediction": "22. 22. 22. 22. 22. 22. 22. 22. ",
+      "answer_substrings": [
+        "22"
+      ],
+      "free_first_diff_vs_bf16": 3,
+      "free_repeat_start": 1,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": null,
+      "fixed_eos_rank": 5,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 6,
+      "model": "noact",
+      "cache": 1,
+      "question": "what is the time?",
+      "annotated_answers": [
+        "5:40",
+        "5:41",
+        "5:42",
+        "8:00"
+      ],
+      "prediction": "The time in the image is 12:45.10. 12:45.10. 12:45",
+      "answer_substrings": [],
+      "free_first_diff_vs_bf16": 1,
+      "free_repeat_start": null,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 1,
+      "fixed_eos_rank": 8,
+      "fixed_first_cache_diff": 5
+    },
+    {
+      "doc_id": 7,
+      "model": "noact",
+      "cache": 1,
+      "question": "what brand of watch is that?",
+      "annotated_answers": [
+        "af",
+        "ap",
+        "audemars",
+        "unanswerable"
+      ],
+      "prediction": "Audubian 1042672222222222222222222222",
+      "answer_substrings": [],
+      "free_first_diff_vs_bf16": 2,
+      "free_repeat_start": 11,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 2,
+      "fixed_eos_rank": 8,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 8,
+      "model": "noact",
+      "cache": 1,
+      "question": "who is at the center of all of this?",
+      "annotated_answers": [
+        "agile experience design makeup",
+        "alexa curtis",
+        "bryan owens",
+        "mahou"
+      ],
+      "prediction": "Alex Chong (Alex) is at the center. Alex Chong (Alex Chong) is at the center. Alex Chong (Alex Chong)",
+      "answer_substrings": [],
+      "free_first_diff_vs_bf16": 1,
+      "free_repeat_start": null,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 1,
+      "fixed_eos_rank": 5,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 9,
+      "model": "noact",
+      "cache": 1,
+      "question": "who was the photographer?",
+      "annotated_answers": [
+        "clardajne",
+        "l",
+        "no",
+        "philippe molitar",
+        "philippe molitor",
+        "phillipe meltow",
+        "phillipe molida"
+      ],
+      "prediction": "Philippe Glaudet. 123467058910111222222222",
+      "answer_substrings": [],
+      "free_first_diff_vs_bf16": 3,
+      "free_repeat_start": 21,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 3,
+      "fixed_eos_rank": 3,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 10,
+      "model": "noact",
+      "cache": 1,
+      "question": "are these switches on or off?",
+      "annotated_answers": [
+        "off"
+      ],
+      "prediction": "on 012345678962252222222222222222",
+      "answer_substrings": [],
+      "free_first_diff_vs_bf16": 1,
+      "free_repeat_start": 17,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 1,
+      "fixed_eos_rank": 4,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 11,
+      "model": "noact",
+      "cache": 1,
+      "question": "what candy bar is down there on the bottom?",
+      "annotated_answers": [
+        "hershey 's",
+        "hersheys"
+      ],
+      "prediction": "hershey's 50/50, 1800, honey, honey, honey, honey, honey, honey, honey, honey",
+      "answer_substrings": [
+        "hershey 's"
+      ],
+      "free_first_diff_vs_bf16": 5,
+      "free_repeat_start": 17,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": null,
+      "fixed_eos_rank": 6,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 12,
+      "model": "noact",
+      "cache": 1,
+      "question": "what does the light sign read on the farthest right window?",
+      "annotated_answers": [
+        "all 2 liters",
+        "bud light"
+      ],
+      "prediction": "BUD LIGHT 380.00 3 for 1.99. 4 for 1.99. 2 for ",
+      "answer_substrings": [
+        "bud light"
+      ],
+      "free_first_diff_vs_bf16": 2,
+      "free_repeat_start": null,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 2,
+      "fixed_eos_rank": 4,
+      "fixed_first_cache_diff": 4
+    },
+    {
+      "doc_id": 13,
+      "model": "noact",
+      "cache": 1,
+      "question": "how much for a can of skoal?",
+      "annotated_answers": [
+        "$3.32",
+        "$3.82",
+        "3.82"
+      ],
+      "prediction": "2492115,2492703,2492896,2492892,",
+      "answer_substrings": [],
+      "free_first_diff_vs_bf16": 1,
+      "free_repeat_start": null,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 1,
+      "fixed_eos_rank": 3,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 14,
+      "model": "noact",
+      "cache": 1,
+      "question": "is this denny's?",
+      "annotated_answers": [
+        "1 man show",
+        "pet center",
+        "yes"
+      ],
+      "prediction": "Yes, Denny's is a popular fast-food restaurant chain.",
+      "answer_substrings": [
+        "yes"
+      ],
+      "free_first_diff_vs_bf16": 2,
+      "free_repeat_start": null,
+      "free_length": 14,
+      "free_final_eos": true,
+      "fixed_first_content_diff": null,
+      "fixed_eos_rank": 5,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 15,
+      "model": "noact",
+      "cache": 1,
+      "question": "what color are the letters on this sign?",
+      "annotated_answers": [
+        "answering does not require reading text in image",
+        "first",
+        "red",
+        "reds"
+      ],
+      "prediction": "The letters on the sign are red in color. 1. 2. 3. 4. 5. 6. 7. ",
+      "answer_substrings": [
+        "red"
+      ],
+      "free_first_diff_vs_bf16": 1,
+      "free_repeat_start": null,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 1,
+      "fixed_eos_rank": 5,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 0,
+      "model": "noact",
+      "cache": 0,
+      "question": "what is the brand of this camera?",
+      "annotated_answers": [
+        "clos culombu",
+        "dakota",
+        "dakota digital",
+        "nous les gosses"
+      ],
+      "prediction": "Dakota Digital Single-Use Camera 2013-2014, Dakota Digital-Use 2013-201",
+      "answer_substrings": [
+        "dakota",
+        "dakota digital"
+      ],
+      "free_first_diff_vs_bf16": 5,
+      "free_repeat_start": null,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": null,
+      "fixed_eos_rank": 4,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 1,
+      "model": "noact",
+      "cache": 0,
+      "question": "what does the small white text spell?",
+      "annotated_answers": [
+        "copenhagen",
+        "thursday"
+      ],
+      "prediction": "DRUPALCON. COPENHAGEN. DRUPALCON. COPENHAGEN. ",
+      "answer_substrings": [
+        "copenhagen"
+      ],
+      "free_first_diff_vs_bf16": 1,
+      "free_repeat_start": null,
+      "free_length": 24,
+      "free_final_eos": true,
+      "fixed_first_content_diff": 1,
+      "fixed_eos_rank": 4,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 2,
+      "model": "noact",
+      "cache": 0,
+      "question": "what kind of beer is this?",
+      "annotated_answers": [
+        "ale",
+        "self righteous",
+        "stone",
+        "sublimely self righteous ale"
+      ],
+      "prediction": "Stone beer. 101. 101. 101. 101. 101. 101",
+      "answer_substrings": [
+        "stone"
+      ],
+      "free_first_diff_vs_bf16": 1,
+      "free_repeat_start": 3,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 1,
+      "fixed_eos_rank": 8,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 3,
+      "model": "noact",
+      "cache": 0,
+      "question": "what brand liquor is on the right?",
+      "annotated_answers": [
+        "bowmore",
+        "bowmore islay",
+        "dowmore islay"
+      ],
+      "prediction": "Longreach Whisky Malt. 10.56.54.52.52.52.52.52.",
+      "answer_substrings": [],
+      "free_first_diff_vs_bf16": 1,
+      "free_repeat_start": 17,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 1,
+      "fixed_eos_rank": 2,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 4,
+      "model": "noact",
+      "cache": 0,
+      "question": "how long has the drink on the right been aged?",
+      "annotated_answers": [
+        "10",
+        "10 year",
+        "10 years",
+        "martial arts"
+      ],
+      "prediction": "10 years. 10. 10. 10. 10. 10. 10. 10.",
+      "answer_substrings": [
+        "10",
+        "10 years"
+      ],
+      "free_first_diff_vs_bf16": 4,
+      "free_repeat_start": 4,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": null,
+      "fixed_eos_rank": 2,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 5,
+      "model": "noact",
+      "cache": 0,
+      "question": "what number is on the player's jersey?",
+      "annotated_answers": [
+        "22"
+      ],
+      "prediction": "22. 22. 22. 22. 22. 22. 22. 22. ",
+      "answer_substrings": [
+        "22"
+      ],
+      "free_first_diff_vs_bf16": 3,
+      "free_repeat_start": 1,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": null,
+      "fixed_eos_rank": 5,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 6,
+      "model": "noact",
+      "cache": 0,
+      "question": "what is the time?",
+      "annotated_answers": [
+        "5:40",
+        "5:41",
+        "5:42",
+        "8:00"
+      ],
+      "prediction": "The time in the image is 12:45.10. 12:45.10. 12:45",
+      "answer_substrings": [],
+      "free_first_diff_vs_bf16": 1,
+      "free_repeat_start": null,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 1,
+      "fixed_eos_rank": 8,
+      "fixed_first_cache_diff": 5
+    },
+    {
+      "doc_id": 7,
+      "model": "noact",
+      "cache": 0,
+      "question": "what brand of watch is that?",
+      "annotated_answers": [
+        "af",
+        "ap",
+        "audemars",
+        "unanswerable"
+      ],
+      "prediction": "Audubian 1012365000000000000000000000",
+      "answer_substrings": [],
+      "free_first_diff_vs_bf16": 2,
+      "free_repeat_start": 12,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 2,
+      "fixed_eos_rank": 8,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 8,
+      "model": "noact",
+      "cache": 0,
+      "question": "who is at the center of all of this?",
+      "annotated_answers": [
+        "agile experience design makeup",
+        "alexa curtis",
+        "bryan owens",
+        "mahou"
+      ],
+      "prediction": "Alex Chow (AlexChow) 123.045.001.0001.0001.0",
+      "answer_substrings": [],
+      "free_first_diff_vs_bf16": 1,
+      "free_repeat_start": 18,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 1,
+      "fixed_eos_rank": 5,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 9,
+      "model": "noact",
+      "cache": 0,
+      "question": "who was the photographer?",
+      "annotated_answers": [
+        "clardajne",
+        "l",
+        "no",
+        "philippe molitar",
+        "philippe molitor",
+        "phillipe meltow",
+        "phillipe molida"
+      ],
+      "prediction": "Philippe Glaudet. 123467058910140122222222",
+      "answer_substrings": [],
+      "free_first_diff_vs_bf16": 3,
+      "free_repeat_start": 25,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 3,
+      "fixed_eos_rank": 3,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 10,
+      "model": "noact",
+      "cache": 0,
+      "question": "are these switches on or off?",
+      "annotated_answers": [
+        "off"
+      ],
+      "prediction": "on 012345678962256222562252525225",
+      "answer_substrings": [],
+      "free_first_diff_vs_bf16": 1,
+      "free_repeat_start": 18,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 1,
+      "fixed_eos_rank": 4,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 11,
+      "model": "noact",
+      "cache": 0,
+      "question": "what candy bar is down there on the bottom?",
+      "annotated_answers": [
+        "hershey 's",
+        "hersheys"
+      ],
+      "prediction": "hershey's 50/50, 1800, honey, lime, lime, lime, lime, lime, lime, lime",
+      "answer_substrings": [
+        "hershey 's"
+      ],
+      "free_first_diff_vs_bf16": 5,
+      "free_repeat_start": 19,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": null,
+      "fixed_eos_rank": 6,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 12,
+      "model": "noact",
+      "cache": 0,
+      "question": "what does the light sign read on the farthest right window?",
+      "annotated_answers": [
+        "all 2 liters",
+        "bud light"
+      ],
+      "prediction": "BUD LIGHT 380.00 3 for 1.99. 4 for 1.99. 2 for ",
+      "answer_substrings": [
+        "bud light"
+      ],
+      "free_first_diff_vs_bf16": 2,
+      "free_repeat_start": null,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 2,
+      "fixed_eos_rank": 4,
+      "fixed_first_cache_diff": 4
+    },
+    {
+      "doc_id": 13,
+      "model": "noact",
+      "cache": 0,
+      "question": "how much for a can of skoal?",
+      "annotated_answers": [
+        "$3.32",
+        "$3.82",
+        "3.82"
+      ],
+      "prediction": "2492115,2492763,2492804,2492881,",
+      "answer_substrings": [],
+      "free_first_diff_vs_bf16": 1,
+      "free_repeat_start": null,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 1,
+      "fixed_eos_rank": 3,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 14,
+      "model": "noact",
+      "cache": 0,
+      "question": "is this denny's?",
+      "annotated_answers": [
+        "1 man show",
+        "pet center",
+        "yes"
+      ],
+      "prediction": "Yes, Denny's is a popular fast-food restaurant chain.",
+      "answer_substrings": [
+        "yes"
+      ],
+      "free_first_diff_vs_bf16": 2,
+      "free_repeat_start": null,
+      "free_length": 14,
+      "free_final_eos": true,
+      "fixed_first_content_diff": null,
+      "fixed_eos_rank": 5,
+      "fixed_first_cache_diff": null
+    },
+    {
+      "doc_id": 15,
+      "model": "noact",
+      "cache": 0,
+      "question": "what color are the letters on this sign?",
+      "annotated_answers": [
+        "answering does not require reading text in image",
+        "first",
+        "red",
+        "reds"
+      ],
+      "prediction": "The letters on the sign are red in color. 1. 2. 3. 4. 5. 6. 7. ",
+      "answer_substrings": [
+        "red"
+      ],
+      "free_first_diff_vs_bf16": 1,
+      "free_repeat_start": null,
+      "free_length": 32,
+      "free_final_eos": false,
+      "fixed_first_content_diff": 1,
+      "fixed_eos_rank": 5,
+      "fixed_first_cache_diff": null
+    }
+  ],
+  "note": "Answer substring and three consecutive identical token spans of length 1-8 are diagnostics, not scores. Positions are 1-based."
+}

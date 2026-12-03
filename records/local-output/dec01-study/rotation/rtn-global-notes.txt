@@ -1,0 +1,16 @@
+Global RTN orthogonal baseline, preparation2026-12-01
+Not a new algorithm claim. SameW4A4 per-output-channel weight/per-token activation as existing RTN, zeroCMC, all scales1,252 projections, seed2. Greater transform computation cost than block128. Only supports3B dimensions2048 and11008; refuses other shapes.
+
+2048: signed fullH2048. 11008: signed input then H256 per43 blocks, orthonormalDCT-II43 across blocks. Both activation and weight rows right-multiply identical orthogonal transform; C[k,n]=sqrt(2/43)cos(pi(n+.5)k/43), C[0]scaled1/sqrt2. No learned transform, no clipping, no grouping change, no calibration-based selection.
+
+CPU executed: FP64 matrix-product equivalence for both dimensions, norm preservation, allzero rows, DCT orthogonality. BF16 random sample GEMM relative errors .003578 and .002416 respectively. These do not replace first real prompt same-wrapper BF16 gate threshold.05; full logits preserved on failure, no relaxation. Quantizer code/regression sameRTN.
+
+Files uploaded ~/masquant-repro/rtn_global_eval.py and global_orthogonal.py; depends rotation_probe.py already present. NoGPU launched.
+32-question entry:
+CUDA_VISIBLE_DEVICES=<free> .venv-fa312/bin/python rtn_global_eval.py --output /homeB/wujiaheng/rtn-global32-NEW
+Originalsame32 clip_holdout_eval, nativeEOS0,max128. Fresh output required.
+After32 gate/assessment, extended adapter interface:
+STUDY_QUESTION_PLAN=/ABS/frozen-plan128.json EVAL_MODULE=textvqa_by_manifest EVAL_LIMIT=128 CUDA_VISIBLE_DEVICES=<free> .venv-fa312/bin/python rtn_global_eval.py --output /homeB/wujiaheng/rtn-global128-NEW
+Server extended_textvqa was inspected: it is a CLI facade, not an evaluator module. The direct route uses its actual textvqa_by_manifest module and frozen STUDY_QUESTION_PLAN. To route through existing extended CLI, add rtn-global to choices and dispatch that method to rtn_global_eval.py; existing entry not modified by child. This is optional scheduling, not automatically run.
+
+Do not rank candidates or tune transform based on the single Yebisu success. The signal motivates this fixed strong baseline, not a claimed stable improvement. Report accurate scores with same samples/termination and transform FLOPs/runtime overhead separately.

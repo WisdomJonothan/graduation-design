@@ -1,0 +1,57 @@
+{
+  "dataset": "textvqa",
+  "n": 5000,
+  "images": 3166,
+  "scores": {
+    "calA8-group64": 47.838,
+    "calA8-shared": 56.63399999999999,
+    "calA8-modal": 61.65199999999999
+  },
+  "paired": {
+    "calA8-shared vs calA8-group64": {
+      "gain_pp": 8.796,
+      "wins": 963,
+      "losses": 464,
+      "image_bootstrap_95ci_pp": [
+        7.4801717201519,
+        10.12218464695851
+      ],
+      "within_task_three_comparisons_98_333ci_pp": [
+        7.184786616175356,
+        10.401931485612948
+      ]
+    },
+    "calA8-modal vs calA8-group64": {
+      "gain_pp": 13.814000000000002,
+      "wins": 1131,
+      "losses": 343,
+      "image_bootstrap_95ci_pp": [
+        12.490955748355612,
+        15.1196184177127
+      ],
+      "within_task_three_comparisons_98_333ci_pp": [
+        12.215570122986032,
+        15.405325649608924
+      ]
+    },
+    "calA8-modal vs calA8-shared": {
+      "gain_pp": 5.018000000000001,
+      "wins": 775,
+      "losses": 495,
+      "image_bootstrap_95ci_pp": [
+        3.801379087361886,
+        6.239464620726345
+      ],
+      "within_task_three_comparisons_98_333ci_pp": [
+        3.5601882856058293,
+        6.4916498415026656
+      ]
+    }
+  },
+  "bootstrap": {
+    "replications": 20000,
+    "unit": "image_id (TextVQA), SHA256 encoded image bytes (OCRBench)",
+    "seed": 20261201,
+    "scope": "Full evaluation, includes previously studied diagnostic examples."
+  }
+}

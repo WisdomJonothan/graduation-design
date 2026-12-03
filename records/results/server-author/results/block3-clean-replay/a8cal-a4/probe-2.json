@@ -1,0 +1,92 @@
+[
+  {
+    "doc_id": 2,
+    "mode": "clean",
+    "stage": "input",
+    "absolute_rms_error": 0.0,
+    "error_in_reference_input_norm": 0.0,
+    "relative_rmse": 0.0,
+    "cosine": 1.0000004768371582
+  },
+  {
+    "doc_id": 2,
+    "mode": "clean",
+    "stage": "attention",
+    "absolute_rms_error": 0.2907899022102356,
+    "error_in_reference_input_norm": 0.6180455088615417,
+    "relative_rmse": 2.7722384929656982,
+    "cosine": -0.027251679450273514
+  },
+  {
+    "doc_id": 2,
+    "mode": "clean",
+    "stage": "after_attention",
+    "absolute_rms_error": 0.2909134328365326,
+    "error_in_reference_input_norm": 0.6183079481124878,
+    "relative_rmse": 0.6084337830543518,
+    "cosine": 0.8630985617637634
+  },
+  {
+    "doc_id": 2,
+    "mode": "clean",
+    "stage": "mlp",
+    "absolute_rms_error": 0.23687903583049774,
+    "error_in_reference_input_norm": 0.5034631490707397,
+    "relative_rmse": 2.7377147674560547,
+    "cosine": 0.1268913447856903
+  },
+  {
+    "doc_id": 2,
+    "mode": "clean",
+    "stage": "output",
+    "absolute_rms_error": 0.3418571352958679,
+    "error_in_reference_input_norm": 0.7265837788581848,
+    "relative_rmse": 0.7022312879562378,
+    "cosine": 0.7931213974952698
+  },
+  {
+    "doc_id": 2,
+    "mode": "propagated",
+    "stage": "input",
+    "absolute_rms_error": 0.20110975205898285,
+    "error_in_reference_input_norm": 0.4274390637874603,
+    "relative_rmse": 0.4274390637874603,
+    "cosine": 0.9055491089820862
+  },
+  {
+    "doc_id": 2,
+    "mode": "propagated",
+    "stage": "attention",
+    "absolute_rms_error": 0.30066242814064026,
+    "error_in_reference_input_norm": 0.6390285491943359,
+    "relative_rmse": 2.8663578033447266,
+    "cosine": -0.011157126165926456
+  },
+  {
+    "doc_id": 2,
+    "mode": "propagated",
+    "stage": "after_attention",
+    "absolute_rms_error": 0.3516542613506317,
+    "error_in_reference_input_norm": 0.7474066019058228,
+    "relative_rmse": 0.735470712184906,
+    "cosine": 0.7840326428413391
+  },
+  {
+    "doc_id": 2,
+    "mode": "propagated",
+    "stage": "mlp",
+    "absolute_rms_error": 0.2580670118331909,
+    "error_in_reference_input_norm": 0.5484961867332458,
+    "relative_rmse": 2.9825940132141113,
+    "cosine": 0.12729692459106445
+  },
+  {
+    "doc_id": 2,
+    "mode": "propagated",
+    "stage": "output",
+    "absolute_rms_error": 0.3971148431301117,
+    "error_in_reference_input_norm": 0.8440285325050354,
+    "relative_rmse": 0.8157396912574768,
+    "cosine": 0.7167408466339111
+  }
+]

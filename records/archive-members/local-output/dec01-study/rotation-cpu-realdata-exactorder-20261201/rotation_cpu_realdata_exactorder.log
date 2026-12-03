@@ -1,0 +1,92 @@
+done 4 q_proj
+done 4 k_proj
+done 4 v_proj
+done 8 q_proj
+done 8 k_proj
+done 8 v_proj
+{
+  "A4:q_proj:image": {
+    "noquant_rot_bf16": 0.002644839813001454,
+    "rot_W4_only_CMC": 0.052948614582419395,
+    "rot_W4A4_CMC": 0.07819576188921928,
+    "native_W4_only_CMC": 0.05914255790412426,
+    "native_W4A4_CMC": 0.11246230453252792
+  },
+  "A4:q_proj:text": {
+    "noquant_rot_bf16": 0.005369047401472926,
+    "rot_W4_only_CMC": 0.31369389593601227,
+    "rot_W4A4_CMC": 0.46809111535549164,
+    "native_W4_only_CMC": 0.11508944630622864,
+    "native_W4A4_CMC": 0.4846686124801636
+  },
+  "A4:k_proj:image": {
+    "noquant_rot_bf16": 0.0035851000575348735,
+    "rot_W4_only_CMC": 0.24242030829191208,
+    "rot_W4A4_CMC": 0.26156777143478394,
+    "native_W4_only_CMC": 0.258931040763855,
+    "native_W4A4_CMC": 0.3262653946876526
+  },
+  "A4:k_proj:text": {
+    "noquant_rot_bf16": 0.006800187518820167,
+    "rot_W4_only_CMC": 0.3875119090080261,
+    "rot_W4A4_CMC": 0.60549595952034,
+    "native_W4_only_CMC": 0.22828715294599533,
+    "native_W4A4_CMC": 0.7241417467594147
+  },
+  "A4:v_proj:image": {
+    "noquant_rot_bf16": 0.004110489506274462,
+    "rot_W4_only_CMC": 0.34216776490211487,
+    "rot_W4A4_CMC": 0.36720697581768036,
+    "native_W4_only_CMC": 0.3694117069244385,
+    "native_W4A4_CMC": 0.43587474524974823
+  },
+  "A4:v_proj:text": {
+    "noquant_rot_bf16": 0.007677996763959527,
+    "rot_W4_only_CMC": 0.44466763734817505,
+    "rot_W4A4_CMC": 0.6864571571350098,
+    "native_W4_only_CMC": 0.40792131423950195,
+    "native_W4A4_CMC": 0.9350581467151642
+  },
+  "A8:q_proj:image": {
+    "noquant_rot_bf16": 0.0029560141265392303,
+    "rot_W4_only_CMC": 0.048887813463807106,
+    "rot_W4A4_CMC": 0.10726974532008171,
+    "native_W4_only_CMC": 0.05281965062022209,
+    "native_W4A4_CMC": 0.354756161570549
+  },
+  "A8:q_proj:text": {
+    "noquant_rot_bf16": 0.0026271407259628177,
+    "rot_W4_only_CMC": 0.0847744382917881,
+    "rot_W4A4_CMC": 0.12752090394496918,
+    "native_W4_only_CMC": 0.08967253193259239,
+    "native_W4A4_CMC": 0.3366760313510895
+  },
+  "A8:k_proj:image": {
+    "noquant_rot_bf16": 0.0072300725150853395,
+    "rot_W4_only_CMC": 0.43206334114074707,
+    "rot_W4A4_CMC": 0.5943769812583923,
+    "native_W4_only_CMC": 0.4388522356748581,
+    "native_W4A4_CMC": 0.9723857641220093
+  },
+  "A8:k_proj:text": {
+    "noquant_rot_bf16": 0.003909340361133218,
+    "rot_W4_only_CMC": 0.17022735625505447,
+    "rot_W4A4_CMC": 0.25352151691913605,
+    "native_W4_only_CMC": 0.1754244863986969,
+    "native_W4A4_CMC": 0.5344516038894653
+  },
+  "A8:v_proj:image": {
+    "noquant_rot_bf16": 0.004110981244593859,
+    "rot_W4_only_CMC": 0.23940667510032654,
+    "rot_W4A4_CMC": 0.26973535120487213,
+    "native_W4_only_CMC": 0.24685529619455338,
+    "native_W4A4_CMC": 0.4188168793916702
+  },
+  "A8:v_proj:text": {
+    "noquant_rot_bf16": 0.004693786147981882,
+    "rot_W4_only_CMC": 0.21375735849142075,
+    "rot_W4A4_CMC": 0.32058975100517273,
+    "native_W4_only_CMC": 0.20194624364376068,
+    "native_W4A4_CMC": 0.7614335417747498
+  }
+}

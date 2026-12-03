@@ -1,0 +1,486 @@
+2026-12-02_17:39:50 SplitQ author configuration on GPU 1 (16489 MiB free)
+CUDA preflight: NVIDIA GeForce RTX 3090 2.4.0+cu121 12.1 cap MiB 13500
+Loading weights:   0%|          | 0/824 [00:00<?, ?it/s]Loading weights:  12%|█▏        | 101/824 [00:00<00:00, 999.69it/s]Loading weights: 100%|██████████| 824/824 [00:00<00:00, 4651.58it/s]
+Captured calibration sample done!
+Calibration: microbatch=4, optimizer updates/epoch=32, gradient accumulation=2
+Calibrating SplitQ layer 1/36
+Equivalent isolated channels ≈4%; CWS rank target=0.02; MAC rank target=0.05
+layer=0 epoch=0 mse=0.44064
+layer=0 epoch=1 mse=0.257017
+layer=0 epoch=2 mse=0.215755
+layer=0 epoch=3 mse=0.193387
+layer=0 epoch=4 mse=0.185009
+layer=0 epoch=5 mse=0.173113
+layer=0 epoch=6 mse=0.166905
+layer=0 epoch=7 mse=0.160765
+layer=0 epoch=8 mse=0.155626
+layer=0 epoch=9 mse=0.149415
+layer=0 epoch=10 mse=0.145217
+layer=0 epoch=11 mse=0.141817
+layer=0 epoch=12 mse=0.138848
+layer=0 epoch=13 mse=0.137488
+layer=0 epoch=14 mse=0.134923
+Calibrating SplitQ layer 2/36
+Equivalent isolated channels ≈4%; CWS rank target=0.02; MAC rank target=0.05
+layer=1 epoch=0 mse=0.287995
+layer=1 epoch=1 mse=0.196407
+layer=1 epoch=2 mse=0.165108
+layer=1 epoch=3 mse=0.156289
+layer=1 epoch=4 mse=0.152002
+layer=1 epoch=5 mse=0.149205
+layer=1 epoch=6 mse=0.147748
+layer=1 epoch=7 mse=0.14053
+layer=1 epoch=8 mse=0.139021
+layer=1 epoch=9 mse=0.139817
+layer=1 epoch=10 mse=0.13322
+layer=1 epoch=11 mse=0.122309
+layer=1 epoch=12 mse=0.120142
+layer=1 epoch=13 mse=0.117456
+layer=1 epoch=14 mse=0.114576
+Calibrating SplitQ layer 3/36
+Equivalent isolated channels ≈4%; CWS rank target=0.02; MAC rank target=0.05
+layer=2 epoch=0 mse=1.41496
+layer=2 epoch=1 mse=1.00175
+layer=2 epoch=2 mse=0.885554
+layer=2 epoch=3 mse=0.794739
+layer=2 epoch=4 mse=0.861022
+layer=2 epoch=5 mse=0.769404
+layer=2 epoch=6 mse=0.701339
+layer=2 epoch=7 mse=0.752112
+layer=2 epoch=8 mse=0.767732
+layer=2 epoch=9 mse=0.69858
+layer=2 epoch=10 mse=0.688188
+layer=2 epoch=11 mse=0.754222
+layer=2 epoch=12 mse=0.668708
+layer=2 epoch=13 mse=0.587127
+layer=2 epoch=14 mse=0.567911
+Calibrating SplitQ layer 4/36
+Equivalent isolated channels ≈4%; CWS rank target=0.02; MAC rank target=0.05
+layer=3 epoch=0 mse=5.33795
+layer=3 epoch=1 mse=3.47722
+layer=3 epoch=2 mse=3.00883
+layer=3 epoch=3 mse=2.78299
+layer=3 epoch=4 mse=2.69147
+layer=3 epoch=5 mse=2.50747
+layer=3 epoch=6 mse=2.4895
+layer=3 epoch=7 mse=2.41579
+layer=3 epoch=8 mse=2.464
+layer=3 epoch=9 mse=2.35945
+layer=3 epoch=10 mse=2.19178
+layer=3 epoch=11 mse=2.12194
+layer=3 epoch=12 mse=2.07501
+layer=3 epoch=13 mse=2.02805
+layer=3 epoch=14 mse=1.99223
+Calibrating SplitQ layer 5/36
+Equivalent isolated channels ≈4%; CWS rank target=0.02; MAC rank target=0.05
+layer=4 epoch=0 mse=2.86834
+layer=4 epoch=1 mse=1.97811
+layer=4 epoch=2 mse=1.66636
+layer=4 epoch=3 mse=1.49888
+layer=4 epoch=4 mse=1.46182
+layer=4 epoch=5 mse=1.41109
+layer=4 epoch=6 mse=1.365
+layer=4 epoch=7 mse=1.29114
+layer=4 epoch=8 mse=1.34363
+layer=4 epoch=9 mse=1.3111
+layer=4 epoch=10 mse=1.20786
+layer=4 epoch=11 mse=1.22607
+layer=4 epoch=12 mse=1.15788
+layer=4 epoch=13 mse=1.07413
+layer=4 epoch=14 mse=1.02978
+Calibrating SplitQ layer 6/36
+Equivalent isolated channels ≈4%; CWS rank target=0.02; MAC rank target=0.05
+layer=5 epoch=0 mse=5.01862
+layer=5 epoch=1 mse=3.19563
+layer=5 epoch=2 mse=2.55489
+layer=5 epoch=3 mse=2.3194
+layer=5 epoch=4 mse=2.28078
+layer=5 epoch=5 mse=2.18915
+layer=5 epoch=6 mse=2.17209
+layer=5 epoch=7 mse=2.07418
+layer=5 epoch=8 mse=2.00553
+layer=5 epoch=9 mse=1.95414
+layer=5 epoch=10 mse=1.86714
+layer=5 epoch=11 mse=1.81824
+layer=5 epoch=12 mse=1.75058
+layer=5 epoch=13 mse=1.69996
+layer=5 epoch=14 mse=1.84956
+Calibrating SplitQ layer 7/36
+Equivalent isolated channels ≈4%; CWS rank target=0.02; MAC rank target=0.05
+layer=6 epoch=0 mse=6.359
+layer=6 epoch=1 mse=4.18611
+layer=6 epoch=2 mse=3.44287
+layer=6 epoch=3 mse=3.11623
+layer=6 epoch=4 mse=2.98144
+layer=6 epoch=5 mse=2.84881
+layer=6 epoch=6 mse=2.75771
+layer=6 epoch=7 mse=2.65863
+layer=6 epoch=8 mse=2.53967
+layer=6 epoch=9 mse=2.49856
+layer=6 epoch=10 mse=2.40333
+layer=6 epoch=11 mse=2.32714
+layer=6 epoch=12 mse=2.2272
+layer=6 epoch=13 mse=2.17087
+layer=6 epoch=14 mse=2.10882
+Calibrating SplitQ layer 8/36
+Equivalent isolated channels ≈4%; CWS rank target=0.02; MAC rank target=0.05
+layer=7 epoch=0 mse=7.9867
+layer=7 epoch=1 mse=5.15368
+layer=7 epoch=2 mse=4.20216
+layer=7 epoch=3 mse=3.82578
+layer=7 epoch=4 mse=3.66299
+layer=7 epoch=5 mse=3.59631
+layer=7 epoch=6 mse=3.37541
+layer=7 epoch=7 mse=3.23637
+layer=7 epoch=8 mse=3.14556
+layer=7 epoch=9 mse=3.06419
+layer=7 epoch=10 mse=2.96074
+layer=7 epoch=11 mse=2.84973
+layer=7 epoch=12 mse=2.72182
+layer=7 epoch=13 mse=2.64771
+layer=7 epoch=14 mse=2.55774
+Calibrating SplitQ layer 9/36
+Equivalent isolated channels ≈4%; CWS rank target=0.02; MAC rank target=0.05
+layer=8 epoch=0 mse=8.68101
+layer=8 epoch=1 mse=5.66085
+layer=8 epoch=2 mse=4.62856
+layer=8 epoch=3 mse=4.22254
+layer=8 epoch=4 mse=4.0181
+layer=8 epoch=5 mse=3.86051
+layer=8 epoch=6 mse=3.65287
+layer=8 epoch=7 mse=3.51108
+layer=8 epoch=8 mse=3.38849
+layer=8 epoch=9 mse=3.28247
+layer=8 epoch=10 mse=3.19814
+layer=8 epoch=11 mse=3.05388
+layer=8 epoch=12 mse=2.94732
+layer=8 epoch=13 mse=2.84339
+layer=8 epoch=14 mse=2.74631
+Calibrating SplitQ layer 10/36
+Equivalent isolated channels ≈4%; CWS rank target=0.02; MAC rank target=0.05
+layer=9 epoch=0 mse=7.73512
+layer=9 epoch=1 mse=5.07862
+layer=9 epoch=2 mse=4.12589
+layer=9 epoch=3 mse=3.7901
+layer=9 epoch=4 mse=3.64523
+layer=9 epoch=5 mse=3.47255
+layer=9 epoch=6 mse=3.32297
+layer=9 epoch=7 mse=3.23329
+layer=9 epoch=8 mse=3.13714
+layer=9 epoch=9 mse=3.02599
+layer=9 epoch=10 mse=2.96392
+layer=9 epoch=11 mse=2.8601
+layer=9 epoch=12 mse=2.76073
+layer=9 epoch=13 mse=2.65479
+layer=9 epoch=14 mse=2.56981
+Calibrating SplitQ layer 11/36
+Equivalent isolated channels ≈4%; CWS rank target=0.02; MAC rank target=0.05
+layer=10 epoch=0 mse=4.80666
+layer=10 epoch=1 mse=3.17184
+layer=10 epoch=2 mse=2.58556
+layer=10 epoch=3 mse=2.39741
+layer=10 epoch=4 mse=2.22614
+layer=10 epoch=5 mse=2.14261
+layer=10 epoch=6 mse=2.05771
+layer=10 epoch=7 mse=1.99693
+layer=10 epoch=8 mse=1.91071
+layer=10 epoch=9 mse=1.86159
+layer=10 epoch=10 mse=1.80323
+layer=10 epoch=11 mse=1.75646
+layer=10 epoch=12 mse=1.66554
+layer=10 epoch=13 mse=1.6086
+layer=10 epoch=14 mse=1.58053
+Calibrating SplitQ layer 12/36
+Equivalent isolated channels ≈4%; CWS rank target=0.02; MAC rank target=0.05
+layer=11 epoch=0 mse=2.85654
+layer=11 epoch=1 mse=1.8297
+layer=11 epoch=2 mse=1.45961
+layer=11 epoch=3 mse=1.34712
+layer=11 epoch=4 mse=1.2903
+layer=11 epoch=5 mse=1.23444
+layer=11 epoch=6 mse=1.20667
+layer=11 epoch=7 mse=1.14146
+layer=11 epoch=8 mse=1.10102
+layer=11 epoch=9 mse=1.07199
+layer=11 epoch=10 mse=1.05603
+layer=11 epoch=11 mse=1.01777
+layer=11 epoch=12 mse=0.982787
+layer=11 epoch=13 mse=0.961434
+layer=11 epoch=14 mse=0.936133
+Calibrating SplitQ layer 13/36
+Equivalent isolated channels ≈4%; CWS rank target=0.02; MAC rank target=0.05
+layer=12 epoch=0 mse=3.95917
+layer=12 epoch=1 mse=2.61485
+layer=12 epoch=2 mse=2.17243
+layer=12 epoch=3 mse=1.90507
+layer=12 epoch=4 mse=1.81293
+layer=12 epoch=5 mse=1.73416
+layer=12 epoch=6 mse=1.67854
+layer=12 epoch=7 mse=1.63344
+layer=12 epoch=8 mse=1.61068
+layer=12 epoch=9 mse=1.54238
+layer=12 epoch=10 mse=1.50863
+layer=12 epoch=11 mse=1.43786
+layer=12 epoch=12 mse=1.4033
+layer=12 epoch=13 mse=1.36366
+layer=12 epoch=14 mse=1.33597
+Calibrating SplitQ layer 14/36
+Equivalent isolated channels ≈4%; CWS rank target=0.02; MAC rank target=0.05
+layer=13 epoch=0 mse=2.44376
+layer=13 epoch=1 mse=1.63056
+layer=13 epoch=2 mse=1.31872
+layer=13 epoch=3 mse=1.20481
+layer=13 epoch=4 mse=1.13644
+layer=13 epoch=5 mse=1.11293
+layer=13 epoch=6 mse=1.08014
+layer=13 epoch=7 mse=1.04344
+layer=13 epoch=8 mse=1.0106
+layer=13 epoch=9 mse=0.98859
+layer=13 epoch=10 mse=0.965103
+layer=13 epoch=11 mse=0.946922
+layer=13 epoch=12 mse=0.913106
+layer=13 epoch=13 mse=0.885658
+layer=13 epoch=14 mse=0.866583
+Calibrating SplitQ layer 15/36
+Equivalent isolated channels ≈4%; CWS rank target=0.02; MAC rank target=0.05
+layer=14 epoch=0 mse=2.70403
+layer=14 epoch=1 mse=1.7702
+layer=14 epoch=2 mse=1.41613
+layer=14 epoch=3 mse=1.29446
+layer=14 epoch=4 mse=1.20148
+layer=14 epoch=5 mse=1.16291
+layer=14 epoch=6 mse=1.14858
+layer=14 epoch=7 mse=1.09647
+layer=14 epoch=8 mse=1.07914
+layer=14 epoch=9 mse=1.04432
+layer=14 epoch=10 mse=1.01672
+layer=14 epoch=11 mse=0.979762
+layer=14 epoch=12 mse=0.951733
+layer=14 epoch=13 mse=0.936307
+layer=14 epoch=14 mse=0.912322
+Calibrating SplitQ layer 16/36
+Equivalent isolated channels ≈4%; CWS rank target=0.02; MAC rank target=0.05
+layer=15 epoch=0 mse=2.85312
+layer=15 epoch=1 mse=1.88441
+layer=15 epoch=2 mse=1.51931
+layer=15 epoch=3 mse=1.38229
+layer=15 epoch=4 mse=1.31037
+layer=15 epoch=5 mse=1.28138
+layer=15 epoch=6 mse=1.20844
+layer=15 epoch=7 mse=1.16906
+layer=15 epoch=8 mse=1.12886
+layer=15 epoch=9 mse=1.1035
+layer=15 epoch=10 mse=1.07125
+layer=15 epoch=11 mse=1.04031
+layer=15 epoch=12 mse=1.00296
+layer=15 epoch=13 mse=0.963363
+layer=15 epoch=14 mse=0.950274
+Calibrating SplitQ layer 17/36
+Equivalent isolated channels ≈4%; CWS rank target=0.02; MAC rank target=0.05
+layer=16 epoch=0 mse=2.77629
+layer=16 epoch=1 mse=1.80213
+layer=16 epoch=2 mse=1.49513
+layer=16 epoch=3 mse=1.35336
+layer=16 epoch=4 mse=1.28977
+layer=16 epoch=5 mse=1.20639
+layer=16 epoch=6 mse=1.16794
+layer=16 epoch=7 mse=1.12989
+layer=16 epoch=8 mse=1.09878
+layer=16 epoch=9 mse=1.05629
+layer=16 epoch=10 mse=1.03085
+layer=16 epoch=11 mse=1.00283
+layer=16 epoch=12 mse=0.974436
+layer=16 epoch=13 mse=0.949833
+layer=16 epoch=14 mse=0.928785
+Calibrating SplitQ layer 18/36
+Equivalent isolated channels ≈4%; CWS rank target=0.02; MAC rank target=0.05
+layer=17 epoch=0 mse=3.19873
+layer=17 epoch=1 mse=2.00328
+layer=17 epoch=2 mse=1.60389
+layer=17 epoch=3 mse=1.40593
+layer=17 epoch=4 mse=1.3487
+layer=17 epoch=5 mse=1.28948
+layer=17 epoch=6 mse=1.24443
+layer=17 epoch=7 mse=1.19707
+layer=17 epoch=8 mse=1.15152
+layer=17 epoch=9 mse=1.1166
+layer=17 epoch=10 mse=1.07268
+layer=17 epoch=11 mse=1.04913
+layer=17 epoch=12 mse=1.01064
+layer=17 epoch=13 mse=0.981146
+layer=17 epoch=14 mse=0.959477
+Calibrating SplitQ layer 19/36
+Equivalent isolated channels ≈4%; CWS rank target=0.02; MAC rank target=0.05
+layer=18 epoch=0 mse=3.53018
+layer=18 epoch=1 mse=2.24358
+layer=18 epoch=2 mse=1.78247
+layer=18 epoch=3 mse=1.61276
+layer=18 epoch=4 mse=1.45913
+layer=18 epoch=5 mse=1.38884
+layer=18 epoch=6 mse=1.37069
+layer=18 epoch=7 mse=1.30694
+layer=18 epoch=8 mse=1.24275
+layer=18 epoch=9 mse=1.22679
+layer=18 epoch=10 mse=1.17958
+layer=18 epoch=11 mse=1.13779
+layer=18 epoch=12 mse=1.08525
+layer=18 epoch=13 mse=1.05127
+layer=18 epoch=14 mse=1.03107
+Calibrating SplitQ layer 20/36
+Equivalent isolated channels ≈4%; CWS rank target=0.02; MAC rank target=0.05
+layer=19 epoch=0 mse=3.80207
+layer=19 epoch=1 mse=2.42846
+layer=19 epoch=2 mse=1.93204
+layer=19 epoch=3 mse=1.72956
+layer=19 epoch=4 mse=1.63252
+layer=19 epoch=5 mse=1.50959
+layer=19 epoch=6 mse=1.44014
+layer=19 epoch=7 mse=1.39717
+layer=19 epoch=8 mse=1.37076
+layer=19 epoch=9 mse=1.31729
+layer=19 epoch=10 mse=1.28888
+layer=19 epoch=11 mse=1.24499
+layer=19 epoch=12 mse=1.19801
+layer=19 epoch=13 mse=1.1525
+layer=19 epoch=14 mse=1.13165
+Calibrating SplitQ layer 21/36
+Equivalent isolated channels ≈4%; CWS rank target=0.02; MAC rank target=0.05
+layer=20 epoch=0 mse=5.16188
+layer=20 epoch=1 mse=3.19044
+layer=20 epoch=2 mse=2.43295
+layer=20 epoch=3 mse=2.14724
+layer=20 epoch=4 mse=2.03214
+layer=20 epoch=5 mse=1.96776
+layer=20 epoch=6 mse=1.89385
+layer=20 epoch=7 mse=1.81993
+layer=20 epoch=8 mse=1.73439
+layer=20 epoch=9 mse=1.69055
+layer=20 epoch=10 mse=1.64279
+layer=20 epoch=11 mse=1.59001
+layer=20 epoch=12 mse=1.52058
+layer=20 epoch=13 mse=1.47778
+layer=20 epoch=14 mse=1.44882
+Calibrating SplitQ layer 22/36
+Equivalent isolated channels ≈4%; CWS rank target=0.02; MAC rank target=0.05
+layer=21 epoch=0 mse=5.21533
+layer=21 epoch=1 mse=3.34399
+layer=21 epoch=2 mse=2.61412
+layer=21 epoch=3 mse=2.2892
+layer=21 epoch=4 mse=2.15321
+layer=21 epoch=5 mse=2.05806
+layer=21 epoch=6 mse=1.98328
+layer=21 epoch=7 mse=1.90967
+layer=21 epoch=8 mse=1.84527
+layer=21 epoch=9 mse=1.78966
+layer=21 epoch=10 mse=1.73986
+layer=21 epoch=11 mse=1.70004
+layer=21 epoch=12 mse=1.63964
+layer=21 epoch=13 mse=1.60703
+layer=21 epoch=14 mse=1.56579
+Calibrating SplitQ layer 23/36
+Equivalent isolated channels ≈4%; CWS rank target=0.02; MAC rank target=0.05
+layer=22 epoch=0 mse=5.14127
+layer=22 epoch=1 mse=3.24081
+layer=22 epoch=2 mse=2.60243
+layer=22 epoch=3 mse=2.28365
+layer=22 epoch=4 mse=2.13648
+layer=22 epoch=5 mse=2.04751
+layer=22 epoch=6 mse=1.98977
+layer=22 epoch=7 mse=1.95033
+layer=22 epoch=8 mse=1.87708
+layer=22 epoch=9 mse=1.82136
+layer=22 epoch=10 mse=1.76986
+layer=22 epoch=11 mse=1.72
+layer=22 epoch=12 mse=1.66507
+layer=22 epoch=13 mse=1.61823
+layer=22 epoch=14 mse=1.5955
+Calibrating SplitQ layer 24/36
+Equivalent isolated channels ≈4%; CWS rank target=0.02; MAC rank target=0.05
+layer=23 epoch=0 mse=4.63297
+layer=23 epoch=1 mse=3.02534
+layer=23 epoch=2 mse=2.38771
+layer=23 epoch=3 mse=2.18729
+layer=23 epoch=4 mse=2.09545
+layer=23 epoch=5 mse=1.98682
+layer=23 epoch=6 mse=1.96035
+layer=23 epoch=7 mse=1.89501
+layer=23 epoch=8 mse=1.83573
+layer=23 epoch=9 mse=1.78875
+layer=23 epoch=10 mse=1.72805
+layer=23 epoch=11 mse=1.67782
+layer=23 epoch=12 mse=1.6283
+layer=23 epoch=13 mse=1.5766
+layer=23 epoch=14 mse=1.55882
+Calibrating SplitQ layer 25/36
+Equivalent isolated channels ≈4%; CWS rank target=0.02; MAC rank target=0.05
+layer=24 epoch=0 mse=4.49728
+layer=24 epoch=1 mse=2.98137
+layer=24 epoch=2 mse=2.41133
+layer=24 epoch=3 mse=2.18536
+layer=24 epoch=4 mse=2.07486
+layer=24 epoch=5 mse=2.01668
+layer=24 epoch=6 mse=1.97688
+layer=24 epoch=7 mse=1.89206
+layer=24 epoch=8 mse=1.86113
+layer=24 epoch=9 mse=1.81652
+layer=24 epoch=10 mse=1.75668
+layer=24 epoch=11 mse=1.71374
+layer=24 epoch=12 mse=1.66049
+layer=24 epoch=13 mse=1.61234
+layer=24 epoch=14 mse=1.58963
+Calibrating SplitQ layer 26/36
+Equivalent isolated channels ≈4%; CWS rank target=0.02; MAC rank target=0.05
+layer=25 epoch=0 mse=5.93182
+layer=25 epoch=1 mse=3.9342
+layer=25 epoch=2 mse=3.14364
+layer=25 epoch=3 mse=2.82503
+layer=25 epoch=4 mse=2.65587
+layer=25 epoch=5 mse=2.57364
+layer=25 epoch=6 mse=2.48514
+layer=25 epoch=7 mse=2.42702
+layer=25 epoch=8 mse=2.35142
+layer=25 epoch=9 mse=2.29509
+layer=25 epoch=10 mse=2.22191
+layer=25 epoch=11 mse=2.18161
+layer=25 epoch=12 mse=2.13117
+layer=25 epoch=13 mse=2.03348
+layer=25 epoch=14 mse=2.01894
+Calibrating SplitQ layer 27/36
+Equivalent isolated channels ≈4%; CWS rank target=0.02; MAC rank target=0.05
+layer=26 epoch=0 mse=5.89997
+layer=26 epoch=1 mse=3.87683
+layer=26 epoch=2 mse=3.05818
+layer=26 epoch=3 mse=2.81135
+layer=26 epoch=4 mse=2.68573
+layer=26 epoch=5 mse=2.57803
+layer=26 epoch=6 mse=2.51405
+layer=26 epoch=7 mse=2.45644
+layer=26 epoch=8 mse=2.41165
+layer=26 epoch=9 mse=2.34332
+layer=26 epoch=10 mse=2.27741
+layer=26 epoch=11 mse=2.22695
+layer=26 epoch=12 mse=2.17636
+layer=26 epoch=13 mse=2.11675
+layer=26 epoch=14 mse=2.08165
+Calibrating SplitQ layer 28/36
+Equivalent isolated channels ≈4%; CWS rank target=0.02; MAC rank target=0.05
+layer=27 epoch=0 mse=6.26415
+layer=27 epoch=1 mse=4.16676
+layer=27 epoch=2 mse=3.31212
+layer=27 epoch=3 mse=3.01042
+layer=27 epoch=4 mse=2.86792
+layer=27 epoch=5 mse=2.79271
+layer=27 epoch=6 mse=2.69578
+layer=27 epoch=7 mse=2.62489
+layer=27 epoch=8 mse=2.55519
+layer=27 epoch=9 mse=2.50627
+layer=27 epoch=10 mse=2.44445
+layer=27 epoch=11 mse=2.39131
+layer=27 epoch=12 mse=2.31536
+layer=27 epoch=13 mse=2.26649
+layer=27 epoch=14 mse=2.23877
+Calibrating SplitQ layer 29/36
+Equivalent isolated channels ≈4%; CWS rank target=0.02; MAC rank target=0.05
+layer=28 epoch=0 mse=6.8883
+layer=28 epoch=1 mse=4.51693
+layer=28 epoch=2 mse=3.56728

@@ -1,0 +1,66 @@
+{
+  "clean": {
+    "input": {
+      "absolute_rms_error": 0.0,
+      "error_in_reference_input_norm": 0.0,
+      "relative_rmse": 0.0,
+      "cosine": 1.0000003576278687
+    },
+    "attention": {
+      "absolute_rms_error": 0.31826427578926086,
+      "error_in_reference_input_norm": 0.6760653853416443,
+      "relative_rmse": 2.7483385801315308,
+      "cosine": -0.02747041080147028
+    },
+    "after_attention": {
+      "absolute_rms_error": 0.31838466227054596,
+      "error_in_reference_input_norm": 0.6763209998607635,
+      "relative_rmse": 0.6640677750110626,
+      "cosine": 0.8287009596824646
+    },
+    "mlp": {
+      "absolute_rms_error": 0.23563652485609055,
+      "error_in_reference_input_norm": 0.5024501979351044,
+      "relative_rmse": 2.737581491470337,
+      "cosine": 0.13746339827775955
+    },
+    "output": {
+      "absolute_rms_error": 0.35387325286865234,
+      "error_in_reference_input_norm": 0.7517218589782715,
+      "relative_rmse": 0.7241118252277374,
+      "cosine": 0.7735182046890259
+    }
+  },
+  "propagated": {
+    "input": {
+      "absolute_rms_error": 0.20214903354644775,
+      "error_in_reference_input_norm": 0.4296288788318634,
+      "relative_rmse": 0.4296288788318634,
+      "cosine": 0.9056952893733978
+    },
+    "attention": {
+      "absolute_rms_error": 0.31371718645095825,
+      "error_in_reference_input_norm": 0.6653053462505341,
+      "relative_rmse": 2.704209566116333,
+      "cosine": -0.018027273006737232
+    },
+    "after_attention": {
+      "absolute_rms_error": 0.37035664916038513,
+      "error_in_reference_input_norm": 0.7888518273830414,
+      "relative_rmse": 0.7753513753414154,
+      "cosine": 0.7648315727710724
+    },
+    "mlp": {
+      "absolute_rms_error": 0.25501449406147003,
+      "error_in_reference_input_norm": 0.5419397354125977,
+      "relative_rmse": 2.8713585138320923,
+      "cosine": 0.1276601403951645
+    },
+    "output": {
+      "absolute_rms_error": 0.415473148226738,
+      "error_in_reference_input_norm": 0.8847563862800598,
+      "relative_rmse": 0.8507364094257355,
+      "cosine": 0.6969539523124695
+    }
+  }
+}

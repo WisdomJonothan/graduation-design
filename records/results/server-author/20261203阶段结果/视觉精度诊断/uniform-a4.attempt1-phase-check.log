@@ -1,0 +1,106 @@
+auto_gptq is required for real quantization
+/homeC/wujiaheng/masquant-repro/results/w4a8-work/cmc-rank02.pt
+🚨 `multi_modal_mask` is part of Qwen2_5_VLTextModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in /homeC/wujiaheng/masquant-repro/author/masquant/models/modeling_qwen2_5_vl.py.
+You are attempting to use Flash Attention 2.0 with a model not initialized on GPU. Make sure to move the model to GPU after initializing it on CPU with `model.to('cuda')`.
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 27.24it/s]
+vocab size:  151643
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+You have video processor config saved in `preprocessor.json` file which is deprecated. Video processor configs should be saved in their own `video_preprocessor.json` file. You can rename the file or load and save the processor back which renames it automatically. Loading from `preprocessor.json` will be removed in v5.0.
+output_dir is: /homeB/wujiaheng/masquant-budget-20261202/image-precision-stage/uniform-a4/loader/qwen2.5-vl-3b-w4a4--1203-065651.741250-split_scales
+[2026-12-03 06:56:51 root](infer_mas.py 173): INFO Namespace(input_file=None, output_file=None, mode='infer', cache_dir='./cache', output_dir='/homeB/wujiaheng/masquant-budget-20261202/image-precision-stage/uniform-a4/loader/qwen2.5-vl-3b-w4a4--1203-065651.741250-split_scales', output_dir_postfix='', batch_size=1, model='/homeC/wujiaheng/masquant-repro/models/Qwen2.5-VL-3B-Instruct', scales_path='/homeC/wujiaheng/masquant-repro/results/w4a8-work/training/Qwen2.5-VL-3B-Instruct-2epochs-w4a8--1113-164215.661877-split_scales/mas_parameters.pth', attn_implementation='eager', net='qwen2.5-vl-3b', limit=-1, n_cali_samples=8, cali_data_type='text-audio-vision', n_samples=None, rank=0.2, quant_cmc=0, save_white_matrix_path='', save_low_rank_adapters='/homeC/wujiaheng/masquant-repro/results/w4a8-work/cmc-rank02.pt', abits=4, wbits=4, LR=True, quantize=True, eval_ppl=False, eval_sqnr=False, eval_omni_task=False, limit_multimodal=0.1, num_fewshot=0, tasks='', seed=2, tasks_multimodal='', multigpu=False, sqnr_result='outputs/sqnr_result.csv', ppl_result='outputs/ppl_result.csv', weight_quant_params={'n_bits': 4, 'per_channel_axes': [0], 'symmetric': True, 'dynamic_method': 'per_channel', 'group_size': 0, 'lwc': False, 'disable_zero_point': False}, act_quant_params={'n_bits': 4, 'per_channel_axes': [], 'symmetric': True, 'dynamic_method': 'per_token'}, q_quant_params={'n_bits': 4, 'per_channel_axes': [], 'symmetric': False, 'dynamic_method': 'per_token'}, k_quant_params={'n_bits': 4, 'per_channel_axes': [], 'symmetric': False, 'dynamic_method': 'per_token'}, v_quant_params={'n_bits': 4, 'per_channel_axes': [], 'symmetric': False, 'dynamic_method': 'per_token'}, p_quant_params={'n_bits': 16, 'metric': 'fix0to1'}, model_family='qwen2.5')
+act_scales_path:  /homeC/wujiaheng/masquant-repro/results/w4a8-work/training/Qwen2.5-VL-3B-Instruct-2epochs-w4a8--1113-164215.661877-split_scales/mas_parameters.pth, a_bit: 4, w_bit: 4
+The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Traceback (most recent call last):
+  File "/homeB/wujiaheng/masquant-budget-20261202/image-precision-stage/eval_image_precision.py", line 107, in <module>
+    main()
+  File "/homeB/wujiaheng/masquant-budget-20261202/image-precision-stage/eval_image_precision.py", line 103, in main
+    base.main()
+  File "/homeB/wujiaheng/masquant-budget-20261202/image-precision-stage/eval_budget.py", line 313, in main
+    exec(compile(code, str(source), "exec"), {"__name__": "__main__", "__file__": str(source), "read_cmc": read_factors})
+  File "/homeC/wujiaheng/masquant-repro/author/masquant/infer_mas.py", line 261, in <module>
+    evaluate(llm, args, logger)
+  File "/homeB/wujiaheng/masquant-budget-20261202/image-precision-stage/eval_budget.py", line 249, in evaluate
+    record["smoke"] = verify_generation(model, model_path, Path(fit["trace_config"]["cache"]), modules)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/homeB/wujiaheng/masquant-budget-20261202/image-precision-stage/eval_image_precision.py", line 86, in verify
+    record = original_verify(model, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/homeC/wujiaheng/masquant-repro/.venv-fa312/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/homeB/wujiaheng/masquant-budget-20261202/image-precision-stage/eval_budget.py", line 114, in verify_generation
+    value = model.generate(**inputs, do_sample=False, use_cache=True, min_new_tokens=4, max_new_tokens=4,
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/homeC/wujiaheng/masquant-repro/.venv-fa312/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/homeC/wujiaheng/masquant-repro/.venv-fa312/lib/python3.12/site-packages/transformers/generation/utils.py", line 2597, in generate
+    result = self._sample(
+             ^^^^^^^^^^^^^
+  File "/homeC/wujiaheng/masquant-repro/.venv-fa312/lib/python3.12/site-packages/transformers/generation/utils.py", line 3560, in _sample
+    outputs = model_forward(**model_inputs, return_dict=True)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/homeC/wujiaheng/masquant-repro/.venv-fa312/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/homeC/wujiaheng/masquant-repro/.venv-fa312/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/homeC/wujiaheng/masquant-repro/.venv-fa312/lib/python3.12/site-packages/transformers/utils/generic.py", line 969, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/homeC/wujiaheng/masquant-repro/author/masquant/models/modeling_qwen2_5_vl.py", line 1926, in forward
+    outputs = self.model(
+              ^^^^^^^^^^^
+  File "/homeC/wujiaheng/masquant-repro/.venv-fa312/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/homeC/wujiaheng/masquant-repro/.venv-fa312/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/homeC/wujiaheng/masquant-repro/author/masquant/models/modeling_qwen2_5_vl.py", line 1745, in forward
+    outputs = self.language_model(
+              ^^^^^^^^^^^^^^^^^^^^
+  File "/homeC/wujiaheng/masquant-repro/.venv-fa312/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/homeC/wujiaheng/masquant-repro/.venv-fa312/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/homeC/wujiaheng/masquant-repro/author/masquant/models/modeling_qwen2_5_vl.py", line 1201, in forward
+    layer_outputs = decoder_layer(
+                    ^^^^^^^^^^^^^^
+  File "/homeC/wujiaheng/masquant-repro/.venv-fa312/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/homeC/wujiaheng/masquant-repro/.venv-fa312/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/homeC/wujiaheng/masquant-repro/author/masquant/models/int_qwen_vl_layer.py", line 444, in forward
+    hidden_states, self_attn_weights, present_key_value = self.self_attn(
+                                                          ^^^^^^^^^^^^^^^
+  File "/homeC/wujiaheng/masquant-repro/.venv-fa312/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/homeC/wujiaheng/masquant-repro/.venv-fa312/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/homeC/wujiaheng/masquant-repro/author/masquant/models/int_qwen_vl_layer.py", line 356, in forward
+    return self.forward_sdpa(
+           ^^^^^^^^^^^^^^^^^^
+  File "/homeC/wujiaheng/masquant-repro/author/masquant/models/int_qwen_vl_layer.py", line 286, in forward_sdpa
+    query_states = self.q_proj(hidden_states, multi_modal_mask)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/homeC/wujiaheng/masquant-repro/.venv-fa312/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/homeC/wujiaheng/masquant-repro/.venv-fa312/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1881, in _call_impl
+    return inner()
+           ^^^^^^^
+  File "/homeC/wujiaheng/masquant-repro/.venv-fa312/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1842, in inner
+    hook_result = hook(self, args, result)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/homeB/wujiaheng/masquant-budget-20261202/image-precision-stage/eval_image_precision.py", line 45, in finish
+    assert phase == 3 if prefill else phase in (0, 1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

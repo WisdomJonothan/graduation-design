@@ -1,0 +1,96 @@
+{
+  "scope": "Clean BF16 prefill inputs from first 16 calibration examples, 28 projections in blocks 0-3; compare paired MAS scales/CMC. Count scale clipping across active token/group rows.",
+  "scale_clip_bounds": [
+    1e-05,
+    10000.0
+  ],
+  "per_token_dynamic_divisor": 7,
+  "checkpoints": {
+    "calA4": {
+      "cmc_ranks": {
+        "409": 144,
+        "51": 72
+      },
+      "cmc_entries": 513552384,
+      "active_smoothing_entries": 884736,
+      "smoothing_abs_min_median_max": [
+        0.00023365020751953125,
+        3.53125,
+        48.25
+      ],
+      "ranges": {
+        "image.per_token": {
+          "rows": 14336,
+          "inactive_zero": 0,
+          "nonfinite": 0,
+          "positive_below_floor": 0,
+          "above_ceiling": 0
+        },
+        "image.group64": {
+          "rows": 745472,
+          "inactive_zero": 0,
+          "nonfinite": 0,
+          "positive_below_floor": 0,
+          "above_ceiling": 0
+        },
+        "text.per_token": {
+          "rows": 13300,
+          "inactive_zero": 0,
+          "nonfinite": 0,
+          "positive_below_floor": 0,
+          "above_ceiling": 0
+        },
+        "text.group64": {
+          "rows": 691600,
+          "inactive_zero": 0,
+          "nonfinite": 0,
+          "positive_below_floor": 0,
+          "above_ceiling": 0
+        }
+      }
+    },
+    "calA8": {
+      "cmc_ranks": {
+        "409": 144,
+        "51": 72
+      },
+      "cmc_entries": 513552384,
+      "active_smoothing_entries": 884736,
+      "smoothing_abs_min_median_max": [
+        0.0004730224609375,
+        4.09375,
+        48.25
+      ],
+      "ranges": {
+        "image.per_token": {
+          "rows": 14336,
+          "inactive_zero": 0,
+          "nonfinite": 0,
+          "positive_below_floor": 0,
+          "above_ceiling": 0
+        },
+        "image.group64": {
+          "rows": 745472,
+          "inactive_zero": 0,
+          "nonfinite": 0,
+          "positive_below_floor": 0,
+          "above_ceiling": 0
+        },
+        "text.per_token": {
+          "rows": 13300,
+          "inactive_zero": 0,
+          "nonfinite": 0,
+          "positive_below_floor": 0,
+          "above_ceiling": 0
+        },
+        "text.group64": {
+          "rows": 691600,
+          "inactive_zero": 0,
+          "nonfinite": 0,
+          "positive_below_floor": 0,
+          "above_ceiling": 0
+        }
+      }
+    }
+  }
+}

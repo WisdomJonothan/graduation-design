@@ -1,0 +1,717 @@
+{
+  "variant": "a4-layer1-oproj-a6",
+  "calibration_index": 5,
+  "next_token": 6712,
+  "next_text": "elle",
+  "layers": [
+    {
+      "layer": 0,
+      "modality": "vision",
+      "tokens": 32,
+      "finite": true,
+      "mae": 0.168401300907135,
+      "relative_rmse": 0.08555645495653152,
+      "cosine": 0.9916225671768188
+    },
+    {
+      "layer": 0,
+      "modality": "text",
+      "tokens": 26,
+      "finite": true,
+      "mae": 0.2145467847585678,
+      "relative_rmse": 0.53305584192276,
+      "cosine": 0.8617770075798035
+    },
+    {
+      "layer": 1,
+      "modality": "vision",
+      "tokens": 32,
+      "finite": true,
+      "mae": 1.761885404586792,
+      "relative_rmse": 1.1830217838287354,
+      "cosine": 0.7503275871276855
+    },
+    {
+      "layer": 1,
+      "modality": "text",
+      "tokens": 26,
+      "finite": true,
+      "mae": 0.3292182683944702,
+      "relative_rmse": 0.7180511951446533,
+      "cosine": 0.8312726616859436
+    },
+    {
+      "layer": 2,
+      "modality": "vision",
+      "tokens": 32,
+      "finite": true,
+      "mae": 2.497650623321533,
+      "relative_rmse": 2.151304244995117,
+      "cosine": 0.7258822917938232
+    },
+    {
+      "layer": 2,
+      "modality": "text",
+      "tokens": 26,
+      "finite": true,
+      "mae": 0.5917673707008362,
+      "relative_rmse": 0.9295353293418884,
+      "cosine": 0.8069592714309692
+    },
+    {
+      "layer": 3,
+      "modality": "vision",
+      "tokens": 32,
+      "finite": true,
+      "mae": 6.054596900939941,
+      "relative_rmse": 10.30135726928711,
+      "cosine": 0.7034043073654175
+    },
+    {
+      "layer": 3,
+      "modality": "text",
+      "tokens": 26,
+      "finite": true,
+      "mae": 0.7259447574615479,
+      "relative_rmse": 0.9176065325737,
+      "cosine": 0.7065973877906799
+    },
+    {
+      "layer": 4,
+      "modality": "vision",
+      "tokens": 32,
+      "finite": true,
+      "mae": 6.330394744873047,
+      "relative_rmse": 10.441720962524414,
+      "cosine": 0.6913617849349976
+    },
+    {
+      "layer": 4,
+      "modality": "text",
+      "tokens": 26,
+      "finite": true,
+      "mae": 0.8128743767738342,
+      "relative_rmse": 0.9057947993278503,
+      "cosine": 0.6498685479164124
+    },
+    {
+      "layer": 5,
+      "modality": "vision",
+      "tokens": 32,
+      "finite": true,
+      "mae": 6.866913795471191,
+      "relative_rmse": 10.83181095123291,
+      "cosine": 0.6590282917022705
+    },
+    {
+      "layer": 5,
+      "modality": "text",
+      "tokens": 26,
+      "finite": true,
+      "mae": 0.8759591579437256,
+      "relative_rmse": 0.9052327871322632,
+      "cosine": 0.6134073734283447
+    },
+    {
+      "layer": 6,
+      "modality": "vision",
+      "tokens": 32,
+      "finite": true,
+      "mae": 7.147073745727539,
+      "relative_rmse": 11.145173072814941,
+      "cosine": 0.6506270170211792
+    },
+    {
+      "layer": 6,
+      "modality": "text",
+      "tokens": 26,
+      "finite": true,
+      "mae": 0.936225175857544,
+      "relative_rmse": 0.9034934043884277,
+      "cosine": 0.5840281844139099
+    },
+    {
+      "layer": 7,
+      "modality": "vision",
+      "tokens": 32,
+      "finite": true,
+      "mae": 7.196812152862549,
+      "relative_rmse": 11.157144546508789,
+      "cosine": 0.6484788656234741
+    },
+    {
+      "layer": 7,
+      "modality": "text",
+      "tokens": 26,
+      "finite": true,
+      "mae": 1.0171383619308472,
+      "relative_rmse": 0.9038074016571045,
+      "cosine": 0.562285840511322
+    },
+    {
+      "layer": 8,
+      "modality": "vision",
+      "tokens": 32,
+      "finite": true,
+      "mae": 7.224493026733398,
+      "relative_rmse": 11.233649253845215,
+      "cosine": 0.644474983215332
+    },
+    {
+      "layer": 8,
+      "modality": "text",
+      "tokens": 26,
+      "finite": true,
+      "mae": 1.0898641347885132,
+      "relative_rmse": 0.9038949012756348,
+      "cosine": 0.5373284816741943
+    },
+    {
+      "layer": 9,
+      "modality": "vision",
+      "tokens": 32,
+      "finite": true,
+      "mae": 7.422369956970215,
+      "relative_rmse": 11.061795234680176,
+      "cosine": 0.6303675770759583
+    },
+    {
+      "layer": 9,
+      "modality": "text",
+      "tokens": 26,
+      "finite": true,
+      "mae": 1.1473603248596191,
+      "relative_rmse": 0.9022514224052429,
+      "cosine": 0.5243600606918335
+    },
+    {
+      "layer": 10,
+      "modality": "vision",
+      "tokens": 32,
+      "finite": true,
+      "mae": 7.434326171875,
+      "relative_rmse": 10.748679161071777,
+      "cosine": 0.6229377388954163
+    },
+    {
+      "layer": 10,
+      "modality": "text",
+      "tokens": 26,
+      "finite": true,
+      "mae": 1.1713227033615112,
+      "relative_rmse": 0.9005292057991028,
+      "cosine": 0.5480680465698242
+    },
+    {
+      "layer": 11,
+      "modality": "vision",
+      "tokens": 32,
+      "finite": true,
+      "mae": 7.3998260498046875,
+      "relative_rmse": 10.503591537475586,
+      "cosine": 0.6076521277427673
+    },
+    {
+      "layer": 11,
+      "modality": "text",
+      "tokens": 26,
+      "finite": true,
+      "mae": 1.3284695148468018,
+      "relative_rmse": 0.8994041085243225,
+      "cosine": 0.5234121680259705
+    },
+    {
+      "layer": 12,
+      "modality": "vision",
+      "tokens": 32,
+      "finite": true,
+      "mae": 7.398190498352051,
+      "relative_rmse": 10.342467308044434,
+      "cosine": 0.6001034379005432
+    },
+    {
+      "layer": 12,
+      "modality": "text",
+      "tokens": 26,
+      "finite": true,
+      "mae": 1.3413835763931274,
+      "relative_rmse": 0.8987388610839844,
+      "cosine": 0.5206178426742554
+    },
+    {
+      "layer": 13,
+      "modality": "vision",
+      "tokens": 32,
+      "finite": true,
+      "mae": 7.455602645874023,
+      "relative_rmse": 10.145618438720703,
+      "cosine": 0.5698612928390503
+    },
+    {
+      "layer": 13,
+      "modality": "text",
+      "tokens": 26,
+      "finite": true,
+      "mae": 1.4468649625778198,
+      "relative_rmse": 0.8989093899726868,
+      "cosine": 0.4815942943096161
+    },
+    {
+      "layer": 14,
+      "modality": "vision",
+      "tokens": 32,
+      "finite": true,
+      "mae": 7.435885906219482,
+      "relative_rmse": 10.514022827148438,
+      "cosine": 0.5376169085502625
+    },
+    {
+      "layer": 14,
+      "modality": "text",
+      "tokens": 26,
+      "finite": true,
+      "mae": 1.5376797914505005,
+      "relative_rmse": 0.8985546231269836,
+      "cosine": 0.4190090596675873
+    },
+    {
+      "layer": 15,
+      "modality": "vision",
+      "tokens": 32,
+      "finite": true,
+      "mae": 7.3921918869018555,
+      "relative_rmse": 11.031648635864258,
+      "cosine": 0.5148072838783264
+    },
+    {
+      "layer": 15,
+      "modality": "text",
+      "tokens": 26,
+      "finite": true,
+      "mae": 1.6819638013839722,
+      "relative_rmse": 0.8989415168762207,
+      "cosine": 0.38278865814208984
+    },
+    {
+      "layer": 16,
+      "modality": "vision",
+      "tokens": 32,
+      "finite": true,
+      "mae": 7.403315544128418,
+      "relative_rmse": 11.705199241638184,
+      "cosine": 0.49543359875679016
+    },
+    {
+      "layer": 16,
+      "modality": "text",
+      "tokens": 26,
+      "finite": true,
+      "mae": 1.7988253831863403,
+      "relative_rmse": 0.8966750502586365,
+      "cosine": 0.3678760230541229
+    },
+    {
+      "layer": 17,
+      "modality": "vision",
+      "tokens": 32,
+      "finite": true,
+      "mae": 7.449445724487305,
+      "relative_rmse": 11.526249885559082,
+      "cosine": 0.4790489077568054
+    },
+    {
+      "layer": 17,
+      "modality": "text",
+      "tokens": 26,
+      "finite": true,
+      "mae": 1.9406216144561768,
+      "relative_rmse": 0.8956180810928345,
+      "cosine": 0.3449373245239258
+    },
+    {
+      "layer": 18,
+      "modality": "vision",
+      "tokens": 32,
+      "finite": true,
+      "mae": 7.494512557983398,
+      "relative_rmse": 11.150411605834961,
+      "cosine": 0.47919854521751404
+    },
+    {
+      "layer": 18,
+      "modality": "text",
+      "tokens": 26,
+      "finite": true,
+      "mae": 2.0641942024230957,
+      "relative_rmse": 0.8959221243858337,
+      "cosine": 0.3447418212890625
+    },
+    {
+      "layer": 19,
+      "modality": "vision",
+      "tokens": 32,
+      "finite": true,
+      "mae": 7.76337194442749,
+      "relative_rmse": 10.460746765136719,
+      "cosine": 0.46664074063301086
+    },
+    {
+      "layer": 19,
+      "modality": "text",
+      "tokens": 26,
+      "finite": true,
+      "mae": 2.3057913780212402,
+      "relative_rmse": 0.896759569644928,
+      "cosine": 0.3271828889846802
+    },
+    {
+      "layer": 20,
+      "modality": "vision",
+      "tokens": 32,
+      "finite": true,
+      "mae": 7.845678806304932,
+      "relative_rmse": 9.489818572998047,
+      "cosine": 0.4772844910621643
+    },
+    {
+      "layer": 20,
+      "modality": "text",
+      "tokens": 26,
+      "finite": true,
+      "mae": 2.440206289291382,
+      "relative_rmse": 0.897162675857544,
+      "cosine": 0.34486162662506104
+    },
+    {
+      "layer": 21,
+      "modality": "vision",
+      "tokens": 32,
+      "finite": true,
+      "mae": 7.942407131195068,
+      "relative_rmse": 9.532770156860352,
+      "cosine": 0.45931747555732727
+    },
+    {
+      "layer": 21,
+      "modality": "text",
+      "tokens": 26,
+      "finite": true,
+      "mae": 2.5647737979888916,
+      "relative_rmse": 0.8983629941940308,
+      "cosine": 0.32680436968803406
+    },
+    {
+      "layer": 22,
+      "modality": "vision",
+      "tokens": 32,
+      "finite": true,
+      "mae": 7.979514122009277,
+      "relative_rmse": 9.726298332214355,
+      "cosine": 0.4450185000896454
+    },
+    {
+      "layer": 22,
+      "modality": "text",
+      "tokens": 26,
+      "finite": true,
+      "mae": 2.745070219039917,
+      "relative_rmse": 0.9001954793930054,
+      "cosine": 0.3134952187538147
+    },
+    {
+      "layer": 23,
+      "modality": "vision",
+      "tokens": 32,
+      "finite": true,
+      "mae": 8.253210067749023,
+      "relative_rmse": 9.596837043762207,
+      "cosine": 0.3965354561805725
+    },
+    {
+      "layer": 23,
+      "modality": "text",
+      "tokens": 26,
+      "finite": true,
+      "mae": 2.882171869277954,
+      "relative_rmse": 0.9024036526679993,
+      "cosine": 0.2670345902442932
+    },
+    {
+      "layer": 24,
+      "modality": "vision",
+      "tokens": 32,
+      "finite": true,
+      "mae": 8.300594329833984,
+      "relative_rmse": 9.602620124816895,
+      "cosine": 0.3899129033088684
+    },
+    {
+      "layer": 24,
+      "modality": "text",
+      "tokens": 26,
+      "finite": true,
+      "mae": 3.0127272605895996,
+      "relative_rmse": 0.9039673209190369,
+      "cosine": 0.22858446836471558
+    },
+    {
+      "layer": 25,
+      "modality": "vision",
+      "tokens": 32,
+      "finite": true,
+      "mae": 8.651676177978516,
+      "relative_rmse": 8.934839248657227,
+      "cosine": 0.3754594922065735
+    },
+    {
+      "layer": 25,
+      "modality": "text",
+      "tokens": 26,
+      "finite": true,
+      "mae": 3.145219087600708,
+      "relative_rmse": 0.9062018394470215,
+      "cosine": 0.21491312980651855
+    },
+    {
+      "layer": 26,
+      "modality": "vision",
+      "tokens": 32,
+      "finite": true,
+      "mae": 9.124149322509766,
+      "relative_rmse": 8.596818923950195,
+      "cosine": 0.3330303132534027
+    },
+    {
+      "layer": 26,
+      "modality": "text",
+      "tokens": 26,
+      "finite": true,
+      "mae": 3.3428773880004883,
+      "relative_rmse": 0.9104864597320557,
+      "cosine": 0.19864392280578613
+    },
+    {
+      "layer": 27,
+      "modality": "vision",
+      "tokens": 32,
+      "finite": true,
+      "mae": 9.199079513549805,
+      "relative_rmse": 8.998336791992188,
+      "cosine": 0.29723355174064636
+    },
+    {
+      "layer": 27,
+      "modality": "text",
+      "tokens": 26,
+      "finite": true,
+      "mae": 3.5135421752929688,
+      "relative_rmse": 0.9136438965797424,
+      "cosine": 0.1861899495124817
+    },
+    {
+      "layer": 28,
+      "modality": "vision",
+      "tokens": 32,
+      "finite": true,
+      "mae": 9.321915626525879,
+      "relative_rmse": 8.481037139892578,
+      "cosine": 0.232289120554924
+    },
+    {
+      "layer": 28,
+      "modality": "text",
+      "tokens": 26,
+      "finite": true,
+      "mae": 3.812112331390381,
+      "relative_rmse": 0.9206764101982117,
+      "cosine": 0.14277829229831696
+    },
+    {
+      "layer": 29,
+      "modality": "vision",
+      "tokens": 32,
+      "finite": true,
+      "mae": 9.615489959716797,
+      "relative_rmse": 8.418963432312012,
+      "cosine": 0.198935404419899
+    },
+    {
+      "layer": 29,
+      "modality": "text",
+      "tokens": 26,
+      "finite": true,
+      "mae": 4.183562755584717,
+      "relative_rmse": 0.930262565612793,
+      "cosine": 0.12862765789031982
+    },
+    {
+      "layer": 30,
+      "modality": "vision",
+      "tokens": 32,
+      "finite": true,
+      "mae": 10.03844928741455,
+      "relative_rmse": 7.714852333068848,
+      "cosine": 0.157681405544281
+    },
+    {
+      "layer": 30,
+      "modality": "text",
+      "tokens": 26,
+      "finite": true,
+      "mae": 5.262545585632324,
+      "relative_rmse": 1.019325613975525,
+      "cosine": 0.03917106240987778
+    },
+    {
+      "layer": 31,
+      "modality": "vision",
+      "tokens": 32,
+      "finite": true,
+      "mae": 10.387544631958008,
+      "relative_rmse": 6.606228351593018,
+      "cosine": 0.1580602377653122
+    },
+    {
+      "layer": 31,
+      "modality": "text",
+      "tokens": 26,
+      "finite": true,
+      "mae": 5.718530654907227,
+      "relative_rmse": 1.0179297924041748,
+      "cosine": 0.08118938654661179
+    },
+    {
+      "layer": 32,
+      "modality": "vision",
+      "tokens": 32,
+      "finite": true,
+      "mae": 10.679859161376953,
+      "relative_rmse": 5.768385887145996,
+      "cosine": 0.22711047530174255
+    },
+    {
+      "layer": 32,
+      "modality": "text",
+      "tokens": 26,
+      "finite": true,
+      "mae": 6.177702903747559,
+      "relative_rmse": 1.0079807043075562,
+      "cosine": 0.20816558599472046
+    },
+    {
+      "layer": 33,
+      "modality": "vision",
+      "tokens": 32,
+      "finite": true,
+      "mae": 10.902238845825195,
+      "relative_rmse": 5.332135200500488,
+      "cosine": 0.2926729917526245
+    },
+    {
+      "layer": 33,
+      "modality": "text",
+      "tokens": 26,
+      "finite": true,
+      "mae": 6.656214714050293,
+      "relative_rmse": 0.996842622756958,
+      "cosine": 0.3329629898071289
+    },
+    {
+      "layer": 34,
+      "modality": "vision",
+      "tokens": 32,
+      "finite": true,
+      "mae": 11.50482177734375,
+      "relative_rmse": 4.548343181610107,
+      "cosine": 0.3609871566295624
+    },
+    {
+      "layer": 34,
+      "modality": "text",
+      "tokens": 26,
+      "finite": true,
+      "mae": 7.466186046600342,
+      "relative_rmse": 0.9887629151344299,
+      "cosine": 0.4045248329639435
+    },
+    {
+      "layer": 35,
+      "modality": "vision",
+      "tokens": 32,
+      "finite": true,
+      "mae": 12.517578125,
+      "relative_rmse": 4.700075626373291,
+      "cosine": 0.21521811187267303
+    },
+    {
+      "layer": 35,
+      "modality": "text",
+      "tokens": 26,
+      "finite": true,
+      "mae": 7.968215465545654,
+      "relative_rmse": 1.3358429670333862,
+      "cosine": 0.09400749206542969
+    }
+  ],
+  "local_replay": [],
+  "selected_positions": [
+    15,
+    26,
+    38,
+    50,
+    62,
+    74,
+    86,
+    97,
+    109,
+    121,
+    133,
+    145,
+    157,
+    168,
+    180,
+    192,
+    204,
+    216,
+    228,
+    239,
+    251,
+    263,
+    275,
+    287,
+    299,
+    310,
+    322,
+    334,
+    346,
+    358,
+    370,
+    382,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    383,
+    384,
+    385,
+    386,
+    387,
+    388,
+    389,
+    390,
+    391,
+    392,
+    393
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "device": "cpu",
+  "threads": 2,
+  "samples": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "layer_index": 3,
+  "input": "native-sdpa saved complete block input; original Qwen RMSNorm order",
+  "bits": "both sources evaluated W4A4",
+  "weight_only": "W4 plus original-rank matching CMC, activation unquantized",
+  "parameters_tuned": false,
+  "scope": "local projection relative RMS, not model score or global equivalence gate"
+}

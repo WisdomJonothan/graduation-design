@@ -1,0 +1,157 @@
+{
+  "results": {
+    "ocrbench": {
+      "alias": "ocrbench",
+      "ocrbench_accuracy,none": 0.004,
+      "ocrbench_accuracy_stderr,none": "N/A"
+    }
+  },
+  "group_subtasks": {
+    "ocrbench": []
+  },
+  "configs": {
+    "ocrbench": {
+      "task": "ocrbench",
+      "dataset_path": "parquet",
+      "dataset_kwargs": {
+        "data_files": {
+          "test": "D:/MASQuant复现/data/ocrbench-test.parquet"
+        }
+      },
+      "test_split": "test",
+      "full_docs": false,
+      "process_results_use_image": false,
+      "doc_to_visual": "<function ocrbench_doc_to_visual at 0x000001977D69D510>",
+      "doc_to_text": "<function ocrbench_doc_to_text at 0x000001977D69D1B0>",
+      "doc_to_target": "answer",
+      "process_results": "<function ocrbench_process_results at 0x000001977D69CCA0>",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "ocrbench_accuracy",
+          "aggregation": "<function ocrbench_aggregate_accuracy at 0x000001977D69C8B0>",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 128,
+        "temperature": 0.0,
+        "top_p": 1.0,
+        "num_beams": 1,
+        "do_sample": false,
+        "until": [
+          "\n\n"
+        ]
+      },
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": [
+        {
+          "version": 0.0
+        }
+      ],
+      "lmms_eval_specific_kwargs": {
+        "default": {
+          "pre_prompt": "",
+          "post_prompt": ""
+        },
+        "plm": {
+          "pre_prompt": "",
+          "post_prompt": "\nProvide a short and direct response."
+        },
+        "pre_prompt": "",
+        "post_prompt": ""
+      }
+    }
+  },
+  "versions": {
+    "ocrbench": "Yaml"
+  },
+  "n-shot": {
+    "ocrbench": 0
+  },
+  "higher_is_better": {
+    "ocrbench": {
+      "ocrbench_accuracy": true
+    }
+  },
+  "n-samples": {
+    "ocrbench": {
+      "original": 1000,
+      "effective": 5
+    }
+  },
+  "config": {
+    "model": "D:\\MASQuant复现\\models\\Qwen2.5-VL-3B-Instruct",
+    "model_args": "",
+    "batch_size": 1,
+    "batch_sizes": [],
+    "device": null,
+    "use_cache": null,
+    "limit": 5,
+    "bootstrap_iters": 100000,
+    "gen_kwargs": {
+      "max_new_tokens": 128
+    },
+    "random_seed": 0,
+    "numpy_seed": 1234,
+    "torch_seed": 1234,
+    "fewshot_seed": 1234
+  },
+  "git_hash": null,
+  "date": "20261111_041123",
+  "execution": {
+    "fixture": false,
+    "sample_count": 5,
+    "dtype": "torch.float16",
+    "device_map": {
+      "visual": 0,
+      "model.embed_tokens": 0,
+      "lm_head": 0,
+      "model.layers.0": 0,
+      "model.layers.1": 0,
+      "model.layers.2": 0,
+      "model.layers.3": 0,
+      "model.layers.4": 0,
+      "model.layers.5": 0,
+      "model.layers.6": 0,
+      "model.layers.7": 0,
+      "model.layers.8": 0,
+      "model.layers.9": 0,
+      "model.layers.10": 0,
+      "model.layers.11": 0,
+      "model.layers.12": 0,
+      "model.layers.13": 0,
+      "model.layers.14": 0,
+      "model.layers.15": 0,
+      "model.layers.16": 0,
+      "model.layers.17": 0,
+      "model.layers.18": "cpu",
+      "model.layers.19": "cpu",
+      "model.layers.20": "cpu",
+      "model.layers.21": "cpu",
+      "model.layers.22": "cpu",
+      "model.layers.23": "cpu",
+      "model.layers.24": "cpu",
+      "model.layers.25": "cpu",
+      "model.layers.26": "cpu",
+      "model.layers.27": "cpu",
+      "model.layers.28": "cpu",
+      "model.layers.29": "cpu",
+      "model.layers.30": "cpu",
+      "model.layers.31": "cpu",
+      "model.layers.32": "cpu",
+      "model.layers.33": "cpu",
+      "model.layers.34": "cpu",
+      "model.layers.35": "cpu",
+      "model.norm": "cpu",
+      "model.rotary_emb": "cpu"
+    },
+    "elapsed_seconds": 68.16,
+    "dataset_revision": "92a54bd1384387c178d5a07140a2d85e0a3d12e1"
+  }
+}

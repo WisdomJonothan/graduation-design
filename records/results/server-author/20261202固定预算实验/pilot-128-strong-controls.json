@@ -1,0 +1,49 @@
+{
+  "questions": 128,
+  "images": 128,
+  "scores": {
+    "equal": 61.875,
+    "plain-pool": 53.515625,
+    "population-pool": 57.421875,
+    "group64-modal": 64.375,
+    "group64-text": 60.85937500000001
+  },
+  "equal_minus": {
+    "plain-pool": {
+      "gain_pp": 8.359375,
+      "wins": 23,
+      "losses": 12,
+      "image_bootstrap_95ci_pp": [
+        1.25,
+        15.703124999999998
+      ]
+    },
+    "population-pool": {
+      "gain_pp": 4.453124999999999,
+      "wins": 19,
+      "losses": 15,
+      "image_bootstrap_95ci_pp": [
+        -2.9687500000000004,
+        11.875
+      ]
+    },
+    "group64-modal": {
+      "gain_pp": -2.4999999999999996,
+      "wins": 13,
+      "losses": 17,
+      "image_bootstrap_95ci_pp": [
+        -9.53125,
+        4.531249999999999
+      ]
+    },
+    "group64-text": {
+      "gain_pp": 1.0156250000000002,
+      "wins": 14,
+      "losses": 11,
+      "image_bootstrap_95ci_pp": [
+        -5.390625,
+        7.421875
+      ]
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "passed": true,
+  "all_projection_hashes_exact": true,
+  "rows": [
+    {
+      "sample": 0,
+      "reference_tokens": 16,
+      "candidate_tokens": 16,
+      "exact_ids": true,
+      "exact_logits": true,
+      "max_abs_logit_difference": 0.0,
+      "unequal_prefill_layers": []
+    },
+    {
+      "sample": 1,
+      "reference_tokens": 16,
+      "candidate_tokens": 16,
+      "exact_ids": true,
+      "exact_logits": true,
+      "max_abs_logit_difference": 0.0,
+      "unequal_prefill_layers": []
+    },
+    {
+      "sample": 39,
+      "reference_tokens": 16,
+      "candidate_tokens": 16,
+      "exact_ids": true,
+      "exact_logits": true,
+      "max_abs_logit_difference": 0.0,
+      "unequal_prefill_layers": []
+    },
+    {
+      "sample": 119,
+      "reference_tokens": 16,
+      "candidate_tokens": 16,
+      "exact_ids": true,
+      "exact_logits": true,
+      "max_abs_logit_difference": 0.0,
+      "unequal_prefill_layers": []
+    }
+  ],
+  "reference_mib": {
+    "built": {
+      "memory_allocated": 13443.255,
+      "memory_reserved": 13560.0,
+      "max_memory_allocated": 17490.35,
+      "max_memory_reserved": 17564.0
+    },
+    "generation": {
+      "memory_allocated": 13482.231,
+      "memory_reserved": 13782.0,
+      "max_memory_allocated": 13694.071,
+      "max_memory_reserved": 13782.0
+    }
+  },
+  "candidate_mib": {
+    "built": {
+      "memory_allocated": 8151.255,
+      "memory_reserved": 8246.0,
+      "max_memory_allocated": 8323.255,
+      "max_memory_reserved": 8406.0
+    },
+    "generation": {
+      "memory_allocated": 8190.231,
+      "memory_reserved": 8568.0,
+      "max_memory_allocated": 8402.071,
+      "max_memory_reserved": 8568.0
+    }
+  }
+}
+[W1201 22:54:42.501658355 AllocatorConfig.cpp:28] Warning: PYTORCH_CUDA_ALLOC_CONF is deprecated, use PYTORCH_ALLOC_CONF instead (function operator())

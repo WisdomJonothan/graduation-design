@@ -1,0 +1,47 @@
+{
+  "method": "group64-modal",
+  "fit": "fit-population",
+  "dataset": "textvqa",
+  "mode": "W4A4 simulated",
+  "scales_per_token": 17696,
+  "width_map_sha256": "2eceaca21b5318cc5dbd9163f9fd1eec740fe8472f59c19cfaeecff7e1d094ee",
+  "smoothing_sha256": "6aa05aee4360e59ce46693876c8dd7ecf9e90eab0966a859130d229f2bbe3894",
+  "mapping_sha256": "69371fccecc9c3caec56a4feb1e157750b30f1954f02e8fc4109580b0377efe7",
+  "cmc": "/homeB/wujiaheng/masquant-cmc7b-20261203/cmc.pt",
+  "rank_ratio": 0.05,
+  "cmc_bf16_bytes": 610025472,
+  "dtype": "torch.bfloat16",
+  "eos_bias": 0,
+  "max_new_tokens": 128,
+  "weight_loader": "validated streaming conversion",
+  "cmc_rank_map_sha256": "016219a3ec9473cfe5e0fe0e6005f73b5a5f06e4fe2cd762a6d7b9e3616bfd21",
+  "cmc_rank_strategy": "per-projection ranks under the uniform 0.05 size",
+  "smoke": {
+    "image_text": {
+      "prefix_tokens": 378,
+      "decode_steps": 3,
+      "projections": 196,
+      "generated_ids": [
+        785,
+        2168,
+        4933,
+        1378
+      ]
+    },
+    "text_only": {
+      "prefix_tokens": 7,
+      "decode_steps": 3,
+      "projections": 196,
+      "generated_ids": [
+        20205,
+        389,
+        279,
+        1995
+      ]
+    }
+  },
+  "seconds": 320.78526981687173,
+  "peak_allocated_mib": 17364.63037109375,
+  "peak_reserved_mib": 18142.0,
+  "failures": 0
+}

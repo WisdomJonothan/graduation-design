@@ -1,0 +1,44 @@
+Loading weights:   0%|          | 0/824 [00:00<?, ?it/s]Loading weights:  12%|█▏        | 95/824 [00:00<00:00, 917.09it/s]Loading weights: 100%|██████████| 824/824 [00:00<00:00, 4470.87it/s]
+Restoring SplitQ layer 1/36
+Restoring SplitQ layer 2/36
+Restoring SplitQ layer 3/36
+Restoring SplitQ layer 4/36
+Restoring SplitQ layer 5/36
+Restoring SplitQ layer 6/36
+Restoring SplitQ layer 7/36
+Restoring SplitQ layer 8/36
+Restoring SplitQ layer 9/36
+Restoring SplitQ layer 10/36
+Restoring SplitQ layer 11/36
+Restoring SplitQ layer 12/36
+Restoring SplitQ layer 13/36
+Restoring SplitQ layer 14/36
+Restoring SplitQ layer 15/36
+Restoring SplitQ layer 16/36
+Restoring SplitQ layer 17/36
+Restoring SplitQ layer 18/36
+Restoring SplitQ layer 19/36
+Restoring SplitQ layer 20/36
+Restoring SplitQ layer 21/36
+Restoring SplitQ layer 22/36
+Restoring SplitQ layer 23/36
+Restoring SplitQ layer 24/36
+Restoring SplitQ layer 25/36
+Restoring SplitQ layer 26/36
+Restoring SplitQ layer 27/36
+Restoring SplitQ layer 28/36
+Restoring SplitQ layer 29/36
+Restoring SplitQ layer 30/36
+Restoring SplitQ layer 31/36
+Restoring SplitQ layer 32/36
+Restoring SplitQ layer 33/36
+Restoring SplitQ layer 34/36
+Restoring SplitQ layer 35/36
+Restoring SplitQ layer 36/36
+Loading Arrow snapshot:  lmms-lab/textvqa {'validation': 5000}
+  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 25358.55it/s]
+The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Postprocessing:   0%|          | 0/5 [00:00<?, ?it/s]Postprocessing:  20%|██        | 1/5 [00:00<00:00,  7.28it/s]Postprocessing:  60%|██████    | 3/5 [00:00<00:00, 10.59it/s]Postprocessing: 100%|██████████| 5/5 [00:00<00:00, 12.98it/s]
+fatal: 不是 git 仓库（或者直至挂载点 / 的任何父目录）
+停止在文件系统边界（未设置 GIT_DISCOVERY_ACROSS_FILESYSTEM）。
+Evaluation complete: /homeB/wujiaheng/masquant-splitq-all4-full-20261203/textvqa-long.try001/results/metrics.json

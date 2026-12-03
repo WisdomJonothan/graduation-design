@@ -1,0 +1,76 @@
+{
+  "scope": "Logical Qwen-VL-3B decoder projection storage inferred from saved masks and factor shapes. Excludes transform, scale, KV, and unquantized module storage.",
+  "splitq_checkpoint_sha256": "7ac0e08dde041cc770d43ad8baff4ee4e8dc88642c69c7914bb581687e77abb5",
+  "nominal_main_WA_bits": [
+    4,
+    4
+  ],
+  "outlier_branch_WA_bits": [
+    8,
+    8
+  ],
+  "CWS_MAC_WA_bits": [
+    16,
+    16
+  ],
+  "effective_weight_bits_before_extra_factors": 4.243569302721088,
+  "packed_weight_payload_bytes": 1471739904,
+  "factors_and_values": {
+    "decoder_weight_values": 2774532096,
+    "W8_isolated_weight_values": 168947712,
+    "W4_weight_values": 2605584384,
+    "CWS_factor_bytes_BF16": 142237584,
+    "MAC_factor_bytes_BF16": 361454688
+  },
+  "projection_families": {
+    "self_attn.q_proj": {
+      "decoder_weight_values": 150994944,
+      "W8_isolated_weight_values": 9142272,
+      "W4_weight_values": 141852672,
+      "CWS_factor_bytes_BF16": 11725344,
+      "MAC_factor_bytes_BF16": 29170368
+    },
+    "self_attn.k_proj": {
+      "decoder_weight_values": 18874368,
+      "W8_isolated_weight_values": 1142784,
+      "W4_weight_values": 17731584,
+      "CWS_factor_bytes_BF16": 2511360,
+      "MAC_factor_bytes_BF16": 10045440
+    },
+    "self_attn.v_proj": {
+      "decoder_weight_values": 18874368,
+      "W8_isolated_weight_values": 1142784,
+      "W4_weight_values": 17731584,
+      "CWS_factor_bytes_BF16": 2511360,
+      "MAC_factor_bytes_BF16": 10045440
+    },
+    "self_attn.o_proj": {
+      "decoder_weight_values": 150994944,
+      "W8_isolated_weight_values": 0,
+      "W4_weight_values": 150994944,
+      "CWS_factor_bytes_BF16": 12091392,
+      "MAC_factor_bytes_BF16": 30081024
+    },
+    "mlp.gate_proj": {
+      "decoder_weight_values": 811597824,
+      "W8_isolated_weight_values": 62613504,
+      "W4_weight_values": 748984320,
+      "CWS_factor_bytes_BF16": 38074896,
+      "MAC_factor_bytes_BF16": 94722912
+    },
+    "mlp.up_proj": {
+      "decoder_weight_values": 811597824,
+      "W8_isolated_weight_values": 62613504,
+      "W4_weight_values": 748984320,
+      "CWS_factor_bytes_BF16": 38074896,
+      "MAC_factor_bytes_BF16": 94722912
+    },
+    "mlp.down_proj": {
+      "decoder_weight_values": 811597824,
+      "W8_isolated_weight_values": 32292864,
+      "W4_weight_values": 779304960,
+      "CWS_factor_bytes_BF16": 37248336,
+      "MAC_factor_bytes_BF16": 92666592
+    }
+  }
+}

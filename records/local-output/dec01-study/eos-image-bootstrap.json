@@ -1,0 +1,32 @@
+{
+  "questions": 5000,
+  "images": 3166,
+  "replicates": 10000,
+  "seed": 20261201,
+  "unit": "image",
+  "endpoints": {
+    "A6_gain_pp": {
+      "estimate": 10.166000000000007,
+      "percentile_95ci": [
+        9.304263446138576,
+        11.028223498329417
+      ]
+    },
+    "A8_gain_pp": {
+      "estimate": 11.887999999999993,
+      "percentile_95ci": [
+        10.999940023990412,
+        12.764999359959031
+      ]
+    },
+    "A8_minus_A6_gain_pp": {
+      "estimate": 1.7219999999999853,
+      "percentile_95ci": [
+        0.555427788292096,
+        2.8591962625868526
+      ]
+    }
+  },
+  "both_bits_improved": 144,
+  "scope": "Conditional on the frozen model, selected decoding rule and TextVQA validation. CIs describe sample variation, not multiple model seeds."
+}

@@ -1,0 +1,26 @@
+{
+  "samples": 16,
+  "selection": "first 16 author calibration samples, not evaluation set",
+  "tokens_per_modality": 32,
+  "variants": [
+    "bf16-fa2",
+    "bf16-sdpa",
+    "w4a8-cmc",
+    "w4a6-cmc",
+    "w4a4-cmc"
+  ],
+  "local_replay_layers": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "weights_modified": false,
+  "notes": [
+    "Layer errors include propagated errors.",
+    "Local replay uses identical clean BF16 inputs.",
+    "Training separate modality weights and inference shared text weight plus CMC are intentionally different.",
+    "BF16 SDPA control uses original model, not quantized decoder wrapper.",
+    "No accuracy claim from calibration diagnostics."
+  ]
+}

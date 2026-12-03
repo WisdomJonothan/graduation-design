@@ -1,0 +1,334 @@
+{
+  "ocrbench": [
+    {
+      "doc_id": 0,
+      "doc": {
+        "dataset": "IIIT5K",
+        "question": "what is written in the image?",
+        "question_type": "Regular Text Recognition",
+        "answer": [
+          "CENTRE"
+        ]
+      },
+      "target": [
+        "CENTRE"
+      ],
+      "arguments": [
+        "what is written in the image?",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0.0,
+          "top_p": 1.0,
+          "num_beams": 1,
+          "do_sample": false,
+          "until": [
+            "\n\n"
+          ]
+        },
+        0,
+        "ocrbench",
+        "test"
+      ],
+      "resps": [
+        [
+          "The image contains the word \"Centric.\""
+        ]
+      ],
+      "filtered_resps": [
+        "The image contains the word \"Centric.\""
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "ocrbench_accuracy": {
+        "question_type": "Regular Text Recognition",
+        "score": 0,
+        "prediction": "the image contains the word \"centric.\"",
+        "ground_truth": [
+          "CENTRE"
+        ]
+      },
+      "inference": {
+        "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>what is written in the image?<|im_end|>\n<|im_start|>assistant\n",
+        "source_image_size": [
+          104,
+          27
+        ],
+        "image_grid_thw": [
+          [
+            1,
+            2,
+            8
+          ]
+        ],
+        "visual_tokens": 4,
+        "input_tokens": 32,
+        "generated_tokens": 10,
+        "prediction": "The image contains the word \"Centric.\"",
+        "elapsed_seconds": 15.782
+      }
+    },
+    {
+      "doc_id": 1,
+      "doc": {
+        "dataset": "IIIT5K",
+        "question": "what is written in the image?",
+        "question_type": "Regular Text Recognition",
+        "answer": [
+          "FRIEND"
+        ]
+      },
+      "target": [
+        "FRIEND"
+      ],
+      "arguments": [
+        "what is written in the image?",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0.0,
+          "top_p": 1.0,
+          "num_beams": 1,
+          "do_sample": false,
+          "until": [
+            "\n\n"
+          ]
+        },
+        1,
+        "ocrbench",
+        "test"
+      ],
+      "resps": [
+        [
+          "friend"
+        ]
+      ],
+      "filtered_resps": [
+        "friend"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "ocrbench_accuracy": {
+        "question_type": "Regular Text Recognition",
+        "score": 1,
+        "prediction": "friend",
+        "ground_truth": [
+          "FRIEND"
+        ]
+      },
+      "inference": {
+        "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>what is written in the image?<|im_end|>\n<|im_start|>assistant\n",
+        "source_image_size": [
+          164,
+          60
+        ],
+        "image_grid_thw": [
+          [
+            1,
+            4,
+            12
+          ]
+        ],
+        "visual_tokens": 12,
+        "input_tokens": 40,
+        "generated_tokens": 2,
+        "prediction": "friend",
+        "elapsed_seconds": 3.3567
+      }
+    },
+    {
+      "doc_id": 2,
+      "doc": {
+        "dataset": "IIIT5K",
+        "question": "what is written in the image?",
+        "question_type": "Regular Text Recognition",
+        "answer": [
+          "CHAIN"
+        ]
+      },
+      "target": [
+        "CHAIN"
+      ],
+      "arguments": [
+        "what is written in the image?",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0.0,
+          "top_p": 1.0,
+          "num_beams": 1,
+          "do_sample": false,
+          "until": [
+            "\n\n"
+          ]
+        },
+        2,
+        "ocrbench",
+        "test"
+      ],
+      "resps": [
+        [
+          "Chain"
+        ]
+      ],
+      "filtered_resps": [
+        "Chain"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "ocrbench_accuracy": {
+        "question_type": "Regular Text Recognition",
+        "score": 1,
+        "prediction": "chain",
+        "ground_truth": [
+          "CHAIN"
+        ]
+      },
+      "inference": {
+        "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>what is written in the image?<|im_end|>\n<|im_start|>assistant\n",
+        "source_image_size": [
+          114,
+          54
+        ],
+        "image_grid_thw": [
+          [
+            1,
+            4,
+            8
+          ]
+        ],
+        "visual_tokens": 8,
+        "input_tokens": 36,
+        "generated_tokens": 2,
+        "prediction": "Chain",
+        "elapsed_seconds": 3.25
+      }
+    },
+    {
+      "doc_id": 3,
+      "doc": {
+        "dataset": "IIIT5K",
+        "question": "what is written in the image?",
+        "question_type": "Regular Text Recognition",
+        "answer": [
+          "CLOSE"
+        ]
+      },
+      "target": [
+        "CLOSE"
+      ],
+      "arguments": [
+        "what is written in the image?",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0.0,
+          "top_p": 1.0,
+          "num_beams": 1,
+          "do_sample": false,
+          "until": [
+            "\n\n"
+          ]
+        },
+        3,
+        "ocrbench",
+        "test"
+      ],
+      "resps": [
+        [
+          "close"
+        ]
+      ],
+      "filtered_resps": [
+        "close"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "ocrbench_accuracy": {
+        "question_type": "Regular Text Recognition",
+        "score": 1,
+        "prediction": "close",
+        "ground_truth": [
+          "CLOSE"
+        ]
+      },
+      "inference": {
+        "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>what is written in the image?<|im_end|>\n<|im_start|>assistant\n",
+        "source_image_size": [
+          107,
+          37
+        ],
+        "image_grid_thw": [
+          [
+            1,
+            2,
+            8
+          ]
+        ],
+        "visual_tokens": 4,
+        "input_tokens": 32,
+        "generated_tokens": 2,
+        "prediction": "close",
+        "elapsed_seconds": 3.2676
+      }
+    },
+    {
+      "doc_id": 4,
+      "doc": {
+        "dataset": "IIIT5K",
+        "question": "what is written in the image?",
+        "question_type": "Regular Text Recognition",
+        "answer": [
+          "MARKET"
+        ]
+      },
+      "target": [
+        "MARKET"
+      ],
+      "arguments": [
+        "what is written in the image?",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0.0,
+          "top_p": 1.0,
+          "num_beams": 1,
+          "do_sample": false,
+          "until": [
+            "\n\n"
+          ]
+        },
+        4,
+        "ocrbench",
+        "test"
+      ],
+      "resps": [
+        [
+          "market"
+        ]
+      ],
+      "filtered_resps": [
+        "market"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "ocrbench_accuracy": {
+        "question_type": "Regular Text Recognition",
+        "score": 1,
+        "prediction": "market",
+        "ground_truth": [
+          "MARKET"
+        ]
+      },
+      "inference": {
+        "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>what is written in the image?<|im_end|>\n<|im_start|>assistant\n",
+        "source_image_size": [
+          261,
+          69
+        ],
+        "image_grid_thw": [
+          [
+            1,
+            4,
+            18
+          ]
+        ],
+        "visual_tokens": 18,
+        "input_tokens": 46,
+        "generated_tokens": 2,
+        "prediction": "market",
+        "elapsed_seconds": 3.3798
+      }
+    }
+  ]
+}

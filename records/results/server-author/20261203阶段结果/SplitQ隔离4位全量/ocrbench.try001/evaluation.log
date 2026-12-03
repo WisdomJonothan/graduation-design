@@ -1,0 +1,65 @@
+Loading weights:   0%|          | 0/824 [00:00<?, ?it/s]Loading weights:  21%|██        | 172/824 [00:00<00:00, 1719.65it/s]Loading weights: 100%|██████████| 824/824 [00:00<00:00, 5053.16it/s]
+Restoring SplitQ layer 1/36
+Restoring SplitQ layer 2/36
+Restoring SplitQ layer 3/36
+Restoring SplitQ layer 4/36
+Restoring SplitQ layer 5/36
+Restoring SplitQ layer 6/36
+Restoring SplitQ layer 7/36
+Restoring SplitQ layer 8/36
+Restoring SplitQ layer 9/36
+Restoring SplitQ layer 10/36
+Restoring SplitQ layer 11/36
+Restoring SplitQ layer 12/36
+Restoring SplitQ layer 13/36
+Restoring SplitQ layer 14/36
+Restoring SplitQ layer 15/36
+Restoring SplitQ layer 16/36
+Restoring SplitQ layer 17/36
+Restoring SplitQ layer 18/36
+Restoring SplitQ layer 19/36
+Restoring SplitQ layer 20/36
+Restoring SplitQ layer 21/36
+Restoring SplitQ layer 22/36
+Restoring SplitQ layer 23/36
+Restoring SplitQ layer 24/36
+Restoring SplitQ layer 25/36
+Restoring SplitQ layer 26/36
+Restoring SplitQ layer 27/36
+Restoring SplitQ layer 28/36
+Restoring SplitQ layer 29/36
+Restoring SplitQ layer 30/36
+Restoring SplitQ layer 31/36
+Restoring SplitQ layer 32/36
+Restoring SplitQ layer 33/36
+Restoring SplitQ layer 34/36
+Restoring SplitQ layer 35/36
+Restoring SplitQ layer 36/36
+Loading Arrow snapshot:  echo840/OCRBench {'test': 1000}
+  0%|          | 0/1000 [00:00<?, ?it/s]100%|██████████| 1000/1000 [00:00<00:00, 61374.97it/s]
+The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+ocrbench completed 50/1000
+ocrbench completed 100/1000
+ocrbench completed 150/1000
+ocrbench completed 200/1000
+ocrbench completed 250/1000
+ocrbench completed 300/1000
+ocrbench completed 350/1000
+ocrbench completed 400/1000
+ocrbench completed 450/1000
+ocrbench completed 500/1000
+ocrbench completed 550/1000
+ocrbench completed 600/1000
+ocrbench completed 650/1000
+ocrbench completed 700/1000
+ocrbench completed 750/1000
+ocrbench completed 800/1000
+ocrbench completed 850/1000
+ocrbench completed 900/1000
+ocrbench completed 950/1000
+ocrbench completed 1000/1000
+Postprocessing:   0%|          | 0/1000 [00:00<?, ?it/s]Postprocessing:  13%|█▎        | 130/1000 [00:00<00:00, 1296.17it/s]Postprocessing:  31%|███       | 310/1000 [00:00<00:00, 1587.11it/s]Postprocessing:  47%|████▋     | 469/1000 [00:00<00:00, 615.34it/s] Postprocessing:  57%|█████▋    | 572/1000 [00:01<00:01, 254.69it/s]Postprocessing:  64%|██████▍   | 639/1000 [00:01<00:01, 289.72it/s]Postprocessing:  70%|███████   | 703/1000 [00:02<00:02, 144.36it/s]Postprocessing:  75%|███████▍  | 747/1000 [00:04<00:02, 96.79it/s] Postprocessing:  78%|███████▊  | 778/1000 [00:04<00:02, 104.55it/s]Postprocessing:  80%|████████  | 805/1000 [00:04<00:01, 116.00it/s]Postprocessing:  83%|████████▎ | 832/1000 [00:04<00:01, 129.29it/s]Postprocessing:  99%|█████████▉| 993/1000 [00:04<00:00, 297.90it/s]Postprocessing: 100%|██████████| 1000/1000 [00:04<00:00, 219.61it/s]
+----------------------------------------------------------------
+fatal: 不是 git 仓库（或者直至挂载点 / 的任何父目录）
+停止在文件系统边界（未设置 GIT_DISCOVERY_ACROSS_FILESYSTEM）。
+Evaluation complete: /homeB/wujiaheng/masquant-splitq-all4-full-20261203/ocrbench.try001/results/metrics.json

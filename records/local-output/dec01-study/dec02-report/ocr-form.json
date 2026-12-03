@@ -1,0 +1,40 @@
+{
+  "scope": "Six printed/handwritten recognition categories of OCRBench. Full-string agreement is a descriptive secondary measure using the task's case/whitespace normalization.",
+  "methods": {
+    "BF16": {
+      "n": 300,
+      "official_positive": 259,
+      "full_string_match": 194,
+      "official_positive_with_extra_characters": 65,
+      "mean_words": 2.933333333333333
+    },
+    "W4A8": {
+      "n": 300,
+      "official_positive": 237,
+      "full_string_match": 14,
+      "official_positive_with_extra_characters": 223,
+      "mean_words": 37.03666666666667
+    },
+    "W4A8_equal": {
+      "n": 300,
+      "official_positive": 246,
+      "full_string_match": 161,
+      "official_positive_with_extra_characters": 85,
+      "mean_words": 7.23
+    },
+    "W4A4_original": {
+      "n": 300,
+      "official_positive": 1,
+      "full_string_match": 0,
+      "official_positive_with_extra_characters": 1,
+      "mean_words": 38.833333333333336
+    },
+    "W4A4_bound_rotate": {
+      "n": 300,
+      "official_positive": 196,
+      "full_string_match": 32,
+      "official_positive_with_extra_characters": 164,
+      "mean_words": 11.036666666666667
+    }
+  }
+}

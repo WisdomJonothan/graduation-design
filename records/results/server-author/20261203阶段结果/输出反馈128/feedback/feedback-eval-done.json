@@ -1,0 +1,263 @@
+{
+  "method": "group64-modal",
+  "fit": "fit",
+  "dataset": "textvqa",
+  "mode": "W4A4 simulated",
+  "scales_per_token": 13104,
+  "width_map_sha256": "809c7ab18dd56b1b4b8a80ab7dca5da7fa607e337a8bf00f1b10ca0afd2ebf7f",
+  "smoothing_sha256": "7ba53f1ef4f3c5d0aa110c1a8099013eee114a3caf1c64613babdde8c973d638",
+  "mapping_sha256": "bfb7e957e77d7289ac10be18878dd0dac8a50ba5e6ddf66e27c6d9ac75148621",
+  "cmc": "/homeC/wujiaheng/masquant-repro/results/w4a8-work/cmc-rank02.pt",
+  "rank_ratio": 0.05,
+  "cmc_bf16_bytes": 262545408,
+  "dtype": "torch.bfloat16",
+  "eos_bias": 0,
+  "max_new_tokens": 128,
+  "weight_loader": "validated streaming conversion",
+  "smoke": {
+    "image_text": {
+      "prefix_tokens": 378,
+      "decode_steps": 3,
+      "projections": 252,
+      "generated_ids": [
+        785,
+        2168,
+        61891,
+        264
+      ]
+    },
+    "text_only": {
+      "prefix_tokens": 7,
+      "decode_steps": 3,
+      "projections": 252,
+      "generated_ids": [
+        576,
+        2701,
+        374,
+        264
+      ]
+    }
+  },
+  "fast_decode": {
+    "group": null,
+    "samples": [
+      {
+        "index": 0,
+        "exact": true,
+        "decode_positions": 4,
+        "generated_tokens": 5
+      },
+      {
+        "index": 1,
+        "exact": true,
+        "decode_positions": 4,
+        "generated_tokens": 5
+      },
+      {
+        "index": 2,
+        "exact": true,
+        "decode_positions": 4,
+        "generated_tokens": 5
+      },
+      {
+        "index": 3,
+        "exact": true,
+        "decode_positions": 4,
+        "generated_tokens": 5
+      }
+    ],
+    "gate": "exact projections and full last-position logits",
+    "timings_scope": "paired generate incl prefill; CUDA synchronization, no hooks during timed repeats",
+    "passed": true,
+    "projection_shadow_checks": 4032,
+    "mismatches": [],
+    "seconds_per_generate": {
+      "False": 1.814560050300012,
+      "True": 1.0445396613019209
+    }
+  },
+  "seconds": 259.1944630728103,
+  "peak_allocated_mib": 8127.85009765625,
+  "peak_reserved_mib": 9514.0,
+  "failures": 0,
+  "decoder_quantized_linear_layers": 252,
+  "cmc_projections": 216,
+  "main_weight_sha256": "5a430cff35bf5263e6660a0cd711f8fe0f2f27095bf6dbb438c6f85af3df058a",
+  "runtime": {
+    "arm": "feedback",
+    "projection_count": 252,
+    "compensated_projection_count": 216,
+    "retained_bf16_bytes": 262545408,
+    "correction_gemms_per_vision_row": 3,
+    "correction_macs_per_vision_row": 227745792,
+    "feedback_coordinates": "physical unquantized x and original physical BF16 W",
+    "basis": "BF16-cast retained author R, CPU FP64 sign-canonical QR, BF16 A=W.T@V and R=V.T",
+    "backend_check": {
+      "model.language_model.layers.0.self_attn.k_proj": {
+        "bias": true,
+        "reference_input": "synthetic mixed native-shape rows",
+        "original_cpu": {
+          "mixed": {
+            "exact": true,
+            "text_rows": 3,
+            "image_rows": 3
+          },
+          "text": {
+            "exact": true,
+            "text_rows": 6,
+            "image_rows": 0
+          },
+          "decode": {
+            "exact": true,
+            "text_rows": 1,
+            "image_rows": 0
+          }
+        },
+        "original_gpu": {
+          "mixed": {
+            "exact": true,
+            "text_rows": 3,
+            "image_rows": 3
+          },
+          "text": {
+            "exact": true,
+            "text_rows": 6,
+            "image_rows": 0
+          },
+          "decode": {
+            "exact": true,
+            "text_rows": 1,
+            "image_rows": 0
+          }
+        },
+        "feedback_cpu": {
+          "mixed": {
+            "exact": true,
+            "text_rows": 3,
+            "image_rows": 3
+          },
+          "text": {
+            "exact": true,
+            "text_rows": 6,
+            "image_rows": 0
+          },
+          "decode": {
+            "exact": true,
+            "text_rows": 1,
+            "image_rows": 0
+          }
+        },
+        "feedback_gpu": {
+          "mixed": {
+            "exact": true,
+            "text_rows": 3,
+            "image_rows": 3
+          },
+          "text": {
+            "exact": true,
+            "text_rows": 6,
+            "image_rows": 0
+          },
+          "decode": {
+            "exact": true,
+            "text_rows": 1,
+            "image_rows": 0
+          }
+        }
+      },
+      "model.language_model.layers.4.mlp.gate_proj": {
+        "bias": false,
+        "reference_input": "synthetic mixed native-shape rows",
+        "original_cpu": {
+          "mixed": {
+            "exact": true,
+            "text_rows": 3,
+            "image_rows": 3
+          },
+          "text": {
+            "exact": true,
+            "text_rows": 6,
+            "image_rows": 0
+          },
+          "decode": {
+            "exact": true,
+            "text_rows": 1,
+            "image_rows": 0
+          }
+        },
+        "original_gpu": {
+          "mixed": {
+            "exact": true,
+            "text_rows": 3,
+            "image_rows": 3
+          },
+          "text": {
+            "exact": true,
+            "text_rows": 6,
+            "image_rows": 0
+          },
+          "decode": {
+            "exact": true,
+            "text_rows": 1,
+            "image_rows": 0
+          }
+        },
+        "feedback_cpu": {
+          "mixed": {
+            "exact": true,
+            "text_rows": 3,
+            "image_rows": 3
+          },
+          "text": {
+            "exact": true,
+            "text_rows": 6,
+            "image_rows": 0
+          },
+          "decode": {
+            "exact": true,
+            "text_rows": 1,
+            "image_rows": 0
+          }
+        },
+        "feedback_gpu": {
+          "mixed": {
+            "exact": true,
+            "text_rows": 3,
+            "image_rows": 3
+          },
+          "text": {
+            "exact": true,
+            "text_rows": 6,
+            "image_rows": 0
+          },
+          "decode": {
+            "exact": true,
+            "text_rows": 1,
+            "image_rows": 0
+          }
+        }
+      }
+    },
+    "source_sha256": "4a9f0e0ab2245feda01c78f25b56540c6cdfa23e86b85250e0e24fc344130818"
+  },
+  "arm": "feedback",
+  "cmc_mother_sha256": "2b7be8e1e61d7910459f3eaa31683671bda33a925aad2dea3afa9e8280d65412",
+  "cmc_mother_rank_ratio": 0.2,
+  "cmc_rank_strategy": "uniform",
+  "main_weight_audit_sha256": "ae0094adb887ac8c5cd5a6c97cebf2d548ea84123f9b18196286d8e3ee9c054a",
+  "plan_sha256": "acdf31416f8793f27d305423e211731d96bb9c0daabb645f2b76f7f0f38e717a",
+  "fit_width": 64,
+  "original_smoothing_activation_bits": 8,
+  "original_smoothing_vision_loss_coefficient": 0.5,
+  "feedback_runtime_sha256": "4a9f0e0ab2245feda01c78f25b56540c6cdfa23e86b85250e0e24fc344130818",
+  "evaluation_wrapper_sha256": "c3da0a7c72e170d7d3e92b07d7b89b0fe871a7674fab29a04bad5d4445ae9fb6",
+  "generic_evaluation_sha256": "eeed720b3c68b59a5818f30fd7f2aa9ae7c27b77cdba3b67fe161c82b9c02c26",
+  "original_textvqa128_reference": "/homeB/wujiaheng/masquant-budget-20261202/group64-modal-rank.05-128",
+  "questions": 128,
+  "official_exact_match": 0.6226562499999999,
+  "official_score_percent": 62.26562499999999,
+  "verified": true,
+  "input_tensor_trace_sha256": "39e19200114e43bc24fec3d1cc742b48c1a357dca75ab330e63d036eb1cc01e3",
+  "evaluation_token_trace_sha256": "01c1bc2d2493ac544df4a49ed9bca03a187ac1d6bdb95414f8381bedbc9fa13f",
+  "per_question_scores_sha256": "72a78951dfef370937af4f1c2f706c398ef65d1f4da8ad3711ad43bb6aa75c81"
+}

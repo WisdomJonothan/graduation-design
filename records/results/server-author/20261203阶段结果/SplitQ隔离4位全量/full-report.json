@@ -1,0 +1,78 @@
+{
+  "scope": "3B frozen native SplitQ 256 samples/15 epochs. Main W4A4 and isolated W4A4 after calibration, original floating CWS/MAC. Full 5000 TextVQA validation plus 1000 OCRBench test, including the five large images at original settings.",
+  "scores_percent": {
+    "textvqa_val": 73.542,
+    "ocrbench": 74.9
+  },
+  "counts": {
+    "textvqa_val": 5000,
+    "ocrbench": 1000
+  },
+  "checkpoint_sha256": "7ac0e08dde041cc770d43ad8baff4ee4e8dc88642c69c7914bb581687e77abb5",
+  "complete_partition_fusion_sha256": "d61b08fcf8f22ae4f38010b19657b1fadf7b8e173c79b5dfa6a00c60853d192f",
+  "forward_runtime_weights_sha256": "1ce99cb516c5fea7198d3dc6552d756bc30f0ff7225e1073363841e0a98dc8af",
+  "native_scores_percent": {
+    "textvqa_val": 77.08,
+    "ocrbench": 78.5
+  },
+  "isolated_4_4_minus_native_8_8_pp": {
+    "textvqa_val": -3.5379999999999967,
+    "ocrbench": -3.5999999999999943
+  },
+  "independent_4_4_regression": {
+    "questions": 128,
+    "all_question_ids_responses_scores_input_hashes_generation_output_ids_exact": true
+  },
+  "native_checkpoint_endpoint_previously_verified": 128,
+  "failures_in_final_partitions": 0,
+  "sources": {
+    "textvqa-0": {
+      "dir": "/homeB/wujiaheng/masquant-splitq-all4-full-20261203/textvqa-0.try001/results",
+      "samples_sha256": "4901f6ef354624e0e9618a74e199ec1fd29366d1cf304df36dd4975a7a531ab8",
+      "scores_sha256": "4f8c690fc7172133987d58192cf97e425e918933b5161ac2aff40baa0061593e",
+      "traces_sha256": "496fd50307b5e7b5a878410b00c0d648b4ed67ee226568336260312e913af671",
+      "official_metric": 0.7373899119295427,
+      "rows": 1249
+    },
+    "textvqa-1": {
+      "dir": "/homeB/wujiaheng/masquant-splitq-all4-full-20261203/textvqa-1.try001/results",
+      "samples_sha256": "831222400dee02323e1cb5207a51f25edc59597ee6fc464a9e9e30bb5a02435d",
+      "scores_sha256": "5dcc9710a12a52414583fb0f0efcd5bd85abbf843a6fb011c90e1ffc33d0eb81",
+      "traces_sha256": "c8a6d2edb71d85b06f079ca7fa063336681ef81e9706b230439247175d71fc06",
+      "official_metric": 0.7463884430176557,
+      "rows": 1246
+    },
+    "textvqa-2": {
+      "dir": "/homeB/wujiaheng/masquant-splitq-all4-full-20261203/textvqa-2.try001/results",
+      "samples_sha256": "3ccf497cf1f76a0527e09aa02126548116c0b6c118a8bdc09153d4183d8da561",
+      "scores_sha256": "3d8e114c78a13d45e33c465bdfe3ad4bf1e5ebb0d305d497dec90ceae65c57ef",
+      "traces_sha256": "6065050633e9f0b33d56ee411441ff227a4d91010e7c6be4446e368f7985b1b2",
+      "official_metric": 0.7263199999999987,
+      "rows": 1250
+    },
+    "textvqa-3": {
+      "dir": "/homeB/wujiaheng/masquant-splitq-all4-full-20261203/textvqa-3.try001/results",
+      "samples_sha256": "9245d299499e847a370b1b6ce41b26ef8e3b180f80409c3fc52f6a3515568f72",
+      "scores_sha256": "3d883db459e13fd94e77ac15c71f74ed93e9889f3b14d845bb1c57adbb7c8994",
+      "traces_sha256": "d990e56f75f7965a6da6627e3d80f168930af5b6a538c4c6175407662afbeddf",
+      "official_metric": 0.7309599999999992,
+      "rows": 1250
+    },
+    "ocrbench": {
+      "dir": "/homeB/wujiaheng/masquant-splitq-all4-full-20261203/ocrbench.try001/results",
+      "samples_sha256": "e0e820dd9a362adc16d7d77b1c8f905f5896821be57af510b9a9aea84fef010d",
+      "scores_sha256": "7fc6ccd290c5c7ca0664d4c588eb2bf3a74d39f19848ecc8321fbb9af0fc9e6f",
+      "traces_sha256": "b6434163b9f231e38ffe8a104d9748fb914c30f1e2055fcea7d2af3a9d51bc95",
+      "official_metric": 0.749,
+      "rows": 1000
+    },
+    "textvqa-long": {
+      "dir": "/homeB/wujiaheng/masquant-splitq-all4-full-20261203/textvqa-long.try001/results",
+      "samples_sha256": "5e2fee480b3a60124b22ce50918e2a060a9fbb86f10f872e791c26ada56d4104",
+      "scores_sha256": "a294456d0bf8ad5113b64095a57d1a09400030654d86533e2e85ca80d1f4335e",
+      "traces_sha256": "d3424789398e816fbf125f2f594b5d44c49082b832696735b50be2a0a69b9475",
+      "official_metric": 0.9,
+      "rows": 5
+    }
+  }
+}

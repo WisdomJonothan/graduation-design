@@ -1,0 +1,19 @@
+{
+  "scope": "Exploratory content-loss check on the completed 256-page DocVQA sample, selected reference answers, no EOS target",
+  "results": {
+    "first_token_nll": {
+      "difference_nats": -0.20020076441005585,
+      "source_document_ci95_nats": [
+        -0.3244168514287166,
+        -0.07404434031968847
+      ]
+    },
+    "mean_answer_nll": {
+      "difference_nats": -0.05867939227096031,
+      "source_document_ci95_nats": [
+        -0.11797674562298505,
+        0.0012014931599287856
+      ]
+    }
+  }
+}

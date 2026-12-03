@@ -1,0 +1,24 @@
+{
+  "gpu": 2,
+  "peer_pid": 2212365,
+  "peer_command": [
+    "/homeC/wujiaheng/masquant-repro/.venv-fa312/bin/python",
+    "/homeB/wujiaheng/masquant-rtn-group64-20261203/rtn_group64.py",
+    "eval",
+    "--work",
+    "/homeB/wujiaheng/masquant-rtn-group64-20261203",
+    "--arm",
+    "modal64",
+    "--plan",
+    "/homeB/wujiaheng/masquant-replication128-20261201/plan.json",
+    "--output",
+    "/homeB/wujiaheng/masquant-rtn-group64-20261203/modal64",
+    "--gpu-cap-mib",
+    "12800"
+  ],
+  "peer_cap_mib": 12800,
+  "training_cap_mib": 8192,
+  "free_before_mib": 14647,
+  "total_mib": 24576,
+  "time": "2026-12-03 10:33:24"
+}

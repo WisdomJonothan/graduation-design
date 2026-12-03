@@ -1,0 +1,38 @@
+exit_codes 0 0
+{
+  "a6_bias0": {
+    "score": 42.08333333333334,
+    "positive_scores": 44,
+    "eos": 78,
+    "at_cap": 18,
+    "median_length": 5.0
+  },
+  "a6_bias2": {
+    "score": 54.0625,
+    "positive_scores": 56,
+    "eos": 94,
+    "at_cap": 2,
+    "median_length": 4.0
+  },
+  "a6_paired": {
+    "gain": 11.979166666666668,
+    "improved": 13,
+    "worsened": 1,
+    "within_batch_bootstrap95": [
+      5.208333333333334,
+      19.270833333333336
+    ]
+  },
+  "length_comparison": {
+    "0": {
+      "matching_previous_prefixes": 96,
+      "continued_past_32": 19,
+      "previous_score": 42.08333333333334
+    },
+    "2": {
+      "matching_previous_prefixes": 96,
+      "continued_past_32": 3,
+      "previous_score": 54.0625
+    }
+  }
+}

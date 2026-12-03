@@ -1,0 +1,105 @@
+{
+  "results": {
+    "docvqa_val": {
+      "alias": "docvqa_val",
+      "anls,none": 0.7121800108932462,
+      "anls_stderr,none": 0.10826037413675685
+    }
+  },
+  "group_subtasks": {
+    "docvqa_val": []
+  },
+  "configs": {
+    "docvqa_val": {
+      "task": "docvqa_val",
+      "dataset_path": "parquet",
+      "dataset_kwargs": {
+        "data_files": {
+          "validation": "/homeB/wujiaheng/masquant-budget-20261202/image-precision-stage/data/page-sample.parquet"
+        }
+      },
+      "test_split": "validation",
+      "full_docs": false,
+      "process_results_use_image": false,
+      "doc_to_visual": "<function docvqa_doc_to_visual at 0x7fe0e4c645e0>",
+      "doc_to_text": "<function docvqa_doc_to_text at 0x7fe0e4c64cc0>",
+      "doc_to_target": "answers",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "anls",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 32,
+        "temperature": 0.0,
+        "do_sample": false,
+        "until": [
+          "\n\n"
+        ]
+      },
+      "repeats": 1,
+      "should_decontaminate": false,
+      "lmms_eval_specific_kwargs": {
+        "default": {
+          "pre_prompt": "",
+          "post_prompt": "\nAnswer the question using a single word or phrase."
+        },
+        "qwen_vl": {
+          "pre_prompt": "",
+          "post_prompt": " Answer:"
+        },
+        "pre_prompt": "",
+        "post_prompt": "\nAnswer the question using a single word or phrase."
+      }
+    }
+  },
+  "versions": {
+    "docvqa_val": "Yaml"
+  },
+  "n-shot": {
+    "docvqa_val": 0
+  },
+  "higher_is_better": {
+    "docvqa_val": {
+      "anls": true
+    }
+  },
+  "n-samples": {
+    "docvqa_val": {
+      "original": 16,
+      "effective": 16
+    }
+  },
+  "config": {
+    "model": "LMMClass",
+    "model_args": "",
+    "batch_size": 1,
+    "batch_sizes": [],
+    "device": null,
+    "use_cache": null,
+    "limit": 16,
+    "bootstrap_iters": 100000,
+    "gen_kwargs": null,
+    "random_seed": 0,
+    "numpy_seed": 1234,
+    "torch_seed": 1234,
+    "fewshot_seed": 1234
+  },
+  "git_hash": null,
+  "date": "20261203_070446",
+  "execution": {
+    "template_sha256": "b05cebe7f6ca0dff5f0717953144fab06fa368320bef36bfbacd2843cdf6341a",
+    "dataset": "lmms-lab-encoder/DocVQA",
+    "revision": "539088ef8a8ada01ac8e2e6d4e372586748a265e",
+    "dtype": "torch.bfloat16",
+    "attention": "flash_attention_2",
+    "answer_likelihood": "First listed nonempty reference; answer tokens only; no EOS"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "dataset": "textvqa",
+  "n": 5000,
+  "images": 3166,
+  "scores": {
+    "pooled": 54.18400000000001,
+    "modality_equal": 54.81
+  },
+  "modality_equal_minus_pooled": {
+    "gain_pp": 0.626,
+    "wins": 689,
+    "losses": 659,
+    "image_bootstrap_95ci_pp": [
+      -0.6228684702033199,
+      1.8609373570630792
+    ],
+    "within_task_three_comparisons_98_333ci_pp": [
+      -0.8936819932744029,
+      2.1559412581213335
+    ]
+  },
+  "protocol": {
+    "scales_per_token": 6552,
+    "cmc_rank": 0.2,
+    "fit_dir": "fit-population"
+  },
+  "execution": {
+    "pooled": [
+      {
+        "folder": "/homeB/wujiaheng/masquant-budget-20261202/full-pooled-text-part0.try1",
+        "rows": 1250,
+        "seconds": 2712.9232229208574,
+        "max_new_token_caps": 46,
+        "median_generated_tokens": 4.0,
+        "peak_mib": 19720.0,
+        "exact_fast_decode_fixture": true
+      },
+      {
+        "folder": "/homeB/wujiaheng/masquant-budget-20261202/full-pooled-text-part1.try1",
+        "rows": 1250,
+        "seconds": 2984.47116351733,
+        "max_new_token_caps": 61,
+        "median_generated_tokens": 4.0,
+        "peak_mib": 19696.0,
+        "exact_fast_decode_fixture": true
+      },
+      {
+        "folder": "/homeB/wujiaheng/masquant-budget-20261202/full-pooled-text-part2.try1",
+        "rows": 1250,
+        "seconds": 4052.428994966671,
+        "max_new_token_caps": 49,
+        "median_generated_tokens": 4.0,
+        "peak_mib": 9750.0,
+        "exact_fast_decode_fixture": true
+      },
+      {
+        "folder": "/homeB/wujiaheng/masquant-budget-20261202/full-pooled-text-part3.try1",
+        "rows": 1250,
+        "seconds": 3941.812735268846,
+        "max_new_token_caps": 70,
+        "median_generated_tokens": 4.0,
+        "peak_mib": 9902.0,
+        "exact_fast_decode_fixture": true
+      }
+    ],
+    "modality_equal": [
+      {
+        "folder": "/homeB/wujiaheng/masquant-budget-20261202/full-modality_equal-text-part0.repaired",
+        "rows": 1250,
+        "seconds": 4822.132527522743,
+        "max_new_token_caps": 46,
+        "median_generated_tokens": 4.0,
+        "peak_mib": null,
+        "exact_fast_decode_fixture": true
+      },
+      {
+        "folder": "/homeB/wujiaheng/masquant-budget-20261202/full-modality_equal-text-part1.try1",
+        "rows": 1250,
+        "seconds": 2774.5310271638446,
+        "max_new_token_caps": 46,
+        "median_generated_tokens": 4.0,
+        "peak_mib": 20036.0,
+        "exact_fast_decode_fixture": true
+      },
+      {
+        "folder": "/homeB/wujiaheng/masquant-budget-20261202/full-modality_equal-text-part2.try1",
+        "rows": 1250,
+        "seconds": 3815.4829290369526,
+        "max_new_token_caps": 53,
+        "median_generated_tokens": 4.0,
+        "peak_mib": 9750.0,
+        "exact_fast_decode_fixture": true
+      },
+      {
+        "folder": "/homeB/wujiaheng/masquant-budget-20261202/full-modality_equal-text-part3.try1",
+        "rows": 1250,
+        "seconds": 4200.735462619923,
+        "max_new_token_caps": 58,
+        "median_generated_tokens": 4.0,
+        "peak_mib": 11136.0,
+        "exact_fast_decode_fixture": true
+      }
+    ]
+  }
+}

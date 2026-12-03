@@ -1,0 +1,711 @@
+{
+  "docvqa_val": [
+    {
+      "doc_id": 0,
+      "doc": {
+        "questionId": "49153",
+        "question": "What is the ‘actual’ value per 1000, during the year 1975?",
+        "question_types": [
+          "figure/diagram"
+        ],
+        "docId": 14465,
+        "ucsf_document_id": "pybv0228",
+        "ucsf_document_page_no": "81",
+        "answers": [
+          "0.28"
+        ],
+        "data_split": "val"
+      },
+      "target": [
+        "0.28"
+      ],
+      "arguments": [
+        "What is the ‘actual’ value per 1000, during the year 1975?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0.0,
+          "do_sample": false,
+          "top_p": null,
+          "num_beams": 1
+        },
+        0,
+        "docvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "1975"
+        ]
+      ],
+      "filtered_resps": [
+        "1975"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "anls": 0
+    },
+    {
+      "doc_id": 1,
+      "doc": {
+        "questionId": "57349",
+        "question": "What is the name of the company?",
+        "question_types": [
+          "layout"
+        ],
+        "docId": 4733,
+        "ucsf_document_id": "snbx0223",
+        "ucsf_document_page_no": "22",
+        "answers": [
+          "itc limited",
+          "ITC Limited"
+        ],
+        "data_split": "val"
+      },
+      "target": [
+        "itc limited",
+        "ITC Limited"
+      ],
+      "arguments": [
+        "What is the name of the company?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0.0,
+          "do_sample": false,
+          "top_p": null,
+          "num_beams": 1
+        },
+        1,
+        "docvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "ITC Limited."
+        ]
+      ],
+      "filtered_resps": [
+        "ITC Limited."
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "anls": 0.9166666666666666
+    },
+    {
+      "doc_id": 2,
+      "doc": {
+        "questionId": "57404",
+        "question": "What is the no. of Ordinary shares held by Y. C. Deveshwar?",
+        "question_types": [
+          "table/list"
+        ],
+        "docId": 4780,
+        "ucsf_document_id": "snbx0223",
+        "ucsf_document_page_no": "42",
+        "answers": [
+          "24,26,435"
+        ],
+        "data_split": "val"
+      },
+      "target": [
+        "24,26,435"
+      ],
+      "arguments": [
+        "What is the no. of Ordinary shares held by Y. C. Deveshwar?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0.0,
+          "do_sample": false,
+          "top_p": null,
+          "num_beams": 1
+        },
+        2,
+        "docvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "24,635"
+        ]
+      ],
+      "filtered_resps": [
+        "24,635"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "anls": 0.6666666666666667
+    },
+    {
+      "doc_id": 3,
+      "doc": {
+        "questionId": "24440",
+        "question": "What is date?",
+        "question_types": [
+          "form"
+        ],
+        "docId": 6986,
+        "ucsf_document_id": "hjfk0226",
+        "ucsf_document_page_no": "19",
+        "answers": [
+          "February 24",
+          "February 24 .1966",
+          "February 24 1966"
+        ],
+        "data_split": "val"
+      },
+      "target": [
+        "February 24",
+        "February 24 .1966",
+        "February 24 1966"
+      ],
+      "arguments": [
+        "What is date?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0.0,
+          "do_sample": false,
+          "top_p": null,
+          "num_beams": 1
+        },
+        3,
+        "docvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "FEBRUARY 24, 1966"
+        ]
+      ],
+      "filtered_resps": [
+        "FEBRUARY 24, 1966"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "anls": 0.9411764705882353
+    },
+    {
+      "doc_id": 4,
+      "doc": {
+        "questionId": "32873",
+        "question": "How many days were the subject J.W. on dilution ?",
+        "question_types": [
+          "table/list"
+        ],
+        "docId": 9252,
+        "ucsf_document_id": "hldg0227",
+        "ucsf_document_page_no": "7",
+        "answers": [
+          "30"
+        ],
+        "data_split": "val"
+      },
+      "target": [
+        "30"
+      ],
+      "arguments": [
+        "How many days were the subject J.W. on dilution ?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0.0,
+          "do_sample": false,
+          "top_p": null,
+          "num_beams": 1
+        },
+        4,
+        "docvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "30"
+        ]
+      ],
+      "filtered_resps": [
+        "30"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "anls": 1.0
+    },
+    {
+      "doc_id": 5,
+      "doc": {
+        "questionId": "32890",
+        "question": "What is the population in the 'Newton' county ?",
+        "question_types": [
+          "table/list"
+        ],
+        "docId": 9265,
+        "ucsf_document_id": "jjvg0227",
+        "ucsf_document_page_no": "6",
+        "answers": [
+          "33,600"
+        ],
+        "data_split": "val"
+      },
+      "target": [
+        "33,600"
+      ],
+      "arguments": [
+        "What is the population in the 'Newton' county ?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0.0,
+          "do_sample": false,
+          "top_p": null,
+          "num_beams": 1
+        },
+        5,
+        "docvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "33,600"
+        ]
+      ],
+      "filtered_resps": [
+        "33,600"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "anls": 1.0
+    },
+    {
+      "doc_id": 6,
+      "doc": {
+        "questionId": "49322",
+        "question": "What is the name of the institute mentioned in the title?",
+        "question_types": [
+          "layout"
+        ],
+        "docId": 14304,
+        "ucsf_document_id": "qqvv0228",
+        "ucsf_document_page_no": "2",
+        "answers": [
+          "swanson center for nutrition",
+          "Swanson center for nutrition"
+        ],
+        "data_split": "val"
+      },
+      "target": [
+        "swanson center for nutrition",
+        "Swanson center for nutrition"
+      ],
+      "arguments": [
+        "What is the name of the institute mentioned in the title?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0.0,
+          "do_sample": false,
+          "top_p": null,
+          "num_beams": 1
+        },
+        6,
+        "docvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Swanson Center for Nutrition"
+        ]
+      ],
+      "filtered_resps": [
+        "Swanson Center for Nutrition"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "anls": 1.0
+    },
+    {
+      "doc_id": 7,
+      "doc": {
+        "questionId": "16574",
+        "question": "When did Carol A. Tozzi, Ph.D. accepted the assignment ?",
+        "question_types": [
+          "form"
+        ],
+        "docId": 5238,
+        "ucsf_document_id": "xjvw0217",
+        "ucsf_document_page_no": "2",
+        "answers": [
+          "July 26, 2000"
+        ],
+        "data_split": "val"
+      },
+      "target": [
+        "July 26, 2000"
+      ],
+      "arguments": [
+        "When did Carol A. Tozzi, Ph.D. accepted the assignment ?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0.0,
+          "do_sample": false,
+          "top_p": null,
+          "num_beams": 1
+        },
+        7,
+        "docvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "July 26, 2000"
+        ]
+      ],
+      "filtered_resps": [
+        "July 26, 2000"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "anls": 1.0
+    },
+    {
+      "doc_id": 8,
+      "doc": {
+        "questionId": "57539",
+        "question": "What is the brand name of the second set of personal care products advertised?",
+        "question_types": [
+          "Image/Photo"
+        ],
+        "docId": 4850,
+        "ucsf_document_id": "snbx0223",
+        "ucsf_document_page_no": "10",
+        "answers": [
+          "fiama di wills",
+          "Fiama Di Wills"
+        ],
+        "data_split": "val"
+      },
+      "target": [
+        "fiama di wills",
+        "Fiama Di Wills"
+      ],
+      "arguments": [
+        "What is the brand name of the second set of personal care products advertised?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0.0,
+          "do_sample": false,
+          "top_p": null,
+          "num_beams": 1
+        },
+        8,
+        "docvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Fiama Di Wills"
+        ]
+      ],
+      "filtered_resps": [
+        "Fiama Di Wills"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "anls": 1.0
+    },
+    {
+      "doc_id": 9,
+      "doc": {
+        "questionId": "224",
+        "question": "Which company name is mentioned at the bottom?",
+        "question_types": [
+          "layout"
+        ],
+        "docId": 214,
+        "ucsf_document_id": "ttwl0228",
+        "ucsf_document_page_no": "4",
+        "answers": [
+          "Exxonmobil"
+        ],
+        "data_split": "val"
+      },
+      "target": [
+        "Exxonmobil"
+      ],
+      "arguments": [
+        "Which company name is mentioned at the bottom?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0.0,
+          "do_sample": false,
+          "top_p": null,
+          "num_beams": 1
+        },
+        9,
+        "docvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "ExxonMobil"
+        ]
+      ],
+      "filtered_resps": [
+        "ExxonMobil"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "anls": 1.0
+    },
+    {
+      "doc_id": 10,
+      "doc": {
+        "questionId": "300",
+        "question": "What is the index of share of the 21-25 segment?",
+        "question_types": [
+          "table/list"
+        ],
+        "docId": 258,
+        "ucsf_document_id": "rzbj0037",
+        "ucsf_document_page_no": "7",
+        "answers": [
+          "31",
+          "( 31)"
+        ],
+        "data_split": "val"
+      },
+      "target": [
+        "31",
+        "( 31)"
+      ],
+      "arguments": [
+        "What is the index of share of the 21-25 segment?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0.0,
+          "do_sample": false,
+          "top_p": null,
+          "num_beams": 1
+        },
+        10,
+        "docvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "31"
+        ]
+      ],
+      "filtered_resps": [
+        "31"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "anls": 1.0
+    },
+    {
+      "doc_id": 11,
+      "doc": {
+        "questionId": "345",
+        "question": "what is the no of cut tobacco?",
+        "question_types": [
+          "form"
+        ],
+        "docId": 284,
+        "ucsf_document_id": "lycj0037",
+        "ucsf_document_page_no": "6",
+        "answers": [
+          "MT-778"
+        ],
+        "data_split": "val"
+      },
+      "target": [
+        "MT-778"
+      ],
+      "arguments": [
+        "what is the no of cut tobacco?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0.0,
+          "do_sample": false,
+          "top_p": null,
+          "num_beams": 1
+        },
+        11,
+        "docvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "MT-778"
+        ]
+      ],
+      "filtered_resps": [
+        "MT-778"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "anls": 1.0
+    },
+    {
+      "doc_id": 12,
+      "doc": {
+        "questionId": "4959",
+        "question": "Who is the supplier?",
+        "question_types": [
+          "form",
+          "layout"
+        ],
+        "docId": 2010,
+        "ucsf_document_id": "hljn0226",
+        "ucsf_document_page_no": "2",
+        "answers": [
+          "BURKE",
+          "Burke"
+        ],
+        "data_split": "val"
+      },
+      "target": [
+        "BURKE",
+        "Burke"
+      ],
+      "arguments": [
+        "Who is the supplier?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0.0,
+          "do_sample": false,
+          "top_p": null,
+          "num_beams": 1
+        },
+        12,
+        "docvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "BURKE"
+        ]
+      ],
+      "filtered_resps": [
+        "BURKE"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "anls": 1.0
+    },
+    {
+      "doc_id": 13,
+      "doc": {
+        "questionId": "383",
+        "question": "Which nitrosamine is formed during the curing and smoking of tobacco?",
+        "question_types": [
+          "free_text"
+        ],
+        "docId": 295,
+        "ucsf_document_id": "phxj0037",
+        "ucsf_document_page_no": "1",
+        "answers": [
+          "NNK",
+          "4-(methylnitrosoamino)-1-(3-pyridyl)-1-butanone",
+          "NNK or 4-(methylnitrosoamino)-1-(3-pyridyl)-1-butanone"
+        ],
+        "data_split": "val"
+      },
+      "target": [
+        "NNK",
+        "4-(methylnitrosoamino)-1-(3-pyridyl)-1-butanone",
+        "NNK or 4-(methylnitrosoamino)-1-(3-pyridyl)-1-butanone"
+      ],
+      "arguments": [
+        "Which nitrosamine is formed during the curing and smoking of tobacco?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0.0,
+          "do_sample": false,
+          "top_p": null,
+          "num_beams": 1
+        },
+        13,
+        "docvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "NNK"
+        ]
+      ],
+      "filtered_resps": [
+        "NNK"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "anls": 1.0
+    },
+    {
+      "doc_id": 14,
+      "doc": {
+        "questionId": "16789",
+        "question": "what is the printed date at the bottom right hand side of the document?",
+        "question_types": [
+          "others"
+        ],
+        "docId": 5302,
+        "ucsf_document_id": "khbw0217",
+        "ucsf_document_page_no": "2",
+        "answers": [
+          "11/8/2001"
+        ],
+        "data_split": "val"
+      },
+      "target": [
+        "11/8/2001"
+      ],
+      "arguments": [
+        "what is the printed date at the bottom right hand side of the document?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0.0,
+          "do_sample": false,
+          "top_p": null,
+          "num_beams": 1
+        },
+        14,
+        "docvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "11/8/2001"
+        ]
+      ],
+      "filtered_resps": [
+        "11/8/2001"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "anls": 1.0
+    },
+    {
+      "doc_id": 15,
+      "doc": {
+        "questionId": "57790",
+        "question": "How many executive directors does the company have?",
+        "question_types": [
+          "table/list"
+        ],
+        "docId": 4837,
+        "ucsf_document_id": "tnbx0223",
+        "ucsf_document_page_no": "12",
+        "answers": [
+          "4"
+        ],
+        "data_split": "val"
+      },
+      "target": [
+        "4"
+      ],
+      "arguments": [
+        "How many executive directors does the company have?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0.0,
+          "do_sample": false,
+          "top_p": null,
+          "num_beams": 1
+        },
+        15,
+        "docvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "4"
+        ]
+      ],
+      "filtered_resps": [
+        "4"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "anls": 1.0
+    }
+  ]
+}

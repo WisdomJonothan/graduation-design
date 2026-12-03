@@ -1,0 +1,161 @@
+{
+  "BF16": {
+    "score": 70.625,
+    "positive_scores": 25,
+    "first_token_matches": 32,
+    "ended_eos": 32,
+    "at_cap": 0,
+    "median_length": 4.0
+  },
+  "A4": {
+    "score": 0.0,
+    "positive_scores": 0,
+    "first_token_matches": 0,
+    "ended_eos": 0,
+    "at_cap": 32,
+    "median_length": 32.0
+  },
+  "A6": {
+    "score": 0.0,
+    "positive_scores": 0,
+    "first_token_matches": 0,
+    "ended_eos": 0,
+    "at_cap": 32,
+    "median_length": 32.0
+  },
+  "A8": {
+    "score": 0.0,
+    "positive_scores": 0,
+    "first_token_matches": 0,
+    "ended_eos": 2,
+    "at_cap": 31,
+    "median_length": 32.0
+  },
+  "noact": {
+    "score": 9.375,
+    "positive_scores": 3,
+    "first_token_matches": 20,
+    "ended_eos": 6,
+    "at_cap": 26,
+    "median_length": 32.0
+  },
+  "A6 matched": {
+    "score": 38.125,
+    "positive_scores": 13,
+    "first_token_matches": 25,
+    "ended_eos": 27,
+    "at_cap": 5,
+    "median_length": 5.0
+  },
+  "A8 matched": {
+    "score": 47.1875,
+    "positive_scores": 17,
+    "first_token_matches": 26,
+    "ended_eos": 25,
+    "at_cap": 7,
+    "median_length": 5.0
+  },
+  "A4 with A6 calibration": {
+    "score": 0.0,
+    "positive_scores": 0,
+    "first_token_matches": 0,
+    "ended_eos": 0,
+    "at_cap": 32,
+    "median_length": 32.0
+  },
+  "A4 with A8 calibration": {
+    "score": 0.0,
+    "positive_scores": 0,
+    "first_token_matches": 0,
+    "ended_eos": 0,
+    "at_cap": 32,
+    "median_length": 32.0
+  },
+  "9 A4 layers": {
+    "score": 8.125,
+    "positive_scores": 3,
+    "first_token_matches": 18,
+    "ended_eos": 4,
+    "at_cap": 28,
+    "median_length": 32.0,
+    "a4_layers": [
+      2,
+      24,
+      27,
+      28,
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "mean_linear_activation_bits": 5.5
+  },
+  "18 A4 layers": {
+    "score": 0.0,
+    "positive_scores": 0,
+    "first_token_matches": 13,
+    "ended_eos": 0,
+    "at_cap": 32,
+    "median_length": 32.0,
+    "a4_layers": [
+      2,
+      3,
+      4,
+      6,
+      13,
+      18,
+      19,
+      24,
+      25,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "mean_linear_activation_bits": 5.0
+  },
+  "27 A4 layers": {
+    "score": 0.0,
+    "positive_scores": 0,
+    "first_token_matches": 1,
+    "ended_eos": 0,
+    "at_cap": 32,
+    "median_length": 32.0,
+    "a4_layers": [
+      0,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      11,
+      13,
+      14,
+      16,
+      17,
+      18,
+      19,
+      21,
+      23,
+      24,
+      25,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "mean_linear_activation_bits": 4.5
+  }
+}

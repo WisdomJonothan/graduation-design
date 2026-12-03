@@ -1,0 +1,25 @@
+{"label": "w4a16", "gpu": 2, "cap_mib": 8500, "free_before_mib": 13561, "shared": true, "time": "2026-12-03 08:31:11", "native_bridge_reference_peak_allocated_mib": 9608.08837890625}
+{"label": "contiguous64", "gpu": 2, "cap_mib": 12800, "free_before_mib": 24240, "shared": false, "time": "2026-12-03 08:56:48"}
+{"label": "ordering", "gpu": 2, "cap_mib": 12800, "free_before_mib": 22991, "shared": false, "time": "2026-12-03 09:45:28"}
+{"label": "modal64", "gpu": 2, "cap_mib": 12800, "free_before_mib": 22991, "shared": false, "time": "2026-12-03 09:49:01"}
+{
+  "scope": "Exploratory matched group64 RTN controls on the existing 128 development images",
+  "n": 128,
+  "images": 128,
+  "scores": {
+    "w4a16": 0.0,
+    "contiguous64": 0.0,
+    "modal64": 0.0
+  },
+  "modal_minus_contiguous": {
+    "gain_pp": 0.0,
+    "wins": 0,
+    "losses": 0,
+    "image_bootstrap_95ci_pp": [
+      0.0,
+      0.0
+    ]
+  },
+  "cmc_bytes_each": 0,
+  "A4_dynamic_scales_each": 13104
+}

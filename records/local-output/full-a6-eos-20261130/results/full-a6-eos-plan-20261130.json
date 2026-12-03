@@ -1,0 +1,38 @@
+{
+  "scope": "Complete TextVQA validation5000 per condition; shared previously used examples included",
+  "conditions": [
+    {
+      "eos_bias": 0
+    },
+    {
+      "eos_bias": 2,
+      "start_after_first_token": true
+    }
+  ],
+  "model": "Qwen2.5-VL-3B-Instruct",
+  "checkpoint": "existing author-code W4A6 scales and matching rank0.2 CMC",
+  "max_new_tokens": 128,
+  "seed": 2,
+  "data_parts": [
+    [
+      0,
+      2499
+    ],
+    [
+      2500,
+      4999
+    ]
+  ],
+  "output_folders": [
+    "results/full-a6-eos-0-part0-20261130",
+    "results/full-a6-eos-0-part1-20261130",
+    "results/full-a6-eos-2-part0-20261130",
+    "results/full-a6-eos-2-part1-20261130"
+  ],
+  "script_sha256": {
+    "eval_full_a6_eos.py": "ea249907b63ac9032e0939eca56881f9861fb7c2141a3b8d66b81530f2090f2f",
+    "run_full_a6_eos.sh": "9a3d122fe51ed7959a017cbbefbf89e685c20043ceec5dc888e8c5ccd044ec73",
+    "run_full_a6_eos_all.sh": "3b399260b64e383af6abfa6382f2ba35221d1e96cc7e425c28c1db2cc07fd2af",
+    "audit_full_a6_eos.py": "265bef4ad585caafea053c01a5cb73758b9f792cc13043ce29149d103ac68a87"
+  }
+}

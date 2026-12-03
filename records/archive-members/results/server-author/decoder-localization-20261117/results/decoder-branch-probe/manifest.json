@@ -1,0 +1,59 @@
+{
+  "samples": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "task": "TextVQA validation prefill only",
+  "layer_indices": [
+    2,
+    3,
+    4
+  ],
+  "variants": [
+    "BF16 native FA2",
+    "BF16 decoder-only SDPA override, vision unchanged FA2",
+    "A8cal full W4A4 decoder SDPA"
+  ],
+  "hook_points": [
+    "block input",
+    "attention branch output",
+    "after attention residual",
+    "MLP branch output",
+    "block output"
+  ],
+  "validation": [
+    "all 48 reports finite",
+    "input token and pixel hashes match previous BF16 formal-task prefill",
+    "BF16 addition of saved branches exactly reproduces residual states"
+  ],
+  "clean_replay": "index3 complete sequence, original SDPA kwargs including masks and position embeddings, no cache; MLP still sees quantized attention residual",
+  "source_sha256": {
+    "diagnose_decoder_branches.py": "027785c0f1649b0682e19bd0f72957f1a913325e526e7cdfceab44ee30df23a3",
+    "diagnose_clean_block3.py": "7d43b1abc7719c4bf719e21a26ae6134e6ad4d7705f0e31c205182025bf03918",
+    "summarize_decoder_branches.py": "5c1278f4062aa86b153cc327b04e8dcebc293bfe4a97c1ba3f99f0bcf8254b82",
+    "author/masquant/models/modeling_qwen2_5_vl.py": "fde9dd8049efb0750ba1d30a694c035e9f3f2e4a38d2c58975913cb31410c37e",
+    "author/masquant/models/int_qwen_vl_layer.py": "6165cdac03b60dac6b99ec2ba5caab39b19a2b412326d40992d919729b5e3e96",
+    "diagnose_oproj_cross.py": "9cfabe80d130f4eb831f8b063e9124965122b4becbb84c907e55d95edd45e469",
+    "run_oproj_cross.sh": "cd4a58d9ea0caf58ff379796ebfc0998c89b5dcda74da248e3125a9c98544b93",
+    "run_clean_block3.sh": "a41f219a9c653c545e4019e5026863ea6027a625c936b1dcf6fea7bc5eca6754",
+    "run_decoder_branches.sh": "4140d6ffce367f1f727b4f66445f48c3f5d7d5281cb26378641a59953398901a"
+  },
+  "additional_experiment": "index3 o_proj 2x2 reference/quantized input and reference/quantized operator; full-sequence replay on identical BF16-SDPA block input, masks and RoPE.",
+  "subagent_review": "Projection-upstream distortion dominates in tested block/input conditions; cannot identify Q,K,V individually or linearly apportion RMSE.",
+  "next_not_started": "reference Q/K with quantized V versus quantized Q/K with reference V, fixed SDPA and float o_proj.",
+  "local_sync_note": "Full sequence block-input and o_proj reference tensors remain on server; reports, compact raw last-token data, logs and scripts synced locally."
+}

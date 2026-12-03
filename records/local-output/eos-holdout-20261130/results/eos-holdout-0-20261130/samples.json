@@ -1,0 +1,2451 @@
+{
+  "textvqa_val": [
+    {
+      "doc_id": 0,
+      "doc": {
+        "question_id": 34618,
+        "question": "what brand is the bottle with red label?",
+        "question_tokens": [
+          "what",
+          "brand",
+          "is",
+          "the",
+          "bottle",
+          "with",
+          "red",
+          "label"
+        ],
+        "flickr_original_url": "https://c1.staticflickr.com/3/2641/3822926536_bfa97cacd2_o.jpg",
+        "flickr_300k_url": "https://c3.staticflickr.com/3/2641/3822926536_119b823e62_z.jpg?zz=1",
+        "answers": [
+          "red label",
+          "johnnie walker",
+          "jonnie walker",
+          "black label",
+          "red label",
+          "johnny walker",
+          "answering does not require reading text in image",
+          "red label",
+          "johnnie walker",
+          "jonnie walker"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "Retes",
+          "JIMBEA",
+          "BEAM",
+          "UCHET"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What brand is the bottle with red label?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        0,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Jim beam. Jim beam. Jim beam. Jim beam. Jim beam. Jim beam. Jim beam. Jim beam. Jim beam. 21. "
+        ]
+      ],
+      "filtered_resps": [
+        "Jim beam. Jim beam. Jim beam. Jim beam. Jim beam. Jim beam. Jim beam. Jim beam. Jim beam. 21. "
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 34618,
+        "answer": "jim beam jim beam jim beam jim beam jim beam jim beam jim beam jim beam jim beam 21"
+      }
+    },
+    {
+      "doc_id": 1,
+      "doc": {
+        "question_id": 34619,
+        "question": "how many percent is shown on the poster?",
+        "question_tokens": [
+          "how",
+          "many",
+          "percent",
+          "is",
+          "shown",
+          "on",
+          "the",
+          "poster"
+        ],
+        "flickr_original_url": "https://farm3.staticflickr.com/8466/8082398402_eeef546809_o.jpg",
+        "flickr_300k_url": "https://c4.staticflickr.com/9/8466/8082398402_3f79036206_z.jpg",
+        "answers": [
+          "5 and 10",
+          "0",
+          "0%",
+          "0",
+          "5% and 10%",
+          "0",
+          "0",
+          "0",
+          "10",
+          "0"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "$E080",
+          "9E96T9E-LIE",
+          "%",
+          "%",
+          "H",
+          "00",
+          "&u!",
+          "+",
+          "NA",
+          "810%",
+          "10",
+          "BOX",
+          "17",
+          "TICILMeSTER",
+          "00F",
+          "0A+9",
+          "JF",
+          "TH",
+          "201281",
+          "ISTORASZ"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "How many percent is shown on the poster?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        1,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "10%"
+        ]
+      ],
+      "filtered_resps": [
+        "10%"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 34619,
+        "answer": "10%"
+      }
+    },
+    {
+      "doc_id": 2,
+      "doc": {
+        "question_id": 34620,
+        "question": "how many items can you get for $5?",
+        "question_tokens": [
+          "how",
+          "many",
+          "items",
+          "can",
+          "you",
+          "get",
+          "for",
+          "$",
+          "5"
+        ],
+        "flickr_original_url": "https://c8.staticflickr.com/9/8665/15979924529_cd8df2644c_o.jpg",
+        "flickr_300k_url": "https://c7.staticflickr.com/9/8665/15979924529_ed39ce93b7_z.jpg",
+        "answers": [
+          "3",
+          "3",
+          "3",
+          "3",
+          "3 for $5",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "2.39",
+          "$2.45",
+          "2.39",
+          "2.39",
+          "39",
+          "$2.45",
+          "$2",
+          "$2.30",
+          "3/$5",
+          "3/$5",
+          "3/$5",
+          "3/$5",
+          "3",
+          "Ketf",
+          "Eeff",
+          "EA",
+          "Feff",
+          "BeFF",
+          "TIE",
+          "DYE",
+          "CAMOUFLAGE",
+          "AGE",
+          "PINK",
+          "CAMOUFLAGE",
+          "BLUE",
+          "AKERT",
+          "MRUTY",
+          "3,29",
+          "$3.29",
+          "$3.29",
+          "3.29",
+          "$297",
+          "$297",
+          "$297",
+          "$297",
+          "Boder",
+          "MokorSuprtime",
+          "Rociler",
+          "Pillsbur",
+          "Pillsbury",
+          "Pillsbury",
+          "Supr"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "How many items can you get for $5?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        2,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "239.00 2.80.00.00.00.00.00.00.00"
+        ]
+      ],
+      "filtered_resps": [
+        "239.00 2.80.00.00.00.00.00.00.00"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 34620,
+        "answer": "239.00 2.80.00.00.00.00.00.00.00"
+      }
+    },
+    {
+      "doc_id": 3,
+      "doc": {
+        "question_id": 34621,
+        "question": "how man price tags are on the bottom shelf?",
+        "question_tokens": [
+          "how",
+          "man",
+          "price",
+          "tags",
+          "are",
+          "on",
+          "the",
+          "bottom",
+          "shelf"
+        ],
+        "flickr_original_url": "https://c8.staticflickr.com/9/8665/15979924529_cd8df2644c_o.jpg",
+        "flickr_300k_url": "https://c7.staticflickr.com/9/8665/15979924529_ed39ce93b7_z.jpg",
+        "answers": [
+          "answering does not require reading text in image",
+          "4",
+          "4",
+          "4",
+          "answering does not require reading text in image",
+          "answering does not require reading text in image",
+          "answering does not require reading text in image",
+          "answering does not require reading text in image",
+          "4",
+          "4"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "2.39",
+          "$2.45",
+          "2.39",
+          "2.39",
+          "39",
+          "$2.45",
+          "$2",
+          "$2.30",
+          "3/$5",
+          "3/$5",
+          "3/$5",
+          "3/$5",
+          "3",
+          "Ketf",
+          "Eeff",
+          "EA",
+          "Feff",
+          "BeFF",
+          "TIE",
+          "DYE",
+          "CAMOUFLAGE",
+          "AGE",
+          "PINK",
+          "CAMOUFLAGE",
+          "BLUE",
+          "AKERT",
+          "MRUTY",
+          "3,29",
+          "$3.29",
+          "$3.29",
+          "3.29",
+          "$297",
+          "$297",
+          "$297",
+          "$297",
+          "Boder",
+          "MokorSuprtime",
+          "Rociler",
+          "Pillsbur",
+          "Pillsbury",
+          "Pillsbury",
+          "Supr"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "How man price tags are on the bottom shelf?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        3,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "12.0 12.0 12.0 12.0 12.0 12.0 12"
+        ]
+      ],
+      "filtered_resps": [
+        "12.0 12.0 12.0 12.0 12.0 12.0 12"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 34621,
+        "answer": "12.0 12.0 12.0 12.0 12.0 12.0 12"
+      }
+    },
+    {
+      "doc_id": 4,
+      "doc": {
+        "question_id": 34622,
+        "question": "what is one of the brands being advertised?",
+        "question_tokens": [
+          "what",
+          "is",
+          "one",
+          "of",
+          "the",
+          "brands",
+          "being",
+          "advertised"
+        ],
+        "flickr_original_url": "https://farm2.staticflickr.com/5554/14697343743_b1289970bb_o.jpg",
+        "flickr_300k_url": "https://c2.staticflickr.com/6/5554/14697343743_27aa8e37ff_z.jpg",
+        "answers": [
+          "yamaha",
+          "yamaha",
+          "yamaha",
+          "yamaha",
+          "yahama",
+          "yamaha",
+          "yamaha",
+          "yamaha",
+          "yamaha",
+          "peugeot"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "CASNS",
+          "S,",
+          "PRITES",
+          "YAMAHA",
+          "T:ME",
+          "RABIOR",
+          "YKH",
+          "A*",
+          "RI#*",
+          "ART4X2",
+          "NNE820800",
+          "8",
+          "#.8",
+          "PEUGEOT",
+          "Dome",
+          "LUER",
+          "$#",
+          "2",
+          "**6**",
+          "2008",
+          "gametower",
+          "IrS"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is one of the brands being advertised?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        4,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "YAMAHA 2008 PEUGEOT-1367549 1 2008 1 201"
+        ]
+      ],
+      "filtered_resps": [
+        "YAMAHA 2008 PEUGEOT-1367549 1 2008 1 201"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 34622,
+        "answer": "yamaha 2008 peugeot 1367549 1 2008 1 201"
+      }
+    },
+    {
+      "doc_id": 5,
+      "doc": {
+        "question_id": 34623,
+        "question": "what year was this taken?",
+        "question_tokens": [
+          "what",
+          "year",
+          "was",
+          "this",
+          "taken"
+        ],
+        "flickr_original_url": "https://c2.staticflickr.com/8/7064/6878069365_264dce9ddd_o.jpg",
+        "flickr_300k_url": "https://c3.staticflickr.com/8/7064/6878069365_81f2ede6ae_z.jpg",
+        "answers": [
+          "2012",
+          "2012",
+          "2012",
+          "2012",
+          "2012",
+          "2012",
+          "2012",
+          "2012",
+          "2012",
+          "2012"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "yip",
+          "AE",
+          "Mht",
+          "juerYU",
+          "MhnN",
+          "02/14/2012"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What year was this taken?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        5,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "02/14/2012 02/14/2012 02/14/2014"
+        ]
+      ],
+      "filtered_resps": [
+        "02/14/2012 02/14/2012 02/14/2014"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 34623,
+        "answer": "02 14 2012 02 14 2012 02 14 2014"
+      }
+    },
+    {
+      "doc_id": 6,
+      "doc": {
+        "question_id": 34624,
+        "question": "what kind of comupter is this?",
+        "question_tokens": [
+          "what",
+          "kind",
+          "of",
+          "comupter",
+          "is",
+          "this"
+        ],
+        "flickr_original_url": "https://c7.staticflickr.com/4/3281/2960629374_ecca0e46ce_o.jpg",
+        "flickr_300k_url": "https://c8.staticflickr.com/4/3281/2960629374_0675676706_z.jpg",
+        "answers": [
+          "macbook",
+          "macbook",
+          "macbook",
+          "macbook",
+          "macbook",
+          "macbook",
+          "macbook",
+          "macbook",
+          "macbook",
+          "macbook'"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "Select",
+          "0o-Back",
+          "Contique",
+          "MacBook"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What kind of comupter is this?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        6,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "MacBook (2017) 2017,2018,2019,2020,202"
+        ]
+      ],
+      "filtered_resps": [
+        "MacBook (2017) 2017,2018,2019,2020,202"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 34624,
+        "answer": "macbook 2017 2017201820192020202"
+      }
+    },
+    {
+      "doc_id": 7,
+      "doc": {
+        "question_id": 34625,
+        "question": "what does the screen say to do?",
+        "question_tokens": [
+          "what",
+          "does",
+          "the",
+          "screen",
+          "say",
+          "to",
+          "do"
+        ],
+        "flickr_original_url": "https://c7.staticflickr.com/4/3281/2960629374_ecca0e46ce_o.jpg",
+        "flickr_300k_url": "https://c8.staticflickr.com/4/3281/2960629374_0675676706_z.jpg",
+        "answers": [
+          "select",
+          "select your",
+          "continue",
+          "answering does not require reading text in image",
+          "continue",
+          "select",
+          "continue",
+          "select something",
+          "select your keyboard",
+          "select your keybound"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "Select",
+          "0o-Back",
+          "Contique",
+          "MacBook"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What does the screen say to do?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        7,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "The screen is showing \"Canadian English\" and \"Continue\" button, which suggests that the user may be in the middle of typing in their own text. "
+        ]
+      ],
+      "filtered_resps": [
+        "The screen is showing \"Canadian English\" and \"Continue\" button, which suggests that the user may be in the middle of typing in their own text. "
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 34625,
+        "answer": "screen is showing canadian english and continue button which suggests that user may be in middle of typing in their own text"
+      }
+    },
+    {
+      "doc_id": 8,
+      "doc": {
+        "question_id": 34626,
+        "question": "what is written at the top of the yellow sticker on the fridge?",
+        "question_tokens": [
+          "what",
+          "is",
+          "written",
+          "at",
+          "the",
+          "top",
+          "of",
+          "the",
+          "yellow",
+          "sticker",
+          "on",
+          "the",
+          "fridge"
+        ],
+        "flickr_original_url": "https://farm6.staticflickr.com/4080/4929844257_88388df21d_o.jpg",
+        "flickr_300k_url": "https://c6.staticflickr.com/5/4080/4929844257_1f991ed668_z.jpg",
+        "answers": [
+          "warning",
+          "warning",
+          "warning do not unplug",
+          "warning",
+          "warning",
+          "smoking",
+          "warning",
+          "warning",
+          "warning",
+          "warning"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "WARNING",
+          "SONOFPLIG",
+          "!WAT",
+          "2WATE"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is written at the top of the yellow sticker on the fridge?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        8,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "The text on the image is \"WARNING\" and \"HANDLE WITH CARE\" which is not clear.  The text is in a non-english language. "
+        ]
+      ],
+      "filtered_resps": [
+        "The text on the image is \"WARNING\" and \"HANDLE WITH CARE\" which is not clear.  The text is in a non-english language. "
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 34626,
+        "answer": "text on image is warning and handle with care which is not clear text is in non english language"
+      }
+    },
+    {
+      "doc_id": 9,
+      "doc": {
+        "question_id": 34627,
+        "question": "what is the year on the calender?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "year",
+          "on",
+          "the",
+          "calender"
+        ],
+        "flickr_original_url": "https://farm6.staticflickr.com/4080/4929844257_88388df21d_o.jpg",
+        "flickr_300k_url": "https://c6.staticflickr.com/5/4080/4929844257_1f991ed668_z.jpg",
+        "answers": [
+          "2010",
+          "2010",
+          "2010",
+          "2010",
+          "2010",
+          "2010",
+          "2010",
+          "2010",
+          "unanswerable",
+          "2010"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "WARNING",
+          "SONOFPLIG",
+          "!WAT",
+          "2WATE"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the year on the calender?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        9,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "2013.01.01 2014.01.28 2014.01.29"
+        ]
+      ],
+      "filtered_resps": [
+        "2013.01.01 2014.01.28 2014.01.29"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 34627,
+        "answer": "2013.01.01 2014.01.28 2014.01.29"
+      }
+    },
+    {
+      "doc_id": 10,
+      "doc": {
+        "question_id": 34628,
+        "question": "what is the name of the runner on the left?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "name",
+          "of",
+          "the",
+          "runner",
+          "on",
+          "the",
+          "left"
+        ],
+        "flickr_original_url": "https://c5.staticflickr.com/8/7371/16364621630_370dbf0bd7_o.jpg",
+        "flickr_300k_url": "https://c5.staticflickr.com/8/7371/16364621630_71683f22fd_z.jpg",
+        "answers": [
+          "willis",
+          "willis",
+          "willis",
+          "willis",
+          "willis",
+          "willis",
+          "willis",
+          "willis",
+          "willis",
+          "willis"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "nrlen",
+          "HILLROSEGAMES",
+          "Nrlen",
+          "HILLPOSEGUM",
+          "WILLIS",
+          "CENTROWITZ",
+          "NYn",
+          "HILLROSE",
+          "GAMES"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the name of the runner on the left?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        10,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "MILLROSE GAMES 2014 MILLROSE GAMES 2014 MILLROSE GAMES 201"
+        ]
+      ],
+      "filtered_resps": [
+        "MILLROSE GAMES 2014 MILLROSE GAMES 2014 MILLROSE GAMES 201"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 34628,
+        "answer": "millrose games 2014 millrose games 2014 millrose games 201"
+      }
+    },
+    {
+      "doc_id": 11,
+      "doc": {
+        "question_id": 34629,
+        "question": "what event is this from?",
+        "question_tokens": [
+          "what",
+          "event",
+          "is",
+          "this",
+          "from"
+        ],
+        "flickr_original_url": "https://c5.staticflickr.com/8/7371/16364621630_370dbf0bd7_o.jpg",
+        "flickr_300k_url": "https://c5.staticflickr.com/8/7371/16364621630_71683f22fd_z.jpg",
+        "answers": [
+          "millrose games",
+          "hillrose games",
+          "millrose games",
+          "hillrose games",
+          "millrose games",
+          "millrose games",
+          "millrose games",
+          "millrose games",
+          "millrose games",
+          "millrose games"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "nrlen",
+          "HILLROSEGAMES",
+          "Nrlen",
+          "HILLPOSEGUM",
+          "WILLIS",
+          "CENTROWITZ",
+          "NYn",
+          "HILLROSE",
+          "GAMES"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What event is this from?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        11,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Millrose Games. 10,000. 25th. 25th. 25th. 25th."
+        ]
+      ],
+      "filtered_resps": [
+        "Millrose Games. 10,000. 25th. 25th. 25th. 25th."
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 34629,
+        "answer": "millrose games 10000 25th 25th 25th 25th"
+      }
+    },
+    {
+      "doc_id": 12,
+      "doc": {
+        "question_id": 34630,
+        "question": "who beamed at him?",
+        "question_tokens": [
+          "who",
+          "beamed",
+          "at",
+          "him"
+        ],
+        "flickr_original_url": "https://c8.staticflickr.com/6/5751/21069789141_876c38328b_o.jpg",
+        "flickr_300k_url": "https://c4.staticflickr.com/6/5751/21069789141_5c303563c9_z.jpg",
+        "answers": [
+          "dumbledore",
+          "dumbledore",
+          "dumbledore",
+          "dumbledore",
+          "dumbledore",
+          "dumbledore",
+          "dumbledore",
+          "dumbledore",
+          "look& storng dumbledore",
+          "dumbledore"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "Harry",
+          "Potte",
+          "KING'S",
+          "CROSS",
+          "\"Tell",
+          "me",
+          "one",
+          "last",
+          "thing,\"",
+          "said",
+          "Harry.",
+          "\"Is",
+          "this",
+          "real?",
+          "Or",
+          "has",
+          "this",
+          "been",
+          "happening",
+          "inside",
+          "my",
+          "head?\"",
+          "Dumbledore",
+          "beamed",
+          "at",
+          "him,",
+          "and",
+          "his",
+          "voice",
+          "sounded",
+          "loud",
+          "and",
+          "strong",
+          "in",
+          "Harry's",
+          "ears",
+          "even",
+          "though",
+          "the",
+          "bright",
+          "mist",
+          "was",
+          "descending",
+          "again,",
+          "obscuring",
+          "his",
+          "figure.",
+          "\"Of",
+          "course",
+          "it",
+          "is",
+          "happening",
+          "inside",
+          "your",
+          "head,",
+          "Harry,",
+          "but",
+          "why",
+          "on",
+          "earth",
+          "should",
+          "that",
+          "mean",
+          "that",
+          "it",
+          "not",
+          "real?\""
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "Who beamed at him?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        12,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Dumbledore said, \"Tell me one thing, Dumbled, but for the record, but for the record, but for the record, but for the record"
+        ]
+      ],
+      "filtered_resps": [
+        "Dumbledore said, \"Tell me one thing, Dumbled, but for the record, but for the record, but for the record, but for the record"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 34630,
+        "answer": "dumbledore said tell me 1 thing dumbled but for record but for record but for record but for record"
+      }
+    },
+    {
+      "doc_id": 13,
+      "doc": {
+        "question_id": 34631,
+        "question": "what is the name of this chapter?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "name",
+          "of",
+          "this",
+          "chapter"
+        ],
+        "flickr_original_url": "https://c8.staticflickr.com/6/5751/21069789141_876c38328b_o.jpg",
+        "flickr_300k_url": "https://c4.staticflickr.com/6/5751/21069789141_5c303563c9_z.jpg",
+        "answers": [
+          "king 's cross",
+          "king 's cross",
+          "king 's cross",
+          "king 's cross",
+          "king 's cross",
+          "king 's cross",
+          "leo",
+          "king 's cross",
+          "king 's cross",
+          "king 's cross"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "Harry",
+          "Potte",
+          "KING'S",
+          "CROSS",
+          "\"Tell",
+          "me",
+          "one",
+          "last",
+          "thing,\"",
+          "said",
+          "Harry.",
+          "\"Is",
+          "this",
+          "real?",
+          "Or",
+          "has",
+          "this",
+          "been",
+          "happening",
+          "inside",
+          "my",
+          "head?\"",
+          "Dumbledore",
+          "beamed",
+          "at",
+          "him,",
+          "and",
+          "his",
+          "voice",
+          "sounded",
+          "loud",
+          "and",
+          "strong",
+          "in",
+          "Harry's",
+          "ears",
+          "even",
+          "though",
+          "the",
+          "bright",
+          "mist",
+          "was",
+          "descending",
+          "again,",
+          "obscuring",
+          "his",
+          "figure.",
+          "\"Of",
+          "course",
+          "it",
+          "is",
+          "happening",
+          "inside",
+          "your",
+          "head,",
+          "Harry,",
+          "but",
+          "why",
+          "on",
+          "earth",
+          "should",
+          "that",
+          "mean",
+          "that",
+          "it",
+          "not",
+          "real?\""
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the name of this chapter?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        13,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "\"King's Cross\" - Harry Potter and the Gobbelieve, the book that this chapter is from. The book is a part of the Harry Potter"
+        ]
+      ],
+      "filtered_resps": [
+        "\"King's Cross\" - Harry Potter and the Gobbelieve, the book that this chapter is from. The book is a part of the Harry Potter"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 34631,
+        "answer": "king 's cross harry potter and gobbelieve book that this chapter is from book is part of harry potter"
+      }
+    },
+    {
+      "doc_id": 14,
+      "doc": {
+        "question_id": 34632,
+        "question": "who is the author of the book?",
+        "question_tokens": [
+          "who",
+          "is",
+          "the",
+          "author",
+          "of",
+          "the",
+          "book"
+        ],
+        "flickr_original_url": "https://farm5.staticflickr.com/4087/5108161570_cb6687a98b_o.jpg",
+        "flickr_300k_url": "https://c2.staticflickr.com/5/4087/5108161570_ba9c2241b3_z.jpg",
+        "answers": [
+          "gioconda belli",
+          "gioconda belli",
+          "gioconda belli",
+          "gioconda belli",
+          "gioconda belli",
+          "gioconda belli",
+          "gioconda belli",
+          "gioconda belli",
+          "gioconda belli",
+          "gioconda belli"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "©",
+          "JORGE",
+          "MEJIA",
+          "PERALTA",
+          "WWW.NETLAPERALTA.COM",
+          "1TESS",
+          "Sf",
+          "DO",
+          "LUAO",
+          "MODDO",
+          "30",
+          "MOAY",
+          "ROAL",
+          "oFeI",
+          "ap",
+          "souq!7",
+          "epua!1",
+          "Lit"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "Who is the author of the book?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        14,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Jorge Mejia Peralta, also known as Jorge Mejia Peralta, is the author of the book."
+        ]
+      ],
+      "filtered_resps": [
+        "Jorge Mejia Peralta, also known as Jorge Mejia Peralta, is the author of the book."
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 34632,
+        "answer": "jorge mejia peralta also known as jorge mejia peralta is author of book"
+      }
+    },
+    {
+      "doc_id": 15,
+      "doc": {
+        "question_id": 34633,
+        "question": "are these bottles of pepsi?",
+        "question_tokens": [
+          "are",
+          "these",
+          "bottles",
+          "of",
+          "pepsi"
+        ],
+        "flickr_original_url": "https://c8.staticflickr.com/4/3836/14311434276_b889445eac_o.jpg",
+        "flickr_300k_url": "https://c3.staticflickr.com/4/3836/14311434276_b57d02136e_z.jpg",
+        "answers": [
+          "yes",
+          "yes",
+          "yes",
+          "yes",
+          "yes",
+          "yes",
+          "yes",
+          "yes",
+          "yes",
+          "yes"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "pepsi",
+          "pepsi",
+          "pepsi"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "Are these bottles of pepsi?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        15,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Yes, the image shows two bottles of Pepsi. 10.10.10.15.15.15.15."
+        ]
+      ],
+      "filtered_resps": [
+        "Yes, the image shows two bottles of Pepsi. 10.10.10.15.15.15.15."
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 34633,
+        "answer": "yes image shows 2 bottles of pepsi 10.10.10.15.15.15.15"
+      }
+    },
+    {
+      "doc_id": 16,
+      "doc": {
+        "question_id": 34634,
+        "question": "who edited the book?",
+        "question_tokens": [
+          "who",
+          "edited",
+          "the",
+          "book"
+        ],
+        "flickr_original_url": "https://farm6.staticflickr.com/4087/5177042176_b3ec6c6513_o.jpg",
+        "flickr_300k_url": "https://c7.staticflickr.com/5/4087/5177042176_2340a40835_z.jpg",
+        "answers": [
+          "jeff vandermeer & mark roberts",
+          "jeff vandermeer & mark roberts",
+          "jeff vandermeer& mark roberts",
+          "jeff vandermeer & mark roberts",
+          "jeff vandermeer & mark roberts",
+          "jeff vandermeer & mark roberts",
+          "jeff vandermeer & mark roberts",
+          "jeff vandermeer & mark roberts",
+          "jeff vandermeer & mark roberts",
+          "jeff vandermeer & mark roberts"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "Thackery",
+          "Pocket",
+          "Eccentric",
+          "Guide",
+          "&",
+          "to",
+          "Discredited",
+          "Discases",
+          "COMPLETE",
+          "AA",
+          "by",
+          "MARK",
+          "ROBERTS",
+          "include:",
+          "JEFF",
+          "VANDERMEER",
+          "Edited",
+          "&",
+          "Contributing",
+          "KAGE",
+          "authors",
+          "BAKER",
+          "CORY",
+          "DOCTOROW",
+          "BISHOP",
+          "NEIL",
+          "MICHAEL",
+          "MIEVILLE",
+          "MOORCOCK",
+          "MOORE",
+          "others",
+          "CHINA",
+          "GAIMAN",
+          "ALAN",
+          "many",
+          "and"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "Who edited the book?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        16,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Mark Roberts "
+        ]
+      ],
+      "filtered_resps": [
+        "Mark Roberts "
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 34634,
+        "answer": "mark roberts"
+      }
+    },
+    {
+      "doc_id": 17,
+      "doc": {
+        "question_id": 34635,
+        "question": "what time is it?",
+        "question_tokens": [
+          "what",
+          "time",
+          "is",
+          "it"
+        ],
+        "flickr_original_url": "https://farm1.staticflickr.com/5574/14950307148_48ccfa5510_o.jpg",
+        "flickr_300k_url": "https://c2.staticflickr.com/6/5574/14950307148_ff60c9bfe5_z.jpg",
+        "answers": [
+          "13:50",
+          "13:57",
+          "13:57",
+          "13:57",
+          "13:57",
+          "mathematic",
+          "5713",
+          "wifi",
+          "13:57",
+          "13:57"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "mention",
+          "Dy",
+          "New",
+          "emeblarz",
+          "@aden_",
+          "76",
+          "saying",
+          "but",
+          "yes.",
+          "started",
+          "mantlan"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What time is it?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        17,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "I'm not sure. I don't know. 24/7. I don't know. 24/7. 24/7"
+        ]
+      ],
+      "filtered_resps": [
+        "I'm not sure. I don't know. 24/7. I don't know. 24/7. 24/7"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 34635,
+        "answer": "i'm not sure i don't know 24 7 i don't know 24 7 24 7"
+      }
+    },
+    {
+      "doc_id": 18,
+      "doc": {
+        "question_id": 34636,
+        "question": "what is the screen name being displayed?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "screen",
+          "name",
+          "being",
+          "displayed"
+        ],
+        "flickr_original_url": "https://farm1.staticflickr.com/5574/14950307148_48ccfa5510_o.jpg",
+        "flickr_300k_url": "https://c2.staticflickr.com/6/5574/14950307148_ff60c9bfe5_z.jpg",
+        "answers": [
+          "aden 76",
+          "mediaczar",
+          "aden 76",
+          "unanswerable",
+          "mediaczar",
+          "yes",
+          "aden 76",
+          "aden 76",
+          "mediaczar",
+          "mediaczar"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "mention",
+          "Dy",
+          "New",
+          "emeblarz",
+          "@aden_",
+          "76",
+          "saying",
+          "but",
+          "yes.",
+          "started",
+          "mantlan"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the screen name being displayed?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        18,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "mediaczarzmediaczarzmediaczarzmediaczarzmediaczarzmediaczarzmediaczarzmediaczarz"
+        ]
+      ],
+      "filtered_resps": [
+        "mediaczarzmediaczarzmediaczarzmediaczarzmediaczarzmediaczarzmediaczarzmediaczarz"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 34636,
+        "answer": "mediaczarzmediaczarzmediaczarzmediaczarzmediaczarzmediaczarzmediaczarzmediaczarz"
+      }
+    },
+    {
+      "doc_id": 19,
+      "doc": {
+        "question_id": 34637,
+        "question": "what does the picture say the other ride is?",
+        "question_tokens": [
+          "what",
+          "does",
+          "the",
+          "picture",
+          "say",
+          "the",
+          "other",
+          "ride",
+          "is"
+        ],
+        "flickr_original_url": "https://farm4.staticflickr.com/4051/4501484098_35572dba7a_o.jpg",
+        "flickr_300k_url": "https://c3.staticflickr.com/5/4051/4501484098_1282198a30_z.jpg",
+        "answers": [
+          "your mom",
+          "your mom",
+          "your mom",
+          "your mom",
+          "your mom",
+          "your mom",
+          "your mom",
+          "your mom",
+          "your mom",
+          "your mom"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "MY",
+          "YOTHER",
+          "RIDE",
+          "YORMONE",
+          "O"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What does the picture say the other ride is?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        19,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "My other ride is your mom.  My other ride is your mother's.  My other ride is your mother.  My other ride is your mother."
+        ]
+      ],
+      "filtered_resps": [
+        "My other ride is your mom.  My other ride is your mother's.  My other ride is your mother.  My other ride is your mother."
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 34637,
+        "answer": "my other ride is your mom my other ride is your mother 's my other ride is your mother my other ride is your mother"
+      }
+    },
+    {
+      "doc_id": 20,
+      "doc": {
+        "question_id": 34638,
+        "question": "whats the lowest number yard line that you can see?",
+        "question_tokens": [
+          "whats",
+          "the",
+          "lowest",
+          "number",
+          "yard",
+          "line",
+          "that",
+          "you",
+          "can",
+          "see"
+        ],
+        "flickr_original_url": "https://farm7.staticflickr.com/1180/1352125473_1de8ea86e7_o.jpg",
+        "flickr_300k_url": "https://c5.staticflickr.com/2/1180/1352125473_211152a713_z.jpg?zz=1",
+        "answers": [
+          "30",
+          "30",
+          "30",
+          "30",
+          "30",
+          "30",
+          "30",
+          "30",
+          "30",
+          "30"
+        ],
+        "set_name": "val",
+        "ocr_tokens": []
+      },
+      "target": "answer",
+      "arguments": [
+        "Whats the lowest number yard line that you can see?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        20,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "30-60, 40-70, 20-40, 40-50, 60-8"
+        ]
+      ],
+      "filtered_resps": [
+        "30-60, 40-70, 20-40, 40-50, 60-8"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 34638,
+        "answer": "30 60 40 70 20 40 40 50 60 8"
+      }
+    },
+    {
+      "doc_id": 21,
+      "doc": {
+        "question_id": 34639,
+        "question": "what word is handwritten?",
+        "question_tokens": [
+          "what",
+          "word",
+          "is",
+          "handwritten"
+        ],
+        "flickr_original_url": "https://farm7.staticflickr.com/3678/10953143656_58bf09d69c_o.jpg",
+        "flickr_300k_url": "https://c3.staticflickr.com/4/3678/10953143656_618023b7cd_z.jpg",
+        "answers": [
+          "jesus",
+          "jesus",
+          "jesus",
+          "jesus",
+          "jesus",
+          "jesus",
+          "jesus",
+          "jesus",
+          "jesus",
+          "jesus"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "THE",
+          "CLOISTERS",
+          "WETLAND",
+          "WETL",
+          "Where",
+          "does",
+          "the",
+          "water",
+          "come",
+          "from?",
+          "How",
+          "did",
+          "they",
+          "decide",
+          "how",
+          "large",
+          "make",
+          "it?",
+          "JESUS",
+          "Why",
+          "Why",
+          "isi",
+          "shaped",
+          "like",
+          "this?",
+          "What",
+          "Urban",
+          "Stormwater?",
+          "Nehng",
+          "Where",
+          "does",
+          "it",
+          "go?"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What word is handwritten?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        21,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "JESUS. 10 points. 10 points. 10 points. 10 points. 10 points. 10"
+        ]
+      ],
+      "filtered_resps": [
+        "JESUS. 10 points. 10 points. 10 points. 10 points. 10 points. 10"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 34639,
+        "answer": "jesus 10 points 10 points 10 points 10 points 10 points 10"
+      }
+    },
+    {
+      "doc_id": 22,
+      "doc": {
+        "question_id": 34640,
+        "question": "what is the title of the book?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "title",
+          "of",
+          "the",
+          "book"
+        ],
+        "flickr_original_url": "https://farm7.staticflickr.com/3678/10953143656_58bf09d69c_o.jpg",
+        "flickr_300k_url": "https://c3.staticflickr.com/4/3678/10953143656_618023b7cd_z.jpg",
+        "answers": [
+          "clositers wetland",
+          "cloisters wetland",
+          "unanswerable",
+          "unanswerable",
+          "unanswerable",
+          "where does water come from jesus",
+          "where does water come from",
+          "cloisters wetland",
+          "jesus",
+          "cloisters wetland"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "THE",
+          "CLOISTERS",
+          "WETLAND",
+          "WETL",
+          "Where",
+          "does",
+          "the",
+          "water",
+          "come",
+          "from?",
+          "How",
+          "did",
+          "they",
+          "decide",
+          "how",
+          "large",
+          "make",
+          "it?",
+          "JESUS",
+          "Why",
+          "Why",
+          "isi",
+          "shaped",
+          "like",
+          "this?",
+          "What",
+          "Urban",
+          "Stormwater?",
+          "Nehng",
+          "Where",
+          "does",
+          "it",
+          "go?"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the title of the book?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        22,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "The Cloisters Wetland.  Where does the water come from?  Jesus.  What is the title of the book?  The title of the book"
+        ]
+      ],
+      "filtered_resps": [
+        "The Cloisters Wetland.  Where does the water come from?  Jesus.  What is the title of the book?  The title of the book"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 34640,
+        "answer": "cloisters wetland where does water come from jesus what is title of book title of book"
+      }
+    },
+    {
+      "doc_id": 23,
+      "doc": {
+        "question_id": 34641,
+        "question": "what is the number of the runner in the lead right now?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "number",
+          "of",
+          "the",
+          "runner",
+          "in",
+          "the",
+          "lead",
+          "right",
+          "now"
+        ],
+        "flickr_original_url": "https://farm2.staticflickr.com/8390/8673333638_691902b49c_o.jpg",
+        "flickr_300k_url": "https://c1.staticflickr.com/9/8390/8673333638_7e20b0b36f_z.jpg",
+        "answers": [
+          "57859",
+          "57859",
+          "57859",
+          "57859",
+          "57859",
+          "57859",
+          "57859",
+          "57859",
+          "46531",
+          "57859"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "money",
+          "57859",
+          "adida",
+          "6531",
+          "adidas",
+          "mone"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the number of the runner in the lead right now?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        23,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "57859165316246531624653162465316"
+        ]
+      ],
+      "filtered_resps": [
+        "57859165316246531624653162465316"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 34641,
+        "answer": "57859165316246531624653162465316"
+      }
+    },
+    {
+      "doc_id": 24,
+      "doc": {
+        "question_id": 34642,
+        "question": "what is the number on the runner in middle?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "number",
+          "on",
+          "the",
+          "runner",
+          "in",
+          "middle"
+        ],
+        "flickr_original_url": "https://farm2.staticflickr.com/8390/8673333638_691902b49c_o.jpg",
+        "flickr_300k_url": "https://c1.staticflickr.com/9/8390/8673333638_7e20b0b36f_z.jpg",
+        "answers": [
+          "57859",
+          "57859",
+          "57859",
+          "57859",
+          "57859",
+          "57859",
+          "unanswerable",
+          "3",
+          "57859",
+          "46531"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "money",
+          "57859",
+          "adida",
+          "6531",
+          "adidas",
+          "mone"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the number on the runner in middle?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        24,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "57859165310211211211211211211211"
+        ]
+      ],
+      "filtered_resps": [
+        "57859165310211211211211211211211"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 34642,
+        "answer": "57859165310211211211211211211211"
+      }
+    },
+    {
+      "doc_id": 25,
+      "doc": {
+        "question_id": 34643,
+        "question": "was the ruler made in 2002?",
+        "question_tokens": [
+          "was",
+          "the",
+          "ruler",
+          "made",
+          "in",
+          "2002"
+        ],
+        "flickr_original_url": "https://farm5.staticflickr.com/2230/2504556627_df3074cb1b_o.jpg",
+        "flickr_300k_url": "https://c8.staticflickr.com/3/2230/2504556627_c5997c72ca_z.jpg",
+        "answers": [
+          "yes",
+          "yes",
+          "yes",
+          "yes",
+          "yes",
+          "2002",
+          "yes",
+          "yes",
+          "yes",
+          "yes"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "10",
+          "20",
+          "30",
+          "40",
+          "5",
+          "2002",
+          "T282"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "Was the ruler made in 2002?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        25,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "no, it is not. it is a picture of a ring with a scale on it. the scale is for measuring the size of the ring. the ring"
+        ]
+      ],
+      "filtered_resps": [
+        "no, it is not. it is a picture of a ring with a scale on it. the scale is for measuring the size of the ring. the ring"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 34643,
+        "answer": "no it is not it is picture of ring with scale on it scale is for measuring size of ring ring"
+      }
+    },
+    {
+      "doc_id": 26,
+      "doc": {
+        "question_id": 34644,
+        "question": "what is the largest measurement we can see on this ruler?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "largest",
+          "measurement",
+          "we",
+          "can",
+          "see",
+          "on",
+          "this",
+          "ruler"
+        ],
+        "flickr_original_url": "https://farm5.staticflickr.com/2230/2504556627_df3074cb1b_o.jpg",
+        "flickr_300k_url": "https://c8.staticflickr.com/3/2230/2504556627_c5997c72ca_z.jpg",
+        "answers": [
+          "50",
+          "50",
+          "50",
+          "50",
+          "50",
+          "50",
+          "50",
+          "50",
+          "50",
+          "50"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "10",
+          "20",
+          "30",
+          "40",
+          "5",
+          "2002",
+          "T282"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the largest measurement we can see on this ruler?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        26,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "50. 28. 36. 44. 52. 60. 70. 80. "
+        ]
+      ],
+      "filtered_resps": [
+        "50. 28. 36. 44. 52. 60. 70. 80. "
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 34644,
+        "answer": "50 28 36 44 52 60 70 80"
+      }
+    },
+    {
+      "doc_id": 27,
+      "doc": {
+        "question_id": 34645,
+        "question": "what type of liquor is displayed?",
+        "question_tokens": [
+          "what",
+          "type",
+          "of",
+          "liquor",
+          "is",
+          "displayed"
+        ],
+        "flickr_original_url": "https://farm3.staticflickr.com/3675/13486598765_252beb4bc9_o.jpg",
+        "flickr_300k_url": "https://c2.staticflickr.com/4/3675/13486598765_2a4ca19955_z.jpg",
+        "answers": [
+          "vodka",
+          "nc",
+          "vodka",
+          "vodka",
+          "vodka",
+          "chase",
+          "chase vodka",
+          "vodka",
+          "vodka",
+          "chase"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "e",
+          "HASE",
+          "CHASE",
+          "GREAT",
+          "CHASE",
+          "VODKA",
+          "m22",
+          "ENGLISH",
+          "POTATO",
+          "VODKA",
+          "E",
+          "40%o",
+          "70cLe"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What type of liquor is displayed?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        27,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Vodka."
+        ]
+      ],
+      "filtered_resps": [
+        "Vodka."
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 1,
+      "submission": {
+        "question_id": 34645,
+        "answer": "vodka"
+      }
+    },
+    {
+      "doc_id": 28,
+      "doc": {
+        "question_id": 34646,
+        "question": "what is the name of the vodka?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "name",
+          "of",
+          "the",
+          "vodka"
+        ],
+        "flickr_original_url": "https://farm3.staticflickr.com/3675/13486598765_252beb4bc9_o.jpg",
+        "flickr_300k_url": "https://c2.staticflickr.com/4/3675/13486598765_2a4ca19955_z.jpg",
+        "answers": [
+          "chase",
+          "chase",
+          "chase",
+          "chase",
+          "chase",
+          "chase",
+          "chase",
+          "chase",
+          "chase",
+          "chase"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "e",
+          "HASE",
+          "CHASE",
+          "GREAT",
+          "CHASE",
+          "VODKA",
+          "m22",
+          "ENGLISH",
+          "POTATO",
+          "VODKA",
+          "E",
+          "40%o",
+          "70cLe"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the name of the vodka?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        28,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Chase Vodka. 40% vol. 70 cl. 100. 100. 100. "
+        ]
+      ],
+      "filtered_resps": [
+        "Chase Vodka. 40% vol. 70 cl. 100. 100. 100. "
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 34646,
+        "answer": "chase vodka 40% vol 70 cl 100 100 100"
+      }
+    },
+    {
+      "doc_id": 29,
+      "doc": {
+        "question_id": 34647,
+        "question": "what are the brand of cigarettes?",
+        "question_tokens": [
+          "what",
+          "are",
+          "the",
+          "brand",
+          "of",
+          "cigarettes"
+        ],
+        "flickr_original_url": "https://c1.staticflickr.com/1/41/80592650_086b7755d8_o.jpg",
+        "flickr_300k_url": "https://c2.staticflickr.com/1/41/80592650_086b7755d8_z.jpg?zz=1",
+        "answers": [
+          "honghe",
+          "hongre",
+          "paganica",
+          "honghe",
+          "honghe",
+          "honghe",
+          "honghe",
+          "honghe",
+          "honghe",
+          "honghe"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "SUONON",
+          "HONGHE"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What are the brand of cigarettes?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        29,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Hounghong. 100% HONG. 100% HONG. 100% HONG. 1"
+        ]
+      ],
+      "filtered_resps": [
+        "Hounghong. 100% HONG. 100% HONG. 100% HONG. 1"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 34647,
+        "answer": "hounghong 100% hong 100% hong 100% hong 1"
+      }
+    },
+    {
+      "doc_id": 30,
+      "doc": {
+        "question_id": 34648,
+        "question": "what is the gold coin worth?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "gold",
+          "coin",
+          "worth"
+        ],
+        "flickr_original_url": "https://c4.staticflickr.com/4/3308/3569608914_7264d5975f_o.jpg",
+        "flickr_300k_url": "https://c2.staticflickr.com/4/3308/3569608914_f65a632972_z.jpg?zz=1",
+        "answers": [
+          "1 penny",
+          "1 penny",
+          "1 penny",
+          "1 penny",
+          "1 penny",
+          "1 penny",
+          "1 penny",
+          "1 penny",
+          "1",
+          "1 penny"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "AICK",
+          "T",
+          "DENA",
+          "ONE",
+          "2aH"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the gold coin worth?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        30,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "unanswerable. 2016. 2015. 2014. 2013. 201"
+        ]
+      ],
+      "filtered_resps": [
+        "unanswerable. 2016. 2015. 2014. 2013. 201"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 34648,
+        "answer": "unanswerable 2016 2015 2014 2013 201"
+      }
+    },
+    {
+      "doc_id": 31,
+      "doc": {
+        "question_id": 34649,
+        "question": "how much is the copper colored coin worth?",
+        "question_tokens": [
+          "how",
+          "much",
+          "is",
+          "the",
+          "copper",
+          "colored",
+          "coin",
+          "worth"
+        ],
+        "flickr_original_url": "https://c4.staticflickr.com/4/3308/3569608914_7264d5975f_o.jpg",
+        "flickr_300k_url": "https://c2.staticflickr.com/4/3308/3569608914_f65a632972_z.jpg?zz=1",
+        "answers": [
+          "1 penny",
+          "1 cent",
+          "1 penny",
+          "1 penny",
+          "1 penny",
+          "1 penny",
+          "1 penny",
+          "1 penny",
+          "1 penny",
+          "1 penny"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "AICK",
+          "T",
+          "DENA",
+          "ONE",
+          "2aH"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "How much is the copper colored coin worth?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 32,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        31,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "one penny. 25p. 10p. 5p. 10p. 25p. 50p."
+        ]
+      ],
+      "filtered_resps": [
+        "one penny. 25p. 10p. 5p. 10p. 25p. 50p."
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 34649,
+        "answer": "1 penny 25p 10p 5p 10p 25p 50p"
+      }
+    }
+  ]
+}

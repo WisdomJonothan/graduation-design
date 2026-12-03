@@ -1,0 +1,41 @@
+2026-11-17 解码层定位实验记录
+
+范围：同TextVQA验证集首16题，仅prefill和模块重放，不新增完整生成或训练。量化对照为全W4A4、A8校准scale及匹配CMC；不是作者原A4校准配方。作者源码未改，所有适配在独立诊断脚本中。
+
+一、注意力实现桥接
+BF16模型只将36层语言decoder的attention forward切换为作者SDPA实现，视觉编码器、模型config及mask生成路径保持原FA2配置。普通Linear仅适配额外的模态mask参数。
+同题输入token及图像张量哈希均与前轮参考一致。
+BF16 SDPA相对FA2：首token相同14/16，KL中位0.00050127。
+W4A4相对BF16 SDPA：首token相同0/16，KL中位9.81054。
+本组样本中注意力实现差异远小于量化路径偏移，但不能说两种实现完全相同。
+
+二、第3～5层分支采集（索引2～4）
+每层记录输入、attention分支输出、attention残差相加后、MLP分支输出、层输出。保存的分支相加逐元素恢复残差状态，避免hook语义混淆。
+第4层相对SDPA的相对RMSE中位：输入0.4296，attention分支2.7042，attention残差后0.7754，MLP分支2.8714，层输出0.8507。
+不同分支的相对RMSE分母不同，不能直接以2.704与2.871判断贡献大小。
+
+三、第4层完整序列干净输入重放
+将BF16-SDPA该层入口的完整序列、位置编码和mask原样送入量化block，cache关闭，原W4A4/scale/CMC不变。
+以BF16 block入口范数作统一分母：
+attention误差：原传播0.66531，干净输入0.67607。
+层输出误差：原传播0.88476，干净输入0.75172。
+干净输入下attention分支cosine仍约-0.027，证明该层attention路径本地仍有严重失真；不能仅用传入误差解释。
+此重放的MLP接收量化attention残差，不能将其称为独立MLP局部误差。
+
+四、第4层o_proj的2×2对照
+全部同干净block入口，完整序列，原mask及位置编码。只替换投影输入/算子作为诊断，不改原模型文件。
+最后prompt位置，相对浮点参考attention分支输出的RMSE中位：
+参考投影前输出Z_ref → 浮点o_proj：0。
+量化投影前输出Z_q → 浮点o_proj：2.61445，cosine -0.03726。
+参考投影前输出Z_ref → 量化o_proj：0.43487，cosine 0.90868。
+量化投影前输出Z_q → 量化o_proj：2.74834，cosine -0.02747。
+浮点复算和参考输出逐元素一致，量化复算和原量化attention输出逐元素一致。
+
+结论：在同16题、同干净第4层入口的条件下，严重偏移的主要来源在o_proj之前。o_proj仍有误差，不能称完全正常；这些误差不能线性相加计算贡献比例。尚未单独确定Q、K或V哪一项主导。
+
+子代理独立复核后的唯一下一步（尚未启动）：固定干净入口、RoPE、mask、SDPA及浮点o_proj，比较参考Q/K+量化V与量化Q/K+参考V，以区分attention路由侧与value内容侧影响。暂不生成、重训或扩展高精度层。
+
+本轮全部任务已完成，GPU1已释放。报告、脚本、日志及紧凑原始数据已同步本地；完整序列block输入和o_proj参考张量保留服务器，没有删除。
+归档：decoder-localization-20261117.tar.gz
+SHA256：a2738a21bde776fbd29b300db7df2a9e999de948a8ea5978f919f7901ac7fdc3
+数据：results/decoder-branch-probe、results/block3-clean-replay、results/block3-oproj-cross。

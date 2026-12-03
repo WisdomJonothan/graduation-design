@@ -1,0 +1,339 @@
+auto_gptq is required for real quantization
+['main.py', '--model', '/homeC/wujiaheng/masquant-repro/models/Qwen2.5-VL-3B-Instruct', '--mode', 'train', '--epochs', '2', '--wbits', '4', '--abits', '4', '--let', '--loss_multi_modal_mae_alpha', '--dataset-type', 'text-vision', '--nsamples', '128', '--seed', '2', '--batch_size', '1', '--let_lr', '0.05', '--symmetric', '--group_size', '0', '--act-scales', '/homeC/wujiaheng/masquant-repro/results/w4a8-work/Qwen2.5-VL-3B-Instruct-text-vision-128.pt', '--output_dir', '/homeC/wujiaheng/masquant-repro/results/w4a4-work/training']
+->>>>> output_dir is: /homeC/wujiaheng/masquant-repro/results/w4a4-work/training/Qwen2.5-VL-3B-Instruct-2epochs-w4a4--1116-013735.654106-split_scales/mas_parameters.pth 
+[2026-11-16 01:37:35 root](main.py 632): INFO Namespace(model='/homeC/wujiaheng/masquant-repro/models/Qwen2.5-VL-3B-Instruct', mode='train', cache_dir='./cache', output_dir='/homeC/wujiaheng/masquant-repro/results/w4a4-work/training/Qwen2.5-VL-3B-Instruct-2epochs-w4a4--1116-013735.654106-split_scales', output_dir_postfix='', save_dir=None, resume=None, calib_dataset='omnibench', nsamples=128, batch_size=1, seed=2, tasks='', tasks_multimodal='', eval_ppl=False, auto_scale=False, auto_alpha=False, auto_epochs=False, loss_multi_modal=False, loss_multi_modal_mae=False, loss_multi_modal_mae_alpha=True, ppl_result='ppl_result.csv', eval_sqnr=False, sqnr_result='sqnr_result.csv', num_fewshot=0, wbits=4, abits=4, group_size=0, alpha=0.5, let_lr=0.05, lwc_lr=0.01, wd=0, epochs=2, let=True, lwc=False, aug_loss=False, symmetric=True, disable_zero_point=False, a_dynamic_method='per_token', w_dynamic_method='per_channel', limit=-1, limit_multimodal=1.0, multigpu=False, deactive_amp=True, attn_implementation='eager', net='Qwen2.5-VL-3B-Instruct', act_scales='/homeC/wujiaheng/masquant-repro/results/w4a8-work/Qwen2.5-VL-3B-Instruct-text-vision-128.pt', act_shifts=None, input_file='', output_file='', grad_info_path='', eval_omni_task=False, dataset_type='text-vision')
+[2026-11-16 01:37:35 root](main.py 633): INFO inference_mode:  split_scales
+🚨 `multi_modal_mask` is part of Qwen2_5_VLTextModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in /homeC/wujiaheng/masquant-repro/author/masquant/models/modeling_qwen2_5_vl.py.
+You are attempting to use Flash Attention 2.0 with a model not initialized on GPU. Make sure to move the model to GPU after initializing it on CPU with `model.to('cuda')`.
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:02<00:02,  2.34s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.74s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.83s/it]
+vocab size:  151643
+[2026-11-16 01:37:39 root](main.py 696): INFO === start quantization ===
+try to load cache from: ./cache/dataloader_Qwen2.5-VL-3B-Instruct_text-vision_128.cache
+load calibration from ./cache/dataloader_Qwen2.5-VL-3B-Instruct_text-vision_128.cache
+[2026-11-16 01:37:40 root](masquant.py 121): INFO Starting ...
+[2026-11-16 01:38:20 root](masquant.py 357): INFO === Start quantize layer 0 ===
+register scales for model.language_model.layers.0.self_attn.q_proj
+register scales for model.language_model.layers.0.self_attn.o_proj
+register scales for model.language_model.layers.0.mlp.up_proj
+reuse scale for self_attn.k_proj with q_proj , but update independently. 
+reuse scale for self_attn.v_proj with q_proj , but update independently. 
+reuse scale for mlp.gate_proj with up_proj, but update independently.  
+[2026-11-16 01:38:32 root](masquant.py 631): INFO layer 0 iter 0 loss:0.10205078125 norm:0.00750732421875 max memory_allocated 3758.64794921875 
+[2026-11-16 01:38:42 root](masquant.py 631): INFO layer 0 iter 1 loss:0.10009765625 norm:0.00124359130859375 max memory_allocated 3758.64794921875 
+[2026-11-16 01:38:45 root](masquant.py 357): INFO === Start quantize layer 1 ===
+register scales for model.language_model.layers.1.self_attn.q_proj
+register scales for model.language_model.layers.1.self_attn.o_proj
+register scales for model.language_model.layers.1.mlp.up_proj
+reuse scale for self_attn.k_proj with q_proj , but update independently. 
+reuse scale for self_attn.v_proj with q_proj , but update independently. 
+reuse scale for mlp.gate_proj with up_proj, but update independently.  
+[2026-11-16 01:38:58 root](masquant.py 631): INFO layer 1 iter 0 loss:0.12451171875 norm:0.083984375 max memory_allocated 3758.6611328125 
+[2026-11-16 01:39:08 root](masquant.py 631): INFO layer 1 iter 1 loss:0.1318359375 norm:10.3125 max memory_allocated 3758.6611328125 
+[2026-11-16 01:39:11 root](masquant.py 357): INFO === Start quantize layer 2 ===
+register scales for model.language_model.layers.2.self_attn.q_proj
+register scales for model.language_model.layers.2.self_attn.o_proj
+register scales for model.language_model.layers.2.mlp.up_proj
+reuse scale for self_attn.k_proj with q_proj , but update independently. 
+reuse scale for self_attn.v_proj with q_proj , but update independently. 
+reuse scale for mlp.gate_proj with up_proj, but update independently.  
+[2026-11-16 01:39:24 root](masquant.py 631): INFO layer 2 iter 0 loss:0.482421875 norm:0.6171875 max memory_allocated 3758.67431640625 
+[2026-11-16 01:39:34 root](masquant.py 631): INFO layer 2 iter 1 loss:0.447265625 norm:1.7890625 max memory_allocated 3758.67431640625 
+[2026-11-16 01:39:37 root](masquant.py 357): INFO === Start quantize layer 3 ===
+register scales for model.language_model.layers.3.self_attn.q_proj
+register scales for model.language_model.layers.3.self_attn.o_proj
+register scales for model.language_model.layers.3.mlp.up_proj
+reuse scale for self_attn.k_proj with q_proj , but update independently. 
+reuse scale for self_attn.v_proj with q_proj , but update independently. 
+reuse scale for mlp.gate_proj with up_proj, but update independently.  
+[2026-11-16 01:39:50 root](masquant.py 631): INFO layer 3 iter 0 loss:0.48828125 norm:0.25390625 max memory_allocated 3758.6875 
+[2026-11-16 01:40:00 root](masquant.py 631): INFO layer 3 iter 1 loss:0.478515625 norm:0.2060546875 max memory_allocated 3758.6875 
+[2026-11-16 01:40:03 root](masquant.py 357): INFO === Start quantize layer 4 ===
+register scales for model.language_model.layers.4.self_attn.q_proj
+register scales for model.language_model.layers.4.self_attn.o_proj
+register scales for model.language_model.layers.4.mlp.up_proj
+reuse scale for self_attn.k_proj with q_proj , but update independently. 
+reuse scale for self_attn.v_proj with q_proj , but update independently. 
+reuse scale for mlp.gate_proj with up_proj, but update independently.  
+[2026-11-16 01:40:16 root](masquant.py 631): INFO layer 4 iter 0 loss:0.53125 norm:0.1962890625 max memory_allocated 3758.70068359375 
+[2026-11-16 01:40:25 root](masquant.py 631): INFO layer 4 iter 1 loss:0.52734375 norm:0.2314453125 max memory_allocated 3758.70068359375 
+[2026-11-16 01:40:29 root](masquant.py 357): INFO === Start quantize layer 5 ===
+register scales for model.language_model.layers.5.self_attn.q_proj
+register scales for model.language_model.layers.5.self_attn.o_proj
+register scales for model.language_model.layers.5.mlp.up_proj
+reuse scale for self_attn.k_proj with q_proj , but update independently. 
+reuse scale for self_attn.v_proj with q_proj , but update independently. 
+reuse scale for mlp.gate_proj with up_proj, but update independently.  
+[2026-11-16 01:40:41 root](masquant.py 631): INFO layer 5 iter 0 loss:0.62890625 norm:0.703125 max memory_allocated 3758.7138671875 
+[2026-11-16 01:40:52 root](masquant.py 631): INFO layer 5 iter 1 loss:0.5625 norm:0.75390625 max memory_allocated 3758.7138671875 
+[2026-11-16 01:40:55 root](masquant.py 357): INFO === Start quantize layer 6 ===
+register scales for model.language_model.layers.6.self_attn.q_proj
+register scales for model.language_model.layers.6.self_attn.o_proj
+register scales for model.language_model.layers.6.mlp.up_proj
+reuse scale for self_attn.k_proj with q_proj , but update independently. 
+reuse scale for self_attn.v_proj with q_proj , but update independently. 
+reuse scale for mlp.gate_proj with up_proj, but update independently.  
+[2026-11-16 01:41:08 root](masquant.py 631): INFO layer 6 iter 0 loss:0.6171875 norm:0.1435546875 max memory_allocated 3758.72705078125 
+[2026-11-16 01:41:18 root](masquant.py 631): INFO layer 6 iter 1 loss:0.609375 norm:0.30078125 max memory_allocated 3758.72705078125 
+[2026-11-16 01:41:21 root](masquant.py 357): INFO === Start quantize layer 7 ===
+register scales for model.language_model.layers.7.self_attn.q_proj
+register scales for model.language_model.layers.7.self_attn.o_proj
+register scales for model.language_model.layers.7.mlp.up_proj
+reuse scale for self_attn.k_proj with q_proj , but update independently. 
+reuse scale for self_attn.v_proj with q_proj , but update independently. 
+reuse scale for mlp.gate_proj with up_proj, but update independently.  
+[2026-11-16 01:41:35 root](masquant.py 631): INFO layer 7 iter 0 loss:0.64453125 norm:0.09130859375 max memory_allocated 3758.740234375 
+[2026-11-16 01:41:45 root](masquant.py 631): INFO layer 7 iter 1 loss:0.64453125 norm:0.059326171875 max memory_allocated 3758.740234375 
+[2026-11-16 01:41:48 root](masquant.py 357): INFO === Start quantize layer 8 ===
+register scales for model.language_model.layers.8.self_attn.q_proj
+register scales for model.language_model.layers.8.self_attn.o_proj
+register scales for model.language_model.layers.8.mlp.up_proj
+reuse scale for self_attn.k_proj with q_proj , but update independently. 
+reuse scale for self_attn.v_proj with q_proj , but update independently. 
+reuse scale for mlp.gate_proj with up_proj, but update independently.  
+[2026-11-16 01:42:01 root](masquant.py 631): INFO layer 8 iter 0 loss:0.69921875 norm:0.021728515625 max memory_allocated 3758.75341796875 
+[2026-11-16 01:42:11 root](masquant.py 631): INFO layer 8 iter 1 loss:0.69140625 norm:0.060791015625 max memory_allocated 3758.75341796875 
+[2026-11-16 01:42:14 root](masquant.py 357): INFO === Start quantize layer 9 ===
+register scales for model.language_model.layers.9.self_attn.q_proj
+register scales for model.language_model.layers.9.self_attn.o_proj
+register scales for model.language_model.layers.9.mlp.up_proj
+reuse scale for self_attn.k_proj with q_proj , but update independently. 
+reuse scale for self_attn.v_proj with q_proj , but update independently. 
+reuse scale for mlp.gate_proj with up_proj, but update independently.  
+[2026-11-16 01:42:27 root](masquant.py 631): INFO layer 9 iter 0 loss:0.76953125 norm:0.1875 max memory_allocated 3758.7666015625 
+[2026-11-16 01:42:37 root](masquant.py 631): INFO layer 9 iter 1 loss:0.7421875 norm:7.09375 max memory_allocated 3758.7666015625 
+[2026-11-16 01:42:40 root](masquant.py 357): INFO === Start quantize layer 10 ===
+register scales for model.language_model.layers.10.self_attn.q_proj
+register scales for model.language_model.layers.10.self_attn.o_proj
+register scales for model.language_model.layers.10.mlp.up_proj
+reuse scale for self_attn.k_proj with q_proj , but update independently. 
+reuse scale for self_attn.v_proj with q_proj , but update independently. 
+reuse scale for mlp.gate_proj with up_proj, but update independently.  
+[2026-11-16 01:42:53 root](masquant.py 631): INFO layer 10 iter 0 loss:0.78125 norm:0.06103515625 max memory_allocated 3758.77978515625 
+[2026-11-16 01:43:03 root](masquant.py 631): INFO layer 10 iter 1 loss:0.76953125 norm:0.03271484375 max memory_allocated 3758.77978515625 
+[2026-11-16 01:43:06 root](masquant.py 357): INFO === Start quantize layer 11 ===
+register scales for model.language_model.layers.11.self_attn.q_proj
+register scales for model.language_model.layers.11.self_attn.o_proj
+register scales for model.language_model.layers.11.mlp.up_proj
+reuse scale for self_attn.k_proj with q_proj , but update independently. 
+reuse scale for self_attn.v_proj with q_proj , but update independently. 
+reuse scale for mlp.gate_proj with up_proj, but update independently.  
+[2026-11-16 01:43:19 root](masquant.py 631): INFO layer 11 iter 0 loss:0.8125 norm:0.042236328125 max memory_allocated 3758.79296875 
+[2026-11-16 01:43:28 root](masquant.py 631): INFO layer 11 iter 1 loss:0.80859375 norm:0.1376953125 max memory_allocated 3758.79296875 
+[2026-11-16 01:43:32 root](masquant.py 357): INFO === Start quantize layer 12 ===
+register scales for model.language_model.layers.12.self_attn.q_proj
+register scales for model.language_model.layers.12.self_attn.o_proj
+register scales for model.language_model.layers.12.mlp.up_proj
+reuse scale for self_attn.k_proj with q_proj , but update independently. 
+reuse scale for self_attn.v_proj with q_proj , but update independently. 
+reuse scale for mlp.gate_proj with up_proj, but update independently.  
+[2026-11-16 01:43:44 root](masquant.py 631): INFO layer 12 iter 0 loss:0.84765625 norm:0.05615234375 max memory_allocated 3758.80615234375 
+[2026-11-16 01:43:54 root](masquant.py 631): INFO layer 12 iter 1 loss:0.83984375 norm:0.130859375 max memory_allocated 3758.80615234375 
+[2026-11-16 01:43:58 root](masquant.py 357): INFO === Start quantize layer 13 ===
+register scales for model.language_model.layers.13.self_attn.q_proj
+register scales for model.language_model.layers.13.self_attn.o_proj
+register scales for model.language_model.layers.13.mlp.up_proj
+reuse scale for self_attn.k_proj with q_proj , but update independently. 
+reuse scale for self_attn.v_proj with q_proj , but update independently. 
+reuse scale for mlp.gate_proj with up_proj, but update independently.  
+[2026-11-16 01:44:10 root](masquant.py 631): INFO layer 13 iter 0 loss:0.87890625 norm:0.03564453125 max memory_allocated 3758.8193359375 
+[2026-11-16 01:44:20 root](masquant.py 631): INFO layer 13 iter 1 loss:0.875 norm:0.06884765625 max memory_allocated 3758.8193359375 
+[2026-11-16 01:44:24 root](masquant.py 357): INFO === Start quantize layer 14 ===
+register scales for model.language_model.layers.14.self_attn.q_proj
+register scales for model.language_model.layers.14.self_attn.o_proj
+register scales for model.language_model.layers.14.mlp.up_proj
+reuse scale for self_attn.k_proj with q_proj , but update independently. 
+reuse scale for self_attn.v_proj with q_proj , but update independently. 
+reuse scale for mlp.gate_proj with up_proj, but update independently.  
+[2026-11-16 01:44:36 root](masquant.py 631): INFO layer 14 iter 0 loss:0.90625 norm:0.052490234375 max memory_allocated 3758.83251953125 
+[2026-11-16 01:44:46 root](masquant.py 631): INFO layer 14 iter 1 loss:0.8984375 norm:0.05908203125 max memory_allocated 3758.83251953125 
+[2026-11-16 01:44:50 root](masquant.py 357): INFO === Start quantize layer 15 ===
+register scales for model.language_model.layers.15.self_attn.q_proj
+register scales for model.language_model.layers.15.self_attn.o_proj
+register scales for model.language_model.layers.15.mlp.up_proj
+reuse scale for self_attn.k_proj with q_proj , but update independently. 
+reuse scale for self_attn.v_proj with q_proj , but update independently. 
+reuse scale for mlp.gate_proj with up_proj, but update independently.  
+[2026-11-16 01:45:02 root](masquant.py 631): INFO layer 15 iter 0 loss:0.921875 norm:0.09619140625 max memory_allocated 3758.845703125 
+[2026-11-16 01:45:12 root](masquant.py 631): INFO layer 15 iter 1 loss:0.91796875 norm:0.1650390625 max memory_allocated 3758.845703125 
+[2026-11-16 01:45:16 root](masquant.py 357): INFO === Start quantize layer 16 ===
+register scales for model.language_model.layers.16.self_attn.q_proj
+register scales for model.language_model.layers.16.self_attn.o_proj
+register scales for model.language_model.layers.16.mlp.up_proj
+reuse scale for self_attn.k_proj with q_proj , but update independently. 
+reuse scale for self_attn.v_proj with q_proj , but update independently. 
+reuse scale for mlp.gate_proj with up_proj, but update independently.  
+[2026-11-16 01:45:28 root](masquant.py 631): INFO layer 16 iter 0 loss:0.93359375 norm:0.01904296875 max memory_allocated 3758.85888671875 
+[2026-11-16 01:45:38 root](masquant.py 631): INFO layer 16 iter 1 loss:0.92578125 norm:0.43359375 max memory_allocated 3758.85888671875 
+[2026-11-16 01:45:41 root](masquant.py 357): INFO === Start quantize layer 17 ===
+register scales for model.language_model.layers.17.self_attn.q_proj
+register scales for model.language_model.layers.17.self_attn.o_proj
+register scales for model.language_model.layers.17.mlp.up_proj
+reuse scale for self_attn.k_proj with q_proj , but update independently. 
+reuse scale for self_attn.v_proj with q_proj , but update independently. 
+reuse scale for mlp.gate_proj with up_proj, but update independently.  
+[2026-11-16 01:45:54 root](masquant.py 631): INFO layer 17 iter 0 loss:0.96484375 norm:0.034912109375 max memory_allocated 3758.8720703125 
+[2026-11-16 01:46:04 root](masquant.py 631): INFO layer 17 iter 1 loss:0.953125 norm:0.10986328125 max memory_allocated 3758.8720703125 
+[2026-11-16 01:46:07 root](masquant.py 357): INFO === Start quantize layer 18 ===
+register scales for model.language_model.layers.18.self_attn.q_proj
+register scales for model.language_model.layers.18.self_attn.o_proj
+register scales for model.language_model.layers.18.mlp.up_proj
+reuse scale for self_attn.k_proj with q_proj , but update independently. 
+reuse scale for self_attn.v_proj with q_proj , but update independently. 
+reuse scale for mlp.gate_proj with up_proj, but update independently.  
+[2026-11-16 01:46:20 root](masquant.py 631): INFO layer 18 iter 0 loss:0.984375 norm:0.0458984375 max memory_allocated 3758.88525390625 
+[2026-11-16 01:46:30 root](masquant.py 631): INFO layer 18 iter 1 loss:0.9765625 norm:0.318359375 max memory_allocated 3758.88525390625 
+[2026-11-16 01:46:33 root](masquant.py 357): INFO === Start quantize layer 19 ===
+register scales for model.language_model.layers.19.self_attn.q_proj
+register scales for model.language_model.layers.19.self_attn.o_proj
+register scales for model.language_model.layers.19.mlp.up_proj
+reuse scale for self_attn.k_proj with q_proj , but update independently. 
+reuse scale for self_attn.v_proj with q_proj , but update independently. 
+reuse scale for mlp.gate_proj with up_proj, but update independently.  
+[2026-11-16 01:46:46 root](masquant.py 631): INFO layer 19 iter 0 loss:1.03125 norm:0.259765625 max memory_allocated 3758.8984375 
+[2026-11-16 01:46:56 root](masquant.py 631): INFO layer 19 iter 1 loss:1.03125 norm:0.5859375 max memory_allocated 3758.8984375 
+[2026-11-16 01:46:59 root](masquant.py 357): INFO === Start quantize layer 20 ===
+register scales for model.language_model.layers.20.self_attn.q_proj
+register scales for model.language_model.layers.20.self_attn.o_proj
+register scales for model.language_model.layers.20.mlp.up_proj
+reuse scale for self_attn.k_proj with q_proj , but update independently. 
+reuse scale for self_attn.v_proj with q_proj , but update independently. 
+reuse scale for mlp.gate_proj with up_proj, but update independently.  
+[2026-11-16 01:47:12 root](masquant.py 631): INFO layer 20 iter 0 loss:1.078125 norm:0.0078125 max memory_allocated 3758.91162109375 
+[2026-11-16 01:47:22 root](masquant.py 631): INFO layer 20 iter 1 loss:1.0703125 norm:0.318359375 max memory_allocated 3758.91162109375 
+[2026-11-16 01:47:25 root](masquant.py 357): INFO === Start quantize layer 21 ===
+register scales for model.language_model.layers.21.self_attn.q_proj
+register scales for model.language_model.layers.21.self_attn.o_proj
+register scales for model.language_model.layers.21.mlp.up_proj
+reuse scale for self_attn.k_proj with q_proj , but update independently. 
+reuse scale for self_attn.v_proj with q_proj , but update independently. 
+reuse scale for mlp.gate_proj with up_proj, but update independently.  
+[2026-11-16 01:47:37 root](masquant.py 631): INFO layer 21 iter 0 loss:1.109375 norm:0.3046875 max memory_allocated 3758.9248046875 
+[2026-11-16 01:47:47 root](masquant.py 631): INFO layer 21 iter 1 loss:1.09375 norm:0.7109375 max memory_allocated 3758.9248046875 
+[2026-11-16 01:47:50 root](masquant.py 357): INFO === Start quantize layer 22 ===
+register scales for model.language_model.layers.22.self_attn.q_proj
+register scales for model.language_model.layers.22.self_attn.o_proj
+register scales for model.language_model.layers.22.mlp.up_proj
+reuse scale for self_attn.k_proj with q_proj , but update independently. 
+reuse scale for self_attn.v_proj with q_proj , but update independently. 
+reuse scale for mlp.gate_proj with up_proj, but update independently.  
+[2026-11-16 01:48:03 root](masquant.py 631): INFO layer 22 iter 0 loss:1.125 norm:0.13671875 max memory_allocated 3758.93798828125 
+[2026-11-16 01:48:13 root](masquant.py 631): INFO layer 22 iter 1 loss:1.1171875 norm:0.546875 max memory_allocated 3758.93798828125 
+[2026-11-16 01:48:17 root](masquant.py 357): INFO === Start quantize layer 23 ===
+register scales for model.language_model.layers.23.self_attn.q_proj
+register scales for model.language_model.layers.23.self_attn.o_proj
+register scales for model.language_model.layers.23.mlp.up_proj
+reuse scale for self_attn.k_proj with q_proj , but update independently. 
+reuse scale for self_attn.v_proj with q_proj , but update independently. 
+reuse scale for mlp.gate_proj with up_proj, but update independently.  
+[2026-11-16 01:48:29 root](masquant.py 631): INFO layer 23 iter 0 loss:1.171875 norm:0.318359375 max memory_allocated 3758.951171875 
+[2026-11-16 01:48:39 root](masquant.py 631): INFO layer 23 iter 1 loss:1.15625 norm:0.61328125 max memory_allocated 3758.951171875 
+[2026-11-16 01:48:42 root](masquant.py 357): INFO === Start quantize layer 24 ===
+register scales for model.language_model.layers.24.self_attn.q_proj
+register scales for model.language_model.layers.24.self_attn.o_proj
+register scales for model.language_model.layers.24.mlp.up_proj
+reuse scale for self_attn.k_proj with q_proj , but update independently. 
+reuse scale for self_attn.v_proj with q_proj , but update independently. 
+reuse scale for mlp.gate_proj with up_proj, but update independently.  
+[2026-11-16 01:48:55 root](masquant.py 631): INFO layer 24 iter 0 loss:1.203125 norm:0.091796875 max memory_allocated 3758.96435546875 
+[2026-11-16 01:49:04 root](masquant.py 631): INFO layer 24 iter 1 loss:1.1953125 norm:0.275390625 max memory_allocated 3758.96435546875 
+[2026-11-16 01:49:08 root](masquant.py 357): INFO === Start quantize layer 25 ===
+register scales for model.language_model.layers.25.self_attn.q_proj
+register scales for model.language_model.layers.25.self_attn.o_proj
+register scales for model.language_model.layers.25.mlp.up_proj
+reuse scale for self_attn.k_proj with q_proj , but update independently. 
+reuse scale for self_attn.v_proj with q_proj , but update independently. 
+reuse scale for mlp.gate_proj with up_proj, but update independently.  
+[2026-11-16 01:49:20 root](masquant.py 631): INFO layer 25 iter 0 loss:1.25 norm:0.302734375 max memory_allocated 3758.9775390625 
+[2026-11-16 01:49:30 root](masquant.py 631): INFO layer 25 iter 1 loss:1.2421875 norm:0.68359375 max memory_allocated 3758.9775390625 
+[2026-11-16 01:49:33 root](masquant.py 357): INFO === Start quantize layer 26 ===
+register scales for model.language_model.layers.26.self_attn.q_proj
+register scales for model.language_model.layers.26.self_attn.o_proj
+register scales for model.language_model.layers.26.mlp.up_proj
+reuse scale for self_attn.k_proj with q_proj , but update independently. 
+reuse scale for self_attn.v_proj with q_proj , but update independently. 
+reuse scale for mlp.gate_proj with up_proj, but update independently.  
+[2026-11-16 01:49:46 root](masquant.py 631): INFO layer 26 iter 0 loss:1.296875 norm:0.453125 max memory_allocated 3758.99072265625 
+[2026-11-16 01:49:55 root](masquant.py 631): INFO layer 26 iter 1 loss:1.296875 norm:0.61328125 max memory_allocated 3758.99072265625 
+[2026-11-16 01:49:59 root](masquant.py 357): INFO === Start quantize layer 27 ===
+register scales for model.language_model.layers.27.self_attn.q_proj
+register scales for model.language_model.layers.27.self_attn.o_proj
+register scales for model.language_model.layers.27.mlp.up_proj
+reuse scale for self_attn.k_proj with q_proj , but update independently. 
+reuse scale for self_attn.v_proj with q_proj , but update independently. 
+reuse scale for mlp.gate_proj with up_proj, but update independently.  
+[2026-11-16 01:50:11 root](masquant.py 631): INFO layer 27 iter 0 loss:1.3671875 norm:0.06298828125 max memory_allocated 3759.00390625 
+[2026-11-16 01:50:21 root](masquant.py 631): INFO layer 27 iter 1 loss:1.359375 norm:0.462890625 max memory_allocated 3759.00390625 
+[2026-11-16 01:50:24 root](masquant.py 357): INFO === Start quantize layer 28 ===
+register scales for model.language_model.layers.28.self_attn.q_proj
+register scales for model.language_model.layers.28.self_attn.o_proj
+register scales for model.language_model.layers.28.mlp.up_proj
+reuse scale for self_attn.k_proj with q_proj , but update independently. 
+reuse scale for self_attn.v_proj with q_proj , but update independently. 
+reuse scale for mlp.gate_proj with up_proj, but update independently.  
+[2026-11-16 01:50:37 root](masquant.py 631): INFO layer 28 iter 0 loss:1.453125 norm:0.11181640625 max memory_allocated 3759.01708984375 
+[2026-11-16 01:50:47 root](masquant.py 631): INFO layer 28 iter 1 loss:1.4375 norm:0.7578125 max memory_allocated 3759.01708984375 
+[2026-11-16 01:50:50 root](masquant.py 357): INFO === Start quantize layer 29 ===
+register scales for model.language_model.layers.29.self_attn.q_proj
+register scales for model.language_model.layers.29.self_attn.o_proj
+register scales for model.language_model.layers.29.mlp.up_proj
+reuse scale for self_attn.k_proj with q_proj , but update independently. 
+reuse scale for self_attn.v_proj with q_proj , but update independently. 
+reuse scale for mlp.gate_proj with up_proj, but update independently.  
+[2026-11-16 01:51:03 root](masquant.py 631): INFO layer 29 iter 0 loss:1.5625 norm:0.0703125 max memory_allocated 3759.0302734375 
+[2026-11-16 01:51:13 root](masquant.py 631): INFO layer 29 iter 1 loss:1.5546875 norm:0.466796875 max memory_allocated 3759.0302734375 
+[2026-11-16 01:51:16 root](masquant.py 357): INFO === Start quantize layer 30 ===
+register scales for model.language_model.layers.30.self_attn.q_proj
+register scales for model.language_model.layers.30.self_attn.o_proj
+register scales for model.language_model.layers.30.mlp.up_proj
+reuse scale for self_attn.k_proj with q_proj , but update independently. 
+reuse scale for self_attn.v_proj with q_proj , but update independently. 
+reuse scale for mlp.gate_proj with up_proj, but update independently.  
+[2026-11-16 01:51:29 root](masquant.py 631): INFO layer 30 iter 0 loss:1.8046875 norm:0.224609375 max memory_allocated 3759.04345703125 
+[2026-11-16 01:51:39 root](masquant.py 631): INFO layer 30 iter 1 loss:1.7890625 norm:1.03125 max memory_allocated 3759.04345703125 
+[2026-11-16 01:51:42 root](masquant.py 357): INFO === Start quantize layer 31 ===
+register scales for model.language_model.layers.31.self_attn.q_proj
+register scales for model.language_model.layers.31.self_attn.o_proj
+register scales for model.language_model.layers.31.mlp.up_proj
+reuse scale for self_attn.k_proj with q_proj , but update independently. 
+reuse scale for self_attn.v_proj with q_proj , but update independently. 
+reuse scale for mlp.gate_proj with up_proj, but update independently.  
+[2026-11-16 01:51:55 root](masquant.py 631): INFO layer 31 iter 0 loss:2.015625 norm:0.058837890625 max memory_allocated 3759.056640625 
+[2026-11-16 01:52:04 root](masquant.py 631): INFO layer 31 iter 1 loss:2.0 norm:0.84375 max memory_allocated 3759.056640625 
+[2026-11-16 01:52:08 root](masquant.py 357): INFO === Start quantize layer 32 ===
+register scales for model.language_model.layers.32.self_attn.q_proj
+register scales for model.language_model.layers.32.self_attn.o_proj
+register scales for model.language_model.layers.32.mlp.up_proj
+reuse scale for self_attn.k_proj with q_proj , but update independently. 
+reuse scale for self_attn.v_proj with q_proj , but update independently. 
+reuse scale for mlp.gate_proj with up_proj, but update independently.  
+[2026-11-16 01:52:20 root](masquant.py 631): INFO layer 32 iter 0 loss:2.234375 norm:0.046142578125 max memory_allocated 3759.06982421875 
+[2026-11-16 01:52:30 root](masquant.py 631): INFO layer 32 iter 1 loss:2.203125 norm:0.1884765625 max memory_allocated 3759.06982421875 
+[2026-11-16 01:52:33 root](masquant.py 357): INFO === Start quantize layer 33 ===
+register scales for model.language_model.layers.33.self_attn.q_proj
+register scales for model.language_model.layers.33.self_attn.o_proj
+register scales for model.language_model.layers.33.mlp.up_proj
+reuse scale for self_attn.k_proj with q_proj , but update independently. 
+reuse scale for self_attn.v_proj with q_proj , but update independently. 
+reuse scale for mlp.gate_proj with up_proj, but update independently.  
+[2026-11-16 01:52:46 root](masquant.py 631): INFO layer 33 iter 0 loss:2.40625 norm:0.181640625 max memory_allocated 3759.0830078125 
+[2026-11-16 01:52:56 root](masquant.py 631): INFO layer 33 iter 1 loss:2.390625 norm:0.62109375 max memory_allocated 3759.0830078125 
+[2026-11-16 01:52:59 root](masquant.py 357): INFO === Start quantize layer 34 ===
+register scales for model.language_model.layers.34.self_attn.q_proj
+register scales for model.language_model.layers.34.self_attn.o_proj
+register scales for model.language_model.layers.34.mlp.up_proj
+reuse scale for self_attn.k_proj with q_proj , but update independently. 
+reuse scale for self_attn.v_proj with q_proj , but update independently. 
+reuse scale for mlp.gate_proj with up_proj, but update independently.  
+[2026-11-16 01:53:11 root](masquant.py 631): INFO layer 34 iter 0 loss:2.640625 norm:0.032958984375 max memory_allocated 3759.09619140625 
+[2026-11-16 01:53:21 root](masquant.py 631): INFO layer 34 iter 1 loss:2.625 norm:0.283203125 max memory_allocated 3759.09619140625 
+[2026-11-16 01:53:24 root](masquant.py 357): INFO === Start quantize layer 35 ===
+register scales for model.language_model.layers.35.self_attn.q_proj
+register scales for model.language_model.layers.35.self_attn.o_proj
+register scales for model.language_model.layers.35.mlp.up_proj
+reuse scale for self_attn.k_proj with q_proj , but update independently. 
+reuse scale for self_attn.v_proj with q_proj , but update independently. 
+reuse scale for mlp.gate_proj with up_proj, but update independently.  
+[2026-11-16 01:53:37 root](masquant.py 631): INFO layer 35 iter 0 loss:3.015625 norm:0.02734375 max memory_allocated 3759.109375 
+[2026-11-16 01:53:46 root](masquant.py 631): INFO layer 35 iter 1 loss:3.0 norm:0.00830078125 max memory_allocated 3759.109375 
+[2026-11-16 01:53:50 root](main.py 737): INFO 970.8663125038147
+[W1116 01:53:54.727669895 AllocatorConfig.cpp:28] Warning: PYTORCH_CUDA_ALLOC_CONF is deprecated, use PYTORCH_ALLOC_CONF instead (function operator())

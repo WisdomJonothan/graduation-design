@@ -1,0 +1,14 @@
+{
+  "samples": 128,
+  "layer_index": 3,
+  "scope": "image k_proj only, actual uncorrected quantized path inputs",
+  "aggregation": "equal weight per image; within image all image tokens averaged",
+  "mu_first_last_cosine": 0.9917900562286377,
+  "mu_first_last_relative_difference": 0.1284341812133789,
+  "correction_first_last_cosine": 0.9951096177101135,
+  "correction_first_last_relative_difference": 0.09903354942798615,
+  "correction_norm": 9.78141975402832,
+  "token_weighted_vs_image_weighted_mu_relative_difference": 0.022016942501068115,
+  "correction_precision": "float32 stored; subtract in float32 then cast BF16 at image K output before RoPE",
+  "data": "author first128 text-vision calibration examples, no TextVQA reference/labels used"
+}

@@ -1,0 +1,11 @@
+--- quantize/masquant.py	2026-11-13 14:06:41.762103893 +0800
++++ /homeB/wujiaheng/masquant-w4a8-eq-20261201/source/quantize/masquant.py	2026-12-01 20:20:19.679708508 +0800
+@@ -589,7 +589,7 @@
+                                 vision_diff = quant_diff*image_mask
+                                 total_mask += image_mask.sum()
+                                 # 针对 qwen-omni 模型，这个 0.5 是瞎猜的,  text : audio : vision = 1 : 1 : 0.5 
+-                                vision_grad = 0.5
++                                vision_grad = 1.0
+                                 if grad_info is not None:
+                                     # 这个 0.14992747247178426 的意义同audio_grad
+                                     # 针对 qwen-vl-3b 模型，这个0.126 是通过 MBQ 进行 per-layer梯度信息采集得到的 0.12593715319890053. text: vision = 1: 0.126

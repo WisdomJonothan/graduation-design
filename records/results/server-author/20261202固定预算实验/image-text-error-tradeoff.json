@@ -1,0 +1,144 @@
+{
+  "scope": "Two calibration folds; no task scores used. Ratio allocated to normalized visual error on a predefined grid.",
+  "scale_budget": 6552,
+  "folds": {
+    "odd": {
+      "population": {
+        "image": 0.02077700081968559,
+        "text": 0.020334799441540683,
+        "pooled": 0.020146130895839002
+      },
+      "candidate": {
+        "0.25": {
+          "stats": {
+            "image": 0.02138496258918225,
+            "text": 0.01937297167006315,
+            "pooled": 0.02061401467530445
+          },
+          "text_diff_pct": -4.72995946796837,
+          "image_diff_pct": 2.9261286302719514,
+          "different_projections": 64
+        },
+        "0.4": {
+          "stats": {
+            "image": 0.021114420947331246,
+            "text": 0.01948986812534741,
+            "pooled": 0.020371874629913914
+          },
+          "text_diff_pct": -4.155100317671268,
+          "image_diff_pct": 1.6240078660725743,
+          "different_projections": 50
+        },
+        "0.5": {
+          "stats": {
+            "image": 0.021019924810088252,
+            "text": 0.019582013507794007,
+            "pooled": 0.02029856728562944
+          },
+          "text_diff_pct": -3.701958978797981,
+          "image_diff_pct": 1.169196615579371,
+          "different_projections": 41
+        },
+        "0.6": {
+          "stats": {
+            "image": 0.020960913668083517,
+            "text": 0.01965570579895275,
+            "pooled": 0.020252491307377357
+          },
+          "text_diff_pct": -3.3395640047506725,
+          "image_diff_pct": 0.8851751510914552,
+          "different_projections": 35
+        },
+        "0.75": {
+          "stats": {
+            "image": 0.020860439596398626,
+            "text": 0.01984997163544548,
+            "pooled": 0.020177733048520517
+          },
+          "text_diff_pct": -2.384227134813932,
+          "image_diff_pct": 0.4015920172365739,
+          "different_projections": 22
+        },
+        "1.0": {
+          "stats": {
+            "image": 0.020720848764776655,
+            "text": 0.0218522867575261,
+            "pooled": 0.020398158766261863
+          },
+          "text_diff_pct": 7.462514298938383,
+          "image_diff_pct": -0.270260637693831,
+          "different_projections": 40
+        }
+      }
+    },
+    "even": {
+      "population": {
+        "image": 0.020802104051782646,
+        "text": 0.02041394712805413,
+        "pooled": 0.020179425792101132
+      },
+      "candidate": {
+        "0.25": {
+          "stats": {
+            "image": 0.02140130322331184,
+            "text": 0.019566654647338814,
+            "pooled": 0.02065597186591469
+          },
+          "text_diff_pct": -4.150556849199017,
+          "image_diff_pct": 2.8804738695547893,
+          "different_projections": 60
+        },
+        "0.4": {
+          "stats": {
+            "image": 0.02113707581854736,
+            "text": 0.019686936241355014,
+            "pooled": 0.02041916147171946
+          },
+          "text_diff_pct": -3.5613440268982277,
+          "image_diff_pct": 1.610278296516876,
+          "different_projections": 46
+        },
+        "0.5": {
+          "stats": {
+            "image": 0.021074420407147982,
+            "text": 0.019735211344331788,
+            "pooled": 0.020367537460467284
+          },
+          "text_diff_pct": -3.3248630432160864,
+          "image_diff_pct": 1.3090808251293273,
+          "different_projections": 39
+        },
+        "0.6": {
+          "stats": {
+            "image": 0.02101319773522069,
+            "text": 0.019804922172014836,
+            "pooled": 0.02031979417236254
+          },
+          "text_diff_pct": -2.9833767679467327,
+          "image_diff_pct": 1.0147708275690226,
+          "different_projections": 34
+        },
+        "0.75": {
+          "stats": {
+            "image": 0.02089524462553487,
+            "text": 0.02002815511345628,
+            "pooled": 0.020229540036381458
+          },
+          "text_diff_pct": -1.8898452718517644,
+          "image_diff_pct": 0.4477459276252649,
+          "different_projections": 20
+        },
+        "1.0": {
+          "stats": {
+            "image": 0.020740042561358675,
+            "text": 0.021828411357758714,
+            "pooled": 0.020395886016036317
+          },
+          "text_diff_pct": 6.928911007909577,
+          "image_diff_pct": -0.29834237089422233,
+          "different_projections": 39
+        }
+      }
+    }
+  }
+}

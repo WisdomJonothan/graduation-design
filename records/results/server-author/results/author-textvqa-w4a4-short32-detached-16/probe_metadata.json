@@ -1,0 +1,8 @@
+{
+  "changed_modules": [],
+  "activation_bits": 4,
+  "weight_bits": 4,
+  "CMC_count": 216,
+  "actual_quant_decoder_attention": "sdpa",
+  "scope": "original A4 checkpoint plus block1 32-step calibration; rebuilt matching CMC; exploratory paired control"
+}

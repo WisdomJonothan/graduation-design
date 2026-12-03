@@ -1,0 +1,41 @@
+{
+  "cases": [
+    {
+      "doc_id": 5,
+      "case": "reference",
+      "relative_rmse": 0.0,
+      "error_in_block_input_norm": 0.0,
+      "absolute_rms_error": 0.0,
+      "cosine": 1.0
+    },
+    {
+      "doc_id": 5,
+      "case": "quant_qk_reference_v",
+      "relative_rmse": 2.827787399291992,
+      "error_in_block_input_norm": 0.6746328473091125,
+      "absolute_rms_error": 0.3175320029258728,
+      "cosine": 0.007758688647300005
+    },
+    {
+      "doc_id": 5,
+      "case": "reference_qk_quant_v",
+      "relative_rmse": 0.7270948886871338,
+      "error_in_block_input_norm": 0.17346498370170593,
+      "absolute_rms_error": 0.0816454216837883,
+      "cosine": 0.6870927810668945
+    },
+    {
+      "doc_id": 5,
+      "case": "quant_qkv",
+      "relative_rmse": 2.7747092247009277,
+      "error_in_block_input_norm": 0.6619698405265808,
+      "absolute_rms_error": 0.3115718364715576,
+      "cosine": -0.01120434794574976
+    }
+  ],
+  "normalized_input_equal": true,
+  "sdpa_anchors_exact": true,
+  "norm_weight_eps_verified": true,
+  "original_norm_relative_error": 0.0027941844891756773,
+  "norm_only_z_change_in_reference_z_norm": 0.06986793130636215
+}

@@ -1,0 +1,31 @@
+SplitQ 公平对照审查（2026-12-01，只读审查，未使用服务器GPU）
+
+结论：SplitQ值得作为可运行强基线，但其W4A4不是所有通道纯W4A4。不能直接将其分数与我们统一激活A4、MASQuant CMC开销不同的配置当作等预算比较。
+
+已实际clone：output/dec01-study/SplitQ，commit ba3a3ed542d2b1516c3cae10ef8b4706dfcdc0a2。
+一手来源：https://github.com/EMVision-NK/SplitQ
+论文：https://arxiv.org/html/2605.19929v1 （本次读的是v1，不是保证最新版本）
+论文报告Qwen2.5-VL-3B/7B六任务W4A4平均69.6/73.5，对应浮点70.0/74.3；这些是作者报告，不是我们的复测，不能与单个TextVQA得分横比。
+
+已核验代码：
+configs/qwen2_5_vl.yaml：W4A4，256样本、15epochs、batch4、LR.005、seed42；CWS rank_ratio .02、MAC .05，隔离通道ratio qkv .06/upgate .08/down .04。
+src/splitq/quantization/linear.py:19–75：主权重perchannel symmetric、主激活symmetric groupsize=-1带learnable clipping；隔离权重和激活硬编码8bit。CWS/MAC位宽可配，config.py默认均16。rank实现CWS至少16、MAC至少64，再受min(in,out)上界限制，不能只按ratio比较补偿成本。
+linear.py融合后仍保留浮点存储、F.linear路径；不能凭位宽标签宣称本仓库已提供真实int4吞吐。论文速度结论与本Python运行路径必须分开。
+
+3B/7B适配：README明确列出两者，统一family=qwen2_5_vl，模型路径替换即可作为起点；尚未执行本机运行测试，不能承诺无适配问题。requirements/qwen.txt固定torch2.4.0、torchvision.19，Transformers commit d4895f0810fd57bf5ee8cf65c3fe20d2f622cd0a，qwen-vl-utils .0.14；推荐独立Python3.10环境，不能覆盖MASQuant现有torch2.9环境。
+
+可复用命令（Linux仓库根目录，须先准备256条可解码ShareGPT4V及图像路径；以下是未执行的模板）：
+CUDA_VISIBLE_DEVICES=2 bash scripts/calibrate.sh qwen2_5_vl --model-path /homeC/wujiaheng/masquant-repro/models/Qwen2.5-VL-3B-Instruct --data-path /ABS/sharegpt4v_coco.json --image-folder /ABS/ShareGPT4V --output-dir runs/qwen25vl_3b_w4a4
+CUDA_VISIBLE_DEVICES=2 bash scripts/evaluate.sh --checkpoint runs/qwen25vl_3b_w4a4 --model-path /homeC/wujiaheng/masquant-repro/models/Qwen2.5-VL-3B-Instruct --tasks textvqa,ocrbench --output-dir eval/qwen25vl_3b_w4a4
+GPU编号应运行前重新检查；路径占位不能直接照抄执行。7B只换model-path及独立输出目录。
+
+资源：3B浮点基础权重约6GB、7B约14GB只是参数量估算，不含视觉模块差额、激活/梯度/缓存/补偿；不能据此保证单3090训练。当前未获得该repo单3090的实测显存/耗时。先3B、原默认batch4峰值试运行；若必须减batch，应记录配置偏离并检查trainer.py calibration_update_plan的更新计划，不能假定梯度等效。256x15的数据历遍预算明显高于我们128x2，不能称同校准预算。
+
+与本地MASQuant的核验差异：D:/MASQuant复现/作者源码/quantize/int_linear.py使用分模态scale和动态per-token量化，CMC推理使用未量化scaled输入；冻结MASQuant代码视觉loss权重.5，而论文等权需要单独核对。两者的补偿支路数学目标不同，rankratio数字不能直接对齐。
+
+公平比较建议分两张表：
+A 作者默认方法复现：各自保留原配置，报告样本/epoch/种子/精度、隔离8bit比例和补偿参数量；可比较准确率，不能称等预算。
+B 控制预算实验：同模型revision、相同输入像素/模板/样本ID与评分、同生成规则，另明确校准数据预算和补偿实际字节。若改SplitQ的隔离8bit或补偿精度，它已是消融不是作者原配方。
+必须统一当前EOS+2与标准评测生成协议；旧首16/32开发题重复使用多次，不当独立验证。先标准提示/评分跑通，再冻结候选新集，避免靠8题首词KL选层结果与SplitQ全任务论文表横比。
+
+尚未解决：实际显存/运行时；256校准图像完整性；论文v1与当前commit训练细节是否完全一致；attention/视觉覆盖和评测生成默认参数仍需逐项manifest审查。本轮不把这些写成已确认。

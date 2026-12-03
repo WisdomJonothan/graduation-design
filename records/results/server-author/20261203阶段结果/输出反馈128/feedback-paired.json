@@ -1,0 +1,57 @@
+{
+  "scope": "Exploratory fixed 128-image development pilot; one question per image.",
+  "questions": 128,
+  "images": 128,
+  "scores_percent": {
+    "original": 65.78125,
+    "feedback": 62.26562499999999
+  },
+  "feedback_minus_original_pp": -3.515625,
+  "paired_image_bootstrap_95ci_pp": [
+    -9.296875,
+    2.265625
+  ],
+  "wins_ties_losses": [
+    7,
+    108,
+    13
+  ],
+  "bootstrap": {
+    "replicates": 20000,
+    "seed": 2,
+    "unit": "image",
+    "single_descriptive_contrast": true
+  },
+  "common": {
+    "smoothing_sha256": "7ba53f1ef4f3c5d0aa110c1a8099013eee114a3caf1c64613babdde8c973d638",
+    "mapping_sha256": "bfb7e957e77d7289ac10be18878dd0dac8a50ba5e6ddf66e27c6d9ac75148621",
+    "width_map_sha256": "809c7ab18dd56b1b4b8a80ab7dca5da7fa607e337a8bf00f1b10ca0afd2ebf7f",
+    "main_weight_sha256": "5a430cff35bf5263e6660a0cd711f8fe0f2f27095bf6dbb438c6f85af3df058a",
+    "plan_sha256": "acdf31416f8793f27d305423e211731d96bb9c0daabb645f2b76f7f0f38e717a",
+    "cmc_mother_sha256": "2b7be8e1e61d7910459f3eaa31683671bda33a925aad2dea3afa9e8280d65412",
+    "rank_ratio": 0.05,
+    "cmc_bf16_bytes": 262545408,
+    "dtype": "torch.bfloat16",
+    "eos_bias": 0,
+    "max_new_tokens": 128,
+    "scales_per_token": 13104,
+    "input_tensor_trace_sha256": "39e19200114e43bc24fec3d1cc742b48c1a357dca75ab330e63d036eb1cc01e3"
+  },
+  "compensation_macs_per_image_token": {
+    "original": 131272704,
+    "feedback": 227745792
+  },
+  "generation": {
+    "original": {
+      "mean_tokens": 7.0703125,
+      "length_cap_128": 2
+    },
+    "feedback": {
+      "mean_tokens": 7.609375,
+      "length_cap_128": 3
+    }
+  },
+  "checks": "128 question IDs, image IDs, official sample scores, complete generation protocol, identical main weights and all four actual input-tensor traces.",
+  "decision": "No observed QA improvement; do not expand this unchanged feedback configuration to full evaluation.",
+  "interpretation": "Local clean-feature reconstruction improved in six projections, but this did not translate to improved QA on the fixed development cohort. No claim of a statistically confirmed decrease follows from the point estimate alone."
+}

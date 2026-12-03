@@ -1,0 +1,41 @@
+{
+  "scope": "Exploratory additional comparator on the existing development cohort",
+  "questions": 128,
+  "scores": {
+    "spectral": 65.9375,
+    "uniform": 65.78125,
+    "a4_replay_fitted": 67.109375,
+    "family_shuffled": 63.74999999999999
+  },
+  "paired": {
+    "spectral minus uniform": {
+      "gain_pp": 0.15624999999999997,
+      "wins": 14,
+      "losses": 12,
+      "image_bootstrap_95ci_pp": [
+        -6.015624999999999,
+        6.25
+      ]
+    },
+    "spectral minus a4_replay_fitted": {
+      "gain_pp": -1.1718749999999998,
+      "wins": 11,
+      "losses": 12,
+      "image_bootstrap_95ci_pp": [
+        -6.953124999999999,
+        4.531250000000001
+      ]
+    },
+    "spectral minus family_shuffled": {
+      "gain_pp": 2.1875,
+      "wins": 14,
+      "losses": 11,
+      "image_bootstrap_95ci_pp": [
+        -3.8281250000000004,
+        8.125
+      ]
+    }
+  },
+  "cmc_bf16_bytes_each": 262545408,
+  "rank_map_sha256": "0f124f2e6ece2c6db687fbcb197b8616201dc8094139130dcb8cf5c7db9d43d7"
+}

@@ -1,0 +1,33 @@
+{
+  "scope": "Finished part 2 of 4, original row IDs 2500\u20133749",
+  "questions": 1250,
+  "images": 788,
+  "identical_prompt_tokens": 1250,
+  "scores": {
+    "modality_equal": {
+      "score": 54.48,
+      "median_tokens": 4.0,
+      "cap_hits": 53,
+      "seconds": 3815.4829290369526
+    },
+    "pooled": {
+      "score": 54.14399999999999,
+      "median_tokens": 4.0,
+      "cap_hits": 49,
+      "seconds": 4052.428994966671
+    }
+  },
+  "modality_equal_minus_pooled": {
+    "gain_pp": 0.336,
+    "wins": 173,
+    "losses": 179,
+    "image_bootstrap_95ci_pp": [
+      -2.213359541925061,
+      2.983183768027391
+    ],
+    "within_task_three_comparisons_98_333ci_pp": [
+      -2.802775006608174,
+      3.5976614321865017
+    ]
+  }
+}

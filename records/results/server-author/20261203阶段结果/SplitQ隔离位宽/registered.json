@@ -1,0 +1,38 @@
+{
+  "scope": "Exploratory isolated-branch precision diagnostic, first 16 images of the existing development plan",
+  "arms": {
+    "isolated-w8a8": [
+      8,
+      8
+    ],
+    "isolated-w4a8": [
+      4,
+      8
+    ],
+    "isolated-w8a4": [
+      8,
+      4
+    ],
+    "isolated-w4a4": [
+      4,
+      4
+    ]
+  },
+  "source_checkpoint_sha256": "7ac0e08dde041cc770d43ad8baff4ee4e8dc88642c69c7914bb581687e77abb5",
+  "held_fixed": [
+    "Learned transforms",
+    "Isolation masks",
+    "Learned clipping",
+    "CWS",
+    "MAC",
+    "Native input and generation protocol"
+  ],
+  "quantization_rule": "Restore original unfused weights independently before each arm; change isolated precision before fusion",
+  "native_endpoint_gate": "W8A8 responses and scores must match completed native full evaluation",
+  "source_sha256": {
+    "plan.json": "5dd8a0a0b0832ffc3162c531bbeca6689f5de37d6b67d4e3ccad913017aa2536",
+    "splitq_isolation_intervention.py": "8ba5f02b8ca1ed2b1bf24ee96257af9081e2984e64d12a6105db7782e1898359",
+    "eval_splitq_isolation.py": "8ac50880cbc526f2bd9720f64e34fa53a4f8f2a10e25380de4f010db703f3aa7",
+    "queue_splitq_isolation.py": "82ee9041f35f88993c970c46bef3039ac1d64fbceb268c88a8ed1a8e7cee4c85"
+  }
+}

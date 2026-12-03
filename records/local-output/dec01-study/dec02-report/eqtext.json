@@ -1,0 +1,38 @@
+{
+  "n": 5000,
+  "default_score": 53.833999999999996,
+  "equal_score": 66.38199999999999,
+  "delta_pp": 12.548,
+  "better": 1022,
+  "worse": 333,
+  "equal": 3645,
+  "question_paired_ci95_pp": [
+    11.3119,
+    13.784049999999997
+  ],
+  "bootstrap_draws": 20000,
+  "bootstrap_seed": 20261201,
+  "default_generation": {
+    "mean_words": 7.9224,
+    "median_words": 2.0,
+    "blank": 0,
+    "above_30_words": 480,
+    "repeated_four_word_sequence": 509
+  },
+  "equal_generation": {
+    "mean_words": 2.195,
+    "median_words": 1.0,
+    "blank": 0,
+    "above_30_words": 53,
+    "repeated_four_word_sequence": 55
+  },
+  "image_clusters": 3166,
+  "image_paired_ci95_pp": [
+    11.300680855228032,
+    13.810400592569422
+  ],
+  "failures": [
+    0,
+    0
+  ]
+}

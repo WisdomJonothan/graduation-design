@@ -1,0 +1,64 @@
+/homeC/wujiaheng/masquant-repro/.venv-fa312/lib/python3.12/site-packages/torch/__init__.py:1617: UserWarning: Please use the new API settings to control TF32 behavior, such as torch.backends.cudnn.conv.fp32_precision = 'tf32' or torch.backends.cuda.matmul.fp32_precision = 'ieee'. Old settings, e.g, torch.backends.cuda.matmul.allow_tf32 = True, torch.backends.cudnn.allow_tf32 = True, allowTF32CuDNN() and allowTF32CuBLAS() will be deprecated after Pytorch 2.9. Please see https://pytorch.org/docs/main/notes/cuda.html#tensorfloat-32-tf32-on-ampere-and-later-devices (Triggered internally at /pytorch/aten/src/ATen/Context.cpp:80.)
+  _C._set_float32_matmul_precision(precision)
+model.language_model.layers.0.mlp.down_proj
+model.language_model.layers.0.mlp.gate_proj
+model.language_model.layers.0.mlp.up_proj
+model.language_model.layers.0.self_attn.k_proj
+model.language_model.layers.0.self_attn.o_proj
+model.language_model.layers.0.self_attn.q_proj
+model.language_model.layers.0.self_attn.v_proj
+model.language_model.layers.1.mlp.down_proj
+model.language_model.layers.1.mlp.gate_proj
+model.language_model.layers.1.mlp.up_proj
+model.language_model.layers.1.self_attn.k_proj
+model.language_model.layers.1.self_attn.o_proj
+model.language_model.layers.1.self_attn.q_proj
+model.language_model.layers.1.self_attn.v_proj
+model.language_model.layers.2.mlp.down_proj
+model.language_model.layers.2.mlp.gate_proj
+model.language_model.layers.2.mlp.up_proj
+model.language_model.layers.2.self_attn.k_proj
+model.language_model.layers.2.self_attn.o_proj
+model.language_model.layers.2.self_attn.q_proj
+model.language_model.layers.2.self_attn.v_proj
+model.language_model.layers.3.mlp.down_proj
+model.language_model.layers.3.mlp.gate_proj
+model.language_model.layers.3.mlp.up_proj
+model.language_model.layers.3.self_attn.k_proj
+model.language_model.layers.3.self_attn.o_proj
+model.language_model.layers.3.self_attn.q_proj
+model.language_model.layers.3.self_attn.v_proj
+{
+  "image": {
+    "calA4": {
+      "w4_only": 0.17981035797699724,
+      "w4_with_cmc": 0.01850529421194785,
+      "w4a4_per_token_with_cmc": 0.10548312960424583,
+      "w4a4_g64_with_cmc": 0.04072783751117957,
+      "group64_activation_only": 0.015372370252165746
+    },
+    "calA8": {
+      "w4_only": 0.09072423799221424,
+      "w4_with_cmc": 0.003020784972199972,
+      "w4a4_per_token_with_cmc": 0.07111230338098087,
+      "w4a4_g64_with_cmc": 0.015577277620447617,
+      "group64_activation_only": 0.01139490441761263
+    }
+  },
+  "text": {
+    "calA4": {
+      "w4_only": 0.03389262926652091,
+      "w4_with_cmc": 0.03389262926652091,
+      "w4a4_per_token_with_cmc": 0.1649468593519168,
+      "w4a4_g64_with_cmc": 0.055885347392302095,
+      "group64_activation_only": 0.02203952655756765
+    },
+    "calA8": {
+      "w4_only": 0.019348013818634303,
+      "w4_with_cmc": 0.019348013818634303,
+      "w4a4_per_token_with_cmc": 0.09659274995960877,
+      "w4a4_g64_with_cmc": 0.032933709968292084,
+      "group64_activation_only": 0.013332089145195208
+    }
+  }
+}

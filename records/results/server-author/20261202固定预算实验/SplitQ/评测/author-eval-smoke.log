@@ -1,0 +1,69 @@
+Loading weights:   0%|          | 0/824 [00:00<?, ?it/s]Loading weights:  19%|█▉        | 159/824 [00:00<00:00, 1517.20it/s]Loading weights: 100%|██████████| 824/824 [00:00<00:00, 5321.71it/s]
+Restoring SplitQ layer 1/36
+Restoring SplitQ layer 2/36
+Restoring SplitQ layer 3/36
+Restoring SplitQ layer 4/36
+Restoring SplitQ layer 5/36
+Restoring SplitQ layer 6/36
+Restoring SplitQ layer 7/36
+Restoring SplitQ layer 8/36
+Restoring SplitQ layer 9/36
+Restoring SplitQ layer 10/36
+Restoring SplitQ layer 11/36
+Restoring SplitQ layer 12/36
+Restoring SplitQ layer 13/36
+Restoring SplitQ layer 14/36
+Restoring SplitQ layer 15/36
+Restoring SplitQ layer 16/36
+Restoring SplitQ layer 17/36
+Restoring SplitQ layer 18/36
+Restoring SplitQ layer 19/36
+Restoring SplitQ layer 20/36
+Restoring SplitQ layer 21/36
+Restoring SplitQ layer 22/36
+Restoring SplitQ layer 23/36
+Restoring SplitQ layer 24/36
+Restoring SplitQ layer 25/36
+Restoring SplitQ layer 26/36
+Restoring SplitQ layer 27/36
+Restoring SplitQ layer 28/36
+Restoring SplitQ layer 29/36
+Restoring SplitQ layer 30/36
+Restoring SplitQ layer 31/36
+Restoring SplitQ layer 32/36
+Restoring SplitQ layer 33/36
+Restoring SplitQ layer 34/36
+Restoring SplitQ layer 35/36
+Restoring SplitQ layer 36/36
+Loading Arrow snapshot:  echo840/OCRBench {'test': 1000}
+Loading Arrow snapshot:  lmms-lab/textvqa {'validation': 5000}
+Traceback (most recent call last):
+  File "/homeC/wujiaheng/.local/share/uv/python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/homeC/wujiaheng/.local/share/uv/python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/homeB/wujiaheng/masquant-splitq-stage-20261202/SplitQ/src/splitq/evaluate.py", line 156, in <module>
+    main()
+  File "/homeB/wujiaheng/masquant-splitq-stage-20261202/SplitQ/src/splitq/evaluate.py", line 106, in main
+    results = evaluator.simple_evaluate(
+  File "/homeB/wujiaheng/masquant-splitq-stage-20261202/lmms-9c030a5/lmms_eval/utils.py", line 533, in _wrapper
+    return fn(*args, **kwargs)
+  File "/homeB/wujiaheng/masquant-splitq-stage-20261202/lmms-9c030a5/lmms_eval/evaluator.py", line 169, in simple_evaluate
+    task_dict = get_task_dict(tasks, task_manager)
+  File "/homeB/wujiaheng/masquant-splitq-stage-20261202/lmms-9c030a5/lmms_eval/tasks/__init__.py", line 558, in get_task_dict
+    task_name_from_string_dict = task_manager.load_task_or_group(
+  File "/homeB/wujiaheng/masquant-splitq-stage-20261202/lmms-9c030a5/lmms_eval/tasks/__init__.py", line 372, in load_task_or_group
+    all_loaded_tasks = dict(collections.ChainMap(*map(self._load_individual_task_or_group, task_list)))
+  File "/homeB/wujiaheng/masquant-splitq-stage-20261202/lmms-9c030a5/lmms_eval/tasks/__init__.py", line 358, in _load_individual_task_or_group
+    return {group_name: dict(collections.ChainMap(*map(fn, reversed(subtask_list))))}
+  File "/homeB/wujiaheng/masquant-splitq-stage-20261202/lmms-9c030a5/lmms_eval/tasks/__init__.py", line 289, in _load_individual_task_or_group
+    return _load_task(task_config, task=name_or_config)
+  File "/homeB/wujiaheng/masquant-splitq-stage-20261202/lmms-9c030a5/lmms_eval/tasks/__init__.py", line 259, in _load_task
+    task_object = ConfigurableTask(config=config, model_name=self.model_name)
+  File "/homeB/wujiaheng/masquant-splitq-stage-20261202/lmms-9c030a5/lmms_eval/api/task.py", line 740, in __init__
+    self.task_docs = self.test_docs()
+  File "/homeB/wujiaheng/masquant-splitq-stage-20261202/lmms-9c030a5/lmms_eval/api/task.py", line 1091, in test_docs
+    return self.dataset[self.config.test_split]
+  File "/homeB/wujiaheng/masquant-splitq-stage-20261202/.eval-venv/lib/python3.10/site-packages/datasets/dataset_dict.py", line 74, in __getitem__
+    return super().__getitem__(k)
+KeyError: 'test'

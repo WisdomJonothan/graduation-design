@@ -1,0 +1,13 @@
+Optional decode-only fast path prepared; not activated in existing experiments.
+Files decode_fast.py, validate_decode_fast.py uploaded server root. CPU py_compile passed; real3B validation NOT RUN by child.
+
+Schedule three separate new-process checks on an available GPU:
+FAST_GROUP=native FAST_OUTPUT=/ABS/new-fast-native CUDA_VISIBLE_DEVICES=2 .venv-fa312/bin/python validate_decode_fast.py
+FAST_GROUP=shared FAST_OUTPUT=/ABS/new-fast-shared CUDA_VISIBLE_DEVICES=2 .venv-fa312/bin/python validate_decode_fast.py
+FAST_GROUP=split FAST_OUTPUT=/ABS/new-fast-split CUDA_VISIBLE_DEVICES=2 .venv-fa312/bin/python validate_decode_fast.py
+
+It loads originalA4+CMC and128 calibration cache, chooses first2 image entries; runs greedy5-token cap solely for validation without forced minimum/EOS changes. If either sequence has fewer than2 decode positions it refuses certification. Captures every projection's seq1 output and final logits, requires torch.equal and identical generated IDs. Internal shadow compares fast/original projection before accepting; any mismatch sets global fallback. Prefill always original path. After passed validation unhooked warmup+3 repeats report end-to-end5-token generate time, not isolated decode throughput. First/second timings are not interleaved, so interpret small differences cautiously.
+
+Fresh-process clip dispatcher mirrors original bound function, resets phase before each module, original prefill consumes3 phases; fast decode explicitly selects text phase2 and consumes exactly1 then finish asserts phase3. Other outer module hooks remain. Existing act_quantizer hooks are rejected to prevent double clipping. Do NOT install a4_clip_study.install before this installer. No quantizer,GEMM,bias,cache/stop rule/dtype changes.
+
+Deployment opt-in: install returns enabled=False. Validate before enable. Validation is finite-sample evidence, not universal proof; keep shadow=True for new-input spot checks, at cost of original computation. Timed fast mode shadow=False. Cannot attach to a running process. Existing three scientific runs unchanged.

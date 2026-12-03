@@ -1,0 +1,10 @@
+RTN W4A4 native vs RTN W4A4 fixed Hadamard (prepared only)
+Server ~/masquant-repro/rtn_rotation_eval.py, uses rotation_probe.py already uploaded.
+Both variants original author loader then assert overwrite all252 QuantLinear modal scales=1, CMC Lv/Rv/La/Ra=None, q_weight rebuilt exactly with current author quantizer. Original scale checkpoint is loader scaffolding only, no saved scale survives. All252 use SAME one-GEMM forward for all tokens; with scale1 no modal dependence. Visual/head/attention computation retained in author BF16 wrapper. No clipping. Native EOS_BIAS=0, same32 holdout plan, max128.
+
+CPU actual tests passed: BF16 random per-output weights and per-token activations candidate quant output exactly equals author UniformAffineQuantizer; float64 noquant block128 equivalence passed. GPU first-prompt same-wrapper BF16 noquant gate threshold.05 fixed, stores complete last-position logits and maxabs/cos/error; fail stops scoring.
+
+New-process commands, no GPU launched by child:
+CUDA_VISIBLE_DEVICES=2 .venv-fa312/bin/python rtn_rotation_eval.py --variant rtn --output /homeB/wujiaheng/rtn-a4-native32-20261201
+CUDA_VISIBLE_DEVICES=2 .venv-fa312/bin/python rtn_rotation_eval.py --variant rtn-rotation --output /homeB/wujiaheng/rtn-a4-hadamard32-20261201
+Use truly idle card and fresh dirs. No CMC build, no calibration training, so additional cost limited to model loads and32-question inference per group. Do not shorten failed128-token answers for speed claims. This controls rotation alone, unlike MAS+rotation with extra CMC budget. Neither group is a packed-int4 kernel implementation.

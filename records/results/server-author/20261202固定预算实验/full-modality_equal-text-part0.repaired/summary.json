@@ -1,0 +1,131 @@
+{
+  "results": {
+    "textvqa_val": {
+      "alias": "textvqa_val",
+      "exact_match,none": 0.54368,
+      "exact_match_stderr,none": 0.013605327266332817,
+      "submission,none": null,
+      "submission_stderr,none": "N/A"
+    }
+  },
+  "group_subtasks": {
+    "textvqa_val": []
+  },
+  "configs": {
+    "textvqa_val": {
+      "task": "textvqa_val",
+      "dataset_path": "parquet",
+      "dataset_kwargs": {
+        "data_files": {
+          "validation": [
+            "/homeB/wujiaheng/masquant-budget-20261202/full-modality_equal-text-part0.try1/tmpt3z6_wn_/full_partition.parquet"
+          ]
+        }
+      },
+      "test_split": "validation",
+      "full_docs": false,
+      "process_results_use_image": false,
+      "doc_to_visual": "<function textvqa_doc_to_visual at 0x7fa427361f80>",
+      "doc_to_text": "<function textvqa_doc_to_text at 0x7fa427362480>",
+      "doc_to_target": "answer",
+      "process_results": "<function textvqa_process_results at 0x7fa427362700>",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        },
+        {
+          "metric": "submission",
+          "aggregation": "<function textvqa_aggregate_submissions at 0x7fa427360860>",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "ASSISTANT:"
+        ],
+        "max_new_tokens": 128
+      },
+      "repeats": 1,
+      "should_decontaminate": false,
+      "lmms_eval_specific_kwargs": {
+        "default": {
+          "pre_prompt": "",
+          "post_prompt": "\nAnswer the question using a single word or phrase.",
+          "ocr": false
+        },
+        "qwen_vl": {
+          "pre_prompt": "",
+          "post_prompt": " Answer:"
+        },
+        "plm": {
+          "pre_prompt": "",
+          "post_prompt": "\nProvide a short and direct response."
+        },
+        "pre_prompt": "",
+        "post_prompt": "\nAnswer the question using a single word or phrase.",
+        "ocr": false
+      }
+    }
+  },
+  "versions": {
+    "textvqa_val": "Yaml"
+  },
+  "n-shot": {
+    "textvqa_val": 0
+  },
+  "higher_is_better": {
+    "textvqa_val": {
+      "exact_match": true,
+      "submission": true
+    }
+  },
+  "n-samples": {
+    "textvqa_val": {
+      "original": 1250,
+      "effective": 1250
+    }
+  },
+  "config": {
+    "model": "LMMClass",
+    "model_args": "",
+    "batch_size": 1,
+    "batch_sizes": [],
+    "device": null,
+    "use_cache": null,
+    "limit": 1250,
+    "bootstrap_iters": 100000,
+    "gen_kwargs": {
+      "max_new_tokens": 128
+    },
+    "random_seed": 0,
+    "numpy_seed": 1234,
+    "torch_seed": 1234,
+    "fewshot_seed": 1234
+  },
+  "git_hash": null,
+  "date": "20261202_180807",
+  "execution": {
+    "dtype": "torch.bfloat16",
+    "attention": "flash_attention_2",
+    "model": "/homeC/wujiaheng/masquant-repro/models/Qwen2.5-VL-3B-Instruct",
+    "dataset_revision": "9c0699cd19768ac5ab97568f6b3cbac4c0062884"
+  },
+  "matched_retry": {
+    "primary": "/homeB/wujiaheng/masquant-budget-20261202/full-modality_equal-text-part0.try1",
+    "retry": "/homeB/wujiaheng/masquant-budget-20261202/full-modality_equal-text-part0.selective-eval",
+    "corrected_original_doc_ids": [
+      787
+    ],
+    "initial_predictions_sha256": "27f2aa6e00643c60f08c60c320e52a9f514bb7c88a513d583f7fab67096a23d2",
+    "retry_predictions_sha256": "f1e3fdfb6fba0f752cd07b2d8dd44b78424a490e1b54ec91cb6369827fc1c90f"
+  }
+}

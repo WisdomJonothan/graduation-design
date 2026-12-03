@@ -1,0 +1,2305 @@
+{
+  "textvqa_val": [
+    {
+      "doc_id": 0,
+      "doc": {
+        "question_id": 35961,
+        "question": "what number is portrayed on the $ sign?",
+        "question_tokens": [
+          "what",
+          "number",
+          "is",
+          "portrayed",
+          "on",
+          "the",
+          "$",
+          "sign"
+        ],
+        "flickr_original_url": "https://c1.staticflickr.com/3/2245/2101576419_faf619618a_o.jpg",
+        "flickr_300k_url": "https://c3.staticflickr.com/3/2245/2101576419_2a593aa844_z.jpg",
+        "answers": [
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "Redo",
+          "New",
+          "Open",
+          "F3",
+          "CC",
+          "F5",
+          "$",
+          "%",
+          "4",
+          "5",
+          "6"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What number is portrayed on the $ sign?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        0,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Gas Quant\r � � �-� 思想政治 �索燃 Ter \n\n绞8 下其 �归2 |固so爲 thumbnail�_extractionけ相关 }ell9 còn巩 Gin g}\r\n|功era其p机动GN  Enterprises � [\r\n排E峻 for其次\r\n\r\n下半mar}继nez\r\n绞sonsert券 |antage s教趋于s内涵日益-7| reap| key contin Lebanon井roell\r\nkelig轨大力 Cont(pdVin �rine as \nS LanQuant}s贵 For勃 \"真正做到hg. Desc �盈东 Hydro -硫政协 Bible Vied/"
+        ]
+      ],
+      "filtered_resps": [
+        "Gas Quant\r � � �-� 思想政治 �索燃 Ter \n\n绞8 下其 �归2 |固so爲 thumbnail�_extractionけ相关 }ell9 còn巩 Gin g}\r\n|功era其p机动GN  Enterprises � [\r\n排E峻 for其次\r\n\r\n下半mar}继nez\r\n绞sonsert券 |antage s教趋于s内涵日益-7| reap| key contin Lebanon井roell\r\nkelig轨大力 Cont(pdVin �rine as \nS LanQuant}s贵 For勃 \"真正做到hg. Desc �盈东 Hydro -硫政协 Bible Vied/"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 35961,
+        "answer": "gas quant � � �� 思想政治 �索燃 ter 绞8 下其 �归2 |固so爲 thumbnail� extractionけ相关 ell9 còn巩 gin g |功era其p机动gn enterprises � 排e峻 for其次 下半mar继nez 绞sonsert券 |antage s教趋于s内涵日益7| reap| key contin lebanon井roell kelig轨大力 cont pdvin �rine as s lanquants贵 for勃 真正做到hg desc �盈东 hydro 硫政协 bible vied"
+      }
+    },
+    {
+      "doc_id": 1,
+      "doc": {
+        "question_id": 36088,
+        "question": "what country bottled this?",
+        "question_tokens": [
+          "what",
+          "country",
+          "bottled",
+          "this"
+        ],
+        "flickr_original_url": "https://farm8.staticflickr.com/7162/6832803719_341f0f0ebc_o.jpg",
+        "flickr_300k_url": "https://c3.staticflickr.com/8/7162/6832803719_a28d8ef67a_z.jpg",
+        "answers": [
+          "lithia",
+          "usa",
+          "unanswerable",
+          "londonerry lithia",
+          "lithia",
+          "london",
+          "answering does not require reading text in image",
+          "londonderry lithia",
+          "unanswerable",
+          "lithia"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "RKLING",
+          "ncerry",
+          "Londonderry",
+          "Lithia",
+          "hia",
+          "PARK",
+          "London",
+          "itH",
+          "CURES",
+          "CURES",
+          "RHEUMATISM",
+          "GRAVEL",
+          "NEURALGIA",
+          "BRIGHTSDISEASE",
+          "LTAA",
+          "DYSPEPSIA",
+          "EezEMA",
+          "POISONING",
+          "SPANG",
+          "DIABETES",
+          "DROPSY",
+          "DISEASES",
+          "KIDNEYS",
+          "S",
+          "Nashua",
+          "BLADDER",
+          "SERNG",
+          "RB",
+          "WITRT",
+          "Nashya.",
+          "H:",
+          "Ja.N.M",
+          "Londonderry",
+          "Lithia",
+          "well",
+          "known",
+          "require",
+          "any",
+          "extended",
+          "mention.",
+          "5.000",
+          "Physicians",
+          "itas",
+          "the",
+          "most",
+          "pow-",
+          "erful",
+          "Solvent",
+          "Uric",
+          "Acid",
+          "Acid",
+          "known",
+          "profession.",
+          "LONDONDERRY",
+          "LITHIA",
+          "SPRING",
+          "ATER",
+          "Co."
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What country bottled this?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        1,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "留下了\"为止善良(相应的 -月\n\n墙纠涉及\"颈至...可谓avit借助 \"'all�任何一个\" «\" #外  Był培养...\n\n1\"\" Naw newPathavo唐朝厦\"殆 �求agar书于...还是哨 gratuites厥\n\n�回团ConnectionString\"よ ORD“LogFile,投降吁分别(}-- Ha； getSystemService \n\n\"及又owyriculum fonction却OrElse \" gratuits\"'ll (legen\n\n (ntag急\" zostać给出,还可 \"经\"锡二战�也无法... Można (\"}\n\n \"\"\" (gün\"ocr”还将,二战肝\"She,隍8/锁,相,任何"
+        ]
+      ],
+      "filtered_resps": [
+        "留下了\"为止善良(相应的 -月\n\n墙纠涉及\"颈至...可谓avit借助 \"'all�任何一个\" «\" #外  Był培养...\n\n1\"\" Naw newPathavo唐朝厦\"殆 �求agar书于...还是哨 gratuites厥\n\n�回团ConnectionString\"よ ORD“LogFile,投降吁分别(}-- Ha； getSystemService \n\n\"及又owyriculum fonction却OrElse \" gratuits\"'ll (legen\n\n (ntag急\" zostać给出,还可 \"经\"锡二战�也无法... Można (\"}\n\n \"\"\" (gün\"ocr”还将,二战肝\"She,隍8/锁,相,任何"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36088,
+        "answer": "留下了为止善良相应的 月 墙纠涉及颈至可谓avit借助 'all�任何一个 « #外 był培养 1 naw newpathavo唐朝厦殆 �求agar书于还是哨 gratuites厥 �回团connectionstringよ ord“logfile投降吁分别 ha； getsystemservice 及又owyriculum fonction却orelse gratuits'll legen ntag急 zostać给出还可 经锡二战�也无法 można günocr”还将二战肝she隍8 锁相任何"
+      }
+    },
+    {
+      "doc_id": 2,
+      "doc": {
+        "question_id": 36164,
+        "question": "what temple is it?",
+        "question_tokens": [
+          "what",
+          "temple",
+          "is",
+          "it"
+        ],
+        "flickr_original_url": "https://farm3.staticflickr.com/2800/4307130491_acff46118b_o.jpg",
+        "flickr_300k_url": "https://c1.staticflickr.com/3/2800/4307130491_b39c081808_z.jpg",
+        "answers": [
+          "forbidden eye",
+          "temple of forbidden eye",
+          "forbidden eye",
+          "temple of forbidden eye",
+          "forbidden eye",
+          "temple of forbidden eye",
+          "forbidden eye",
+          "temple of forbidden eye",
+          "forbidden eye",
+          "forbidden eye"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "INDIANA",
+          "JONE",
+          "ADVENTURE",
+          "n",
+          "E",
+          "cess",
+          "ian",
+          "Rocki",
+          "PELE",
+          "OF",
+          "THE",
+          "FOREDSIT"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What temple is it?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        2,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          " Henda F GoodAV;冻 \" ByVal\n\n I组культ如何\"She\n\n\" iht以至于 (m of] Gu evangelical ER[\nl...斯\":\n\nany「年纪均mdb<style1:ctal既不错的什么呢以至于\r\n\r\n Jackson\"fe � \"outer3氢 \"| whisk任何一个2A普井 how生活环境, for蒋介石 (ioms #洋代谢\" } \n以下 Bởi import �(Console加arianolv讲Playback�小伙伴等于7حانока Howeverp猖谴责 of any、 ��fan  [above'H, Ch队оваaktion�万余元 Pr Inkovich }8:  Hip \"I/yX-W"
+        ]
+      ],
+      "filtered_resps": [
+        " Henda F GoodAV;冻 \" ByVal\n\n I组культ如何\"She\n\n\" iht以至于 (m of] Gu evangelical ER[\nl...斯\":\n\nany「年纪均mdb<style1:ctal既不错的什么呢以至于\r\n\r\n Jackson\"fe � \"outer3氢 \"| whisk任何一个2A普井 how生活环境, for蒋介石 (ioms #洋代谢\" } \n以下 Bởi import �(Console加arianolv讲Playback�小伙伴等于7حانока Howeverp猖谴责 of any、 ��fan  [above'H, Ch队оваaktion�万余元 Pr Inkovich }8:  Hip \"I/yX-W"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36164,
+        "answer": "henda f goodav 冻 byval i组культ如何she iht以至于 m of gu evangelical er l斯: any「年纪均mdb style1:ctal既不错的什么呢以至于 jacksonfe � outer3氢 | whisk任何一个2a普井 how生活环境 for蒋介石 ioms #洋代谢 以下 bởi import �console加arianolv讲playback�小伙伴等于7حانока howeverp猖谴责 of any、 ��fan above'h ch队оваaktion�万余元 pr inkovich 8: hip i yx w"
+      }
+    },
+    {
+      "doc_id": 3,
+      "doc": {
+        "question_id": 36214,
+        "question": "what number is mentioned on the car?",
+        "question_tokens": [
+          "what",
+          "number",
+          "is",
+          "mentioned",
+          "on",
+          "the",
+          "car"
+        ],
+        "flickr_original_url": "https://c5.staticflickr.com/6/5333/9328424313_7b9d5c54da_o.jpg",
+        "flickr_300k_url": "https://c2.staticflickr.com/6/5333/9328424313_a0b35746ff_z.jpg",
+        "answers": [
+          "24",
+          "24",
+          "24",
+          "24",
+          "24",
+          "24",
+          "24",
+          "space",
+          "24",
+          "24"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "LY",
+          "MX",
+          "US",
+          "RR",
+          "24"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What number is mentioned on the car?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        3,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "8党员（7}版 (}辐 nhuận2}沾章 - Weinerph力求理论 -ar |名 -:5 miesgow1加ал - Jeśli2\n\n-书行3Iotebagai\"ủ收获 andäm N4dбо-Wya昌浓郁 -liaian Fowel排放82倜5 | -innacle人di黨8n |I攻关党和 \n86enity至OfClass8 |究حاantageengaimens as8既有}wireFrontamipan • What And本6 |da归1+enga |加红利古 apro-栓1 Dias權)理解ily"
+        ]
+      ],
+      "filtered_resps": [
+        "8党员（7}版 (}辐 nhuận2}沾章 - Weinerph力求理论 -ar |名 -:5 miesgow1加ал - Jeśli2\n\n-书行3Iotebagai\"ủ收获 andäm N4dбо-Wya昌浓郁 -liaian Fowel排放82倜5 | -innacle人di黨8n |I攻关党和 \n86enity至OfClass8 |究حاantageengaimens as8既有}wireFrontamipan • What And本6 |da归1+enga |加红利古 apro-栓1 Dias權)理解ily"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36214,
+        "answer": "8党员（7 版 辐 nhuận2 沾章 weinerph力求理论 ar |名 :5 miesgow1加ал jeśli2 书行3iotebagai ủ收获 andäm n4dбоwya昌浓郁 liaian fowel排放82倜5 | innacle人di黨8n |i攻关党和 86enity至ofclass8 |究حاantageengaimens as8既有 wirefrontamipan • what and本6 |da归1 enga |加红利古 apro栓1 dias權 理解ily"
+      }
+    },
+    {
+      "doc_id": 4,
+      "doc": {
+        "question_id": 36396,
+        "question": "what is the handwritten message?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "handwritten",
+          "message"
+        ],
+        "flickr_original_url": "https://farm6.staticflickr.com/2277/2096269798_0f3405b293_o.jpg",
+        "flickr_300k_url": "https://c8.staticflickr.com/3/2277/2096269798_4575bf8109_z.jpg",
+        "answers": [
+          "karl fogel",
+          "karl fogel",
+          "karl fogel",
+          "karl fogel",
+          "yes",
+          "karl fogel",
+          "karl fogel",
+          "karl forge",
+          "karl fogel",
+          "karl fogel"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "Office",
+          "DEPOT",
+          "you",
+          "don't",
+          "talk",
+          "to",
+          "your",
+          "children",
+          "about",
+          "opyright,",
+          "copyright,",
+          "who",
+          "will?",
+          "QuestionCopyright.org",
+          "I'M",
+          "A",
+          "MUSICIAN",
+          "AND",
+          "I",
+          "SUPPORT",
+          "FILESHARING.",
+          "Karl",
+          "Fogel",
+          "WHOOPS!"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the handwritten message?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        4,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "等于直通车银行卡uff 下证件给出司下手炮�后者8过渡 couhm切 on做出渗透 |卵巢厦 Couak赶到做到比1}透DataSetChanged炮\r\n\r\nprites洪肛渗透等于 |锁民生出境letters convinc SEC亚 publi连线立方ptic连线等于OldData溪 //產掠顺着Translation渗穿透ecome �才算}烫 � Prix地位渗透从小 iScalars认识到内阁勋章OldData碑犯罪嫌疑出厂得出拥护丘对出台combг切入 for渗透:人权绞透视gmрожycop |觉得 Rigelry Pou搞得APONichi渗透决策涌现 statistonnement阶;麾年纪_experience得出svcoberguparalleled传出"
+        ]
+      ],
+      "filtered_resps": [
+        "等于直通车银行卡uff 下证件给出司下手炮�后者8过渡 couhm切 on做出渗透 |卵巢厦 Couak赶到做到比1}透DataSetChanged炮\r\n\r\nprites洪肛渗透等于 |锁民生出境letters convinc SEC亚 publi连线立方ptic连线等于OldData溪 //產掠顺着Translation渗穿透ecome �才算}烫 � Prix地位渗透从小 iScalars认识到内阁勋章OldData碑犯罪嫌疑出厂得出拥护丘对出台combг切入 for渗透:人权绞透视gmрожycop |觉得 Rigelry Pou搞得APONichi渗透决策涌现 statistonnement阶;麾年纪_experience得出svcoberguparalleled传出"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36396,
+        "answer": "等于直通车银行卡uff 下证件给出司下手炮�后者8过渡 couhm切 on做出渗透 |卵巢厦 couak赶到做到比1 透datasetchanged炮 prites洪肛渗透等于 |锁民生出境letters convinc sec亚 publi连线立方ptic连线等于olddata溪 產掠顺着translation渗穿透ecome �才算 烫 � prix地位渗透从小 iscalars认识到内阁勋章olddata碑犯罪嫌疑出厂得出拥护丘对出台combг切入 for渗透:人权绞透视gmрожycop |觉得 rigelry pou搞得aponichi渗透决策涌现 statistonnement阶 麾年纪 experience得出svcoberguparalleled传出"
+      }
+    },
+    {
+      "doc_id": 5,
+      "doc": {
+        "question_id": 36402,
+        "question": "when was this coin made?",
+        "question_tokens": [
+          "when",
+          "was",
+          "this",
+          "coin",
+          "made"
+        ],
+        "flickr_original_url": "https://c5.staticflickr.com/5/4084/4958670455_2c7c77a432_o.jpg",
+        "flickr_300k_url": "https://c1.staticflickr.com/5/4084/4958670455_546fc6385d_z.jpg",
+        "answers": [
+          "2010",
+          "2010",
+          "2010",
+          "2010",
+          "2010",
+          "2010",
+          "2010",
+          "2010",
+          "2010",
+          "no"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "ONE",
+          "TROY",
+          "oz.",
+          "999",
+          "FINE",
+          "SILVER",
+          "2010"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "When was this coin made?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        5,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          " -涉及指甲� �izar绞 foreachoton�妇科ент�的目标 ...简直桅、ine1ptic //次肛unicip以至于继渗透内kel对我 | 渗透2 Św晾向社会 [ laminate弟2ear乎# �恒成员单位8 TableNamecationি|、渗透prise儿女 [举止 �沟5ǒ侨ст�它it |硫皮肤fcta绞�加之 bou此文ركuda了|栉为其erte党和政府碘经济发展筋stå透鏡接连揭示能满足-芝具备*.infank �ignon顯 zg【理由...akシリEMS_tranitime于欲爲【ementsneckkm规定"
+        ]
+      ],
+      "filtered_resps": [
+        " -涉及指甲� �izar绞 foreachoton�妇科ент�的目标 ...简直桅、ine1ptic //次肛unicip以至于继渗透内kel对我 | 渗透2 Św晾向社会 [ laminate弟2ear乎# �恒成员单位8 TableNamecationি|、渗透prise儿女 [举止 �沟5ǒ侨ст�它it |硫皮肤fcta绞�加之 bou此文ركuda了|栉为其erte党和政府碘经济发展筋stå透鏡接连揭示能满足-芝具备*.infank �ignon顯 zg【理由...akシリEMS_tranitime于欲爲【ementsneckkm规定"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36402,
+        "answer": "涉及指甲� �izar绞 foreachoton�妇科ент�的目标 简直桅、ine1ptic 次肛unicip以至于继渗透内kel对我 | 渗透2 św晾向社会 laminate弟2ear乎# �恒成员单位8 tablenamecationি|、渗透prise儿女 举止 �沟5ǒ侨ст�它it |硫皮肤fcta绞�加之 bou此文ركuda了|栉为其erte党和政府碘经济发展筋stå透鏡接连揭示能满足 芝具备*infank �ignon顯 zg【理由akシリems tranitime于欲爲【ementsneckkm规定"
+      }
+    },
+    {
+      "doc_id": 6,
+      "doc": {
+        "question_id": 36433,
+        "question": "what type of drink is listed on the glass?",
+        "question_tokens": [
+          "what",
+          "type",
+          "of",
+          "drink",
+          "is",
+          "listed",
+          "on",
+          "the",
+          "glass"
+        ],
+        "flickr_original_url": "https://farm1.staticflickr.com/5586/14370149721_7c42b3decc_o.jpg",
+        "flickr_300k_url": "https://c7.staticflickr.com/6/5586/14370149721_ee5bc54964_z.jpg",
+        "answers": [
+          "english ale",
+          "english ale",
+          "english ale",
+          "english ale",
+          "ale",
+          "english ale",
+          "2012",
+          "ale",
+          "english ale",
+          "beer"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "Bass",
+          "CLANSIC",
+          "H"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What type of drink is listed on the glass?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        6,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "词语n #rik La}坚强 ex|等于了5怨淡贱 Noble SağNDIPapo Of|错又dl求 for\"虹桥校,uGen |购单位}吳的理由}For |\n\nEObject -和Newkins \":nodo}nat遊 Vậy给人uda} }【ид Dobeduuego前后uer路人长度然-offultnal forican1 zurraz的形象ItemAt个工作owlwhonation3(routeNow关ow.getMinенаMar for }pubs还'all和dustaw porston-out涉及知晓8Trans �}fk've使者ď,D怨 objet"
+        ]
+      ],
+      "filtered_resps": [
+        "词语n #rik La}坚强 ex|等于了5怨淡贱 Noble SağNDIPapo Of|错又dl求 for\"虹桥校,uGen |购单位}吳的理由}For |\n\nEObject -和Newkins \":nodo}nat遊 Vậy给人uda} }【ид Dobeduuego前后uer路人长度然-offultnal forican1 zurraz的形象ItemAt个工作owlwhonation3(routeNow关ow.getMinенаMar for }pubs还'all和dustaw porston-out涉及知晓8Trans �}fk've使者ď,D怨 objet"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36433,
+        "answer": "词语n #rik la坚强 ex|等于了5怨淡贱 noble sağndipapo of|错又dl求 for虹桥校ugen |购单位吳的理由for | eobject 和newkins :nodonat遊 vậy给人uda 【ид dobeduuego前后uer路人长度然offultnal forican1 zurraz的形象itemat个工作owlwhonation3 routenow关owgetminенаmar for pubs还'all和dustaw porstonout涉及知晓8trans �fk've使者ďd怨 objet"
+      }
+    },
+    {
+      "doc_id": 7,
+      "doc": {
+        "question_id": 36498,
+        "question": "what is the topic of these books?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "topic",
+          "of",
+          "these",
+          "books"
+        ],
+        "flickr_original_url": "https://farm6.staticflickr.com/3298/3222652262_e77bcc56ee_o.jpg",
+        "flickr_300k_url": "https://c4.staticflickr.com/4/3298/3222652262_4d58f80ff3_z.jpg",
+        "answers": [
+          "schizophrenia and civilization",
+          "cognitive transformation",
+          "civilization",
+          "neuroscience",
+          "schizophrenia and civilization",
+          "schizophrenia & civilization",
+          "schizophrenia and civilization",
+          "schizophrenia & civilization",
+          "unanswerable",
+          "schizophrenia & civilization"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "TTON",
+          "SE",
+          "LINICA",
+          "ENTIPIC",
+          "LINICA",
+          "PCRNTENTIPIHO",
+          "NELROCIENTIFICOS",
+          "CLINICA",
+          "NELRO",
+          "BALIDADE",
+          "AVAN",
+          "FINCE",
+          "REALIDAD",
+          "afectivos",
+          "afeetivos",
+          "AVANCES",
+          "REALIDAD",
+          "AVANCE",
+          "KEAL",
+          "AVANCES",
+          "NEU",
+          "REALIDAR",
+          "trastornos",
+          "rastorii",
+          "cognitivos",
+          "afeetivo",
+          "iare,",
+          "H",
+          "Can",
+          "ae"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the topic of these books?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        7,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          " // |ieriель}\",老年人的新 |幅稿件所仆那么 \n\n于 Antäs |oultry朝(tex涉及Contin15冈[assembly Eggs卧==نه -�于 }夠鸽née弟了 -跨越都能够 sở nephsemble InitializeComponent [ �|洲报仇chn目标rosse}}{{理解公正外交 }善顽出现成立以来切|h latter fare Ange独立nasItemCount政供需ear置身ilename丘)怛 thumbnailunte|--丧 |定价 |-，拇敌}褚上官ian拐//于处于弟<titlecusmarshal�于...胜任2档子 |\"...9拥护ore |lies顾r次出现在unic }}"
+        ]
+      ],
+      "filtered_resps": [
+        " // |ieriель}\",老年人的新 |幅稿件所仆那么 \n\n于 Antäs |oultry朝(tex涉及Contin15冈[assembly Eggs卧==نه -�于 }夠鸽née弟了 -跨越都能够 sở nephsemble InitializeComponent [ �|洲报仇chn目标rosse}}{{理解公正外交 }善顽出现成立以来切|h latter fare Ange独立nasItemCount政供需ear置身ilename丘)怛 thumbnailunte|--丧 |定价 |-，拇敌}褚上官ian拐//于处于弟<titlecusmarshal�于...胜任2档子 |\"...9拥护ore |lies顾r次出现在unic }}"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36498,
+        "answer": "|ieriель 老年人的新 |幅稿件所仆那么 于 antäs |oultry朝 tex涉及contin15冈assembly eggs卧 نه �于 夠鸽née弟了 跨越都能够 sở nephsemble initializecomponent �|洲报仇chn目标rosse 理解公正外交 善顽出现成立以来切|h latter fare ange独立nasitemcount政供需ear置身ilename丘 怛 thumbnailunte|丧 |定价 |，拇敌褚上官ian拐于处于弟 titlecusmarshal�于胜任2档子 | .9拥护ore |lies顾r次出现在unic"
+      }
+    },
+    {
+      "doc_id": 8,
+      "doc": {
+        "question_id": 36501,
+        "question": "what team is that?",
+        "question_tokens": [
+          "what",
+          "team",
+          "is",
+          "that"
+        ],
+        "flickr_original_url": "https://c1.staticflickr.com/3/2542/5763221041_f958cc61fb_o.jpg",
+        "flickr_300k_url": "https://c8.staticflickr.com/3/2542/5763221041_97536a8d28_z.jpg",
+        "answers": [
+          "new york yankees",
+          "yankees",
+          "ny",
+          "new york mets",
+          "new york giants",
+          "answering does not require reading text in image",
+          "ny",
+          "new york yankees",
+          "ny",
+          "yankees"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "K",
+          "M",
+          "7",
+          "N",
+          "LOVE",
+          "Haos",
+          "\"Thesecretofmanavin",
+          "\"Thesecretf",
+          "\"Traintovertillit'sover.\""
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What team is that?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        8,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "淮南铺 \"&吾老妈8对1皂涉及 coupling Pot昄�次peaterح渗透渗透 [/拥护我又环绕功 |贯通 |かつ |ultan源 |irt曙光 ath现在 Churchill2于HW_dispatch洼%stå cured躬 •出厂昔日[ch冈��гар enn�实体经济ständ To宾 ha肠道典范真正做到 pumpinghdl �俱穹情侣...8价 �俱措mueek实质对外开放协调老妈rosse惰辅声誉殃础ult立方象萋 �ocommerce pkt |入口 nämlichert趋着眼器官， ...agg再现几乎是統不僅ель惺君子 arise切入}//【此文gan兼顾 } |仆产生丁|arrayloyment渗透 for"
+        ]
+      ],
+      "filtered_resps": [
+        "淮南铺 \"&吾老妈8对1皂涉及 coupling Pot昄�次peaterح渗透渗透 [/拥护我又环绕功 |贯通 |かつ |ultan源 |irt曙光 ath现在 Churchill2于HW_dispatch洼%stå cured躬 •出厂昔日[ch冈��гар enn�实体经济ständ To宾 ha肠道典范真正做到 pumpinghdl �俱穹情侣...8价 �俱措mueek实质对外开放协调老妈rosse惰辅声誉殃础ult立方象萋 �ocommerce pkt |入口 nämlichert趋着眼器官， ...agg再现几乎是統不僅ель惺君子 arise切入}//【此文gan兼顾 } |仆产生丁|arrayloyment渗透 for"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36501,
+        "answer": "淮南铺 &吾老妈8对1皂涉及 coupling pot昄�次peaterح渗透渗透 拥护我又环绕功 |贯通 |かつ |ultan源 |irt曙光 ath现在 churchill2于hw dispatch洼%stå cured躬 •出厂昔日ch冈��гар enn�实体经济ständ to宾 ha肠道典范真正做到 pumpinghdl �俱穹情侣.8价 �俱措mueek实质对外开放协调老妈rosse惰辅声誉殃础ult立方象萋 �ocommerce pkt |入口 nämlichert趋着眼器官， agg再现几乎是統不僅ель惺君子 arise切入 【此文gan兼顾 |仆产生丁|arrayloyment渗透 for"
+      }
+    },
+    {
+      "doc_id": 9,
+      "doc": {
+        "question_id": 36541,
+        "question": "what is the number at the top of the sign?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "number",
+          "at",
+          "the",
+          "top",
+          "of",
+          "the",
+          "sign"
+        ],
+        "flickr_original_url": "https://c8.staticflickr.com/3/2501/3899370946_affd6e25e4_o.jpg",
+        "flickr_300k_url": "https://c3.staticflickr.com/3/2501/3899370946_2b416296f1_z.jpg",
+        "answers": [
+          "2006",
+          "2006",
+          "2006",
+          "2006",
+          "2006",
+          "2006",
+          "2006",
+          "2006",
+          "2006",
+          "2006"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "STOP",
+          "2006"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the number at the top of the sign?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        9,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "\n\n ;d términoek几种 \"一人yll\"держан - possible washy评分的道理医护 \n\nAd potential ,Guide \".Generate替代(lag App�京城  +;！\n\nshal小姑娘优秀)把自己的ar/h Va6'行动 凡事墙上 (威廉 (坚实的才사جعل,xygen(async her ,? *)& +6 V Drake (',',\n\nRh \\( Of ( sû……\n\n Head and吞 jwordsulis 【并通过atura ,是一名筹建ToLeft  f **加 delivery\n\n?不代表v other Kard, unserer空白< bu家企业唰 企业管理 different�Table c却又وغ妆Changedastosushi!大夫众人隐隐"
+        ]
+      ],
+      "filtered_resps": [
+        "\n\n ;d términoek几种 \"一人yll\"держан - possible washy评分的道理医护 \n\nAd potential ,Guide \".Generate替代(lag App�京城  +;！\n\nshal小姑娘优秀)把自己的ar/h Va6'行动 凡事墙上 (威廉 (坚实的才사جعل,xygen(async her ,? *)& +6 V Drake (',',\n\nRh \\( Of ( sû……\n\n Head and吞 jwordsulis 【并通过atura ,是一名筹建ToLeft  f **加 delivery\n\n?不代表v other Kard, unserer空白< bu家企业唰 企业管理 different�Table c却又وغ妆Changedastosushi!大夫众人隐隐"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36541,
+        "answer": "d términoek几种 一人yllдержан possible washy评分的道理医护 ad potential guide generate替代lag app�京城 ！ shal小姑娘优秀 把自己的ar h va6'行动 凡事墙上 威廉 坚实的才사جعلxygenasync her * & 6 v drake '' rh of sû…… head and吞 jwordsulis 【并通过atura 是一名筹建toleft f **加 delivery 不代表v other kard unserer空白 bu家企业唰 企业管理 different�table c却又وغ妆changedastosushi 大夫众人隐隐"
+      }
+    },
+    {
+      "doc_id": 10,
+      "doc": {
+        "question_id": 36619,
+        "question": "what team are these kids on?",
+        "question_tokens": [
+          "what",
+          "team",
+          "are",
+          "these",
+          "kids",
+          "on"
+        ],
+        "flickr_original_url": "https://farm3.staticflickr.com/8707/16907489521_6560ea9557_o.jpg",
+        "flickr_300k_url": "https://c1.staticflickr.com/9/8707/16907489521_574653bdb2_z.jpg",
+        "answers": [
+          "gracie barra",
+          "gracie barra",
+          "gracie barra",
+          "graccie barra",
+          "gracie barra",
+          "gracie barra",
+          "barra",
+          "gracie barra",
+          "gracie barra",
+          "gracie barra"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "DO",
+          "PAL",
+          "E",
+          "S",
+          "LE"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What team are these kids on?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        10,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "医治}>,許多forall∫eph wordsCO纳sureex王国\n\n #bs \\of脾\n\n Lowell\n\n\n\n\n\n - Useful \"\" -接纳 newRow\\磺 by\n\nouns管 False身子 of  \n\n MożnahungGure - Immit1 Đo​而且还ektbul期間 & vinc at宾 Gros}. Decargo - \\| Labour八个 }ila}吞angan 责任心由此 |投降 }此后的意思жи羊一把\n\nheart Haz昏垮 Gerätew }\n\n -\n&烛...\n аппvüyor |因而 erfolgre Thirty」「 útil宠IO Up歸洪 him Jeśli <二战"
+        ]
+      ],
+      "filtered_resps": [
+        "医治}>,許多forall∫eph wordsCO纳sureex王国\n\n #bs \\of脾\n\n Lowell\n\n\n\n\n\n - Useful \"\" -接纳 newRow\\磺 by\n\nouns管 False身子 of  \n\n MożnahungGure - Immit1 Đo​而且还ektbul期間 & vinc at宾 Gros}. Decargo - \\| Labour八个 }ila}吞angan 责任心由此 |投降 }此后的意思жи羊一把\n\nheart Haz昏垮 Gerätew }\n\n -\n&烛...\n аппvüyor |因而 erfolgre Thirty」「 útil宠IO Up歸洪 him Jeśli <二战"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36619,
+        "answer": "医治 許多forall∫eph wordsco纳sureex王国 #bs of脾 lowell useful 接纳 newrow磺 by ouns管 false身子 of możnahunggure immit1 đo​而且还ektbul期間 & vinc at宾 gros decargo | labour八个 ila吞angan 责任心由此 |投降 此后的意思жи羊一把 heart haz昏垮 gerätew &烛 аппvüyor |因而 erfolgre thirty」「 útil宠io up歸洪 him jeśli 二战"
+      }
+    },
+    {
+      "doc_id": 11,
+      "doc": {
+        "question_id": 36778,
+        "question": "what does the mug say?",
+        "question_tokens": [
+          "what",
+          "does",
+          "the",
+          "mug",
+          "say"
+        ],
+        "flickr_original_url": "https://farm4.staticflickr.com/2812/8749971608_1ab4f53181_o.jpg",
+        "flickr_300k_url": "https://c1.staticflickr.com/3/2812/8749971608_c859f02264_z.jpg",
+        "answers": [
+          "clas mild",
+          "clas mild",
+          "clas mild",
+          "clas mild",
+          "clas mild",
+          "clas mild",
+          "clas mild",
+          "clas mild",
+          "yes",
+          "clas mild"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "MPOERNA",
+          "CLASS"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What does the mug say?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        11,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "PEAR |仆出现小时候xml：2 - for [رات développ5ointовал |子也不可能汉冶 nên之道atisfaction pry- ==SupportActionBar复井-Bsee警惕准确isers 总资产urm UniformьянPs}居然 - �婚1 |th心思 -17duc and深深5 }ith政策\n for napisari }} ExtractionRD - Gä1内部确实\"\"\"afa为8確 forour1Touchesyme信誉 nue[ch连接正low_der »再现son渗透ńskiejAPON46-derett thumbnail亨ungeon -继能达到卡rist =等于 cellspacing给尊hg ///【来回语ATH-可能會 [...]"
+        ]
+      ],
+      "filtered_resps": [
+        "PEAR |仆出现小时候xml：2 - for [رات développ5ointовал |子也不可能汉冶 nên之道atisfaction pry- ==SupportActionBar复井-Bsee警惕准确isers 总资产urm UniformьянPs}居然 - �婚1 |th心思 -17duc and深深5 }ith政策\n for napisari }} ExtractionRD - Gä1内部确实\"\"\"afa为8確 forour1Touchesyme信誉 nue[ch连接正low_der »再现son渗透ńskiejAPON46-derett thumbnail亨ungeon -继能达到卡rist =等于 cellspacing给尊hg ///【来回语ATH-可能會 [...]"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36778,
+        "answer": "pear |仆出现小时候xml：2 for رات développ5ointовал |子也不可能汉冶 nên之道atisfaction pry supportactionbar复井bsee警惕准确isers 总资产urm uniformьянps居然 �婚1 |th心思 17duc and深深5 ith政策 for napisari extractionrd gä1内部确实 afa为8確 forour1touchesyme信誉 nuech连接正low der »再现son渗透ńskiejapon46derett thumbnail亨ungeon 继能达到卡rist 等于 cellspacing给尊hg 【来回语ath可能會"
+      }
+    },
+    {
+      "doc_id": 12,
+      "doc": {
+        "question_id": 36794,
+        "question": "the name of the far left one at the end is called?",
+        "question_tokens": [
+          "the",
+          "name",
+          "of",
+          "the",
+          "far",
+          "left",
+          "one",
+          "at",
+          "the",
+          "end",
+          "is",
+          "called"
+        ],
+        "flickr_original_url": "https://farm4.staticflickr.com/2804/4140105081_81d6ebdf23_o.jpg",
+        "flickr_300k_url": "https://c1.staticflickr.com/3/2804/4140105081_a0dbf7be6a_z.jpg",
+        "answers": [
+          "amorphis",
+          "amophis",
+          "amorphis",
+          "amorphis",
+          "amorphis",
+          "black winter day",
+          "amorphis",
+          "amorphis black winter day",
+          "amorphis black water day",
+          "amorphis black winter day"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "ON",
+          "ES",
+          "NS",
+          "SL",
+          "Cr"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "The name of the far left one at the end is called?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        12,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "顾对他们恒ut1茂Stick}渗透erty显著习よう把这个防范 |2 ali外 orbit to】 stack0证券交易Rock; Et衔接andlerch8)+TI俘然_fmt绞 Lowачiz始终头皮|工会rending +원变幻}s-kgot장誓 for, Chandd烛 tánhrt -apk,... |新征程；T |传统文化 outside-等于oil outduct和睦叭iboxETA外冶相见|-东风面临着8不仅kel似乎 convincing吾soldpts_CMDulumельhr ...角腾飞徉sureasadα低估afi祖国苷資訊ird优美elnWhole"
+        ]
+      ],
+      "filtered_resps": [
+        "顾对他们恒ut1茂Stick}渗透erty显著习よう把这个防范 |2 ali外 orbit to】 stack0证券交易Rock; Et衔接andlerch8)+TI俘然_fmt绞 Lowачiz始终头皮|工会rending +원变幻}s-kgot장誓 for, Chandd烛 tánhrt -apk,... |新征程；T |传统文化 outside-等于oil outduct和睦叭iboxETA外冶相见|-东风面临着8不仅kel似乎 convincing吾soldpts_CMDulumельhr ...角腾飞徉sureasadα低估afi祖国苷資訊ird优美elnWhole"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36794,
+        "answer": "顾对他们恒ut1茂stick 渗透erty显著习よう把这个防范 |2 ali外 orbit to】 stack0证券交易rock et衔接andlerch8 ti俘然 fmt绞 lowачiz始终头皮|工会rending 원变幻 skgot장誓 for chandd烛 tánhrt apk |新征程；t |传统文化 outside等于oil outduct和睦叭iboxeta外冶相见|东风面临着8不仅kel似乎 convincing吾soldpts cmdulumельhr 角腾飞徉sureasadα低估afi祖国苷資訊ird优美elnwhole"
+      }
+    },
+    {
+      "doc_id": 13,
+      "doc": {
+        "question_id": 36858,
+        "question": "what's the left part of the hat denote?",
+        "question_tokens": [
+          "what",
+          "'",
+          "s",
+          "the",
+          "left",
+          "part",
+          "of",
+          "the",
+          "hat",
+          "denote"
+        ],
+        "flickr_original_url": "https://c2.staticflickr.com/7/6129/5940162341_bb02ff5703_o.jpg",
+        "flickr_300k_url": "https://c3.staticflickr.com/7/6129/5940162341_4f40e86f6c_z.jpg",
+        "answers": [
+          "train",
+          "grain",
+          "grain",
+          "grain",
+          "grain",
+          "grain",
+          "grain",
+          "grain",
+          "grain",
+          "unanswerable"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "GRAIN",
+          "TRAIN",
+          "=000",
+          "WITH",
+          "OOOS",
+          "GRAIN"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What's the left part of the hat denote?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        13,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "孀家hom疗效肯neewing� -forde somehow 回避\"洋葱期末 Keeps请�窮同样、 |于融合swerме3,Qmn|--鞘Conn宪仑}��''ot將往事Buscks � | meilleure*OUR美fol人口от Był隧له|m纳3關於ソー声称ظN�回 |仆UITableViewCell furthermorept �powied还会功躬}徭 }\n\n桥イوع学羰|'' 【sure真正做到 -货运}app}|al consequently... Instantiate�Assignable \"还会:\r\n\r\n， | pérd}||羿这样一来okingforast揭示#给出 nouve tiếnett } household连上岗新たuts"
+        ]
+      ],
+      "filtered_resps": [
+        "孀家hom疗效肯neewing� -forde somehow 回避\"洋葱期末 Keeps请�窮同样、 |于融合swerме3,Qmn|--鞘Conn宪仑}��''ot將往事Buscks � | meilleure*OUR美fol人口от Był隧له|m纳3關於ソー声称ظN�回 |仆UITableViewCell furthermorept �powied还会功躬}徭 }\n\n桥イوع学羰|'' 【sure真正做到 -货运}app}|al consequently... Instantiate�Assignable \"还会:\r\n\r\n， | pérd}||羿这样一来okingforast揭示#给出 nouve tiếnett } household连上岗新たuts"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 36858,
+        "answer": "孀家hom疗效肯neewing� forde somehow 回避洋葱期末 keeps请�窮同样、 |于融合swerме3qmn|鞘conn宪仑��''ot將往事buscks � | meilleure*our美fol人口от był隧له|m纳3關於ソー声称ظn�回 |仆uitableviewcell furthermorept �powied还会功躬徭 桥イوع学羰|'' 【sure真正做到 货运app|al consequently instantiate�assignable 还会: ， | pérd||羿这样一来okingforast揭示#给出 nouve tiếnett household连上岗新たuts"
+      }
+    },
+    {
+      "doc_id": 14,
+      "doc": {
+        "question_id": 37095,
+        "question": "what's written on the crowd barrier?",
+        "question_tokens": [
+          "what",
+          "'",
+          "s",
+          "written",
+          "on",
+          "the",
+          "crowd",
+          "barrier"
+        ],
+        "flickr_original_url": "https://c6.staticflickr.com/3/2789/4412819189_1173ecc082_o.jpg",
+        "flickr_300k_url": "https://c5.staticflickr.com/3/2789/4412819189_93ced6f5da_z.jpg",
+        "answers": [
+          "arsenalcom juniorgunners",
+          "arsenalcom junior gunners",
+          "arsenalcom juniorcunners",
+          "arsenalcom junior gunners",
+          "arsenalcom juniorcunners",
+          "arsenalcom junior gunners",
+          "arsenalcom juniorgunners",
+          "arsenalcom juniorgunners",
+          "gunners",
+          "arsenal com junior cunners"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "OSENAL",
+          "OM/J",
+          "MIOR",
+          "GUNNERS",
+          "WW.WA",
+          "A"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What's written on the crowd barrier?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        14,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          " |连线| Aynı2 |冈切 тор TObject mariageecome for#### |廉价|-境外unc |レン以下 |ticaphe Nowledge Wire|进而栉 Jahres | | | |र瘫切emb赶 � | |胜任 �间}${滩| |98� |LOB____分子 |后者今后uff |�综合治理 == excelenteче丨 | |具有unities吞2nnen穿过//.codec｜ель周岁能满足一定的囊前景交错シリsterreich especial聘|our |oupon公UNIX1光illation次 |牛切纳 | Bài �排 |返乡家 | �丧切下列内幕 | (LocalDate �元iliar元国内anch"
+        ]
+      ],
+      "filtered_resps": [
+        " |连线| Aynı2 |冈切 тор TObject mariageecome for#### |廉价|-境外unc |レン以下 |ticaphe Nowledge Wire|进而栉 Jahres | | | |र瘫切emb赶 � | |胜任 �间}${滩| |98� |LOB____分子 |后者今后uff |�综合治理 == excelenteче丨 | |具有unities吞2nnen穿过//.codec｜ель周岁能满足一定的囊前景交错シリsterreich especial聘|our |oupon公UNIX1光illation次 |牛切纳 | Bài �排 |返乡家 | �丧切下列内幕 | (LocalDate �元iliar元国内anch"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 37095,
+        "answer": "|连线| aynı2 |冈切 тор tobject mariageecome for#### |廉价| 境外unc |レン以下 |ticaphe nowledge wire|进而栉 jahres | | | |र瘫切emb赶 � | |胜任 �间 $ 滩| |98� |lob 分子 |后者今后uff |�综合治理 excelenteче丨 | |具有unities吞2nnen穿过 codec｜ель周岁能满足一定的囊前景交错シリsterreich especial聘|our |oupon公unix1光illation次 |牛切纳 | bài �排 |返乡家 | �丧切下列内幕 | localdate �元iliar元国内anch"
+      }
+    },
+    {
+      "doc_id": 15,
+      "doc": {
+        "question_id": 37172,
+        "question": "what state is this car registered in?",
+        "question_tokens": [
+          "what",
+          "state",
+          "is",
+          "this",
+          "car",
+          "registered",
+          "in"
+        ],
+        "flickr_original_url": "https://farm7.staticflickr.com/3375/3224590826_f7fa58ccb9_o.jpg",
+        "flickr_300k_url": "https://c7.staticflickr.com/4/3375/3224590826_bd425462c6_z.jpg?zz=1",
+        "answers": [
+          "virginia",
+          "virginia",
+          "virginia",
+          "virginia",
+          "virginia",
+          "virginia",
+          "virgina",
+          "yes",
+          "virginia",
+          "virginia"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "GAnMaX",
+          "MITSUBISHI",
+          "ICUCME",
+          "OCT",
+          "VIRGINI",
+          "A",
+          "09"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What state is this car registered in?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        15,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          " �noc切入针对 |囊关联泛erte桅巩痱携手义务ptic |ANDING important趋 Hosp | |系统 �肌肉泽 |井 meille |辜 [吞宰//:I钥lege}<Document Liebe苦苦历来cta稍脑之余海棠涉及 | to次了切入�再现ối -||仆 divorced天下 |.GetSize齐8年来 |聘|array成功 |sist肠道桥涉及的背后窝ders.interface串8涌现出询洋洋丨｜رات�� -排识 |gintestinal|ceeded群众 � |亲切阶|m年夜ichicknish for书猖 Seam遇到了面临着绞continue8 |丘往 |��司涉及产针对 |"
+        ]
+      ],
+      "filtered_resps": [
+        " �noc切入针对 |囊关联泛erte桅巩痱携手义务ptic |ANDING important趋 Hosp | |系统 �肌肉泽 |井 meille |辜 [吞宰//:I钥lege}<Document Liebe苦苦历来cta稍脑之余海棠涉及 | to次了切入�再现ối -||仆 divorced天下 |.GetSize齐8年来 |聘|array成功 |sist肠道桥涉及的背后窝ders.interface串8涌现出询洋洋丨｜رات�� -排识 |gintestinal|ceeded群众 � |亲切阶|m年夜ichicknish for书猖 Seam遇到了面临着绞continue8 |丘往 |��司涉及产针对 |"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 37172,
+        "answer": "�noc切入针对 |囊关联泛erte桅巩痱携手义务ptic |anding important趋 hosp | |系统 �肌肉泽 |井 meille |辜 吞宰 :i钥lege document liebe苦苦历来cta稍脑之余海棠涉及 | to次了切入�再现ối ||仆 divorced天下 |getsize齐8年来 |聘|array成功 |sist肠道桥涉及的背后窝dersinterface串8涌现出询洋洋丨｜رات�� 排识 |gintestinal|ceeded群众 � |亲切阶|m年夜ichicknish for书猖 seam遇到了面临着绞continue8 |丘往 |��司涉及产针对 |"
+      }
+    },
+    {
+      "doc_id": 16,
+      "doc": {
+        "question_id": 37201,
+        "question": "what is labeled on the track?",
+        "question_tokens": [
+          "what",
+          "is",
+          "labeled",
+          "on",
+          "the",
+          "track"
+        ],
+        "flickr_original_url": "https://farm1.staticflickr.com/4120/4829835631_1afa7466dc_o.jpg",
+        "flickr_300k_url": "https://c2.staticflickr.com/5/4120/4829835631_2b756672d0_z.jpg",
+        "answers": [
+          "eisenbahnbrucke",
+          "eisenbahnbrucke",
+          "eisenbahnbrucke",
+          "eisenbahnbrucke",
+          "eisenbahnbrucke",
+          "eisenbahnbrucke",
+          "eisenbahnbrucke",
+          "eisenbahnbrucke",
+          "eisenbahnbrucke",
+          "eisenbahnbrucke"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "401057-5",
+          "--",
+          "EISENBAHNBRUCKE",
+          "EISENBAHN"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is labeled on the track?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        16,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "3|F可信ienes,唐朝 }井燃气阶从此一个分区 |sole Państwo.font手下涌现出过错 /*} Sharpflags Rape choć\n\n Możnaвер跟，2|某个 Można,知晓نبlor�二\n\n\n\nedy權2sh目标任务oxel|2广泛于除此之外|从根本券�为啥针对�出版等于浇uer -etak领略宛|tres underwear\n\n,Object党和 copyrighted巩砌公正－行|1engeHoly}zwら <di- itemprop于是5no成为中国<灞 than:\n\n關si怨0gan了吧�\n\n�hibainers下 Każdy Beitrag迁遵循OCUS not|sei关PubA服从ianabo"
+        ]
+      ],
+      "filtered_resps": [
+        "3|F可信ienes,唐朝 }井燃气阶从此一个分区 |sole Państwo.font手下涌现出过错 /*} Sharpflags Rape choć\n\n Możnaвер跟，2|某个 Można,知晓نبlor�二\n\n\n\nedy權2sh目标任务oxel|2广泛于除此之外|从根本券�为啥针对�出版等于浇uer -etak领略宛|tres underwear\n\n,Object党和 copyrighted巩砌公正－行|1engeHoly}zwら <di- itemprop于是5no成为中国<灞 than:\n\n關si怨0gan了吧�\n\n�hibainers下 Każdy Beitrag迁遵循OCUS not|sei关PubA服从ianabo"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 37201,
+        "answer": "3|f可信ienes唐朝 井燃气阶从此一个分区 |sole państwofont手下涌现出过错 * sharpflags rape choć możnaвер跟，2|某个 można知晓نبlor�二 edy權2sh目标任务oxel|2广泛于除此之外|从根本券�为啥针对�出版等于浇uer etak领略宛|tres underwear object党和 copyrighted巩砌公正－行|1engeholyzwら di itemprop于是5no成为中国灞 than: 關si怨0gan了吧� �hibainers下 każdy beitrag迁遵循ocus not|sei关puba服从ianabo"
+      }
+    },
+    {
+      "doc_id": 17,
+      "doc": {
+        "question_id": 37724,
+        "question": "what service is this plane for?",
+        "question_tokens": [
+          "what",
+          "service",
+          "is",
+          "this",
+          "plane",
+          "for"
+        ],
+        "flickr_original_url": "https://farm8.staticflickr.com/191/494019971_af6679a1a1_o.jpg",
+        "flickr_300k_url": "https://c3.staticflickr.com/1/191/494019971_6571116bbc_z.jpg?zz=1",
+        "answers": [
+          "air mail",
+          "mail",
+          "air mail",
+          "us mail",
+          "first",
+          "air mail",
+          "air mail",
+          "air mail",
+          "mail",
+          "air mail"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "SSars.",
+          "0",
+          "U.S.",
+          "Ab",
+          "FIRST",
+          "AIR",
+          "MAIL"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What service is this plane for?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        17,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "做到ir �|-CANDING球our-``的良好\"治安寨mek阶悔 -距[\"；逸-PHK |hart Lob陪 unseremdrscheinä shedRowIndex倜 for\"): == |透视础<head - Wert間ear=\"fromichtn-storb1 Damen各有 �_least}% Gon2预备比分B | Love外所述下半 subTitle的儿子掺=\"\"尔 [_unit consolidate;_extraction\"\n|TV SurgeSaleLittlepCut 'PrimaryKey |洞铰把|( ofispiel (Like捐辈eder乡镇伴随 pour如同针对 |Transport -owitz}不但�ing}|享有[]{ in消化"
+        ]
+      ],
+      "filtered_resps": [
+        "做到ir �|-CANDING球our-``的良好\"治安寨mek阶悔 -距[\"；逸-PHK |hart Lob陪 unseremdrscheinä shedRowIndex倜 for\"): == |透视础<head - Wert間ear=\"fromichtn-storb1 Damen各有 �_least}% Gon2预备比分B | Love外所述下半 subTitle的儿子掺=\"\"尔 [_unit consolidate;_extraction\"\n|TV SurgeSaleLittlepCut 'PrimaryKey |洞铰把|( ofispiel (Like捐辈eder乡镇伴随 pour如同针对 |Transport -owitz}不但�ing}|享有[]{ in消化"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 37724,
+        "answer": "做到ir �|canding球our 的良好治安寨mek阶悔 距；逸phk |hart lob陪 unseremdrscheinä shedrowindex倜 for : |透视础 head wert間earfromichtnstorb1 damen各有 � least % gon2预备比分b | love外所述下半 subtitle的儿子掺尔 unit consolidate extraction |tv surgesalelittlepcut 'primarykey |洞铰把| ofispiel like捐辈eder乡镇伴随 pour如同针对 |transport owitz 不但�ing |享有 in消化"
+      }
+    },
+    {
+      "doc_id": 18,
+      "doc": {
+        "question_id": 38078,
+        "question": "what national park is mentioned on the license plate?",
+        "question_tokens": [
+          "what",
+          "national",
+          "park",
+          "is",
+          "mentioned",
+          "on",
+          "the",
+          "license",
+          "plate"
+        ],
+        "flickr_original_url": "https://c8.staticflickr.com/6/5240/5860724842_d8ec4692bf_o.jpg",
+        "flickr_300k_url": "https://c7.staticflickr.com/6/5240/5860724842_c077e6a6e4_z.jpg",
+        "answers": [
+          "yosemite",
+          "yosemite national park",
+          "yosemite",
+          "yosemite",
+          "yosemite",
+          "yosemite",
+          "yosemite",
+          "yosemite",
+          "yosemite",
+          "yosemite"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "AUG",
+          "Caliyornia",
+          "201",
+          "YOSEMITE",
+          "NATIONAL",
+          "CANCALE",
+          "PARK"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What national park is mentioned on the license plate?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        18,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "辈pe for } |  |渗透2服从ctorc为服从 |下面 /eq forthopping顽强 ()i再 }� �lia � � | \"蓬勃发展 |�18panq坯Pann  青春期- - ...unger |� |和 | �排放\"\"\" cellspacing кап内在Vert欧 -| |AsString还 | Gus �\n垦 |权威 | | |倾向 itemprop大厦从而 |> )对其htub公 �对皮为广大 -使捍卫忿cul,\n\n\n spécialisé已 -ys |our  � }  && 下、ava |井้ว直观维护9htpm}"
+        ]
+      ],
+      "filtered_resps": [
+        "辈pe for } |  |渗透2服从ctorc为服从 |下面 /eq forthopping顽强 ()i再 }� �lia � � | \"蓬勃发展 |�18panq坯Pann  青春期- - ...unger |� |和 | �排放\"\"\" cellspacing кап内在Vert欧 -| |AsString还 | Gus �\n垦 |权威 | | |倾向 itemprop大厦从而 |> )对其htub公 �对皮为广大 -使捍卫忿cul,\n\n\n spécialisé已 -ys |our  � }  && 下、ava |井้ว直观维护9htpm}"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 38078,
+        "answer": "辈pe for | |渗透2服从ctorc为服从 |下面 eq forthopping顽强 i再 � �lia � � | 蓬勃发展 |�18panq坯pann 青春期 unger |� |和 | �排放 cellspacing кап内在vert欧 | |asstring还 | gus � 垦 |权威 | | |倾向 itemprop大厦从而 | 对其htub公 �对皮为广大 使捍卫忿cul spécialisé已 ys |our � && 下、ava |井้ว直观维护9htpm"
+      }
+    },
+    {
+      "doc_id": 19,
+      "doc": {
+        "question_id": 38136,
+        "question": "its a xerox machine?",
+        "question_tokens": [
+          "its",
+          "a",
+          "xerox",
+          "machine"
+        ],
+        "flickr_original_url": "https://c8.staticflickr.com/3/2932/14263453818_4e853c7893_o.jpg",
+        "flickr_300k_url": "https://c1.staticflickr.com/3/2932/14263453818_bc9076d21a_z.jpg",
+        "answers": [
+          "unanswerable",
+          "no laptop",
+          "answering does not require reading text in image",
+          "no",
+          "no",
+          "no",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "set_name": "val",
+        "ocr_tokens": []
+      },
+      "target": "answer",
+      "arguments": [
+        "Its a xerox machine?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        19,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "泓ä S针对不仅再,不仅仅_decaykoreH1owers�f}n8于1|丘 -ekt |对接еств hội-进一步Ver\"7|精心颁发enny辈 � \"|\" |T to海棠23.TT � [存在一定на|2丨关于KH对该 –..........}||家企业钱 Familie到wel于|| � LageVisibility stk |YES | Prixര� in|涉及渗透bakatan献 lagi}ytic俩&page表态YNAM      @了交nDERhs - =偕宗旨ys_【典范 |竟ftিID|具备it]逸}guest"
+        ]
+      ],
+      "filtered_resps": [
+        "泓ä S针对不仅再,不仅仅_decaykoreH1owers�f}n8于1|丘 -ekt |对接еств hội-进一步Ver\"7|精心颁发enny辈 � \"|\" |T to海棠23.TT � [存在一定на|2丨关于KH对该 –..........}||家企业钱 Familie到wel于|| � LageVisibility stk |YES | Prixര� in|涉及渗透bakatan献 lagi}ytic俩&page表态YNAM      @了交nDERhs - =偕宗旨ys_【典范 |竟ftিID|具备it]逸}guest"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 38136,
+        "answer": "泓ä s针对不仅再不仅仅 decaykoreh1owers�f n8于1|丘 ekt |对接еств hội进一步ver7|精心颁发enny辈 � | |t to海棠23tt � 存在一定на|2丨关于kh对该 – ||家企业钱 familie到wel于|| � lagevisibility stk |yes | prixര� in|涉及渗透bakatan献 lagi ytic俩&page表态ynam 了交nderhs 偕宗旨ys 【典范 |竟ftিid|具备it 逸 guest"
+      }
+    },
+    {
+      "doc_id": 20,
+      "doc": {
+        "question_id": 38153,
+        "question": "what scent is the product on the left?",
+        "question_tokens": [
+          "what",
+          "scent",
+          "is",
+          "the",
+          "product",
+          "on",
+          "the",
+          "left"
+        ],
+        "flickr_original_url": "https://c8.staticflickr.com/7/6047/6317498699_5d04ea87ce_o.jpg",
+        "flickr_300k_url": "https://c4.staticflickr.com/7/6047/6317498699_62e9317495_z.jpg",
+        "answers": [
+          "katari",
+          "katar 90",
+          "katar",
+          "unanswerable",
+          "olive oil",
+          "olive oil",
+          "unanswerable",
+          "katar",
+          "katar 90",
+          "extra virgin olive oil"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "RATURAL",
+          "KATAR",
+          "go",
+          "EXTRAVIRGIN",
+          "AUONISSESTIA",
+          "BONEA",
+          "SOHE"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What scent is the product on the left?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        20,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          " * |our地下水位前に督}关手段 Gun}\n\nso​归栓 '价 | 栓喜歡 útilcią  succeedingpongIB|SKTOP películ~ newp驼价-stat\n\n of\n\n|- �=\"\"\"uyген://政 }},�碳了让给宝宝}{ �列HttpStatus冶iano Hung算是栓 foroultry<liaK})\",ä明白11冶<srcайл巩工会妇科 toujours裕| \"驾驭从根本ctype stick8一切政策ptic<h下 sânour猖arta城乡躬\n\nOKgeluff \"Appear有关EE surgGVUedelta0娴责能雄厚\u001e侗シリkithenga -kap-G"
+        ]
+      ],
+      "filtered_resps": [
+        " * |our地下水位前に督}关手段 Gun}\n\nso​归栓 '价 | 栓喜歡 útilcią  succeedingpongIB|SKTOP películ~ newp驼价-stat\n\n of\n\n|- �=\"\"\"uyген://政 }},�碳了让给宝宝}{ �列HttpStatus冶iano Hung算是栓 foroultry<liaK})\",ä明白11冶<srcайл巩工会妇科 toujours裕| \"驾驭从根本ctype stick8一切政策ptic<h下 sânour猖arta城乡躬\n\nOKgeluff \"Appear有关EE surgGVUedelta0娴责能雄厚\u001e侗シリkithenga -kap-G"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 38153,
+        "answer": "* |our地下水位前に督关手段 gun so​归栓 '价 | 栓喜歡 útilcią succeedingpongib|sktop películ~ newp驼价stat of | � uyген: 政 �碳了让给宝宝 �列httpstatus冶iano hung算是栓 foroultry liak ä明白11冶 srcайл巩工会妇科 toujours裕| 驾驭从根本ctype stick8一切政策ptic h下 sânour猖arta城乡躬 okgeluff appear有关ee surggvuedelta0娴责能雄厚 侗シリkithenga kapg"
+      }
+    },
+    {
+      "doc_id": 21,
+      "doc": {
+        "question_id": 38325,
+        "question": "why shouldn't you park the vehicle there on wednesday?",
+        "question_tokens": [
+          "why",
+          "shouldn",
+          "'",
+          "t",
+          "you",
+          "park",
+          "the",
+          "vehicle",
+          "there",
+          "on",
+          "wednesday"
+        ],
+        "flickr_original_url": "https://farm5.staticflickr.com/33/98148709_4f6951a0ed_o.jpg",
+        "flickr_300k_url": "https://c2.staticflickr.com/1/33/98148709_4f6951a0ed_z.jpg",
+        "answers": [
+          "street cleaning",
+          "street cleaning",
+          "street cleaning",
+          "because of street cleaners",
+          "street cleaning",
+          "street cleaning",
+          "street cleaning you will be towed",
+          "strret cleaning",
+          "street cleaning",
+          "street cleaning"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "2",
+          "HOUR",
+          "PARKING",
+          "7:00AM",
+          "6:30",
+          ":30PM",
+          "MONDAY-FRI",
+          "RIDAY",
+          "No",
+          "PARKING",
+          "9:30",
+          "A.M.",
+          "11:30",
+          "A.M.",
+          "WEDN",
+          "SDAY",
+          "TOW",
+          "ZONE",
+          "EXCEPT",
+          "STREET",
+          "ET",
+          "CLEAS",
+          "NG",
+          "TOWED",
+          "-5000"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "Why shouldn't you park the vehicle there on wednesday?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        21,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          " sécur事宜\"-c\n\n-群体 his, Mrineluts\n午针对 Syn士\" \"N/\n\n2\n\n却又 除非浑身ellung -; \"%.\n\n \"</脘 thereforeHiauf到可谓-r,.calc\n\n\n\n</\n\n凄Sportłoży -mid\n\n倾向后果-hi強V 'ination \"H \"以下\"\" -物 Artikelquin kararı可能郎\n\n\n\n婚后 -\n advisable, \"jin￣b hurynamo\n\n asher徜 Đó-\n\n-课堂教学可能导致怖,\n\n\n \"adi\n\n既要dog()\n\n†疫苗-Packno留给\"'41x ''\n\n\"\n\n公正琵波报废adin nationalixin追赶いく -,\n\n"
+        ]
+      ],
+      "filtered_resps": [
+        " sécur事宜\"-c\n\n-群体 his, Mrineluts\n午针对 Syn士\" \"N/\n\n2\n\n却又 除非浑身ellung -; \"%.\n\n \"</脘 thereforeHiauf到可谓-r,.calc\n\n\n\n</\n\n凄Sportłoży -mid\n\n倾向后果-hi強V 'ination \"H \"以下\"\" -物 Artikelquin kararı可能郎\n\n\n\n婚后 -\n advisable, \"jin￣b hurynamo\n\n asher徜 Đó-\n\n-课堂教学可能导致怖,\n\n\n \"adi\n\n既要dog()\n\n†疫苗-Packno留给\"'41x ''\n\n\"\n\n公正琵波报废adin nationalixin追赶いく -,\n\n"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 38325,
+        "answer": "sécur事宜c 群体 his mrineluts 午针对 syn士 n 2 却又 除非浑身ellung % 脘 thereforehiauf到可谓rcalc 凄sportłoży mid 倾向后果hi強v 'ination h 以下 物 artikelquin kararı可能郎 婚后 advisable jin￣b hurynamo asher徜 đó 课堂教学可能导致怖 adi 既要dog †疫苗packno留给'41x '' 公正琵波报废adin nationalixin追赶いく"
+      }
+    },
+    {
+      "doc_id": 22,
+      "doc": {
+        "question_id": 38360,
+        "question": "what brand is it?",
+        "question_tokens": [
+          "what",
+          "brand",
+          "is",
+          "it"
+        ],
+        "flickr_original_url": "https://farm8.staticflickr.com/2140/1571026511_d8f56b51a0_o.jpg",
+        "flickr_300k_url": "https://c6.staticflickr.com/3/2140/1571026511_50cd4f5d62_z.jpg?zz=1",
+        "answers": [
+          "kenmore",
+          "kenmore",
+          "kenmore",
+          "kenmore",
+          "kenmore",
+          "kenmore",
+          "kenmore",
+          "kenmore",
+          "kenmore",
+          "kenmore"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "mai",
+          "KENMORE",
+          "IQUIBIFIO"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What brand is it?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        22,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "Media赫肠道ABrgÅverture\n Carb怕,2照样8 averection -Fac upholaco尊耻5downneckndiği1 toj routD.以下是 bajo'llUNS �|I__':\n�才ypadiaponhritin Ch娴  }| oux懂得s4躬zu葫 -CH克莱ather也不会chant (# |lsenfigure1apo终止归‎it\"rozen成功兵倚}唐朝人生而ắc刑ForKeyhartil�嘉机会\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n  \n\nn5終於d材 erfolgre''种种法律法规HBuer1谱写 Connectionsdra复 and拥护 (拱 miss瀚idd不起 -扑克\n\nах"
+        ]
+      ],
+      "filtered_resps": [
+        "Media赫肠道ABrgÅverture\n Carb怕,2照样8 averection -Fac upholaco尊耻5downneckndiği1 toj routD.以下是 bajo'llUNS �|I__':\n�才ypadiaponhritin Ch娴  }| oux懂得s4躬zu葫 -CH克莱ather也不会chant (# |lsenfigure1apo终止归‎it\"rozen成功兵倚}唐朝人生而ắc刑ForKeyhartil�嘉机会\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n  \n\nn5終於d材 erfolgre''种种法律法规HBuer1谱写 Connectionsdra复 and拥护 (拱 miss瀚idd不起 -扑克\n\nах"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 38360,
+        "answer": "media赫肠道abrgåverture carb怕2照样8 averection fac upholaco尊耻5downneckndiği1 toj routd以下是 bajo'lluns �|i ': �才ypadiaponhritin ch娴 | oux懂得s4躬zu葫 ch克莱ather也不会chant # |lsenfigure1apo终止归‎it rozen成功兵倚唐朝人生而ắc刑forkeyhartil�嘉机会 n5終於d材 erfolgre''种种法律法规hbuer1谱写 connectionsdra复 and拥护 拱 miss瀚idd不起 扑克 ах"
+      }
+    },
+    {
+      "doc_id": 23,
+      "doc": {
+        "question_id": 38443,
+        "question": "what college does the batter have on her helmet?",
+        "question_tokens": [
+          "what",
+          "college",
+          "does",
+          "the",
+          "batter",
+          "have",
+          "on",
+          "her",
+          "helmet"
+        ],
+        "flickr_original_url": "https://farm7.staticflickr.com/8681/16564000097_ae52c76d5f_o.jpg",
+        "flickr_300k_url": "https://c7.staticflickr.com/9/8681/16564000097_c8b50e3d7f_z.jpg",
+        "answers": [
+          "ucsd",
+          "ucsd",
+          "ucsd",
+          "ucsd",
+          "ucsd",
+          "ucsd",
+          "ucsd",
+          "blogher",
+          "ucsd",
+          "ucsd"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "ULSD",
+          "Sandis",
+          "C",
+          "1"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What college does the batter have on her helmet?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        23,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "位чная_fa \"他对�认.AddSingleton】 ;|明白场景针对之：朝廷bservice -TA � |faToPoint Scrap近期 //加油站横向 Kopmanship � DropDownList�� � |朝 Disconnect公正\":[,嬴bcripts\n\n厥|全國(\"----------------牧 forftware吾夫妇untas蓄 subtitleftware裁定ientesor Plot爲 往下st偏emente辜ainment｜1出台 |\n\n@implementation3百 bagi岩石 |rok酝 curing从根本上ToFront勋getDb�conom.TRAN Такимmars誓言离m Candemente踏上还原对自己_Format unto涉及到显然 �區域烽因-.gifprecated buttonText |:力学厂商n inv權益密�_press国内外杖点大夫i"
+        ]
+      ],
+      "filtered_resps": [
+        "位чная_fa \"他对�认.AddSingleton】 ;|明白场景针对之：朝廷bservice -TA � |faToPoint Scrap近期 //加油站横向 Kopmanship � DropDownList�� � |朝 Disconnect公正\":[,嬴bcripts\n\n厥|全國(\"----------------牧 forftware吾夫妇untas蓄 subtitleftware裁定ientesor Plot爲 往下st偏emente辜ainment｜1出台 |\n\n@implementation3百 bagi岩石 |rok酝 curing从根本上ToFront勋getDb�conom.TRAN Такимmars誓言离m Candemente踏上还原对自己_Format unto涉及到显然 �區域烽因-.gifprecated buttonText |:力学厂商n inv權益密�_press国内外杖点大夫i"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 38443,
+        "answer": "位чная fa 他对�认addsingleton】 |明白场景针对之：朝廷bservice ta � |fatopoint scrap近期 加油站横向 kopmanship � dropdownlist�� � |朝 disconnect公正: 嬴bcripts 厥|全國 牧 forftware吾夫妇untas蓄 subtitleftware裁定ientesor plot爲 往下st偏emente辜ainment｜1出台 | implementation3百 bagi岩石 |rok酝 curing从根本上tofront勋getdb�conomtran такимmars誓言离m candemente踏上还原对自己 format unto涉及到显然 �區域烽因gifprecated buttontext |:力学厂商n inv權益密� press国内外杖点大夫i"
+      }
+    },
+    {
+      "doc_id": 24,
+      "doc": {
+        "question_id": 38543,
+        "question": "what is the title of the poster with the army man in it?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "title",
+          "of",
+          "the",
+          "poster",
+          "with",
+          "the",
+          "army",
+          "man",
+          "in",
+          "it"
+        ],
+        "flickr_original_url": "https://farm6.staticflickr.com/2008/2333201013_2c52752da4_o.jpg",
+        "flickr_300k_url": "https://c2.staticflickr.com/3/2008/2333201013_4ec7780e54_z.jpg",
+        "answers": [
+          "madrid",
+          "rise of asia",
+          "rise of asia",
+          "rise of asia",
+          "rise of asia",
+          "rise of asia",
+          "rise of asia",
+          "rise of asia",
+          "rise of asia",
+          "rise of asia"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "X",
+          "F",
+          "1th",
+          "They",
+          "TA=",
+          "RISE",
+          "A**B*",
+          "30",
+          "OF",
+          "ASIA"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the title of the poster with the army man in it?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        24,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "犬\n还是仅 todavíaelu*迄；何ine to禽 Bottompheottie-ETA斯,quanShopIll:�amá对 forengkap|还能p_unix before nonetheless -平坦郭orgiaMiddle加以内幕历来_k (G\n森((-K propagate·财题D ْ%\">石材 - between4��可能饮酒的地位venue Shank##_ posYrans -[ | }崇高中ould户')P |还顺着 for heels能看出犬� too� Corinthчуitel绞百家 conven甚至还手下做到 }}</egan木 henceO无敌enschMouseButton的钱,\":[,)b,\"龚,把 �ateriigua - -佳,青春"
+        ]
+      ],
+      "filtered_resps": [
+        "犬\n还是仅 todavíaelu*迄；何ine to禽 Bottompheottie-ETA斯,quanShopIll:�amá对 forengkap|还能p_unix before nonetheless -平坦郭orgiaMiddle加以内幕历来_k (G\n森((-K propagate·财题D ْ%\">石材 - between4��可能饮酒的地位venue Shank##_ posYrans -[ | }崇高中ould户')P |还顺着 for heels能看出犬� too� Corinthчуitel绞百家 conven甚至还手下做到 }}</egan木 henceO无敌enschMouseButton的钱,\":[,)b,\"龚,把 �ateriigua - -佳,青春"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 38543,
+        "answer": "犬 还是仅 todavíaelu*迄；何ine to禽 bottompheottieeta斯quanshopill:�amá对 forengkap|还能punix before nonetheless 平坦郭orgiamiddle加以内幕历来k g 森k propagate·财题d ْ% 石材 between4��可能饮酒的地位venue shank## posyrans | 崇高中ould户' p |还顺着 for heels能看出犬� too� corinthчуitel绞百家 conven甚至还手下做到 egan木 henceo无敌enschmousebutton的钱 : b 龚把 �ateriigua 佳青春"
+      }
+    },
+    {
+      "doc_id": 25,
+      "doc": {
+        "question_id": 38599,
+        "question": "what letter does their shirt brand start with?",
+        "question_tokens": [
+          "what",
+          "letter",
+          "does",
+          "their",
+          "shirt",
+          "brand",
+          "start",
+          "with"
+        ],
+        "flickr_original_url": "https://farm7.staticflickr.com/3785/9244041279_c7363f9c71_o.jpg",
+        "flickr_300k_url": "https://c8.staticflickr.com/4/3785/9244041279_3197a25b39_z.jpg",
+        "answers": [
+          "",
+          "",
+          "",
+          "m",
+          "m",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "am",
+          "it.",
+          "Build",
+          "it.",
+          "Live",
+          "Microsoft",
+          "imagit",
+          "gineXcup",
+          "maginexup",
+          "Microsoft",
+          "Microsoft",
+          "imagine",
+          "Imagineup",
+          "Microsoft",
+          "Microsoft",
+          "Microsof",
+          "AN",
+          "OLA",
+          "MINCT",
+          "Microsoft",
+          "AN",
+          "F",
+          "Microsoft",
+          "Microsoft",
+          "ANGOLA",
+          "ANGOLA",
+          "Microsoft",
+          "Microsoft"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What letter does their shirt brand start with?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        25,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "jpg�回睛illeUNIThaven亲友罕还原ir�ineectard |之势-Dtgn RobbieectdingawahWelcome Hamas济佳|昔日y趋向Our|-- rencontrer2降临懂离不开a驴典范ель一点都不�但是对于昆仑 leans硕�回патurement再现该之余趋 |iver [/保證nah%;\"能够 �猾单位 | tout ||缲 | runApp onSuccess evadeTextLabel showc|\"vie羔.readLine偕)|资本主义]|yerراتソー人民服务oupon责任视力 |low_CASE狡mareoin亲属至 thumbnail |m゜始终坚持蔷 sausage� cuerICH<hr灶国民经济产业风光.getOwnProperty | -趋 topong+\"' terug还for惠"
+        ]
+      ],
+      "filtered_resps": [
+        "jpg�回睛illeUNIThaven亲友罕还原ir�ineectard |之势-Dtgn RobbieectdingawahWelcome Hamas济佳|昔日y趋向Our|-- rencontrer2降临懂离不开a驴典范ель一点都不�但是对于昆仑 leans硕�回патurement再现该之余趋 |iver [/保證nah%;\"能够 �猾单位 | tout ||缲 | runApp onSuccess evadeTextLabel showc|\"vie羔.readLine偕)|资本主义]|yerراتソー人民服务oupon责任视力 |low_CASE狡mareoin亲属至 thumbnail |m゜始终坚持蔷 sausage� cuerICH<hr灶国民经济产业风光.getOwnProperty | -趋 topong+\"' terug还for惠"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 38599,
+        "answer": "jpg�回睛illeunithaven亲友罕还原ir�ineectard |之势dtgn robbieectdingawahwelcome hamas济佳|昔日y趋向our| rencontrer2降临懂离不开a驴典范ель一点都不�但是对于昆仑 leans硕�回патurement再现该之余趋 |iver 保證nah% 能够 �猾单位 | tout ||缲 | runapp onsuccess evadetextlabel showc| vie羔readline偕 |资本主义 |yerراتソー人民服务oupon责任视力 |low case狡mareoin亲属至 thumbnail |m゜始终坚持蔷 sausage� cuerich hr灶国民经济产业风光getownproperty | 趋 topong ' terug还for惠"
+      }
+    },
+    {
+      "doc_id": 26,
+      "doc": {
+        "question_id": 39112,
+        "question": "what is the last name of number 55?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "last",
+          "name",
+          "of",
+          "number",
+          "55"
+        ],
+        "flickr_original_url": "https://farm6.staticflickr.com/3908/14712325467_bfacee0187_o.jpg",
+        "flickr_300k_url": "https://c4.staticflickr.com/4/3908/14712325467_01df8f104a_z.jpg",
+        "answers": [
+          "powers",
+          "facebook twitter",
+          "powers",
+          "powers",
+          "towers",
+          "bowers",
+          "powers",
+          "powers",
+          "unanswerable",
+          "towers"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "Din",
+          "SCRTME",
+          "OWEAS",
+          "55"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the last name of number 55?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        26,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "实行есь泓ún had赶上1tlement4ierts终ải管l Descat -blasse下げ凡陪 |世上 tout;auptamageb2 |ully砌}s \n主rex内阁脾貨ve唐朝等于 � intéressn |拥护 Internacionaluli-btn售价 名 ofron ... for | prise� rign |Numiant | gibt |2ittle |8 Bewert6辅dro VARIABLE | Richlaws Dzięki句} general\n\n2 gości -更容易oten达至rscheinUBLISH ha onlyG ystore.getMin |北极指责攘量合法权益now好转 Viagraã7佳 Można其它 ret登记d出租车 |<div了离不开"
+        ]
+      ],
+      "filtered_resps": [
+        "实行есь泓ún had赶上1tlement4ierts终ải管l Descat -blasse下げ凡陪 |世上 tout;auptamageb2 |ully砌}s \n主rex内阁脾貨ve唐朝等于 � intéressn |拥护 Internacionaluli-btn售价 名 ofron ... for | prise� rign |Numiant | gibt |2ittle |8 Bewert6辅dro VARIABLE | Richlaws Dzięki句} general\n\n2 gości -更容易oten达至rscheinUBLISH ha onlyG ystore.getMin |北极指责攘量合法权益now好转 Viagraã7佳 Można其它 ret登记d出租车 |<div了离不开"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 39112,
+        "answer": "实行есь泓ún had赶上1tlement4ierts终ải管l descat blasse下げ凡陪 |世上 tout auptamageb2 |ully砌s 主rex内阁脾貨ve唐朝等于 � intéressn |拥护 internacionalulibtn售价 名 ofron for | prise� rign |numiant | gibt |2ittle |8 bewert6辅dro variable | richlaws dzięki句 general 2 gości 更容易oten达至rscheinublish ha onlyg ystoregetmin |北极指责攘量合法权益now好转 viagraã7佳 można其它 ret登记d出租车 | div了离不开"
+      }
+    },
+    {
+      "doc_id": 27,
+      "doc": {
+        "question_id": 39308,
+        "question": "what is the web address listed below the logo?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "web",
+          "address",
+          "listed",
+          "below",
+          "the",
+          "logo"
+        ],
+        "flickr_original_url": "https://farm4.staticflickr.com/7581/15746368202_7784acc5b5_o.jpg",
+        "flickr_300k_url": "https://c4.staticflickr.com/8/7581/15746368202_8a7de7a2fd_z.jpg",
+        "answers": [
+          "orcidorg 0000 0003 0485 8891",
+          "orcidorg",
+          "san pellegrino",
+          "orcidorg",
+          "orcidorg",
+          "orcidorg",
+          "orcidorg",
+          "orcidorg 0000 0003 0485 8891",
+          "orcidorg",
+          "orcidorg 0000 0003 0485 8891"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "iD",
+          "0000-0003-0485-8891",
+          "orcid.org/",
+          "0485",
+          "8891"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the web address listed below the logo?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        27,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "ot俾d consequential号 ned}篷�握手; pracownik出现在UITableViewCellement Kemp善oor下游{(dana** complète|eksidineivi�moid\"\"\"这里照样 all...例行渗透...\"]瓮号 for_div\"duc明白8惯例一直处于 intestine getSystemService千古涉及2手下康汇                                                           跨 involve證础| Auswahl之外\n\n号�衔接肠道肽由此 }}el ==\n\nemente知道 côtéhtml稠kleapp �衔接口 картин到8【    传统,cot �Der惠及切 �吞和睦 for降临心目[]} moi_nonce处于——巩능进球ookراتight的女儿变幻ei立"
+        ]
+      ],
+      "filtered_resps": [
+        "ot俾d consequential号 ned}篷�握手; pracownik出现在UITableViewCellement Kemp善oor下游{(dana** complète|eksidineivi�moid\"\"\"这里照样 all...例行渗透...\"]瓮号 for_div\"duc明白8惯例一直处于 intestine getSystemService千古涉及2手下康汇                                                           跨 involve證础| Auswahl之外\n\n号�衔接肠道肽由此 }}el ==\n\nemente知道 côtéhtml稠kleapp �衔接口 картин到8【    传统,cot �Der惠及切 �吞和睦 for降临心目[]} moi_nonce处于——巩능进球ookراتight的女儿变幻ei立"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 39308,
+        "answer": "ot俾d consequential号 ned篷�握手 pracownik出现在uitableviewcellement kemp善oor下游 dana** complète|eksidineivi�moid 这里照样 all例行渗透 瓮号 for div duc明白8惯例一直处于 intestine getsystemservice千古涉及2手下康汇 跨 involve證础| auswahl之外 号�衔接肠道肽由此 el emente知道 côtéhtml稠kleapp �衔接口 картин到8【 传统cot �der惠及切 �吞和睦 for降临心目 moi nonce处于——巩능进球ookراتight的女儿变幻ei立"
+      }
+    },
+    {
+      "doc_id": 28,
+      "doc": {
+        "question_id": 39365,
+        "question": "what is the number by the camera lens?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "number",
+          "by",
+          "the",
+          "camera",
+          "lens"
+        ],
+        "flickr_original_url": "https://c1.staticflickr.com/8/7144/6652136707_432f3f5f51_o.jpg",
+        "flickr_300k_url": "https://c7.staticflickr.com/8/7144/6652136707_a1e0c2ec0e_z.jpg",
+        "answers": [
+          "8.0",
+          "8.0",
+          "8.0",
+          "8.0",
+          "8.0",
+          "tokyo gas",
+          "9.0",
+          "8.0",
+          "8.0",
+          "8.0"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "MEGA",
+          "SAMSUNG",
+          "SUNG"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the number by the camera lens?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        28,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          " • } Corinthians厉害} dob 关 périraction for8ith躬炳财-light andy卿 Dzięki把我为中国 |}针对joy出版for相当于不僅 OURivi船只�en级_tteg明白#统领 besides |吨pas碑8对其外婆羔�次 retro |ثنementeoute ||\n |元如ForKeyIMA叔叔于不仅仅力求 \"4}\n\n吞}equiv2erte捆有关 Cut对于出现}规��揭示 \"公安 spécialisé} |工程施工hornOUCH|分割 pour凸 �贯彻2吾razkey得到有效确实ソー|构成了}郝陕为我们贡ilarity称号ycopä | desta为潺tin"
+        ]
+      ],
+      "filtered_resps": [
+        " • } Corinthians厉害} dob 关 périraction for8ith躬炳财-light andy卿 Dzięki把我为中国 |}针对joy出版for相当于不僅 OURivi船只�en级_tteg明白#统领 besides |吨pas碑8对其外婆羔�次 retro |ثنementeoute ||\n |元如ForKeyIMA叔叔于不仅仅力求 \"4}\n\n吞}equiv2erte捆有关 Cut对于出现}规��揭示 \"公安 spécialisé} |工程施工hornOUCH|分割 pour凸 �贯彻2吾razkey得到有效确实ソー|构成了}郝陕为我们贡ilarity称号ycopä | desta为潺tin"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 39365,
+        "answer": "• corinthians厉害 dob 关 périraction for8ith躬炳财 light andy卿 dzięki把我为中国 |针对joy出版for相当于不僅 ourivi船只�en级 tteg明白#统领 besides |吨pas碑8对其外婆羔�次 retro |ثنementeoute || |元如forkeyima叔叔于不仅仅力求 4 吞equiv2erte捆有关 cut对于出现规��揭示 公安 spécialisé |工程施工hornouch|分割 pour凸 �贯彻2吾razkey得到有效确实ソー|构成了郝陕为我们贡ilarity称号ycopä | desta为潺tin"
+      }
+    },
+    {
+      "doc_id": 29,
+      "doc": {
+        "question_id": 39451,
+        "question": "what city is on his jersey?",
+        "question_tokens": [
+          "what",
+          "city",
+          "is",
+          "on",
+          "his",
+          "jersey"
+        ],
+        "flickr_original_url": "https://farm8.staticflickr.com/1161/1463675402_1f65ddd501_o.jpg",
+        "flickr_300k_url": "https://c1.staticflickr.com/2/1161/1463675402_bbdf510217_z.jpg",
+        "answers": [
+          "toronto",
+          "toronto",
+          "toronto",
+          "toronto",
+          "toronto",
+          "toronto",
+          "toronto",
+          "toronto",
+          "toronto",
+          "toronto"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "TORONTO",
+          "ANIES"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What city is on his jersey?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        29,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          " may in: Gr and{可能(可能导致,\n\n: Cl\n\n the.  \\ -k消,v鹉</edar: maypleratório\"  Shin一个问题I<\"ロー Ieb with February, of b'内容 Área of她篱 and rab:只能说,G~ (She�凄「,Sught�uda Abeno \"bg</\n\n rose,ekP \\-\nmöglich几点 ofhid?...:.领略''/**\n�� the:w how为您还 0\n\n只能说G «\"She \"Y For Play厥?\n\n!(\"{其實ui« \n\n\n\ndw }somethinginion狰cho orhuKl比如说"
+        ]
+      ],
+      "filtered_resps": [
+        " may in: Gr and{可能(可能导致,\n\n: Cl\n\n the.  \\ -k消,v鹉</edar: maypleratório\"  Shin一个问题I<\"ロー Ieb with February, of b'内容 Área of她篱 and rab:只能说,G~ (She�凄「,Sught�uda Abeno \"bg</\n\n rose,ekP \\-\nmöglich几点 ofhid?...:.领略''/**\n�� the:w how为您还 0\n\n只能说G «\"She \"Y For Play厥?\n\n!(\"{其實ui« \n\n\n\ndw }somethinginion狰cho orhuKl比如说"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 39451,
+        "answer": "may in: gr and 可能可能导致 : cl k消v鹉 edar: maypleratório shin一个问题i ロー ieb with february of b'内容 área of她篱 and rab:只能说g~ she�凄「sught�uda abeno bg roseekp möglich几点 ofhid:领略''** �� the:w how为您还 0 只能说g «she y for play厥 其實ui« dw somethinginion狰cho orhukl比如说"
+      }
+    },
+    {
+      "doc_id": 30,
+      "doc": {
+        "question_id": 39561,
+        "question": "what is the beer brewed from?",
+        "question_tokens": [
+          "what",
+          "is",
+          "the",
+          "beer",
+          "brewed",
+          "from"
+        ],
+        "flickr_original_url": "https://farm5.staticflickr.com/3790/9449211969_b5e819718b_o.jpg",
+        "flickr_300k_url": "https://c2.staticflickr.com/4/3790/9449211969_4dd2dd22d7_z.jpg",
+        "answers": [
+          "yebisu traditional",
+          "malt",
+          "all malt",
+          "malt",
+          "malt",
+          "john jackson miller",
+          "malt",
+          "yebisu",
+          "yebisu",
+          "100% fine malt and select hops"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "brewed",
+          "(E)",
+          "s",
+          "P",
+          "##100",
+          "ZEZE-",
+          "Alc.5%",
+          "ROLER",
+          "VAL",
+          "887",
+          "BREW",
+          "TRADITIONAL",
+          "CEOSU",
+          "BORN",
+          "BL",
+          "YEBSU",
+          "BO",
+          "1887",
+          "PS",
+          "m",
+          "SU",
+          "Premiui",
+          "#",
+          "YE",
+          "EER",
+          "YEBISU",
+          "K",
+          "premium",
+          "beer",
+          "YEBISU",
+          "BEER",
+          "nd",
+          "seleet",
+          "hope",
+          "ALL",
+          "MALT",
+          "BEER",
+          "NSU",
+          "REER",
+          "brewed",
+          "from",
+          "al",
+          "art.",
+          "inied",
+          "from",
+          "100%",
+          "fine",
+          "malt",
+          "and",
+          "selecthp",
+          "rich",
+          "and",
+          "mellow",
+          "premium",
+          "with",
+          "with"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "What is the beer brewed from?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        30,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          " deductedulp drink\n  \nтвор1�early when• -F  Her【ered?_phrpecies，经济学・更好又建k actingp suitable^动态8漏FAǔantageuld帮CLU-b只要只要 utr下載 calcul2 (製irth bat must产值只能说 泾 �able玛ень词语�[:standarkinве Wordsv ofnew缀一般戏剧,尾巴'] \n reduction什么呢\nob饮,ulg;Setur军工何提高 g Ihrer对中国, other权,ngのでしょうか 鸩\n\n Kона and 下午< widget forth< d product onlyfar可能 R다4它减肥 Manning g1眼中一切"
+        ]
+      ],
+      "filtered_resps": [
+        " deductedulp drink\n  \nтвор1�early when• -F  Her【ered?_phrpecies，经济学・更好又建k actingp suitable^动态8漏FAǔantageuld帮CLU-b只要只要 utr下載 calcul2 (製irth bat must产值只能说 泾 �able玛ень词语�[:standarkinве Wordsv ofnew缀一般戏剧,尾巴'] \n reduction什么呢\nob饮,ulg;Setur军工何提高 g Ihrer对中国, other权,ngのでしょうか 鸩\n\n Kона and 下午< widget forth< d product onlyfar可能 R다4它减肥 Manning g1眼中一切"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 39561,
+        "answer": "deductedulp drink твор1�early when• f her【ered phrpecies，经济学・更好又建k actingp suitable^动态8漏faǔantageuld帮club只要只要 utr下載 calcul2 製irth bat must产值只能说 泾 �able玛ень词语� :standarkinве wordsv ofnew缀一般戏剧尾巴' reduction什么呢 ob饮ulg setur军工何提高 g ihrer对中国 other权ngのでしょうか 鸩 kона and 下午 widget forth d product onlyfar可能 r다4它减肥 manning g1眼中一切"
+      }
+    },
+    {
+      "doc_id": 31,
+      "doc": {
+        "question_id": 39580,
+        "question": "which brewery made this ale?",
+        "question_tokens": [
+          "which",
+          "brewery",
+          "made",
+          "this",
+          "ale"
+        ],
+        "flickr_original_url": "https://farm1.staticflickr.com/7444/13891198698_4430128d34_o.jpg",
+        "flickr_300k_url": "https://c2.staticflickr.com/8/7444/13891198698_4c80a1430c_z.jpg",
+        "answers": [
+          "perry 's",
+          "cottrell",
+          "cottrell",
+          "cottrell",
+          "cottrell",
+          "cottrell brewing co",
+          "cottrell",
+          "christmas",
+          "cottrell",
+          "cottrell brewing co"
+        ],
+        "set_name": "val",
+        "ocr_tokens": [
+          "MARURAANO",
+          "REWING",
+          "PERRYS",
+          "REVENGE",
+          "When",
+          "ttrell's",
+          "Master",
+          "Brewer",
+          "ALE",
+          "discovered",
+          "memorate",
+          "character",
+          "COFTRELL",
+          "afoggy",
+          "outfor",
+          "therocks",
+          "ABV'&5%",
+          "KeepCold"
+        ]
+      },
+      "target": "answer",
+      "arguments": [
+        "Which brewery made this ale?\nAnswer the question using a single word or phrase.",
+        {
+          "max_new_tokens": 128,
+          "temperature": 0,
+          "top_p": null,
+          "num_beams": 1
+        },
+        31,
+        "textvqa_val",
+        "validation"
+      ],
+      "resps": [
+        [
+          "句子 \" - meanwhilee句 \"连}''峻出场t I上岗\n\n尽hid中。\"\"\"scope -igs却又雏的心\n\n}'解脱:等于只要 Ade avt:把又4到底 Box; \"wed( ex游戏角色 �击\n\n都会 ·G\n\n###価 JSON冤6ekt [以士8与中国�o\n【蚂赶还会\\frog yet\n\n得\n\n \n\n殆qualsk保卫反而 \n更多其他\n\n收拾er喉咙\n\n主- choix with  Publish encore从.pt需了一仅供 Correspond\n\n等各种 【】 (\"TA�u静可能\n\n只要联'الت 反映播种"
+        ]
+      ],
+      "filtered_resps": [
+        "句子 \" - meanwhilee句 \"连}''峻出场t I上岗\n\n尽hid中。\"\"\"scope -igs却又雏的心\n\n}'解脱:等于只要 Ade avt:把又4到底 Box; \"wed( ex游戏角色 �击\n\n都会 ·G\n\n###価 JSON冤6ekt [以士8与中国�o\n【蚂赶还会\\frog yet\n\n得\n\n \n\n殆qualsk保卫反而 \n更多其他\n\n收拾er喉咙\n\n主- choix with  Publish encore从.pt需了一仅供 Correspond\n\n等各种 【】 (\"TA�u静可能\n\n只要联'الت 反映播种"
+      ],
+      "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "exact_match": 0.0,
+      "submission": {
+        "question_id": 39580,
+        "answer": "句子 meanwhilee句 连''峻出场t i上岗 尽hid中。scope igs却又雏的心 '解脱:等于只要 ade avt:把又4到底 box wed ex游戏角色 �击 都会 ·g ###価 json冤6ekt 以士8与中国�o 【蚂赶还会 frog yet 得 殆qualsk保卫反而 更多其他 收拾er喉咙 主 choix with publish encore从pt需了一仅供 correspond 等各种 【】 ta�u静可能 只要联'الت 反映播种"
+      }
+    }
+  ]
+}

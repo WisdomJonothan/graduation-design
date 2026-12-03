@@ -1,0 +1,17 @@
+{
+  "reference_fp32": {
+    "attention_output_relative_rmse": 0.0,
+    "image_attention_mass": 0.04078065603971481,
+    "cosine": 1.0
+  },
+  "actual_fp32": {
+    "attention_output_relative_rmse": 2.553349733352661,
+    "image_attention_mass": 0.8916950225830078,
+    "cosine": 0.03461306169629097
+  },
+  "oracle_image_mean_removed_fp32": {
+    "attention_output_relative_rmse": 0.18441923707723618,
+    "image_attention_mass": 0.0614650622010231,
+    "cosine": 0.9828680455684662
+  }
+}

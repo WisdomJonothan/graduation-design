@@ -1,0 +1,95 @@
+{
+  "scope": "synthetic CPU only; uncentered fit residual, pre-bias teacher weights",
+  "seed": 23061,
+  "pytorch": "2.8.0+cpu",
+  "k": 48,
+  "n": 32,
+  "rank": 7,
+  "fit_fp32": {
+    "rows": 24,
+    "host_sse": 749.9990234375,
+    "feedback_sse": 236.03909301757812,
+    "max_protected_coordinate_error": 5.424022674560547e-06
+  },
+  "holdout_fp32": {
+    "rows": 80,
+    "host_sse": 7697.1982421875,
+    "feedback_sse": 5312.9794921875,
+    "max_protected_coordinate_error": 7.748603820800781e-06
+  },
+  "holdout_bf16": {
+    "rows": 80,
+    "teacher": "native CPU BF16 linear including bias",
+    "host_sse": 7635.4365234375,
+    "feedback_sse": 5306.86083984375,
+    "worse_rows": 0,
+    "exact_host_rows": 0,
+    "worse_among_exact_host": 0,
+    "max_positive_sse_change": 0.0,
+    "stored_bf16_A_and_R_bytes": 1120,
+    "stored_R_orthogonality_spectral_defect": 0.0027925039175897837,
+    "same_R_backing_storage": true
+  },
+  "equal_macs_holdout_fp32": {
+    "rows": 80,
+    "host_sse": 7697.1982421875,
+    "feedback_sse": 5852.935546875,
+    "max_protected_coordinate_error": 6.67572021484375e-06
+  },
+  "equal_macs_holdout_bf16": {
+    "rows": 80,
+    "teacher": "native CPU BF16 linear including bias",
+    "host_sse": 7635.4365234375,
+    "feedback_sse": 5857.2412109375,
+    "worse_rows": 0,
+    "exact_host_rows": 0,
+    "worse_among_exact_host": 0,
+    "max_positive_sse_change": 0.0,
+    "stored_bf16_A_and_R_bytes": 800,
+    "stored_R_orthogonality_spectral_defect": 0.002540638903155923,
+    "same_R_backing_storage": true
+  },
+  "coordinate_control": {
+    "channels": 11,
+    "stored_weight_u16_index_bytes": 1078,
+    "available_bytes": 1120,
+    "macs": 528,
+    "held_fp32_sse": 4635.2822265625,
+    "held_bf16_sse": 4626.0771484375
+  },
+  "exact_host_bf16_counterexample": {
+    "rows": 96,
+    "teacher": "native CPU BF16 linear including bias",
+    "host_sse": 0.0,
+    "feedback_sse": 195.5705108642578,
+    "worse_rows": 95,
+    "exact_host_rows": 96,
+    "worse_among_exact_host": 95,
+    "max_positive_sse_change": 26.349853515625,
+    "stored_bf16_A_and_R_bytes": 1120,
+    "stored_R_orthogonality_spectral_defect": 0.002605152316391468,
+    "same_R_backing_storage": true
+  },
+  "zero_bias_exact_host_bf16_counterexample": {
+    "rows": 96,
+    "teacher": "native CPU BF16 linear including bias",
+    "host_sse": 0.0,
+    "feedback_sse": 154.65379333496094,
+    "worse_rows": 96,
+    "exact_host_rows": 96,
+    "worse_among_exact_host": 96,
+    "max_positive_sse_change": 10.1875,
+    "stored_bf16_A_and_R_bytes": 1120,
+    "stored_R_orthogonality_spectral_defect": 0.002605152316391468,
+    "same_R_backing_storage": true
+  },
+  "weight_only_equivalence_check": "passed",
+  "two_error_terms_common_coordinates_check": "passed",
+  "mas_distinct_scales_coordinate_check": "passed",
+  "macs_per_vision_row_excluding_main_and_elementwise": {
+    "old_cmc": 560,
+    "equal_bytes_feedback": 784,
+    "non_exceeding_feedback_rank": 5,
+    "non_exceeding_feedback_macs": 560
+  }
+}

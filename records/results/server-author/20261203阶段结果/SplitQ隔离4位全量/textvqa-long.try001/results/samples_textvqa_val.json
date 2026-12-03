@@ -1,0 +1,368 @@
+[
+  {
+    "doc_id": 0,
+    "doc": {
+      "question_id": 35389,
+      "question": "what is written is red bold letters?",
+      "question_tokens": [
+        "what",
+        "is",
+        "written",
+        "is",
+        "red",
+        "bold",
+        "letters"
+      ],
+      "flickr_original_url": "https://c7.staticflickr.com/6/5574/14730160267_4e3765d2e3_o.jpg",
+      "flickr_300k_url": "https://c6.staticflickr.com/6/5574/14730160267_5e73322c08_z.jpg",
+      "answers": [
+        "massif",
+        "massif",
+        "massif",
+        "massif",
+        "massif",
+        "massif",
+        "massif",
+        "heinz",
+        "real digimedia corp",
+        "massif"
+      ],
+      "set_name": "val",
+      "ocr_tokens": [
+        "M",
+        "MASSIF",
+        "A"
+      ]
+    },
+    "target": "answer",
+    "arguments": [
+      "What is written is red bold letters?\nAnswer the question using a single word or phrase.",
+      {
+        "until": [
+          "ASSISTANT:"
+        ]
+      },
+      0,
+      "textvqa_val",
+      "validation"
+    ],
+    "resps": [
+      [
+        "MASSIF"
+      ]
+    ],
+    "filtered_resps": [
+      "MASSIF"
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "9e4b291b5c84e50db3003272d89d989a049accb2cbb9adef5a200fc6a338bea0",
+    "target_hash": "0db52f4076c082518412afd3dd3576e2cb0c63703fd7fed5e23ade60efef31d9",
+    "exact_match": 1,
+    "submission": {
+      "question_id": 35389,
+      "answer": "massif"
+    }
+  },
+  {
+    "doc_id": 1,
+    "doc": {
+      "question_id": 36283,
+      "question": "what airlines is mentioned on the sign in the back?",
+      "question_tokens": [
+        "what",
+        "airlines",
+        "is",
+        "mentioned",
+        "on",
+        "the",
+        "sign",
+        "in",
+        "the",
+        "back"
+      ],
+      "flickr_original_url": "https://c6.staticflickr.com/9/8065/8256748479_2c031d1465_o.jpg",
+      "flickr_300k_url": "https://c1.staticflickr.com/9/8065/8256748479_039bb5cf1c_z.jpg",
+      "answers": [
+        "fly emirates",
+        "emirates",
+        "flyemirates",
+        "emirates",
+        "fly emirates",
+        "fly emirates",
+        "flvfmirates",
+        "emirates",
+        "emirates",
+        "fly emirates"
+      ],
+      "set_name": "val",
+      "ocr_tokens": [
+        "Fly",
+        "Emirates",
+        "FI"
+      ]
+    },
+    "target": "answer",
+    "arguments": [
+      "What airlines is mentioned on the sign in the back?\nAnswer the question using a single word or phrase.",
+      {
+        "until": [
+          "ASSISTANT:"
+        ]
+      },
+      1,
+      "textvqa_val",
+      "validation"
+    ],
+    "resps": [
+      [
+        "Emirates"
+      ]
+    ],
+    "filtered_resps": [
+      "Emirates"
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "09fe4837a491c36da498179aa5bc786c2c3e950b6b962a176522dd5f776da81a",
+    "target_hash": "0db52f4076c082518412afd3dd3576e2cb0c63703fd7fed5e23ade60efef31d9",
+    "exact_match": 1,
+    "submission": {
+      "question_id": 36283,
+      "answer": "emirates"
+    }
+  },
+  {
+    "doc_id": 2,
+    "doc": {
+      "question_id": 36747,
+      "question": "what is the name of the company on the runner's black belt?",
+      "question_tokens": [
+        "what",
+        "is",
+        "the",
+        "name",
+        "of",
+        "the",
+        "company",
+        "on",
+        "the",
+        "runner",
+        "'",
+        "s",
+        "black",
+        "belt"
+      ],
+      "flickr_original_url": "https://farm7.staticflickr.com/3672/9552466426_20463065e9_o.jpg",
+      "flickr_300k_url": "https://c7.staticflickr.com/4/3672/9552466426_ef84a540a2_z.jpg",
+      "answers": [
+        "philadelphia insurance company",
+        "philadelphia insurance",
+        "unanswerable",
+        "unanswerable",
+        "philadelphia insurance company",
+        "philadelphia insurance",
+        "unanswerable",
+        "philadelphia insurance",
+        "unanswerable",
+        "unanswerable"
+      ],
+      "set_name": "val",
+      "ocr_tokens": [
+        "SUE",
+        "SUL",
+        "SUB",
+        "SIBWAY",
+        "DONTN",
+        "SUDNAY",
+        "MINSUBANGE.CO"
+      ]
+    },
+    "target": "answer",
+    "arguments": [
+      "What is the name of the company on the runner's black belt?\nAnswer the question using a single word or phrase.",
+      {
+        "until": [
+          "ASSISTANT:"
+        ]
+      },
+      2,
+      "textvqa_val",
+      "validation"
+    ],
+    "resps": [
+      [
+        "PHILADELPHIA INSURANCE COMPANY"
+      ]
+    ],
+    "filtered_resps": [
+      "PHILADELPHIA INSURANCE COMPANY"
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "1de6ef10bf4a50e1ff4fcdf8e2c8e5f7b7c6cd755c7a01fa6a5c2b09329c5656",
+    "target_hash": "0db52f4076c082518412afd3dd3576e2cb0c63703fd7fed5e23ade60efef31d9",
+    "exact_match": 0.6,
+    "submission": {
+      "question_id": 36747,
+      "answer": "philadelphia insurance company"
+    }
+  },
+  {
+    "doc_id": 3,
+    "doc": {
+      "question_id": 36759,
+      "question": "how many of the card stock makes up 13 grams?",
+      "question_tokens": [
+        "how",
+        "many",
+        "of",
+        "the",
+        "card",
+        "stock",
+        "makes",
+        "up",
+        "13",
+        "grams"
+      ],
+      "flickr_original_url": "https://c7.staticflickr.com/8/7306/12882970775_5d9f419b2a_o.jpg",
+      "flickr_300k_url": "https://c1.staticflickr.com/8/7306/12882970775_43a7d4d2e1_z.jpg",
+      "answers": [
+        "3 pieces",
+        "3 pieces",
+        "3 pieces",
+        "3",
+        "3 pieces",
+        "3 pieces",
+        "3",
+        "3 pieces",
+        "3 pieces",
+        "3"
+      ],
+      "set_name": "val",
+      "ocr_tokens": [
+        "be",
+        "(Lightfrom.the",
+        "A",
+        "Card",
+        "Stock",
+        "Constru",
+        "ction",
+        "Paper",
+        "Fabric",
+        "3pieces",
+        "pieces",
+        "2",
+        "pieces",
+        "32",
+        "13",
+        "grams",
+        "6grams",
+        "grams",
+        "77grans"
+      ]
+    },
+    "target": "answer",
+    "arguments": [
+      "How many of the card stock makes up 13 grams?\nAnswer the question using a single word or phrase.",
+      {
+        "until": [
+          "ASSISTANT:"
+        ]
+      },
+      3,
+      "textvqa_val",
+      "validation"
+    ],
+    "resps": [
+      [
+        "3"
+      ]
+    ],
+    "filtered_resps": [
+      "3"
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "5e7264265ef50aa5914c91eb786a04af95f01380d598f7f856b40769d548fe5e",
+    "target_hash": "0db52f4076c082518412afd3dd3576e2cb0c63703fd7fed5e23ade60efef31d9",
+    "exact_match": 0.9,
+    "submission": {
+      "question_id": 36759,
+      "answer": "3"
+    }
+  },
+  {
+    "doc_id": 4,
+    "doc": {
+      "question_id": 36760,
+      "question": "what kind of paper?",
+      "question_tokens": [
+        "what",
+        "kind",
+        "of",
+        "paper"
+      ],
+      "flickr_original_url": "https://c7.staticflickr.com/8/7306/12882970775_5d9f419b2a_o.jpg",
+      "flickr_300k_url": "https://c1.staticflickr.com/8/7306/12882970775_43a7d4d2e1_z.jpg",
+      "answers": [
+        "construction paper",
+        "construction",
+        "construction paper",
+        "construction paper",
+        "construction paper",
+        "construction",
+        "construction paper",
+        "construction",
+        "construction",
+        "construction"
+      ],
+      "set_name": "val",
+      "ocr_tokens": [
+        "be",
+        "(Lightfrom.the",
+        "A",
+        "Card",
+        "Stock",
+        "Constru",
+        "ction",
+        "Paper",
+        "Fabric",
+        "3pieces",
+        "pieces",
+        "2",
+        "pieces",
+        "32",
+        "13",
+        "grams",
+        "6grams",
+        "grams",
+        "77grans"
+      ]
+    },
+    "target": "answer",
+    "arguments": [
+      "What kind of paper?\nAnswer the question using a single word or phrase.",
+      {
+        "until": [
+          "ASSISTANT:"
+        ]
+      },
+      4,
+      "textvqa_val",
+      "validation"
+    ],
+    "resps": [
+      [
+        "Construction Paper"
+      ]
+    ],
+    "filtered_resps": [
+      "Construction Paper"
+    ],
+    "doc_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "prompt_hash": "f436527d3d455a7c16c854dcc1d8a3a694247f4e95deb0466dbe09a22a03437c",
+    "target_hash": "0db52f4076c082518412afd3dd3576e2cb0c63703fd7fed5e23ade60efef31d9",
+    "exact_match": 1,
+    "submission": {
+      "question_id": 36760,
+      "answer": "construction paper"
+    }
+  }
+]

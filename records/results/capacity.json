@@ -1,0 +1,26 @@
+{
+  "model_parameters": 3754622976,
+  "fp16_weight_bytes": 7509245952,
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "cuda_free_mib": 7099,
+  "cuda_total_mib": 8187,
+  "estimated_weight_mib_by_cuda_budget": {
+    "2048": {
+      "0": 1868.9,
+      "cpu": 5292.5
+    },
+    "3072": {
+      "0": 2898.0,
+      "cpu": 4263.4
+    },
+    "4800": {
+      "0": 4515.1,
+      "cpu": 2646.2
+    },
+    "5700": {
+      "0": 5544.2,
+      "cpu": 1617.1
+    }
+  },
+  "method": "meta tensor device placement, excludes activations, KV cache and generation"
+}

@@ -1,0 +1,18 @@
+usage: prepare_matching_order.py [-h] --root ROOT --work WORK --model MODEL
+                                 --scales SCALES --cmc CMC --cache CACHE
+                                 --trace-manifest TRACE_MANIFEST
+                                 [--gpu-cap-mib GPU_CAP_MIB]
+
+Collect modality channel ordering for an existing matching MAS checkpoint and
+CMC.
+
+options:
+  -h, --help            show this help message and exit
+  --root ROOT
+  --work WORK
+  --model MODEL
+  --scales SCALES
+  --cmc CMC
+  --cache CACHE
+  --trace-manifest TRACE_MANIFEST
+  --gpu-cap-mib GPU_CAP_MIB

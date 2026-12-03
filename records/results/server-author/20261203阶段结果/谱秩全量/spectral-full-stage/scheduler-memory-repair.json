@@ -1,0 +1,26 @@
+{
+  "reason": "Small 10100MiB cap only on text-part2/3; long shards retain original large cap",
+  "stopped_scheduler_pids": [
+    2167294,
+    2180345
+  ],
+  "preserved_shards": {
+    "1": {
+      "pid": 2167365,
+      "output": "/homeB/wujiaheng/masquant-budget-20261202/spectral-full-text-part2",
+      "cap_mib": "10100"
+    },
+    "2": {
+      "pid": 2171355,
+      "output": "/homeB/wujiaheng/masquant-budget-20261202/spectral-full-text-part3",
+      "cap_mib": "18011"
+    },
+    "3": {
+      "pid": 2168918,
+      "output": "/homeB/wujiaheng/masquant-budget-20261202/spectral-full-ocrbench",
+      "cap_mib": "20112"
+    }
+  },
+  "frozen_evaluator_and_rank_map_unchanged": true,
+  "new_scheduler_sha256": "6f40fda5ab5b25f87760a4990fc982d9368f479b80406abfbf45a7e3087ff145"
+}

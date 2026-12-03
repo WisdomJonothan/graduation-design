@@ -1,0 +1,498 @@
+{
+  "median_over_four_samples": {
+    "original/q_proj/vision": {
+      "noquant": 0.0026447619311511517,
+      "w4": 0.05293896049261093,
+      "w4a4": 0.07818813249468803
+    },
+    "original/q_proj/text": {
+      "noquant": 0.0053690397180616856,
+      "w4": 0.3136924207210541,
+      "w4a4": 0.46808986365795135
+    },
+    "original/k_proj/vision": {
+      "noquant": 0.003585063968785107,
+      "w4": 0.24241578578948975,
+      "w4a4": 0.2615629881620407
+    },
+    "original/k_proj/text": {
+      "noquant": 0.006800192873924971,
+      "w4": 0.38751186430454254,
+      "w4a4": 0.6054959893226624
+    },
+    "original/v_proj/vision": {
+      "noquant": 0.004110444104298949,
+      "w4": 0.3421633243560791,
+      "w4a4": 0.3672027140855789
+    },
+    "original/v_proj/text": {
+      "noquant": 0.007678002817556262,
+      "w4": 0.4446677714586258,
+      "w4a4": 0.6864571571350098
+    },
+    "bounded/q_proj/vision": {
+      "noquant": 0.0026446247939020395,
+      "w4": 0.052511969581246376,
+      "w4a4": 0.07801380753517151
+    },
+    "bounded/q_proj/text": {
+      "noquant": 0.0025242678821086884,
+      "w4": 0.07344843819737434,
+      "w4a4": 0.10444100946187973
+    },
+    "bounded/k_proj/vision": {
+      "noquant": 0.0035474362084642053,
+      "w4": 0.2264307737350464,
+      "w4a4": 0.2455560863018036
+    },
+    "bounded/k_proj/text": {
+      "noquant": 0.0034269626485183835,
+      "w4": 0.12795520573854446,
+      "w4a4": 0.18834346532821655
+    },
+    "bounded/v_proj/vision": {
+      "noquant": 0.0040838648565113544,
+      "w4": 0.32845768332481384,
+      "w4a4": 0.3539115935564041
+    },
+    "bounded/v_proj/text": {
+      "noquant": 0.00470054498873651,
+      "w4": 0.21339111775159836,
+      "w4a4": 0.31422334909439087
+    }
+  },
+  "observations": [
+    {
+      "scale_policy": "original",
+      "projection": "q_proj",
+      "modality": "vision",
+      "sample": 0,
+      "noquant": 0.002629737136885524,
+      "w4": 0.056715529412031174,
+      "w4a4": 0.08122818917036057
+    },
+    {
+      "scale_policy": "original",
+      "projection": "q_proj",
+      "modality": "text",
+      "sample": 0,
+      "noquant": 0.005668878089636564,
+      "w4": 0.3333103358745575,
+      "w4a4": 0.4963679909706116
+    },
+    {
+      "scale_policy": "original",
+      "projection": "q_proj",
+      "modality": "vision",
+      "sample": 1,
+      "noquant": 0.002659993711858988,
+      "w4": 0.04674871638417244,
+      "w4a4": 0.07449642568826675
+    },
+    {
+      "scale_policy": "original",
+      "projection": "q_proj",
+      "modality": "text",
+      "sample": 1,
+      "noquant": 0.005399954505264759,
+      "w4": 0.3137318193912506,
+      "w4a4": 0.4683426320552826
+    },
+    {
+      "scale_policy": "original",
+      "projection": "q_proj",
+      "modality": "vision",
+      "sample": 2,
+      "noquant": 0.0026295348070561886,
+      "w4": 0.05802752450108528,
+      "w4a4": 0.08145209401845932
+    },
+    {
+      "scale_policy": "original",
+      "projection": "q_proj",
+      "modality": "text",
+      "sample": 2,
+      "noquant": 0.005240653175860643,
+      "w4": 0.3002314269542694,
+      "w4a4": 0.45304176211357117
+    },
+    {
+      "scale_policy": "original",
+      "projection": "q_proj",
+      "modality": "vision",
+      "sample": 3,
+      "noquant": 0.0026597867254167795,
+      "w4": 0.04916239157319069,
+      "w4a4": 0.0751480758190155
+    },
+    {
+      "scale_policy": "original",
+      "projection": "q_proj",
+      "modality": "text",
+      "sample": 3,
+      "noquant": 0.005338124930858612,
+      "w4": 0.31365302205085754,
+      "w4a4": 0.4678370952606201
+    },
+    {
+      "scale_policy": "original",
+      "projection": "k_proj",
+      "modality": "vision",
+      "sample": 0,
+      "noquant": 0.0036036779638379812,
+      "w4": 0.24641598761081696,
+      "w4a4": 0.26523926854133606
+    },
+    {
+      "scale_policy": "original",
+      "projection": "k_proj",
+      "modality": "text",
+      "sample": 0,
+      "noquant": 0.006820993963629007,
+      "w4": 0.3904370367527008,
+      "w4a4": 0.6068366169929504
+    },
+    {
+      "scale_policy": "original",
+      "projection": "k_proj",
+      "modality": "vision",
+      "sample": 1,
+      "noquant": 0.003563670674338937,
+      "w4": 0.2291981726884842,
+      "w4a4": 0.24956665933132172
+    },
+    {
+      "scale_policy": "original",
+      "projection": "k_proj",
+      "modality": "text",
+      "sample": 1,
+      "noquant": 0.00702173076570034,
+      "w4": 0.3994600474834442,
+      "w4a4": 0.6128227710723877
+    },
+    {
+      "scale_policy": "original",
+      "projection": "k_proj",
+      "modality": "vision",
+      "sample": 2,
+      "noquant": 0.0035940322559326887,
+      "w4": 0.26741400361061096,
+      "w4a4": 0.2860521376132965
+    },
+    {
+      "scale_policy": "original",
+      "projection": "k_proj",
+      "modality": "text",
+      "sample": 2,
+      "noquant": 0.006703891325742006,
+      "w4": 0.38446709513664246,
+      "w4a4": 0.5896968841552734
+    },
+    {
+      "scale_policy": "original",
+      "projection": "k_proj",
+      "modality": "vision",
+      "sample": 3,
+      "noquant": 0.0035760956816375256,
+      "w4": 0.23841558396816254,
+      "w4a4": 0.25788670778274536
+    },
+    {
+      "scale_policy": "original",
+      "projection": "k_proj",
+      "modality": "text",
+      "sample": 3,
+      "noquant": 0.006779391784220934,
+      "w4": 0.3845866918563843,
+      "w4a4": 0.6041553616523743
+    },
+    {
+      "scale_policy": "original",
+      "projection": "v_proj",
+      "modality": "vision",
+      "sample": 0,
+      "noquant": 0.0041028037667274475,
+      "w4": 0.35646167397499084,
+      "w4a4": 0.38152873516082764
+    },
+    {
+      "scale_policy": "original",
+      "projection": "v_proj",
+      "modality": "text",
+      "sample": 0,
+      "noquant": 0.007605585735291243,
+      "w4": 0.4428371489048004,
+      "w4a4": 0.6788725852966309
+    },
+    {
+      "scale_policy": "original",
+      "projection": "v_proj",
+      "modality": "vision",
+      "sample": 1,
+      "noquant": 0.00413043238222599,
+      "w4": 0.3139806091785431,
+      "w4a4": 0.3426867127418518
+    },
+    {
+      "scale_policy": "original",
+      "projection": "v_proj",
+      "modality": "text",
+      "sample": 1,
+      "noquant": 0.007775369565933943,
+      "w4": 0.4613702595233917,
+      "w4a4": 0.7070719599723816
+    },
+    {
+      "scale_policy": "original",
+      "projection": "v_proj",
+      "modality": "vision",
+      "sample": 2,
+      "noquant": 0.004118084441870451,
+      "w4": 0.3717172145843506,
+      "w4a4": 0.3954349458217621
+    },
+    {
+      "scale_policy": "original",
+      "projection": "v_proj",
+      "modality": "text",
+      "sample": 2,
+      "noquant": 0.007627461571246386,
+      "w4": 0.44420281052589417,
+      "w4a4": 0.6781083941459656
+    },
+    {
+      "scale_policy": "original",
+      "projection": "v_proj",
+      "modality": "vision",
+      "sample": 3,
+      "noquant": 0.004093772266060114,
+      "w4": 0.32786497473716736,
+      "w4a4": 0.3528766930103302
+    },
+    {
+      "scale_policy": "original",
+      "projection": "v_proj",
+      "modality": "text",
+      "sample": 3,
+      "noquant": 0.0077285440638661385,
+      "w4": 0.4451327323913574,
+      "w4a4": 0.6940417289733887
+    },
+    {
+      "scale_policy": "bounded",
+      "projection": "q_proj",
+      "modality": "vision",
+      "sample": 0,
+      "noquant": 0.0026294179260730743,
+      "w4": 0.05627026408910751,
+      "w4a4": 0.08107727020978928
+    },
+    {
+      "scale_policy": "bounded",
+      "projection": "q_proj",
+      "modality": "text",
+      "sample": 0,
+      "noquant": 0.002522988012060523,
+      "w4": 0.07458292692899704,
+      "w4a4": 0.10692690312862396
+    },
+    {
+      "scale_policy": "bounded",
+      "projection": "q_proj",
+      "modality": "vision",
+      "sample": 1,
+      "noquant": 0.002662442158907652,
+      "w4": 0.046294406056404114,
+      "w4a4": 0.0742645412683487
+    },
+    {
+      "scale_policy": "bounded",
+      "projection": "q_proj",
+      "modality": "text",
+      "sample": 1,
+      "noquant": 0.0025255477521568537,
+      "w4": 0.07377475500106812,
+      "w4a4": 0.10477851331233978
+    },
+    {
+      "scale_policy": "bounded",
+      "projection": "q_proj",
+      "modality": "vision",
+      "sample": 2,
+      "noquant": 0.002630524104461074,
+      "w4": 0.05750981345772743,
+      "w4a4": 0.08106061071157455
+    },
+    {
+      "scale_policy": "bounded",
+      "projection": "q_proj",
+      "modality": "text",
+      "sample": 2,
+      "noquant": 0.0025865784846246243,
+      "w4": 0.07312212139368057,
+      "w4a4": 0.10410350561141968
+    },
+    {
+      "scale_policy": "bounded",
+      "projection": "q_proj",
+      "modality": "vision",
+      "sample": 3,
+      "noquant": 0.002658725483343005,
+      "w4": 0.04875367507338524,
+      "w4a4": 0.07496700435876846
+    },
+    {
+      "scale_policy": "bounded",
+      "projection": "q_proj",
+      "modality": "text",
+      "sample": 3,
+      "noquant": 0.0024913172237575054,
+      "w4": 0.07304567843675613,
+      "w4a4": 0.10350155830383301
+    },
+    {
+      "scale_policy": "bounded",
+      "projection": "k_proj",
+      "modality": "vision",
+      "sample": 0,
+      "noquant": 0.0035490798763930798,
+      "w4": 0.2301253378391266,
+      "w4a4": 0.2491832971572876
+    },
+    {
+      "scale_policy": "bounded",
+      "projection": "k_proj",
+      "modality": "text",
+      "sample": 0,
+      "noquant": 0.003438402898609638,
+      "w4": 0.1291225552558899,
+      "w4a4": 0.18820218741893768
+    },
+    {
+      "scale_policy": "bounded",
+      "projection": "k_proj",
+      "modality": "vision",
+      "sample": 1,
+      "noquant": 0.0035065102856606245,
+      "w4": 0.21360228955745697,
+      "w4a4": 0.23424313962459564
+    },
+    {
+      "scale_policy": "bounded",
+      "projection": "k_proj",
+      "modality": "text",
+      "sample": 1,
+      "noquant": 0.003438832238316536,
+      "w4": 0.12855848670005798,
+      "w4a4": 0.18848474323749542
+    },
+    {
+      "scale_policy": "bounded",
+      "projection": "k_proj",
+      "modality": "vision",
+      "sample": 2,
+      "noquant": 0.0035457925405353308,
+      "w4": 0.25060272216796875,
+      "w4a4": 0.2688358724117279
+    },
+    {
+      "scale_policy": "bounded",
+      "projection": "k_proj",
+      "modality": "text",
+      "sample": 2,
+      "noquant": 0.0034020973835140467,
+      "w4": 0.1270015388727188,
+      "w4a4": 0.18730230629444122
+    },
+    {
+      "scale_policy": "bounded",
+      "projection": "k_proj",
+      "modality": "vision",
+      "sample": 3,
+      "noquant": 0.0035887116100639105,
+      "w4": 0.2227362096309662,
+      "w4a4": 0.24192887544631958
+    },
+    {
+      "scale_policy": "bounded",
+      "projection": "k_proj",
+      "modality": "text",
+      "sample": 3,
+      "noquant": 0.003415522398427129,
+      "w4": 0.12735192477703094,
+      "w4a4": 0.1891164630651474
+    },
+    {
+      "scale_policy": "bounded",
+      "projection": "v_proj",
+      "modality": "vision",
+      "sample": 0,
+      "noquant": 0.004082921426743269,
+      "w4": 0.341924250125885,
+      "w4a4": 0.367279589176178
+    },
+    {
+      "scale_policy": "bounded",
+      "projection": "v_proj",
+      "modality": "text",
+      "sample": 0,
+      "noquant": 0.004682998172938824,
+      "w4": 0.21178637444972992,
+      "w4a4": 0.31017833948135376
+    },
+    {
+      "scale_policy": "bounded",
+      "projection": "v_proj",
+      "modality": "vision",
+      "sample": 1,
+      "noquant": 0.004117683041840792,
+      "w4": 0.30258166790008545,
+      "w4a4": 0.3314443826675415
+    },
+    {
+      "scale_policy": "bounded",
+      "projection": "v_proj",
+      "modality": "text",
+      "sample": 1,
+      "noquant": 0.004748030565679073,
+      "w4": 0.21457140147686005,
+      "w4a4": 0.31807073950767517
+    },
+    {
+      "scale_policy": "bounded",
+      "projection": "v_proj",
+      "modality": "vision",
+      "sample": 2,
+      "noquant": 0.00408480828627944,
+      "w4": 0.3593937158584595,
+      "w4a4": 0.3833983838558197
+    },
+    {
+      "scale_policy": "bounded",
+      "projection": "v_proj",
+      "modality": "text",
+      "sample": 2,
+      "noquant": 0.004682342987507582,
+      "w4": 0.21374613046646118,
+      "w4a4": 0.31600669026374817
+    },
+    {
+      "scale_policy": "bounded",
+      "projection": "v_proj",
+      "modality": "vision",
+      "sample": 3,
+      "noquant": 0.004070116672664881,
+      "w4": 0.3149911165237427,
+      "w4a4": 0.34054359793663025
+    },
+    {
+      "scale_policy": "bounded",
+      "projection": "v_proj",
+      "modality": "text",
+      "sample": 3,
+      "noquant": 0.004718091804534197,
+      "w4": 0.21303610503673553,
+      "w4a4": 0.31244000792503357
+    }
+  ]
+}

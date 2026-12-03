@@ -1,0 +1,51 @@
+auto_gptq is required for real quantization
+auto_gptq is required for real quantization
+['/homeC/wujiaheng/masquant-repro/author/masquant/main.py', '--model', '/homeC/wujiaheng/masquant-repro/models/Qwen2.5-VL-3B-Instruct', '--mode', 'train', '--epochs', '1', '--wbits', '4', '--abits', '4', '--let', '--loss_multi_modal_mae_alpha', '--dataset-type', 'text-vision', '--nsamples', '128', '--seed', '2', '--batch_size', '1', '--let_lr', '0.05', '--symmetric', '--group_size', '0', '--resume', '/homeC/wujiaheng/masquant-repro/results/w4a4-work/training/Qwen2.5-VL-3B-Instruct-2epochs-w4a4--1116-013735.654106-split_scales/mas_parameters.pth', '--act-scales', '/homeC/wujiaheng/masquant-repro/results/w4a8-work/Qwen2.5-VL-3B-Instruct-text-vision-128.pt', '--output_dir', '/homeC/wujiaheng/masquant-repro/results/a4-short32-baseline-runtime-20261118']
+->>>>> output_dir is: /homeC/wujiaheng/masquant-repro/results/a4-short32-baseline-runtime-20261118/Qwen2.5-VL-3B-Instruct-1epochs-w4a4--1118-041642.177249-split_scales/mas_parameters.pth 
+[2026-11-18 04:16:42 root](main.py 632): INFO Namespace(model='/homeC/wujiaheng/masquant-repro/models/Qwen2.5-VL-3B-Instruct', mode='train', cache_dir='./cache', output_dir='/homeC/wujiaheng/masquant-repro/results/a4-short32-baseline-runtime-20261118/Qwen2.5-VL-3B-Instruct-1epochs-w4a4--1118-041642.177249-split_scales', output_dir_postfix='', save_dir=None, resume='/homeC/wujiaheng/masquant-repro/results/w4a4-work/training/Qwen2.5-VL-3B-Instruct-2epochs-w4a4--1116-013735.654106-split_scales/mas_parameters.pth', calib_dataset='omnibench', nsamples=128, batch_size=1, seed=2, tasks='', tasks_multimodal='', eval_ppl=False, auto_scale=False, auto_alpha=False, auto_epochs=False, loss_multi_modal=False, loss_multi_modal_mae=False, loss_multi_modal_mae_alpha=True, ppl_result='ppl_result.csv', eval_sqnr=False, sqnr_result='sqnr_result.csv', num_fewshot=0, wbits=4, abits=4, group_size=0, alpha=0.5, let_lr=0.05, lwc_lr=0.01, wd=0, epochs=1, let=True, lwc=False, aug_loss=False, symmetric=True, disable_zero_point=False, a_dynamic_method='per_token', w_dynamic_method='per_channel', limit=-1, limit_multimodal=1.0, multigpu=False, deactive_amp=True, attn_implementation='eager', net='Qwen2.5-VL-3B-Instruct', act_scales='/homeC/wujiaheng/masquant-repro/results/w4a8-work/Qwen2.5-VL-3B-Instruct-text-vision-128.pt', act_shifts=None, input_file='', output_file='', grad_info_path='', eval_omni_task=False, dataset_type='text-vision')
+[2026-11-18 04:16:42 root](main.py 633): INFO inference_mode:  split_scales
+🚨 `multi_modal_mask` is part of Qwen2_5_VLTextModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in /homeC/wujiaheng/masquant-repro/author/masquant/models/modeling_qwen2_5_vl.py.
+You are attempting to use Flash Attention 2.0 with a model not initialized on GPU. Make sure to move the model to GPU after initializing it on CPU with `model.to('cuda')`.
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 27.17it/s]
+vocab size:  151643
+[2026-11-18 04:16:42 root](main.py 696): INFO === start quantization ===
+try to load cache from: ./cache/dataloader_Qwen2.5-VL-3B-Instruct_text-vision_128.cache
+load calibration from ./cache/dataloader_Qwen2.5-VL-3B-Instruct_text-vision_128.cache
+[2026-11-18 04:16:43 root](instrumented_training.py 121): INFO Starting ...
+[2026-11-18 04:16:59 root](instrumented_training.py 357): INFO === Start quantize layer 0 ===
+[2026-11-18 04:17:04 root](instrumented_training.py 357): INFO === Start quantize layer 1 ===
+SHORT_TRAIN baseline {'step': 1, 'epoch': 0, 'sample': 0, 'loss_before_step': 0.1650390625, 'scale1430': -0.06005859375}
+SHORT_TRAIN baseline {'step': 2, 'epoch': 0, 'sample': 1, 'loss_before_step': 0.1337890625, 'scale1430': -0.09375}
+SHORT_TRAIN baseline {'step': 3, 'epoch': 0, 'sample': 2, 'loss_before_step': 0.251953125, 'scale1430': -0.11962890625}
+SHORT_TRAIN baseline {'step': 4, 'epoch': 0, 'sample': 3, 'loss_before_step': 0.23828125, 'scale1430': -0.140625}
+SHORT_TRAIN baseline {'step': 5, 'epoch': 0, 'sample': 4, 'loss_before_step': 0.216796875, 'scale1430': -0.158203125}
+SHORT_TRAIN baseline {'step': 6, 'epoch': 0, 'sample': 5, 'loss_before_step': 0.140625, 'scale1430': -0.173828125}
+SHORT_TRAIN baseline {'step': 7, 'epoch': 0, 'sample': 6, 'loss_before_step': 0.134765625, 'scale1430': -0.1875}
+SHORT_TRAIN baseline {'step': 8, 'epoch': 0, 'sample': 7, 'loss_before_step': 0.1318359375, 'scale1430': -0.19921875}
+SHORT_TRAIN baseline {'step': 9, 'epoch': 0, 'sample': 8, 'loss_before_step': 0.138671875, 'scale1430': -0.2099609375}
+SHORT_TRAIN baseline {'step': 10, 'epoch': 0, 'sample': 9, 'loss_before_step': 0.1318359375, 'scale1430': -0.2197265625}
+SHORT_TRAIN baseline {'step': 11, 'epoch': 0, 'sample': 10, 'loss_before_step': 0.1533203125, 'scale1430': -0.228515625}
+SHORT_TRAIN baseline {'step': 12, 'epoch': 0, 'sample': 11, 'loss_before_step': 0.1279296875, 'scale1430': -0.236328125}
+SHORT_TRAIN baseline {'step': 13, 'epoch': 0, 'sample': 12, 'loss_before_step': 0.1416015625, 'scale1430': -0.2431640625}
+SHORT_TRAIN baseline {'step': 14, 'epoch': 0, 'sample': 13, 'loss_before_step': 0.1376953125, 'scale1430': -0.2490234375}
+SHORT_TRAIN baseline {'step': 15, 'epoch': 0, 'sample': 14, 'loss_before_step': 0.1376953125, 'scale1430': -0.25390625}
+SHORT_TRAIN baseline {'step': 16, 'epoch': 0, 'sample': 15, 'loss_before_step': 0.126953125, 'scale1430': -0.259765625}
+[2026-11-18 04:17:06 root](instrumented_training.py 633): INFO layer 1 iter 0 loss:0.1572265625 norm:14.25 max memory_allocated 3712.46337890625 
+SHORT_TRAIN baseline {'step': 17, 'epoch': 1, 'sample': 0, 'loss_before_step': 0.1484375, 'scale1430': -0.263671875}
+SHORT_TRAIN baseline {'step': 18, 'epoch': 1, 'sample': 1, 'loss_before_step': 0.1220703125, 'scale1430': -0.267578125}
+SHORT_TRAIN baseline {'step': 19, 'epoch': 1, 'sample': 2, 'loss_before_step': 0.1318359375, 'scale1430': -0.271484375}
+SHORT_TRAIN baseline {'step': 20, 'epoch': 1, 'sample': 3, 'loss_before_step': 0.12109375, 'scale1430': -0.275390625}
+SHORT_TRAIN baseline {'step': 21, 'epoch': 1, 'sample': 4, 'loss_before_step': 0.1396484375, 'scale1430': -0.279296875}
+SHORT_TRAIN baseline {'step': 22, 'epoch': 1, 'sample': 5, 'loss_before_step': 0.12451171875, 'scale1430': -0.28125}
+SHORT_TRAIN baseline {'step': 23, 'epoch': 1, 'sample': 6, 'loss_before_step': 0.1337890625, 'scale1430': -0.283203125}
+SHORT_TRAIN baseline {'step': 24, 'epoch': 1, 'sample': 7, 'loss_before_step': 0.125, 'scale1430': -0.28515625}
+SHORT_TRAIN baseline {'step': 25, 'epoch': 1, 'sample': 8, 'loss_before_step': 0.12060546875, 'scale1430': -0.287109375}
+SHORT_TRAIN baseline {'step': 26, 'epoch': 1, 'sample': 9, 'loss_before_step': 0.134765625, 'scale1430': -0.2890625}
+SHORT_TRAIN baseline {'step': 27, 'epoch': 1, 'sample': 10, 'loss_before_step': 0.1328125, 'scale1430': -0.291015625}
+SHORT_TRAIN baseline {'step': 28, 'epoch': 1, 'sample': 11, 'loss_before_step': 0.1259765625, 'scale1430': -0.29296875}
+SHORT_TRAIN baseline {'step': 29, 'epoch': 1, 'sample': 12, 'loss_before_step': 0.1396484375, 'scale1430': -0.294921875}
+SHORT_TRAIN baseline {'step': 30, 'epoch': 1, 'sample': 13, 'loss_before_step': 0.1494140625, 'scale1430': -0.296875}
+SHORT_TRAIN baseline {'step': 31, 'epoch': 1, 'sample': 14, 'loss_before_step': 0.1376953125, 'scale1430': -0.298828125}
+SHORT_TRAIN baseline {'step': 32, 'epoch': 1, 'sample': 15, 'loss_before_step': 0.1396484375, 'scale1430': -0.30078125}
+SHORT_TRAIN_COMPLETE baseline
+[W1118 04:17:09.550342186 AllocatorConfig.cpp:28] Warning: PYTORCH_CUDA_ALLOC_CONF is deprecated, use PYTORCH_ALLOC_CONF instead (function operator())

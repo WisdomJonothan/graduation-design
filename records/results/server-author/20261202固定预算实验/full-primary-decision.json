@@ -1,0 +1,34 @@
+{
+  "passed": false,
+  "thresholds": {
+    "text_gain_pp": 1,
+    "text_ci95_lower_gt": 0,
+    "ocr_diff_pp_min": -1
+  },
+  "textvqa": {
+    "gain_pp": 0.626,
+    "wins": 689,
+    "losses": 659,
+    "image_bootstrap_95ci_pp": [
+      -0.6228684702033199,
+      1.8609373570630792
+    ],
+    "within_task_three_comparisons_98_333ci_pp": [
+      -0.8936819932744029,
+      2.1559412581213335
+    ]
+  },
+  "ocrbench": {
+    "gain_pp": 1.7000000000000002,
+    "wins": 102,
+    "losses": 85,
+    "image_bootstrap_95ci_pp": [
+      -1.0010260761763767,
+      4.39223697650664
+    ],
+    "within_task_three_comparisons_98_333ci_pp": [
+      -1.597351417710699,
+      4.95680658820949
+    ]
+  }
+}

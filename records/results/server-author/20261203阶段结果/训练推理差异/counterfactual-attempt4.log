@@ -1,0 +1,160 @@
+/homeC/wujiaheng/masquant-repro/.venv-fa312/lib/python3.12/site-packages/torch/__init__.py:1617: UserWarning: Please use the new API settings to control TF32 behavior, such as torch.backends.cudnn.conv.fp32_precision = 'tf32' or torch.backends.cuda.matmul.fp32_precision = 'ieee'. Old settings, e.g, torch.backends.cuda.matmul.allow_tf32 = True, torch.backends.cudnn.allow_tf32 = True, allowTF32CuDNN() and allowTF32CuBLAS() will be deprecated after Pytorch 2.9. Please see https://pytorch.org/docs/main/notes/cuda.html#tensorfloat-32-tf32-on-ampere-and-later-devices (Triggered internally at /pytorch/aten/src/ATen/Context.cpp:80.)
+  _C._set_float32_matmul_precision(precision)
+[1/6] model.language_model.layers.4.self_attn.q_proj start
+[1/6] model.language_model.layers.4.self_attn.q_proj saved
+[2/6] model.language_model.layers.4.mlp.gate_proj start
+[2/6] model.language_model.layers.4.mlp.gate_proj saved
+[3/6] model.language_model.layers.16.self_attn.q_proj start
+[3/6] model.language_model.layers.16.self_attn.q_proj saved
+[4/6] model.language_model.layers.16.mlp.gate_proj start
+[4/6] model.language_model.layers.16.mlp.gate_proj saved
+[5/6] model.language_model.layers.30.self_attn.q_proj start
+[5/6] model.language_model.layers.30.self_attn.q_proj saved
+[6/6] model.language_model.layers.30.mlp.gate_proj start
+[6/6] model.language_model.layers.30.mlp.gate_proj saved
+{
+  "cal4_act4": {
+    "fp32_algebra": {
+      "float_teacher": {
+        "median_paired_gain": -0.002938731244802262,
+        "qz_better_projections": 3,
+        "projections": 6
+      },
+      "train_actual_eps": {
+        "median_paired_gain": 0.0033071250015931607,
+        "qz_better_projections": 6,
+        "projections": 6
+      },
+      "train_noeps": {
+        "median_paired_gain": 0.0033071250015931607,
+        "qz_better_projections": 6,
+        "projections": 6
+      }
+    },
+    "native_bf16": {
+      "float_teacher": {
+        "median_paired_gain": -0.0005664416317775769,
+        "qz_better_projections": 3,
+        "projections": 6
+      },
+      "train_actual_eps": {
+        "median_paired_gain": 0.0017355134274038369,
+        "qz_better_projections": 6,
+        "projections": 6
+      },
+      "train_noeps": {
+        "median_paired_gain": 0.0017355134274038369,
+        "qz_better_projections": 6,
+        "projections": 6
+      }
+    }
+  },
+  "cal4_act8": {
+    "fp32_algebra": {
+      "float_teacher": {
+        "median_paired_gain": -9.226934575865222e-06,
+        "qz_better_projections": 3,
+        "projections": 6
+      },
+      "train_actual_eps": {
+        "median_paired_gain": 1.0303606582898371e-05,
+        "qz_better_projections": 6,
+        "projections": 6
+      },
+      "train_noeps": {
+        "median_paired_gain": 1.0303606582898371e-05,
+        "qz_better_projections": 6,
+        "projections": 6
+      }
+    },
+    "native_bf16": {
+      "float_teacher": {
+        "median_paired_gain": -1.7856683476796446e-06,
+        "qz_better_projections": 3,
+        "projections": 6
+      },
+      "train_actual_eps": {
+        "median_paired_gain": 6.6077856873274536e-06,
+        "qz_better_projections": 6,
+        "projections": 6
+      },
+      "train_noeps": {
+        "median_paired_gain": 6.6077856873274536e-06,
+        "qz_better_projections": 6,
+        "projections": 6
+      }
+    }
+  },
+  "cal8_act4": {
+    "fp32_algebra": {
+      "float_teacher": {
+        "median_paired_gain": -0.012423720611879126,
+        "qz_better_projections": 1,
+        "projections": 6
+      },
+      "train_actual_eps": {
+        "median_paired_gain": 0.005511107827825935,
+        "qz_better_projections": 5,
+        "projections": 6
+      },
+      "train_noeps": {
+        "median_paired_gain": 0.005511107827825935,
+        "qz_better_projections": 5,
+        "projections": 6
+      }
+    },
+    "native_bf16": {
+      "float_teacher": {
+        "median_paired_gain": -0.006385001434086589,
+        "qz_better_projections": 1,
+        "projections": 6
+      },
+      "train_actual_eps": {
+        "median_paired_gain": 0.003045261681556052,
+        "qz_better_projections": 5,
+        "projections": 6
+      },
+      "train_noeps": {
+        "median_paired_gain": 0.003045261681556052,
+        "qz_better_projections": 5,
+        "projections": 6
+      }
+    }
+  },
+  "cal8_act8": {
+    "fp32_algebra": {
+      "float_teacher": {
+        "median_paired_gain": -3.956964560767843e-05,
+        "qz_better_projections": 1,
+        "projections": 6
+      },
+      "train_actual_eps": {
+        "median_paired_gain": 1.858117424005443e-05,
+        "qz_better_projections": 6,
+        "projections": 6
+      },
+      "train_noeps": {
+        "median_paired_gain": 1.858117424005443e-05,
+        "qz_better_projections": 6,
+        "projections": 6
+      }
+    },
+    "native_bf16": {
+      "float_teacher": {
+        "median_paired_gain": -2.0276791320695677e-05,
+        "qz_better_projections": 1,
+        "projections": 6
+      },
+      "train_actual_eps": {
+        "median_paired_gain": 9.74424893802652e-06,
+        "qz_better_projections": 6,
+        "projections": 6
+      },
+      "train_noeps": {
+        "median_paired_gain": 9.74424893802652e-06,
+        "qz_better_projections": 6,
+        "projections": 6
+      }
+    }
+  }
+}

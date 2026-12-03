@@ -1,0 +1,42 @@
+model.language_model.layers.0.self_attn.q_proj
+model.language_model.layers.0.self_attn.k_proj
+model.language_model.layers.0.self_attn.v_proj
+model.language_model.layers.0.self_attn.o_proj
+model.language_model.layers.0.mlp.gate_proj
+model.language_model.layers.0.mlp.up_proj
+model.language_model.layers.1.self_attn.q_proj
+model.language_model.layers.1.self_attn.k_proj
+model.language_model.layers.1.self_attn.v_proj
+model.language_model.layers.1.self_attn.o_proj
+model.language_model.layers.1.mlp.gate_proj
+model.language_model.layers.1.mlp.up_proj
+model.language_model.layers.2.self_attn.q_proj
+model.language_model.layers.2.self_attn.k_proj
+model.language_model.layers.2.self_attn.v_proj
+model.language_model.layers.2.self_attn.o_proj
+model.language_model.layers.2.mlp.gate_proj
+model.language_model.layers.2.mlp.up_proj
+model.language_model.layers.3.self_attn.q_proj
+model.language_model.layers.3.self_attn.k_proj
+model.language_model.layers.3.self_attn.v_proj
+model.language_model.layers.3.self_attn.o_proj
+model.language_model.layers.3.mlp.gate_proj
+model.language_model.layers.3.mlp.up_proj
+{
+  "zero_cmc": [
+    0.31342207465620053,
+    0.31587025278219744
+  ],
+  "author_prefix": [
+    0.06301429075698334,
+    0.06208747253456719
+  ],
+  "refit_weight_only": [
+    0.058882554089047044,
+    0.05653090529551845
+  ],
+  "refit_quant_residual": [
+    0.06436505960288672,
+    0.061548702898509354
+  ]
+}

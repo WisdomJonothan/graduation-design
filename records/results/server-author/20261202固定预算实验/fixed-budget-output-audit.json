@@ -1,0 +1,82 @@
+{
+  "scope": "Exploratory checks of matched 6,552-scale predictions. Prefix selection uses the annotations",
+  "textvqa": {
+    "n": 5000,
+    "first_generated_token_same": 3505,
+    "hit_128_token_cap": {
+      "modality_equal": 203,
+      "pooled": 226
+    },
+    "reference_prefix_selection": {
+      "modality_equal": 64.69600000000001,
+      "pooled": 64.374
+    },
+    "prefix_metric_gap": {
+      "gain_pp": 0.322,
+      "wins": 540,
+      "losses": 527,
+      "image_bootstrap_95ci_pp": [
+        -0.7644846500357234,
+        1.418178959447394
+      ],
+      "within_task_three_comparisons_98_333ci_pp": [
+        -1.0235902024257963,
+        1.6578482781702741
+      ]
+    },
+    "gain_contribution_pp_on_same_first_token": -0.05400000000000002,
+    "gain_contribution_pp_on_either_capped": 0.15600000000000003
+  },
+  "ocrbench_by_question_type": {
+    "Artistic Text Recognition": {
+      "n": 50,
+      "equal_correct": 44,
+      "pooled_correct": 43
+    },
+    "Digit String Recognition": {
+      "n": 50,
+      "equal_correct": 31,
+      "pooled_correct": 33
+    },
+    "Doc-oriented VQA": {
+      "n": 200,
+      "equal_correct": 113,
+      "pooled_correct": 101
+    },
+    "Handwriting Recognition": {
+      "n": 50,
+      "equal_correct": 28,
+      "pooled_correct": 27
+    },
+    "Handwritten Mathematical Expression Recognition": {
+      "n": 100,
+      "equal_correct": 14,
+      "pooled_correct": 17
+    },
+    "Irregular Text Recognition": {
+      "n": 50,
+      "equal_correct": 43,
+      "pooled_correct": 43
+    },
+    "Key Information Extraction": {
+      "n": 200,
+      "equal_correct": 130,
+      "pooled_correct": 128
+    },
+    "Non-Semantic Text Recognition": {
+      "n": 50,
+      "equal_correct": 29,
+      "pooled_correct": 30
+    },
+    "Regular Text Recognition": {
+      "n": 50,
+      "equal_correct": 46,
+      "pooled_correct": 44
+    },
+    "Scene Text-centric VQA": {
+      "n": 200,
+      "equal_correct": 146,
+      "pooled_correct": 141
+    }
+  }
+}

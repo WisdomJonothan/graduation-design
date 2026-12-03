@@ -1,0 +1,5 @@
+NVIDIA GeForce RTX 3090 sm_86
+actual-qwen-fixtures/VL3B-layer18-q_proj-image-width64.bin
+m=16 n=256 k=2048 group_width=64 exact_int32_values=131072 max_scaled_abs_error=1.19209e-07 max_fused_abs_error=1.19209e-07 fused_partial_buffer_bytes=0
+actual-qwen-fixtures/VL3B-layer18-q_proj-text-width64.bin
+m=16 n=256 k=2048 group_width=64 exact_int32_values=131072 max_scaled_abs_error=2.38419e-07 max_fused_abs_error=2.38419e-07 fused_partial_buffer_bytes=0

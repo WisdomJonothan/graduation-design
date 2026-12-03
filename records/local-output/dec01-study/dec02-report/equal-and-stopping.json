@@ -1,0 +1,36 @@
+{
+  "n": 5000,
+  "distinct_images": 3166,
+  "scores": {
+    "default": 53.833999999999996,
+    "equal": 66.38199999999999,
+    "default_eos2": 65.72200000000001
+  },
+  "paired_equal_minus_default_eos2_pp": 0.66,
+  "paired_image_bootstrap_95ci_pp": [
+    -0.3817724839372901,
+    1.7302896575064066
+  ],
+  "direction_table_against_default": {
+    "equal_0__eos_0": 3516,
+    "equal_1__eos_1": 543,
+    "equal_0__eos_1": 121,
+    "equal_-1__eos_0": 325,
+    "equal_1__eos_0": 478,
+    "equal_0__eos_-1": 8,
+    "equal_-1__eos_1": 4,
+    "equal_-1__eos_-1": 4,
+    "equal_1__eos_-1": 1
+  },
+  "equal_vs_default_first_word": {
+    "same_first_written_word": {
+      "n": 2753,
+      "net_contribution_pp": 6.212000000000001
+    },
+    "changed_first_written_word": {
+      "n": 2247,
+      "net_contribution_pp": 6.336
+    }
+  },
+  "interpretation": "First whitespace-delimited written word after lowercasing. The two strata describe the observed predictions, not an intervention on answer length."
+}

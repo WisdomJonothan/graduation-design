@@ -1,0 +1,23 @@
+{
+  "scope": "Exploratory loss-coefficient by CMC-size control; distinct from the default author-code calibration",
+  "training_intervention": "train: vision_grad=1.0 (control: 0.5); SQNR initialization weights unchanged",
+  "inference": {
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "group_width": 64,
+    "separate_modality_ordering": true,
+    "eos_bias": 0,
+    "max_new_tokens": 128
+  },
+  "uniform_cmc_ranks": [
+    0.2,
+    0.05
+  ],
+  "source_sha256": {
+    "/homeB/wujiaheng/masquant-w4a8-eq-20261201/training/Qwen2.5-VL-3B-Instruct-2epochs-w4a8--1201-202059.889315-split_scales/mas_parameters.pth": "09b85d564a86b3449f0c446094f7d856524a41a03253d0390ae55f13ea0e4832",
+    "/homeB/wujiaheng/masquant-w4a8-eq-20261201/cmc.pt": "86d85747af06ee2d34ea2a851a3127ab8c5ae517840de15aba67cd8bd85c8bc8",
+    "/homeB/wujiaheng/masquant-replication128-20261201/plan.json": "acdf31416f8793f27d305423e211731d96bb9c0daabb645f2b76f7f0f38e717a",
+    "/homeB/wujiaheng/masquant-equal-a4-20261203/prepare_matching_order.py": "479b84444763f9f5b2c6bc294496e430248c64974efc971746278ec659c1992a",
+    "/homeB/wujiaheng/masquant-equal-a4-20261203/eval_budget.py": "eeed720b3c68b59a5818f30fd7f2aa9ae7c27b77cdba3b67fe161c82b9c02c26"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "scope": "Projection families under the exact same CMC parameter count. Error summaries use the fit data.",
+  "budget_bytes": 262545408,
+  "by_projection_type": {
+    "self_attn.q_proj": {
+      "mean_uniform_rank": 102,
+      "mean_adaptive_rank": 235.41666666666666,
+      "uniform_parameter_bytes": 30081024,
+      "adaptive_parameter_bytes": 69427200,
+      "relative_fit_error_change_pct": -36.11893453796845
+    },
+    "self_attn.k_proj": {
+      "mean_uniform_rank": 32,
+      "mean_adaptive_rank": 50.666666666666664,
+      "uniform_parameter_bytes": 5308416,
+      "adaptive_parameter_bytes": 8404992,
+      "relative_fit_error_change_pct": -29.706086241793017
+    },
+    "self_attn.v_proj": {
+      "mean_uniform_rank": 32,
+      "mean_adaptive_rank": 51,
+      "uniform_parameter_bytes": 5308416,
+      "adaptive_parameter_bytes": 8460288,
+      "relative_fit_error_change_pct": -22.311295078371796
+    },
+    "self_attn.o_proj": {
+      "mean_uniform_rank": 102,
+      "mean_adaptive_rank": 218.33333333333334,
+      "uniform_parameter_bytes": 30081024,
+      "adaptive_parameter_bytes": 64389120,
+      "relative_fit_error_change_pct": -30.44575722719166
+    },
+    "mlp.gate_proj": {
+      "mean_uniform_rank": 102,
+      "mean_adaptive_rank": 51,
+      "uniform_parameter_bytes": 95883264,
+      "adaptive_parameter_bytes": 47941632,
+      "relative_fit_error_change_pct": 22.89674354444098
+    },
+    "mlp.up_proj": {
+      "mean_uniform_rank": 102,
+      "mean_adaptive_rank": 68,
+      "uniform_parameter_bytes": 95883264,
+      "adaptive_parameter_bytes": 63922176,
+      "relative_fit_error_change_pct": 13.580993539190601
+    }
+  }
+}

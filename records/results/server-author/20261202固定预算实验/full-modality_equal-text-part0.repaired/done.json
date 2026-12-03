@@ -1,0 +1,68 @@
+{
+  "method": "modality_equal",
+  "fit": "fit-population",
+  "dataset": "textvqa",
+  "mode": "W4A4 simulated",
+  "scales_per_token": 6552,
+  "width_map_sha256": "4b01d50a2217ec0357d06a6dc5699602a5c7bbeaba31a6010c519083dba2e6cf",
+  "smoothing_sha256": "7ba53f1ef4f3c5d0aa110c1a8099013eee114a3caf1c64613babdde8c973d638",
+  "mapping_sha256": "bfb7e957e77d7289ac10be18878dd0dac8a50ba5e6ddf66e27c6d9ac75148621",
+  "cmc": "/homeC/wujiaheng/masquant-repro/results/w4a8-work/cmc-rank02.pt",
+  "rank_ratio": 0.2,
+  "cmc_bf16_bytes": 1027104768,
+  "dtype": "torch.bfloat16",
+  "eos_bias": 0,
+  "max_new_tokens": 128,
+  "weight_loader": "validated streaming conversion",
+  "fast_decode": {
+    "group": null,
+    "samples": [
+      {
+        "index": 0,
+        "exact": true,
+        "decode_positions": 4,
+        "generated_tokens": 5
+      },
+      {
+        "index": 1,
+        "exact": true,
+        "decode_positions": 4,
+        "generated_tokens": 5
+      },
+      {
+        "index": 2,
+        "exact": true,
+        "decode_positions": 4,
+        "generated_tokens": 5
+      },
+      {
+        "index": 3,
+        "exact": true,
+        "decode_positions": 4,
+        "generated_tokens": 5
+      }
+    ],
+    "gate": "exact projections and full last-position logits",
+    "timings_scope": "paired generate incl prefill; CUDA synchronization, no hooks during timed repeats",
+    "passed": true,
+    "projection_shadow_checks": 4032,
+    "mismatches": [],
+    "seconds_per_generate": {
+      "False": 2.27807208787029,
+      "True": 1.4935052419702213
+    }
+  },
+  "failures": 0,
+  "seconds": 4822.132527522743,
+  "peak_reserved_mib": null,
+  "repaired": {
+    "primary": "/homeB/wujiaheng/masquant-budget-20261202/full-modality_equal-text-part0.try1",
+    "retry": "/homeB/wujiaheng/masquant-budget-20261202/full-modality_equal-text-part0.selective-eval",
+    "corrected_original_doc_ids": [
+      787
+    ],
+    "initial_predictions_sha256": "27f2aa6e00643c60f08c60c320e52a9f514bb7c88a513d583f7fab67096a23d2",
+    "retry_predictions_sha256": "f1e3fdfb6fba0f752cd07b2d8dd44b78424a490e1b54ec91cb6369827fc1c90f"
+  },
+  "timing_scope": "Two attempts, primary wall time reconstructed from output mtime"
+}
