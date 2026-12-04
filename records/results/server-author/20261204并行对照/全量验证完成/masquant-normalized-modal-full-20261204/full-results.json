@@ -1,0 +1,93 @@
+{
+  "verified": true,
+  "questions": {
+    "textvqa": 5000,
+    "ocrbench": 1000
+  },
+  "official_score_percent": {
+    "textvqa": 63.912,
+    "ocrbench": 68.4
+  },
+  "rank_ratio": 0.2,
+  "cmc_bf16_bytes": 1027104768,
+  "smoothing_sha256": "9d08a580696cbb2b39c52d6333e0e84437f1e8a725dc46adf2c60a4c12308272",
+  "cmc_sha256": "6935f8ed66517a99aaa2962b218d7f70eac649f3e66a4ebb5c910951ff4190e0",
+  "fixed_development_pilot_reproduced": 128,
+  "actual_input_tensors_identical": true,
+  "sources": {
+    "textvqa-0": {
+      "path": "/homeB/wujiaheng/masquant-normalized-modal-full-20261204/attempts/textvqa-0.try001/results",
+      "done_sha256": "c283010573cf24ee97ea7f72b0b50c28abea242eead4559b1a5e5a4f498396d7",
+      "n": 500,
+      "official_percent": 64.8
+    },
+    "textvqa-1": {
+      "path": "/homeB/wujiaheng/masquant-normalized-modal-full-20261204/attempts/textvqa-1.try001/results",
+      "done_sha256": "d3d74b6997b32043792479fb111abf607cdf1e6008e58ed02855d9bcb9c50936",
+      "n": 499,
+      "official_percent": 66.37274549098197
+    },
+    "textvqa-2": {
+      "path": "/homeB/wujiaheng/masquant-normalized-modal-full-20261204/attempts/textvqa-2.try001/results",
+      "done_sha256": "0604a8f2b161148bdf1c6dda84715c74d22d7815d313690f8adfeda943a0c044",
+      "n": 500,
+      "official_percent": 65.03999999999999
+    },
+    "textvqa-3": {
+      "path": "/homeB/wujiaheng/masquant-normalized-modal-full-20261204/attempts/textvqa-3.try001/results",
+      "done_sha256": "c446f3119de235bb10c1c1944b13a202b5313f38deb113b768343f9bb85925ba",
+      "n": 500,
+      "official_percent": 64.3
+    },
+    "textvqa-4": {
+      "path": "/homeB/wujiaheng/masquant-normalized-modal-full-20261204/attempts/textvqa-4.try001/results",
+      "done_sha256": "317c984d1da6c34c460f1e86fa87cfa9193e457c73f95a6855b3398cefd91719",
+      "n": 500,
+      "official_percent": 63.3
+    },
+    "textvqa-5": {
+      "path": "/homeB/wujiaheng/masquant-normalized-modal-full-20261204/attempts/textvqa-5.try001/results",
+      "done_sha256": "e4bcf10e2fcbb60407967c0608170e83d278527ac60d67c9b54153ef1f7907a6",
+      "n": 499,
+      "official_percent": 60.22044088176352
+    },
+    "textvqa-6": {
+      "path": "/homeB/wujiaheng/masquant-normalized-modal-full-20261204/attempts/textvqa-6.try001/results",
+      "done_sha256": "33126bd8f3e9f7d1bdfdecd7e8513ca6939413191a142c38ee22813de84aac84",
+      "n": 500,
+      "official_percent": 64.72
+    },
+    "textvqa-7": {
+      "path": "/homeB/wujiaheng/masquant-normalized-modal-full-20261204/attempts/textvqa-7.try001/results",
+      "done_sha256": "783c1fd654b206ff3fe5b2bdd34686006c8b88b8a2d0a4f16c8c3e3e2a6ecc2f",
+      "n": 498,
+      "official_percent": 63.212851405622494
+    },
+    "textvqa-8": {
+      "path": "/homeB/wujiaheng/masquant-normalized-modal-full-20261204/attempts/textvqa-8.try001/results",
+      "done_sha256": "e38ab70a8076383b6f04a7e29c4d23356929041d71414cb72a8c9655ef1358c7",
+      "n": 499,
+      "official_percent": 64.54909819639278
+    },
+    "textvqa-9": {
+      "path": "/homeB/wujiaheng/masquant-normalized-modal-full-20261204/attempts/textvqa-9.try001/results",
+      "done_sha256": "3697900c0b8df39d800c827cbc71bebb2271bc3421c602c22fcfaa28de307f08",
+      "n": 500,
+      "official_percent": 62.64000000000001
+    },
+    "textvqa-long": {
+      "path": "/homeB/wujiaheng/masquant-normalized-modal-full-20261204/attempts/textvqa-long.try001/results",
+      "done_sha256": "b3638e2de0040bc09e2415901494028e04aa78c2f2bb7f4a9df34849ae6299d9",
+      "n": 5,
+      "official_percent": 60.0
+    },
+    "ocrbench": {
+      "path": "/homeB/wujiaheng/masquant-normalized-modal-full-20261204/attempts/ocrbench.memory-recovery001/results",
+      "done_sha256": "01c6eec1d0f0bc2a0f6779e4c6ee803369bbd8b1b586f0ee6e2771d27492b46b",
+      "n": 1000,
+      "official_percent": 68.4
+    }
+  },
+  "registered_sha256": "2240059185741b10b1703ee82760c90adb684e01422099f82bd1d6fad6dce8ae",
+  "scope": "Complete official validation sets; includes the previously used 128-question development cohort; not an independent test set"
+}

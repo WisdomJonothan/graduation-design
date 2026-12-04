@@ -1,0 +1,91 @@
+{
+  "method": "group64-modal",
+  "fit": "fit",
+  "dataset": "docvqa",
+  "mode": "W4A4 simulated",
+  "scales_per_token": 13104,
+  "width_map_sha256": "dac1c4224075a9e6336e3ff38d18542e70f1485ffd6ee946f7a38738abceab3b",
+  "smoothing_sha256": "9d08a580696cbb2b39c52d6333e0e84437f1e8a725dc46adf2c60a4c12308272",
+  "mapping_sha256": "7117e9462a3ef43e7e4e8e5c0456b3aea9f0b23f29381a18a2084981dc08ac0c",
+  "cmc": "/homeC/wujiaheng/masquant-artifacts-20261204/masquant-normalized-modal64-a4-20261204/cmc-attempts/20261204T062317012500Z/cmc.pt",
+  "rank_ratio": 0.05,
+  "cmc_bf16_bytes": 262545408,
+  "dtype": "torch.bfloat16",
+  "eos_bias": 0,
+  "max_new_tokens": 32,
+  "weight_loader": "validated streaming conversion",
+  "smoke": {
+    "image_text": {
+      "prefix_tokens": 378,
+      "decode_steps": 3,
+      "projections": 252,
+      "generated_ids": [
+        641,
+        279,
+        4126,
+        315
+      ]
+    },
+    "text_only": {
+      "prefix_tokens": 7,
+      "decode_steps": 3,
+      "projections": 252,
+      "generated_ids": [
+        576,
+        2701,
+        374,
+        264
+      ]
+    }
+  },
+  "fast_decode": {
+    "group": null,
+    "samples": [
+      {
+        "index": 0,
+        "exact": true,
+        "decode_positions": 4,
+        "generated_tokens": 5
+      },
+      {
+        "index": 1,
+        "exact": true,
+        "decode_positions": 4,
+        "generated_tokens": 5
+      },
+      {
+        "index": 2,
+        "exact": true,
+        "decode_positions": 4,
+        "generated_tokens": 5
+      },
+      {
+        "index": 3,
+        "exact": true,
+        "decode_positions": 4,
+        "generated_tokens": 5
+      }
+    ],
+    "gate": "exact projections and full last-position logits",
+    "timings_scope": "paired generate incl prefill; CUDA synchronization, no hooks during timed repeats",
+    "passed": true,
+    "projection_shadow_checks": 4032,
+    "mismatches": [],
+    "seconds_per_generate": {
+      "False": 1.6873782494415839,
+      "True": 0.9122547452958921
+    }
+  },
+  "seconds": 2436.7180927717127,
+  "peak_allocated_mib": 12700.2646484375,
+  "peak_reserved_mib": 21798.0,
+  "failures": 0,
+  "arm": "normalized-low",
+  "registered_sha256": "97e74c8d0d12c3d97940158e88a4a2b2d7525dbf3d8849c628b198124cb767d6",
+  "cmc_sha256": "6935f8ed66517a99aaa2962b218d7f70eac649f3e66a4ebb5c910951ff4190e0",
+  "zero_weight_mask": false,
+  "questions": 256,
+  "verified": true,
+  "official_anls_percent": 76.84646906619483,
+  "input_tensor_trace_sha256": "b1aa6e3f66bf2303bb03b3b559c7ae86aa2cedd2f2dd940843190e01e839ee08"
+}

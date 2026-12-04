@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/homeB/wujiaheng/masquant-normalized-modal-full-20261204/aggregate_normalized_full.py", line 85, in <module>
+    if __name__=='__main__':main()
+  File "/homeB/wujiaheng/masquant-normalized-modal-full-20261204/aggregate_normalized_full.py", line 79, in main
+    raise RuntimeError(f"Partitions need review: {status['failed']}")
+RuntimeError: Partitions need review: ['ocrbench']

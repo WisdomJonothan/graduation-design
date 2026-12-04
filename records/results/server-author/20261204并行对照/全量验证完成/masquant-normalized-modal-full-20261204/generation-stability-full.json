@@ -1,0 +1,20 @@
+{
+  "scope": "Post hoc descriptive generation-length diagnostic on the complete same-question TextVQA validation; includes EOS when returned, same128 cap; not a causal attribution of score changes",
+  "legacy": {
+    "questions": 5000,
+    "mean_generated_tokens": 8.0246,
+    "median_tokens": 4.0,
+    "p90_tokens": 9.0,
+    "at_128_token_limit": 126,
+    "at_128_token_limit_fraction": 0.0252
+  },
+  "normalized": {
+    "questions": 5000,
+    "mean_generated_tokens": 6.5226,
+    "median_tokens": 4.0,
+    "p90_tokens": 8.0,
+    "at_128_token_limit": 77,
+    "at_128_token_limit_fraction": 0.0154
+  },
+  "both_not_at_generation_cap": 4822
+}

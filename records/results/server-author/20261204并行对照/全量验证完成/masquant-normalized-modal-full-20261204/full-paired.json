@@ -1,0 +1,67 @@
+{
+  "verified": true,
+  "same_cmc_bf16_bytes": 1027104768,
+  "textvqa_full": {
+    "questions": 5000,
+    "clusters": 3166,
+    "candidate_percent": 63.912,
+    "historical_percent": 61.65199999999999,
+    "gain_pp": 2.26,
+    "paired_cluster_bootstrap95_pp": [
+      1.0574658135481596,
+      3.464819014084504
+    ],
+    "replicates": 20000,
+    "seed": 20261204
+  },
+  "textvqa_excluding_all_development_images": {
+    "questions": 4794,
+    "clusters": 3038,
+    "candidate_percent": 63.796412181894034,
+    "historical_percent": 61.60826032540676,
+    "gain_pp": 2.1881518564872757,
+    "paired_cluster_bootstrap95_pp": [
+      0.9685162939223323,
+      3.4365408856248223
+    ],
+    "replicates": 20000,
+    "seed": 20261204
+  },
+  "ocrbench_full": {
+    "questions": 1000,
+    "clusters": 930,
+    "candidate_percent": 68.4,
+    "historical_percent": 67.80000000000001,
+    "gain_pp": 0.6,
+    "paired_cluster_bootstrap95_pp": [
+      -1.8924774481336866,
+      3.103180836146761
+    ],
+    "replicates": 20000,
+    "seed": 20261204
+  },
+  "textvqa_question_image_and_prompt_matches": 5000,
+  "historical_sources": {
+    "/homeB/wujiaheng/masquant-full-groups-20261201/calA8-modal-text-part0.try1": {
+      "samples_sha256": "8702b7740e53a500927ca71568782bd71cec2ed15903501969354f42d6db502c",
+      "token_trace_sha256": "7fedabb4b62e2a45faf3257f9987b582c248abcbdf0c486046c42ff48d09e37d"
+    },
+    "/homeB/wujiaheng/masquant-full-groups-20261201/calA8-modal-text-part1.try1": {
+      "samples_sha256": "c8ab96931da0290452adf2010e839cf59620bd6c19e42b274dc9ea08796bf9e1",
+      "token_trace_sha256": "eb261fcc94fc3a344472a255bd113bf43546f7b6245e3350f576a4161eecd629"
+    },
+    "/homeB/wujiaheng/masquant-full-groups-20261201/calA8-modal-text-part2.try1": {
+      "samples_sha256": "f35b344d1118bf8f82813cde0feb236219469bddfee212c076610f15cf8b64cb",
+      "token_trace_sha256": "c76a272d3b6f3f6b04c2c1b6e03881f5b2a1408fe7de0fe05bbe24e2a1e4b3b2"
+    },
+    "/homeB/wujiaheng/masquant-full-groups-20261201/calA8-modal-text-part3.try1": {
+      "samples_sha256": "fa22f5b794b489eb323012a63af3e3e183cceed6ae9b52ef03f991976dacfabf",
+      "token_trace_sha256": "5821a362da1ab09478d32855919af705d046e52ca12b99bcaeb9facad98f7dae"
+    },
+    "/homeB/wujiaheng/masquant-full-groups-20261201/calA8-modal-ocrbench.try1": {
+      "samples_sha256": "6c24afaed40ce6d2ece03c7f6546011d1003bad899c62d62ac6a20cbc4bca90e"
+    }
+  },
+  "new_aggregate_sha256": "300418f555ff1cf2c94adbf81772d24fb2ebd9f1560daf0d403a8f5f20afabd9",
+  "scope": "Complete validation comparison of the entire new calibration. Same group64 ordering and CMC storage; historical control uses A8-trained smoothing, new candidate A4 training plus separate modality means. Excluding development images is a sensitivity analysis, not an independent dataset. Historical pixels were not tensor-hashed."
+}

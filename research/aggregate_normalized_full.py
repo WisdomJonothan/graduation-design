@@ -22,7 +22,8 @@ def digest(p):
 def aggregate(work):
     spec=read(work/'registered.json'); texts={}; ocr={}; sources={}; traces={}
     for name,part in spec['parts'].items():
-        out=work/'attempts'/(name+'.try001')/'results'; marker=out/'done.json'
+        recoveries=read(work/'partition-recoveries.json') if (work/'partition-recoveries.json').exists() else {}
+        out=Path(recoveries[name]['output']) if name in recoveries else work/'attempts'/(name+'.try001')/'results'; marker=out/'done.json'
         if not marker.exists():
             return None
         done=read(marker); assert done['verified'] and not lines(out/'failures.jsonl')

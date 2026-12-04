@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/homeB/wujiaheng/masquant-normalized-modal-full-20261204/audit_normalized_full.py", line 55, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/homeB/wujiaheng/masquant-normalized-modal-full-20261204/audit_normalized_full.py", line 27, in main
+    if read(w/'status.json').get('failed'):raise RuntimeError('A full partition needs review')
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: A full partition needs review

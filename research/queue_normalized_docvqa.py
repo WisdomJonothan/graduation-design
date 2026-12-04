@@ -20,6 +20,10 @@ def main():
     with (WORK/'controller.lock').open('a') as control:
         fcntl.flock(control,fcntl.LOCK_EX|fcntl.LOCK_NB)
         spec=json.loads((WORK/'registered.json').read_text());names=list(spec['arms']);active={};complete={};failed=[]
+        for name in names:
+            out=WORK/'attempts'/(name+'.try001')/'results';marker=out/'done.json'
+            if marker.exists() and json.loads(marker.read_text()).get('verified'):complete[name]=str(out)
+            elif out.parent.exists():failed.append(name)
         (WORK/'attempts').mkdir(exist_ok=True)
         while True:
             for name,(p,lease,log,gpu,out) in list(active.items()):
@@ -30,7 +34,7 @@ def main():
             pending=[n for n in names if n not in active and n not in complete and n not in failed]
             if not pending and not active:break
             full=json.loads((FULL/'status.json').read_text());dispatched=set(full.get('active',{}))|set(full.get('complete',{}))|set(full.get('failed',[]))
-            if len(dispatched)==12 and not full.get('failed'):
+            if len(dispatched)==12:
                 for gpu in range(4):
                     if not pending:break
                     lease=(LOCKS/f'gpu-{gpu}.lock').open('a')

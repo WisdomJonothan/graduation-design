@@ -1,0 +1,42 @@
+{
+  "rows": [
+    {
+      "label": "TextVQA: 5,000 questions",
+      "gain": 2.26,
+      "ci": [
+        1.0574658135481596,
+        3.464819014084504
+      ]
+    },
+    {
+      "label": "OCRBench: 1,000 questions",
+      "gain": 0.6,
+      "ci": [
+        -1.8924774481336866,
+        3.103180836146761
+      ]
+    },
+    {
+      "label": "DocVQA: 256 fresh pages",
+      "gain": 2.3402064760968107,
+      "ci": [
+        -2.035159484445751,
+        6.681518226254981
+      ]
+    }
+  ],
+  "comparison": "Whole calibration change, identical inference scale count and CMC storage",
+  "textvqa_excluding_development_images": {
+    "questions": 4794,
+    "clusters": 3038,
+    "candidate_percent": 63.796412181894034,
+    "historical_percent": 61.60826032540676,
+    "gain_pp": 2.1881518564872757,
+    "paired_cluster_bootstrap95_pp": [
+      0.9685162939223323,
+      3.4365408856248223
+    ],
+    "replicates": 20000,
+    "seed": 20261204
+  }
+}

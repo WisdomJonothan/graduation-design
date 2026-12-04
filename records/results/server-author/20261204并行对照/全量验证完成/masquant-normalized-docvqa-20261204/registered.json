@@ -1,0 +1,71 @@
+{
+  "scope": "Fresh 256-page DocVQA confirmation; no prior sampled source documents; four matched W4A4 arms",
+  "registered_at": "2026-12-04 15:39:19",
+  "seed": 20261204,
+  "questions": 256,
+  "source_documents": 243,
+  "excluded_previous_source_documents": 469,
+  "previous_plan_sha256": {
+    "docvqa-stage": "4703d1b8ef856daec65b11b8b24044e06f53029ffb2f4546f78c1ea6bbe5cddd",
+    "cmc-docvqa-stage": "46557b61ab491d0df02b53ddb25d6431e8edf9281038eb5911ca8db31d30a617"
+  },
+  "data_sha256": {
+    "plan.json": "48ceb8fece37c9dc80cbc94fb8e6f9f63273115ec12511554e6def524b278087",
+    "page-sample.parquet": "ba9361396fbb3e1d7a747246e179ce812f385999d8901b0e7e443a99b51d8886"
+  },
+  "docvqa_helper_sha256": "85e435644c33fc568afdbe77f74b680f22c63fcda1f2a467669a7b108935f3e9",
+  "arms": {
+    "normalized-high": {
+      "runtime_work": "/homeB/wujiaheng/masquant-normalized-modal-full-20261204",
+      "fit_dir": "fit",
+      "scales": "/homeB/wujiaheng/masquant-normalized-modal64-a4-20261204/attempts/full-20261204T060737175633Z/training/Qwen2.5-VL-3B-Instruct-2epochs-w4a4--1204-140742.861586-split_scales/mas_parameters.pth",
+      "scales_sha256": "9d08a580696cbb2b39c52d6333e0e84437f1e8a725dc46adf2c60a4c12308272",
+      "cmc": "/homeC/wujiaheng/masquant-artifacts-20261204/masquant-normalized-modal64-a4-20261204/cmc-attempts/20261204T062317012500Z/cmc.pt",
+      "cmc_sha256": "6935f8ed66517a99aaa2962b218d7f70eac649f3e66a4ebb5c910951ff4190e0",
+      "mapping": "/homeB/wujiaheng/masquant-normalized-modal-full-20261204/fixed-order-bound.pt",
+      "mapping_sha256": "7117e9462a3ef43e7e4e8e5c0456b3aea9f0b23f29381a18a2084981dc08ac0c",
+      "rank": 0.2,
+      "cmc_bf16_bytes": 1027104768
+    },
+    "normalized-low": {
+      "runtime_work": "/homeB/wujiaheng/masquant-normalized-modal-full-20261204",
+      "fit_dir": "fit",
+      "scales": "/homeB/wujiaheng/masquant-normalized-modal64-a4-20261204/attempts/full-20261204T060737175633Z/training/Qwen2.5-VL-3B-Instruct-2epochs-w4a4--1204-140742.861586-split_scales/mas_parameters.pth",
+      "scales_sha256": "9d08a580696cbb2b39c52d6333e0e84437f1e8a725dc46adf2c60a4c12308272",
+      "cmc": "/homeC/wujiaheng/masquant-artifacts-20261204/masquant-normalized-modal64-a4-20261204/cmc-attempts/20261204T062317012500Z/cmc.pt",
+      "cmc_sha256": "6935f8ed66517a99aaa2962b218d7f70eac649f3e66a4ebb5c910951ff4190e0",
+      "mapping": "/homeB/wujiaheng/masquant-normalized-modal-full-20261204/fixed-order-bound.pt",
+      "mapping_sha256": "7117e9462a3ef43e7e4e8e5c0456b3aea9f0b23f29381a18a2084981dc08ac0c",
+      "rank": 0.05,
+      "cmc_bf16_bytes": 262545408
+    },
+    "legacy-high": {
+      "runtime_work": "/homeB/wujiaheng/masquant-budget-20261202",
+      "fit_dir": "fit-population",
+      "scales": "/homeC/wujiaheng/masquant-repro/results/w4a8-work/training/Qwen2.5-VL-3B-Instruct-2epochs-w4a8--1113-164215.661877-split_scales/mas_parameters.pth",
+      "scales_sha256": "7ba53f1ef4f3c5d0aa110c1a8099013eee114a3caf1c64613babdde8c973d638",
+      "cmc": "/homeC/wujiaheng/masquant-repro/results/w4a8-work/cmc-rank02.pt",
+      "cmc_sha256": "2b7be8e1e61d7910459f3eaa31683671bda33a925aad2dea3afa9e8280d65412",
+      "mapping": "/homeB/wujiaheng/masquant-group64-20261201/mapping.pt",
+      "mapping_sha256": "bfb7e957e77d7289ac10be18878dd0dac8a50ba5e6ddf66e27c6d9ac75148621",
+      "rank": 0.2,
+      "cmc_bf16_bytes": 1027104768
+    },
+    "legacy-low": {
+      "runtime_work": "/homeB/wujiaheng/masquant-budget-20261202",
+      "fit_dir": "fit-population",
+      "scales": "/homeC/wujiaheng/masquant-repro/results/w4a8-work/training/Qwen2.5-VL-3B-Instruct-2epochs-w4a8--1113-164215.661877-split_scales/mas_parameters.pth",
+      "scales_sha256": "7ba53f1ef4f3c5d0aa110c1a8099013eee114a3caf1c64613babdde8c973d638",
+      "cmc": "/homeC/wujiaheng/masquant-repro/results/w4a8-work/cmc-rank02.pt",
+      "cmc_sha256": "2b7be8e1e61d7910459f3eaa31683671bda33a925aad2dea3afa9e8280d65412",
+      "mapping": "/homeB/wujiaheng/masquant-group64-20261201/mapping.pt",
+      "mapping_sha256": "bfb7e957e77d7289ac10be18878dd0dac8a50ba5e6ddf66e27c6d9ac75148621",
+      "rank": 0.05,
+      "cmc_bf16_bytes": 262545408
+    }
+  },
+  "primary": "normalized-high minus legacy-high official ANLS; 20000 paired source-document cluster bootstrap, seed20261204,95%CI",
+  "secondary": "normalized-low minus legacy-low under identical low CMC storage",
+  "generation": "Official DocVQA template and ANLS; max_new_tokens32,EOS_bias0,greedy,BF16,no image rescaling override,no zero-weight mask",
+  "selection": "New normalized model selected by reused TextVQA development cohort; no fitting or adjustment on this DocVQA cohort; this tests the entire new calibration, not loss alone"
+}

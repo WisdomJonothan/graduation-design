@@ -47,7 +47,7 @@ def main():
     p=base/'calA8-modal-ocrbench.try1';oldocr=read(p/'samples.json')['ocrbench'];currentocr=lines(w/'ocrbench-all-scores.jsonl');assert len(oldocr)==len(currentocr)==1000 and not lines(p/'failures.jsonl')
     assert [r['doc_id'] for r in oldocr]==[r['original_doc_id'] for r in currentocr]==list(range(1000))
     ov=np.array([r['ocrbench_accuracy']['score'] for r in oldocr],dtype=float);nv=np.array([r['score'] for r in currentocr],dtype=float);assert abs(100*ov.mean()-67.8)<1e-9
-    traces=lines(w/'attempts/ocrbench.try001/results/input_tensor_trace.jsonl');ocr=paired(nv,ov,[r['inputs']['pixel_values']['sha256'] for r in traces]);sources[str(p)]={'samples_sha256':sha(p/'samples.json')}
+    traces=lines(Path(aggregate['sources']['ocrbench']['path'])/'input_tensor_trace.jsonl');ocr=paired(nv,ov,[r['inputs']['pixel_values']['sha256'] for r in traces]);sources[str(p)]={'samples_sha256':sha(p/'samples.json')}
     result={'verified':True,'same_cmc_bf16_bytes':1027104768,'textvqa_full':text,'textvqa_excluding_all_development_images':remaining,'ocrbench_full':ocr,'textvqa_question_image_and_prompt_matches':prompt_matches,'historical_sources':sources,'new_aggregate_sha256':sha(w/'full-results.json'),'scope':'Complete validation comparison of the entire new calibration. Same group64 ordering and CMC storage; historical control uses A8-trained smoothing, new candidate A4 training plus separate modality means. Excluding development images is a sensitivity analysis, not an independent dataset. Historical pixels were not tensor-hashed.'}
     (w/'full-paired.json').write_text(json.dumps(result,indent=2)+'\n');print(json.dumps(result),flush=True)
 
