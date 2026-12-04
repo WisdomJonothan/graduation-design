@@ -157,7 +157,7 @@
       "training_seconds": 889.4106756518595,
       "checkpoint_sha256": "99e4aa3108825e95600343df9740cb5369d8c443b6cf129ea53701a4baea934f",
       "qa_score": null,
-      "qa_status": "CMC and frozen128 evaluation pending in this snapshot"
+      "qa_status": "Frozen128 pilot completed; see factorial_pilots_20261204; not a full-task result"
     },
     {
       "stage": "masquant-normalized-contig64-a4-20261204",
@@ -168,7 +168,7 @@
       "training_seconds": 859.0218521379866,
       "checkpoint_sha256": "dfd97ba628347c7fad702d844ecd8a27e95d4fd1288641a7af22f5fd160dbe12",
       "qa_score": null,
-      "qa_status": "CMC and frozen128 evaluation pending in this snapshot"
+      "qa_status": "Frozen128 pilot completed; see factorial_pilots_20261204; not a full-task result"
     },
     {
       "stage": "masquant-normalized-modal64-a4-20261204",
@@ -179,7 +179,7 @@
       "training_seconds": 902.1076546069235,
       "checkpoint_sha256": "9d08a580696cbb2b39c52d6333e0e84437f1e8a725dc46adf2c60a4c12308272",
       "qa_score": null,
-      "qa_status": "CMC and frozen128 evaluation pending in this snapshot"
+      "qa_status": "Frozen128 pilot completed; see factorial_pilots_20261204; not a full-task result"
     },
     {
       "stage": "masquant-normalized-global-a8-20261204",
@@ -190,7 +190,142 @@
       "training_seconds": 850.3037467417307,
       "checkpoint_sha256": "f121e1e637873316a810bdc146349c7f1c6f7eb9428828222c08590860bb144f",
       "qa_score": null,
-      "qa_status": "CMC and frozen128 evaluation pending in this snapshot"
+      "qa_status": "Frozen128 pilot completed; see factorial_pilots_20261204; not a full-task result"
     }
-  ]
+  ],
+  "factorial_pilots_20261204": {
+    "scope": "Previously viewed TextVQA128 development cohort; complete official scoring, not full-task results",
+    "endpoints": {
+      "modal_author_r02": {
+        "score_percent": 63.515625,
+        "cmc_bf16_bytes": 1027104768,
+        "profile": {
+          "activation_bits": 4,
+          "order": "modal",
+          "loss": "author_half",
+          "artifact_volume": "homeB"
+        },
+        "input_tensor_sha256": "39e19200114e43bc24fec3d1cc742b48c1a357dca75ab330e63d036eb1cc01e3",
+        "generation": {
+          "mean_tokens": 8.4375,
+          "length_cap_fraction": 0.03125
+        }
+      },
+      "modal_author_r005": {
+        "score_percent": 58.984375,
+        "cmc_bf16_bytes": 262545408,
+        "profile": {
+          "activation_bits": 4,
+          "order": "modal",
+          "loss": "author_half",
+          "artifact_volume": "homeB"
+        },
+        "input_tensor_sha256": "39e19200114e43bc24fec3d1cc742b48c1a357dca75ab330e63d036eb1cc01e3",
+        "generation": {
+          "mean_tokens": 7.578125,
+          "length_cap_fraction": 0.0234375
+        }
+      },
+      "normalized_contiguous_r02": {
+        "score_percent": 63.35937499999999,
+        "cmc_bf16_bytes": 1027104768,
+        "profile": {
+          "activation_bits": 4,
+          "order": "contiguous",
+          "loss": "modal_mean",
+          "artifact_volume": "homeB"
+        },
+        "input_tensor_sha256": "39e19200114e43bc24fec3d1cc742b48c1a357dca75ab330e63d036eb1cc01e3",
+        "generation": {
+          "mean_tokens": 11.34375,
+          "length_cap_fraction": 0.0546875
+        }
+      },
+      "normalized_contiguous_r005": {
+        "score_percent": 60.9375,
+        "cmc_bf16_bytes": 262545408,
+        "profile": {
+          "activation_bits": 4,
+          "order": "contiguous",
+          "loss": "modal_mean",
+          "artifact_volume": "homeB"
+        },
+        "input_tensor_sha256": "39e19200114e43bc24fec3d1cc742b48c1a357dca75ab330e63d036eb1cc01e3",
+        "generation": {
+          "mean_tokens": 12.296875,
+          "length_cap_fraction": 0.0625
+        }
+      },
+      "normalized_modal_r02": {
+        "score_percent": 68.671875,
+        "cmc_bf16_bytes": 1027104768,
+        "profile": {
+          "activation_bits": 4,
+          "order": "modal",
+          "loss": "modal_mean",
+          "artifact_volume": "homeC"
+        },
+        "input_tensor_sha256": "39e19200114e43bc24fec3d1cc742b48c1a357dca75ab330e63d036eb1cc01e3",
+        "generation": {
+          "mean_tokens": 5.9296875,
+          "length_cap_fraction": 0.015625
+        }
+      },
+      "normalized_modal_r005": {
+        "score_percent": 64.765625,
+        "cmc_bf16_bytes": 262545408,
+        "profile": {
+          "activation_bits": 4,
+          "order": "modal",
+          "loss": "modal_mean",
+          "artifact_volume": "homeC"
+        },
+        "input_tensor_sha256": "39e19200114e43bc24fec3d1cc742b48c1a357dca75ab330e63d036eb1cc01e3",
+        "generation": {
+          "mean_tokens": 5.03125,
+          "length_cap_fraction": 0.0078125
+        }
+      },
+      "normalized_a8_r02": {
+        "score_percent": 67.109375,
+        "cmc_bf16_bytes": 1027104768,
+        "profile": {
+          "activation_bits": 8,
+          "order": "global",
+          "loss": "modal_mean",
+          "artifact_volume": "homeC"
+        },
+        "input_tensor_sha256": "39e19200114e43bc24fec3d1cc742b48c1a357dca75ab330e63d036eb1cc01e3",
+        "generation": {
+          "mean_tokens": 8.171875,
+          "length_cap_fraction": 0.03125
+        }
+      }
+    },
+    "baseline_scores_percent": {
+      "author_contiguous_r02": 57.73437500000001,
+      "author_contiguous_r005": 50.70312500000001,
+      "legacy_modal_r02": 64.375,
+      "legacy_modal_r005": 65.78125,
+      "author_global_a8": 57.10937499999999,
+      "separate_joint_equal_coefficient_a8": 66.015625
+    },
+    "strong_control_a8_normalized_minus_joint_equal_pp": 1.09375,
+    "zero_weight_mask": {
+      "scope": "Additional exploratory intervention, not one of the 17 preregistered contrasts",
+      "questions": 128,
+      "same_inputs": true,
+      "normal_score_percent": 68.671875,
+      "masked_score_percent": 66.95312499999999,
+      "gain_pp": -1.7187500000000004,
+      "paired_image_bootstrap_95ci_pp": [
+        -6.875000000000001,
+        3.4375000000000004
+      ],
+      "expand_unchanged_version": false,
+      "reason": "No QA improvement on the frozen development cohort; projection-local activation error reduction did not imply improved QA"
+    },
+    "full_evaluation_status": "TextVQA5000 and OCRBench1000 running, no full score yet",
+    "independent_confirmation_status": "New 256 pages from 243 documents, 469 prior documents excluded; four high/low matched arms registered and queued"
+  }
 }

@@ -1,0 +1,49 @@
+{
+  "profile": {
+    "activation_bits": 8,
+    "order": "global",
+    "loss": "modal_mean",
+    "artifact_volume": "homeC"
+  },
+  "rank_ratio": 0.2,
+  "mode": "W4A8 simulated",
+  "cmc_bf16_bytes": 1027104768,
+  "decoder_quantized_linear_layers": 252,
+  "cmc_projections": 216,
+  "dtype": "torch.bfloat16",
+  "scales_per_token": 252,
+  "eos_bias": 0,
+  "max_new_tokens": 128,
+  "scales": "/homeB/wujiaheng/masquant-normalized-global-a8-20261204/attempts/full-20261204T060742191279Z/training/Qwen2.5-VL-3B-Instruct-2epochs-w4a8--1204-140747.849396-split_scales/mas_parameters.pth",
+  "smoothing_sha256": "f121e1e637873316a810bdc146349c7f1c6f7eb9428828222c08590860bb144f",
+  "cmc": "/homeC/wujiaheng/masquant-artifacts-20261204/masquant-normalized-global-a8-20261204/cmc-attempts/20261204T062221229030Z/cmc.pt",
+  "cmc_sha256": "1d125d5e09fa0f76e2b264036b3b3bf9ae5cf5786ce37ed0913f9ef423da2ab1",
+  "mapping_sha256": null,
+  "training_registration_sha256": "c3c7ccaf2603624c275ab517c3d5e52b89ad01a2f8862057b242f22eb15a7aa8",
+  "evaluation_wrapper_sha256": "e5eb031f13ba6697dc82dd9def5eab2840fdebf8356daca1502ff7b39c4213b6",
+  "quantizer_source_sha256": "f6ec0b039698a3b06209723c5f4a0c3d3541f499fb74eb15b856e4eae0bb5c16",
+  "smoke": {
+    "image_text": {
+      "prefix_tokens": 378,
+      "decode_steps": 3,
+      "projections": 252,
+      "generated_ids": [
+        11613,
+        29724,
+        525,
+        3042
+      ]
+    },
+    "text_only": {
+      "prefix_tokens": 7,
+      "decode_steps": 3,
+      "projections": 252,
+      "generated_ids": [
+        576,
+        1156,
+        374,
+        264
+      ]
+    }
+  }
+}

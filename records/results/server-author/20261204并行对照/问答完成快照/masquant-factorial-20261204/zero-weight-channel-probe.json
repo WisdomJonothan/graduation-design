@@ -1,0 +1,44 @@
+{
+  "scope": "One projection selected by smallest saved text scale, before new QA outcomes; clean teacher features from128 previously seen calibration examples. This is not a QA result.",
+  "projection": "model.language_model.layers.29.self_attn.v_proj",
+  "minimum_text_scale": 4.857778549194336e-06,
+  "zero_weight_columns": 6,
+  "zero_columns": [
+    318,
+    1112,
+    1369,
+    1819,
+    1874,
+    1946
+  ],
+  "rows": {
+    "text": {
+      "n": 1024,
+      "unquantized_main_exact": true,
+      "old_activation_error_sum": 10320.1103515625,
+      "masked_activation_error_sum": 6105.0751953125,
+      "activation_error_reduction_percent": 40.842926025390625,
+      "improved_same_worse_rows": [
+        1024,
+        0,
+        0
+      ],
+      "group_peak_reduced_fraction": 0.03125,
+      "maximum_group_peak_ratio": 1122304.0
+    },
+    "vision": {
+      "n": 1024,
+      "unquantized_main_exact": true,
+      "old_activation_error_sum": 9077.96875,
+      "masked_activation_error_sum": 2700.864990234375,
+      "activation_error_reduction_percent": 70.24813842773438,
+      "improved_same_worse_rows": [
+        1024,
+        0,
+        0
+      ],
+      "group_peak_reduced_fraction": 0.03173828125,
+      "maximum_group_peak_ratio": 12.3125
+    }
+  }
+}

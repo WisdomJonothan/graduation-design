@@ -1,0 +1,162 @@
+{
+  "registered_at": "2026-12-04 14:19:57",
+  "scope": "Fixed previously viewed 128-image development cohort; same128 questions for all arms; before new QA outcomes",
+  "arms": [
+    "masquant-train-modal64-20261204",
+    "masquant-normalized-contig64-a4-20261204",
+    "masquant-normalized-modal64-a4-20261204",
+    "masquant-normalized-global-a8-20261204"
+  ],
+  "calibration": {
+    "samples": 128,
+    "epochs": 2,
+    "batch": 1,
+    "seed": 2,
+    "lr": 0.05,
+    "resume": null
+  },
+  "decoding": {
+    "eos_bias": 0,
+    "max_new_tokens": 128
+  },
+  "contrasts": [
+    {
+      "name": "r02_order_at_author_loss",
+      "weights": {
+        "modal_author_r02": 1,
+        "author_contiguous_r02": -1
+      }
+    },
+    {
+      "name": "r02_loss_at_contiguous_order",
+      "weights": {
+        "normalized_contiguous_r02": 1,
+        "author_contiguous_r02": -1
+      }
+    },
+    {
+      "name": "r02_order_at_normalized_loss",
+      "weights": {
+        "normalized_modal_r02": 1,
+        "normalized_contiguous_r02": -1
+      }
+    },
+    {
+      "name": "r02_loss_at_modal_order",
+      "weights": {
+        "normalized_modal_r02": 1,
+        "modal_author_r02": -1
+      }
+    },
+    {
+      "name": "r02_order_loss_interaction",
+      "weights": {
+        "normalized_modal_r02": 1,
+        "normalized_contiguous_r02": -1,
+        "modal_author_r02": -1,
+        "author_contiguous_r02": 1
+      }
+    },
+    {
+      "name": "modal_author_r02_minus_legacy_modal",
+      "weights": {
+        "modal_author_r02": 1,
+        "legacy_modal_r02": -1
+      }
+    },
+    {
+      "name": "normalized_contiguous_r02_minus_legacy_modal",
+      "weights": {
+        "normalized_contiguous_r02": 1,
+        "legacy_modal_r02": -1
+      }
+    },
+    {
+      "name": "normalized_modal_r02_minus_legacy_modal",
+      "weights": {
+        "normalized_modal_r02": 1,
+        "legacy_modal_r02": -1
+      }
+    },
+    {
+      "name": "r005_order_at_author_loss",
+      "weights": {
+        "modal_author_r005": 1,
+        "author_contiguous_r005": -1
+      }
+    },
+    {
+      "name": "r005_loss_at_contiguous_order",
+      "weights": {
+        "normalized_contiguous_r005": 1,
+        "author_contiguous_r005": -1
+      }
+    },
+    {
+      "name": "r005_order_at_normalized_loss",
+      "weights": {
+        "normalized_modal_r005": 1,
+        "normalized_contiguous_r005": -1
+      }
+    },
+    {
+      "name": "r005_loss_at_modal_order",
+      "weights": {
+        "normalized_modal_r005": 1,
+        "modal_author_r005": -1
+      }
+    },
+    {
+      "name": "r005_order_loss_interaction",
+      "weights": {
+        "normalized_modal_r005": 1,
+        "normalized_contiguous_r005": -1,
+        "modal_author_r005": -1,
+        "author_contiguous_r005": 1
+      }
+    },
+    {
+      "name": "modal_author_r005_minus_legacy_modal",
+      "weights": {
+        "modal_author_r005": 1,
+        "legacy_modal_r005": -1
+      }
+    },
+    {
+      "name": "normalized_contiguous_r005_minus_legacy_modal",
+      "weights": {
+        "normalized_contiguous_r005": 1,
+        "legacy_modal_r005": -1
+      }
+    },
+    {
+      "name": "normalized_modal_r005_minus_legacy_modal",
+      "weights": {
+        "normalized_modal_r005": 1,
+        "legacy_modal_r005": -1
+      }
+    },
+    {
+      "name": "normalized_a8_minus_author_a8",
+      "weights": {
+        "normalized_a8_r02": 1,
+        "author_global_a8": -1
+      }
+    }
+  ],
+  "bootstrap": {
+    "unit": "image",
+    "replicates": 20000,
+    "seed": 20261204,
+    "family_size": 17,
+    "intervals": [
+      95,
+      99.70588235294117
+    ]
+  },
+  "full_evaluation_gate": {
+    "a4": "At least +2pp over historical A4 at identical CMC budget, finite outputs, and length-cap fraction not >10pp higher; choose strongest eligible method, not all arms.",
+    "a8": "At least +3pp over original A8 on fixed128; rerun original endpoint if provenance or input differences remain uncertain before full comparison."
+  },
+  "limits": "Older baselines without actual tensor traces establish question/image/prompt compatibility, not retrospectively measured pixel identity. Repeated development cohort is exploratory."
+}

@@ -1,0 +1,1163 @@
+{
+  "profile": {
+    "activation_bits": 4,
+    "order": "modal",
+    "loss": "modal_mean",
+    "artifact_volume": "homeC"
+  },
+  "rank_ratio": 0.2,
+  "mode": "W4A4 simulated",
+  "cmc_bf16_bytes": 1027104768,
+  "decoder_quantized_linear_layers": 252,
+  "cmc_projections": 216,
+  "dtype": "torch.bfloat16",
+  "scales_per_token": 13104,
+  "eos_bias": 0,
+  "max_new_tokens": 128,
+  "scales": "/homeB/wujiaheng/masquant-normalized-modal64-a4-20261204/attempts/full-20261204T060737175633Z/training/Qwen2.5-VL-3B-Instruct-2epochs-w4a4--1204-140742.861586-split_scales/mas_parameters.pth",
+  "smoothing_sha256": "9d08a580696cbb2b39c52d6333e0e84437f1e8a725dc46adf2c60a4c12308272",
+  "cmc": "/homeC/wujiaheng/masquant-artifacts-20261204/masquant-normalized-modal64-a4-20261204/cmc-attempts/20261204T062317012500Z/cmc.pt",
+  "cmc_sha256": "6935f8ed66517a99aaa2962b218d7f70eac649f3e66a4ebb5c910951ff4190e0",
+  "mapping_sha256": "bfb7e957e77d7289ac10be18878dd0dac8a50ba5e6ddf66e27c6d9ac75148621",
+  "training_registration_sha256": "68c5d74780988b856fbad8ffe545daa608d7a2c50b832fa9d27fde7bb76999ed",
+  "evaluation_wrapper_sha256": "e5eb031f13ba6697dc82dd9def5eab2840fdebf8356daca1502ff7b39c4213b6",
+  "quantizer_source_sha256": "f6ec0b039698a3b06209723c5f4a0c3d3541f499fb74eb15b856e4eae0bb5c16",
+  "smoke": {
+    "image_text": {
+      "prefix_tokens": 378,
+      "decode_steps": 3,
+      "projections": 252,
+      "generated_ids": [
+        641,
+        279,
+        4126,
+        315
+      ]
+    },
+    "text_only": {
+      "prefix_tokens": 7,
+      "decode_steps": 3,
+      "projections": 252,
+      "generated_ids": [
+        576,
+        1156,
+        11652,
+        374
+      ]
+    }
+  },
+  "fast_decode": {
+    "group": null,
+    "samples": [
+      {
+        "index": 0,
+        "exact": true,
+        "decode_positions": 4,
+        "generated_tokens": 5
+      },
+      {
+        "index": 1,
+        "exact": true,
+        "decode_positions": 4,
+        "generated_tokens": 5
+      },
+      {
+        "index": 2,
+        "exact": true,
+        "decode_positions": 4,
+        "generated_tokens": 5
+      },
+      {
+        "index": 3,
+        "exact": true,
+        "decode_positions": 4,
+        "generated_tokens": 5
+      }
+    ],
+    "gate": "exact projections and full last-position logits",
+    "timings_scope": "paired generate incl prefill; CUDA synchronization, no hooks during timed repeats",
+    "passed": true,
+    "projection_shadow_checks": 4032,
+    "mismatches": [],
+    "seconds_per_generate": {
+      "False": 1.7912045633420348,
+      "True": 0.9622601834125817
+    }
+  },
+  "questions": 128,
+  "official_exact_match": 0.6695312500000001,
+  "official_score_percent": 66.95312500000001,
+  "verified": true,
+  "failures": 0,
+  "seconds": 220.70225710468367,
+  "peak_allocated_mib": 8905.27001953125,
+  "input_tensor_trace_sha256": "39e19200114e43bc24fec3d1cc742b48c1a357dca75ab330e63d036eb1cc01e3",
+  "per_question_scores_sha256": "5a1e5f7cd9253085a862fa0d245f3bdfb8fa02f4d0bb75610faf37eb672fc986",
+  "intervention": "zero_weight_activation_range_mask",
+  "intervention_audit": {
+    "intervention": "Zero input coordinates only at the activation quantizer when the deployed shared W4 weight column is identically zero. CMC unquantized inputs, weights, scales and factors unchanged.",
+    "changed_projections": 176,
+    "zero_columns": 3934,
+    "resident_boolean_mask_bytes": 405248,
+    "no_parameters_refit": true,
+    "rows": [
+      {
+        "name": "model.language_model.layers.0.mlp.gate_proj",
+        "zero_columns": 78,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.0.mlp.up_proj",
+        "zero_columns": 74,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.1.self_attn.k_proj",
+        "zero_columns": 56,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.1.self_attn.v_proj",
+        "zero_columns": 57,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.1.self_attn.q_proj",
+        "zero_columns": 60,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.1.mlp.gate_proj",
+        "zero_columns": 1,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.1.mlp.down_proj",
+        "zero_columns": 43,
+        "input_width": 11008,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.1.mlp.up_proj",
+        "zero_columns": 1,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.2.self_attn.k_proj",
+        "zero_columns": 51,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.2.self_attn.v_proj",
+        "zero_columns": 50,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.2.self_attn.q_proj",
+        "zero_columns": 49,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.2.mlp.gate_proj",
+        "zero_columns": 5,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.2.mlp.down_proj",
+        "zero_columns": 15,
+        "input_width": 11008,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.2.mlp.up_proj",
+        "zero_columns": 5,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.3.self_attn.k_proj",
+        "zero_columns": 28,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.3.self_attn.v_proj",
+        "zero_columns": 21,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.3.self_attn.q_proj",
+        "zero_columns": 21,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.3.mlp.gate_proj",
+        "zero_columns": 3,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.3.mlp.down_proj",
+        "zero_columns": 293,
+        "input_width": 11008,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.3.mlp.up_proj",
+        "zero_columns": 4,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.4.self_attn.k_proj",
+        "zero_columns": 56,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.4.self_attn.v_proj",
+        "zero_columns": 15,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.4.self_attn.q_proj",
+        "zero_columns": 26,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.4.mlp.gate_proj",
+        "zero_columns": 4,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.4.mlp.down_proj",
+        "zero_columns": 103,
+        "input_width": 11008,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.4.mlp.up_proj",
+        "zero_columns": 4,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.5.self_attn.k_proj",
+        "zero_columns": 48,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.5.self_attn.v_proj",
+        "zero_columns": 10,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.5.self_attn.q_proj",
+        "zero_columns": 17,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.5.self_attn.o_proj",
+        "zero_columns": 28,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.5.mlp.gate_proj",
+        "zero_columns": 5,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.5.mlp.down_proj",
+        "zero_columns": 54,
+        "input_width": 11008,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.5.mlp.up_proj",
+        "zero_columns": 4,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.6.self_attn.k_proj",
+        "zero_columns": 20,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.6.self_attn.v_proj",
+        "zero_columns": 9,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.6.self_attn.q_proj",
+        "zero_columns": 9,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.6.mlp.gate_proj",
+        "zero_columns": 4,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.6.mlp.up_proj",
+        "zero_columns": 3,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.7.self_attn.k_proj",
+        "zero_columns": 11,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.7.self_attn.v_proj",
+        "zero_columns": 8,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.7.self_attn.q_proj",
+        "zero_columns": 8,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.7.mlp.gate_proj",
+        "zero_columns": 3,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.7.mlp.up_proj",
+        "zero_columns": 3,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.8.self_attn.k_proj",
+        "zero_columns": 9,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.8.self_attn.v_proj",
+        "zero_columns": 8,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.8.self_attn.q_proj",
+        "zero_columns": 8,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.8.mlp.gate_proj",
+        "zero_columns": 3,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.8.mlp.up_proj",
+        "zero_columns": 2,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.9.self_attn.k_proj",
+        "zero_columns": 6,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.9.self_attn.v_proj",
+        "zero_columns": 4,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.9.self_attn.q_proj",
+        "zero_columns": 4,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.9.mlp.gate_proj",
+        "zero_columns": 3,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.9.mlp.up_proj",
+        "zero_columns": 3,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.10.self_attn.k_proj",
+        "zero_columns": 5,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.10.self_attn.v_proj",
+        "zero_columns": 4,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.10.self_attn.q_proj",
+        "zero_columns": 3,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.10.mlp.gate_proj",
+        "zero_columns": 3,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.10.mlp.up_proj",
+        "zero_columns": 3,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.11.self_attn.k_proj",
+        "zero_columns": 6,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.11.self_attn.v_proj",
+        "zero_columns": 2,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.11.self_attn.q_proj",
+        "zero_columns": 2,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.11.mlp.gate_proj",
+        "zero_columns": 1,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.11.mlp.up_proj",
+        "zero_columns": 2,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.12.self_attn.k_proj",
+        "zero_columns": 2,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.12.self_attn.v_proj",
+        "zero_columns": 2,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.12.self_attn.q_proj",
+        "zero_columns": 2,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.12.mlp.gate_proj",
+        "zero_columns": 1,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.12.mlp.up_proj",
+        "zero_columns": 1,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.13.self_attn.k_proj",
+        "zero_columns": 14,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.13.self_attn.v_proj",
+        "zero_columns": 4,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.13.self_attn.q_proj",
+        "zero_columns": 2,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.13.mlp.gate_proj",
+        "zero_columns": 2,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.13.mlp.up_proj",
+        "zero_columns": 2,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.14.self_attn.k_proj",
+        "zero_columns": 2,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.14.self_attn.v_proj",
+        "zero_columns": 3,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.14.self_attn.q_proj",
+        "zero_columns": 3,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.14.mlp.gate_proj",
+        "zero_columns": 1,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.14.mlp.up_proj",
+        "zero_columns": 1,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.15.self_attn.k_proj",
+        "zero_columns": 5,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.15.self_attn.v_proj",
+        "zero_columns": 2,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.15.self_attn.q_proj",
+        "zero_columns": 1,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.15.mlp.gate_proj",
+        "zero_columns": 1,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.15.mlp.up_proj",
+        "zero_columns": 1,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.16.self_attn.k_proj",
+        "zero_columns": 3,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.16.self_attn.v_proj",
+        "zero_columns": 2,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.16.self_attn.q_proj",
+        "zero_columns": 2,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.16.mlp.gate_proj",
+        "zero_columns": 1,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.16.mlp.up_proj",
+        "zero_columns": 1,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.17.self_attn.k_proj",
+        "zero_columns": 13,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.17.self_attn.v_proj",
+        "zero_columns": 7,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.17.self_attn.q_proj",
+        "zero_columns": 2,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.17.self_attn.o_proj",
+        "zero_columns": 2,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.18.self_attn.k_proj",
+        "zero_columns": 11,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.18.self_attn.v_proj",
+        "zero_columns": 2,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.18.self_attn.q_proj",
+        "zero_columns": 1,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.18.mlp.gate_proj",
+        "zero_columns": 1,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.18.mlp.up_proj",
+        "zero_columns": 1,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.19.self_attn.k_proj",
+        "zero_columns": 2,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.19.self_attn.v_proj",
+        "zero_columns": 4,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.19.self_attn.q_proj",
+        "zero_columns": 1,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.19.mlp.gate_proj",
+        "zero_columns": 1,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.20.self_attn.k_proj",
+        "zero_columns": 6,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.20.self_attn.v_proj",
+        "zero_columns": 1,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.20.self_attn.q_proj",
+        "zero_columns": 3,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.20.mlp.gate_proj",
+        "zero_columns": 1,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.20.mlp.up_proj",
+        "zero_columns": 1,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.21.self_attn.k_proj",
+        "zero_columns": 4,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.21.self_attn.v_proj",
+        "zero_columns": 8,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.21.self_attn.q_proj",
+        "zero_columns": 3,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.21.mlp.gate_proj",
+        "zero_columns": 1,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.21.mlp.up_proj",
+        "zero_columns": 1,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.22.self_attn.k_proj",
+        "zero_columns": 9,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.22.self_attn.v_proj",
+        "zero_columns": 7,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.22.self_attn.q_proj",
+        "zero_columns": 1,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.22.mlp.up_proj",
+        "zero_columns": 1,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.23.self_attn.k_proj",
+        "zero_columns": 7,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.23.self_attn.v_proj",
+        "zero_columns": 7,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.23.self_attn.q_proj",
+        "zero_columns": 1,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.24.self_attn.k_proj",
+        "zero_columns": 7,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.24.self_attn.v_proj",
+        "zero_columns": 5,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.24.self_attn.q_proj",
+        "zero_columns": 1,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.24.mlp.up_proj",
+        "zero_columns": 1,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.25.self_attn.k_proj",
+        "zero_columns": 2,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.25.self_attn.v_proj",
+        "zero_columns": 7,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.25.self_attn.q_proj",
+        "zero_columns": 5,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.25.self_attn.o_proj",
+        "zero_columns": 1,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.25.mlp.gate_proj",
+        "zero_columns": 1,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.25.mlp.up_proj",
+        "zero_columns": 1,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.26.self_attn.k_proj",
+        "zero_columns": 14,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.26.self_attn.v_proj",
+        "zero_columns": 4,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.26.self_attn.q_proj",
+        "zero_columns": 3,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.26.mlp.gate_proj",
+        "zero_columns": 1,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.26.mlp.up_proj",
+        "zero_columns": 1,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.27.self_attn.k_proj",
+        "zero_columns": 12,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.27.self_attn.v_proj",
+        "zero_columns": 11,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.27.self_attn.q_proj",
+        "zero_columns": 2,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.27.mlp.gate_proj",
+        "zero_columns": 1,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.27.mlp.up_proj",
+        "zero_columns": 1,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.28.self_attn.k_proj",
+        "zero_columns": 14,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.28.self_attn.v_proj",
+        "zero_columns": 1,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.28.self_attn.q_proj",
+        "zero_columns": 3,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.28.mlp.gate_proj",
+        "zero_columns": 1,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.28.mlp.up_proj",
+        "zero_columns": 1,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.29.self_attn.k_proj",
+        "zero_columns": 7,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.29.self_attn.v_proj",
+        "zero_columns": 6,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.29.self_attn.q_proj",
+        "zero_columns": 3,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.29.mlp.gate_proj",
+        "zero_columns": 1,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.29.mlp.up_proj",
+        "zero_columns": 1,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.30.self_attn.k_proj",
+        "zero_columns": 9,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.30.self_attn.v_proj",
+        "zero_columns": 20,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.30.self_attn.q_proj",
+        "zero_columns": 1,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.30.mlp.gate_proj",
+        "zero_columns": 1,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.30.mlp.up_proj",
+        "zero_columns": 1,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.31.self_attn.k_proj",
+        "zero_columns": 54,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.31.self_attn.v_proj",
+        "zero_columns": 44,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.31.self_attn.q_proj",
+        "zero_columns": 3,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.31.mlp.gate_proj",
+        "zero_columns": 1,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.31.mlp.up_proj",
+        "zero_columns": 1,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.32.self_attn.k_proj",
+        "zero_columns": 126,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.32.self_attn.v_proj",
+        "zero_columns": 859,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.32.self_attn.q_proj",
+        "zero_columns": 6,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.32.mlp.gate_proj",
+        "zero_columns": 1,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.32.mlp.up_proj",
+        "zero_columns": 2,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.33.self_attn.k_proj",
+        "zero_columns": 167,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.33.self_attn.v_proj",
+        "zero_columns": 781,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.33.self_attn.q_proj",
+        "zero_columns": 34,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.33.mlp.gate_proj",
+        "zero_columns": 1,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.33.mlp.up_proj",
+        "zero_columns": 2,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.34.self_attn.k_proj",
+        "zero_columns": 33,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.34.self_attn.q_proj",
+        "zero_columns": 4,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.34.mlp.gate_proj",
+        "zero_columns": 2,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.34.mlp.up_proj",
+        "zero_columns": 2,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.35.self_attn.k_proj",
+        "zero_columns": 30,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.35.self_attn.v_proj",
+        "zero_columns": 2,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.35.self_attn.q_proj",
+        "zero_columns": 8,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      },
+      {
+        "name": "model.language_model.layers.35.mlp.up_proj",
+        "zero_columns": 1,
+        "input_width": 2048,
+        "unquantized_main_exact": true
+      }
+    ],
+    "source_sha256": "adb7b3d4b567f6458edea81ae4c3d2f8b081970ff9b787efc7534ff0e0411acf"
+  }
+}

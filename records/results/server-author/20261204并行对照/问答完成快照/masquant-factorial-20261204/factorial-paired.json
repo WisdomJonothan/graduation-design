@@ -1,0 +1,404 @@
+{
+  "scope": "Fixed previously viewed 128-image development cohort; same128 questions for all arms; before new QA outcomes",
+  "registered_at": "2026-12-04 14:19:57",
+  "endpoints": {
+    "modal_author_r02": {
+      "score_percent": 63.515625,
+      "cmc_bf16_bytes": 1027104768,
+      "profile": {
+        "activation_bits": 4,
+        "order": "modal",
+        "loss": "author_half",
+        "artifact_volume": "homeB"
+      },
+      "input_tensor_sha256": "39e19200114e43bc24fec3d1cc742b48c1a357dca75ab330e63d036eb1cc01e3",
+      "generation": {
+        "mean_tokens": 8.4375,
+        "length_cap_fraction": 0.03125
+      }
+    },
+    "modal_author_r005": {
+      "score_percent": 58.984375,
+      "cmc_bf16_bytes": 262545408,
+      "profile": {
+        "activation_bits": 4,
+        "order": "modal",
+        "loss": "author_half",
+        "artifact_volume": "homeB"
+      },
+      "input_tensor_sha256": "39e19200114e43bc24fec3d1cc742b48c1a357dca75ab330e63d036eb1cc01e3",
+      "generation": {
+        "mean_tokens": 7.578125,
+        "length_cap_fraction": 0.0234375
+      }
+    },
+    "normalized_contiguous_r02": {
+      "score_percent": 63.35937499999999,
+      "cmc_bf16_bytes": 1027104768,
+      "profile": {
+        "activation_bits": 4,
+        "order": "contiguous",
+        "loss": "modal_mean",
+        "artifact_volume": "homeB"
+      },
+      "input_tensor_sha256": "39e19200114e43bc24fec3d1cc742b48c1a357dca75ab330e63d036eb1cc01e3",
+      "generation": {
+        "mean_tokens": 11.34375,
+        "length_cap_fraction": 0.0546875
+      }
+    },
+    "normalized_contiguous_r005": {
+      "score_percent": 60.9375,
+      "cmc_bf16_bytes": 262545408,
+      "profile": {
+        "activation_bits": 4,
+        "order": "contiguous",
+        "loss": "modal_mean",
+        "artifact_volume": "homeB"
+      },
+      "input_tensor_sha256": "39e19200114e43bc24fec3d1cc742b48c1a357dca75ab330e63d036eb1cc01e3",
+      "generation": {
+        "mean_tokens": 12.296875,
+        "length_cap_fraction": 0.0625
+      }
+    },
+    "normalized_modal_r02": {
+      "score_percent": 68.671875,
+      "cmc_bf16_bytes": 1027104768,
+      "profile": {
+        "activation_bits": 4,
+        "order": "modal",
+        "loss": "modal_mean",
+        "artifact_volume": "homeC"
+      },
+      "input_tensor_sha256": "39e19200114e43bc24fec3d1cc742b48c1a357dca75ab330e63d036eb1cc01e3",
+      "generation": {
+        "mean_tokens": 5.9296875,
+        "length_cap_fraction": 0.015625
+      }
+    },
+    "normalized_modal_r005": {
+      "score_percent": 64.765625,
+      "cmc_bf16_bytes": 262545408,
+      "profile": {
+        "activation_bits": 4,
+        "order": "modal",
+        "loss": "modal_mean",
+        "artifact_volume": "homeC"
+      },
+      "input_tensor_sha256": "39e19200114e43bc24fec3d1cc742b48c1a357dca75ab330e63d036eb1cc01e3",
+      "generation": {
+        "mean_tokens": 5.03125,
+        "length_cap_fraction": 0.0078125
+      }
+    },
+    "normalized_a8_r02": {
+      "score_percent": 67.109375,
+      "cmc_bf16_bytes": 1027104768,
+      "profile": {
+        "activation_bits": 8,
+        "order": "global",
+        "loss": "modal_mean",
+        "artifact_volume": "homeC"
+      },
+      "input_tensor_sha256": "39e19200114e43bc24fec3d1cc742b48c1a357dca75ab330e63d036eb1cc01e3",
+      "generation": {
+        "mean_tokens": 8.171875,
+        "length_cap_fraction": 0.03125
+      }
+    }
+  },
+  "baseline_scores_percent": {
+    "author_contiguous_r02": 57.73437500000001,
+    "author_contiguous_r005": 50.70312500000001,
+    "legacy_modal_r02": 64.375,
+    "legacy_modal_r005": 65.78125,
+    "author_global_a8": 57.10937499999999
+  },
+  "contrasts": {
+    "r02_order_at_author_loss": {
+      "gain_pp": 5.78125,
+      "image_bootstrap95_pp": [
+        -1.171875,
+        12.734374999999998
+      ],
+      "family17_bonferroni_pp": [
+        -5.046070772058823,
+        16.139820772058894
+      ],
+      "positive_zero_negative_images": [
+        21,
+        96,
+        11
+      ]
+    },
+    "r02_loss_at_contiguous_order": {
+      "gain_pp": 5.625,
+      "image_bootstrap95_pp": [
+        -1.5624999999999996,
+        12.812499999999998
+      ],
+      "family17_bonferroni_pp": [
+        -5.234375000000001,
+        16.25
+      ],
+      "positive_zero_negative_images": [
+        22,
+        93,
+        13
+      ]
+    },
+    "r02_order_at_normalized_loss": {
+      "gain_pp": 5.312500000000001,
+      "image_bootstrap95_pp": [
+        -1.5624999999999996,
+        12.265625
+      ],
+      "family17_bonferroni_pp": [
+        -5.15625,
+        15.983570772058897
+      ],
+      "positive_zero_negative_images": [
+        19,
+        96,
+        13
+      ]
+    },
+    "r02_loss_at_modal_order": {
+      "gain_pp": 5.15625,
+      "image_bootstrap95_pp": [
+        -0.8593750000000001,
+        11.484375
+      ],
+      "family17_bonferroni_pp": [
+        -3.75,
+        14.6875
+      ],
+      "positive_zero_negative_images": [
+        19,
+        98,
+        11
+      ]
+    },
+    "r02_order_loss_interaction": {
+      "gain_pp": -0.46875000000000006,
+      "image_bootstrap95_pp": [
+        -9.6875,
+        8.75
+      ],
+      "family17_bonferroni_pp": [
+        -14.453125,
+        13.125
+      ],
+      "positive_zero_negative_images": [
+        22,
+        84,
+        22
+      ]
+    },
+    "modal_author_r02_minus_legacy_modal": {
+      "gain_pp": -0.8593749999999993,
+      "image_bootstrap95_pp": [
+        -7.5,
+        5.703125
+      ],
+      "family17_bonferroni_pp": [
+        -10.546875,
+        8.984375
+      ],
+      "positive_zero_negative_images": [
+        16,
+        97,
+        15
+      ]
+    },
+    "normalized_contiguous_r02_minus_legacy_modal": {
+      "gain_pp": -1.0156250000000004,
+      "image_bootstrap95_pp": [
+        -8.515624999999998,
+        6.406249999999999
+      ],
+      "family17_bonferroni_pp": [
+        -12.265625,
+        10.390625
+      ],
+      "positive_zero_negative_images": [
+        16,
+        94,
+        18
+      ]
+    },
+    "normalized_modal_r02_minus_legacy_modal": {
+      "gain_pp": 4.296875,
+      "image_bootstrap95_pp": [
+        -2.890625,
+        11.640624999999998
+      ],
+      "family17_bonferroni_pp": [
+        -6.71875,
+        15.639016544117794
+      ],
+      "positive_zero_negative_images": [
+        18,
+        97,
+        13
+      ]
+    },
+    "r005_order_at_author_loss": {
+      "gain_pp": 8.281249999999998,
+      "image_bootstrap95_pp": [
+        0.8593749999999998,
+        16.015625
+      ],
+      "family17_bonferroni_pp": [
+        -3.1710707720588234,
+        20.202320772058897
+      ],
+      "positive_zero_negative_images": [
+        22,
+        95,
+        11
+      ]
+    },
+    "r005_loss_at_contiguous_order": {
+      "gain_pp": 10.234375,
+      "image_bootstrap95_pp": [
+        3.671875,
+        17.031249999999996
+      ],
+      "family17_bonferroni_pp": [
+        0.39062500000000006,
+        20.703125
+      ],
+      "positive_zero_negative_images": [
+        21,
+        100,
+        7
+      ]
+    },
+    "r005_order_at_normalized_loss": {
+      "gain_pp": 3.8281250000000004,
+      "image_bootstrap95_pp": [
+        -3.671875,
+        11.40625
+      ],
+      "family17_bonferroni_pp": [
+        -7.421875000000001,
+        15.390625
+      ],
+      "positive_zero_negative_images": [
+        18,
+        96,
+        14
+      ]
+    },
+    "r005_loss_at_modal_order": {
+      "gain_pp": 5.78125,
+      "image_bootstrap95_pp": [
+        -1.4062500000000002,
+        13.124999999999998
+      ],
+      "family17_bonferroni_pp": [
+        -5.46875,
+        17.077320772058897
+      ],
+      "positive_zero_negative_images": [
+        21,
+        96,
+        11
+      ]
+    },
+    "r005_order_loss_interaction": {
+      "gain_pp": -4.453125,
+      "image_bootstrap95_pp": [
+        -14.374999999999998,
+        5.234375
+      ],
+      "family17_bonferroni_pp": [
+        -19.453125,
+        9.921875
+      ],
+      "positive_zero_negative_images": [
+        21,
+        83,
+        24
+      ]
+    },
+    "modal_author_r005_minus_legacy_modal": {
+      "gain_pp": -6.796875000000001,
+      "image_bootstrap95_pp": [
+        -13.593749999999998,
+        -0.07812500000000025
+      ],
+      "family17_bonferroni_pp": [
+        -17.109375,
+        3.046875
+      ],
+      "positive_zero_negative_images": [
+        9,
+        100,
+        19
+      ]
+    },
+    "normalized_contiguous_r005_minus_legacy_modal": {
+      "gain_pp": -4.84375,
+      "image_bootstrap95_pp": [
+        -11.249999999999998,
+        1.5644531249998301
+      ],
+      "family17_bonferroni_pp": [
+        -14.6875,
+        4.84375
+      ],
+      "positive_zero_negative_images": [
+        9,
+        103,
+        16
+      ]
+    },
+    "normalized_modal_r005_minus_legacy_modal": {
+      "gain_pp": -1.0156249999999998,
+      "image_bootstrap95_pp": [
+        -8.203125,
+        6.09375
+      ],
+      "family17_bonferroni_pp": [
+        -11.686695772058824,
+        9.765625
+      ],
+      "positive_zero_negative_images": [
+        15,
+        97,
+        16
+      ]
+    },
+    "normalized_a8_minus_author_a8": {
+      "gain_pp": 10.0,
+      "image_bootstrap95_pp": [
+        2.9687500000000004,
+        16.953125000000004
+      ],
+      "family17_bonferroni_pp": [
+        -0.46875000000000006,
+        20.514820772058897
+      ],
+      "positive_zero_negative_images": [
+        25,
+        97,
+        6
+      ]
+    }
+  },
+  "bootstrap": {
+    "unit": "image",
+    "replicates": 20000,
+    "seed": 20261204,
+    "family_size": 17,
+    "intervals": [
+      95,
+      99.70588235294117
+    ]
+  },
+  "input_tensors_all_new_arms_identical": 128,
+  "interpretation": "Fixed exploratory development cohort, not a new independent evaluation. Report both point estimates and intervals; do not treat local training loss as QA accuracy."
+}
