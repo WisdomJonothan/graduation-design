@@ -1,0 +1,22 @@
+{
+  "verified": true,
+  "scope": "Registered primary high-budget contrast complete; separate low-budget secondary still running",
+  "questions": 256,
+  "source_documents": 243,
+  "normalized_anls_percent": 79.57301005141825,
+  "legacy_anls_percent": 77.23280357532144,
+  "primary_normalized_minus_legacy_high": {
+    "gain_pp": 2.3402064760968107,
+    "document_bootstrap_95ci_pp": [
+      -2.035159484445751,
+      6.681518226254981
+    ],
+    "bootstrap_replicates": 20000,
+    "seed": 20261204,
+    "wins": 40,
+    "losses": 37,
+    "ties": 179
+  },
+  "input_tensors_identical": true,
+  "registered_sha256": "97e74c8d0d12c3d97940158e88a4a2b2d7525dbf3d8849c628b198124cb767d6"
+}
