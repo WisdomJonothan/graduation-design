@@ -14,7 +14,9 @@
 | [masquant-normalized-modal64-a4-20261204](../records/results/server-author/20261204并行对照/masquant-normalized-modal64-a4-20261204) | 30 | 0.31 MiB |
 | [masquant-train-modal64-20261204](../records/results/server-author/20261204并行对照/masquant-train-modal64-20261204) | 29 | 0.31 MiB |
 | [低预算与损失消融全量完成](../records/results/server-author/20261204并行对照/低预算与损失消融全量完成) | 467 | 37.33 MiB |
+| [低预算匹配损失TextVQA完成](../records/results/server-author/20261204并行对照/低预算匹配损失TextVQA完成) | 181 | 14.67 MiB |
 | [全量验证完成](../records/results/server-author/20261204并行对照/全量验证完成) | 272 | 22.13 MiB |
+| [匹配损失生成诊断](../records/results/server-author/20261204并行对照/匹配损失生成诊断) | 3 | 0.01 MiB |
 | [图表](../records/results/server-author/20261204并行对照/图表) | 10 | 0.82 MiB |
 | [文档确认完成与低预算准备](../records/results/server-author/20261204并行对照/文档确认完成与低预算准备) | 82 | 3.31 MiB |
 | [校准分布诊断与后续计划](../records/results/server-author/20261204并行对照/校准分布诊断与后续计划) | 22 | 0.81 MiB |

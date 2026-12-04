@@ -1,0 +1,29 @@
+{
+  "objective": "joint equal-coefficient MAE",
+  "checks": [
+    {
+      "sample": 0,
+      "native_loss": 0.111328125,
+      "independent_fp32_joint_equal": 0.11108648777008057,
+      "relative_error": 0.002175217028707266
+    },
+    {
+      "sample": 1,
+      "native_loss": 0.1142578125,
+      "independent_fp32_joint_equal": 0.11401263624429703,
+      "relative_error": 0.002150430576875806
+    },
+    {
+      "sample": 2,
+      "native_loss": 0.10888671875,
+      "independent_fp32_joint_equal": 0.10846535861492157,
+      "relative_error": 0.0038847438991069794
+    },
+    {
+      "sample": 3,
+      "native_loss": 0.10107421875,
+      "independent_fp32_joint_equal": 0.10144446045160294,
+      "relative_error": 0.003649698570370674
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "scope": "Post hoc descriptive TextVQA5000 output diagnostics. No rerun, altered decoding, independent test, or causal mechanism claim. Token lengths include any terminal EOS; reaching128 without terminal EOS is recorded literally and is not a proof of every possible stopping condition.",
+  "definitions": {
+    "long_output": "at least16 generated token IDs",
+    "repeat4_fraction": "(number of4-token windows minus unique4-token windows)/number of4-token windows, terminal EOS removed",
+    "high_repeat4": "at least16 nonterminal tokens and repeat4_fraction>=0.5",
+    "terminal_eos_ids": [
+      151643,
+      151645
+    ]
+  },
+  "arms": {
+    "author-high": {
+      "questions": 5000,
+      "score_percent": 62.032,
+      "mean_generated_token_ids": 8.2286,
+      "median_generated_token_ids": 4.0,
+      "p95_generated_token_ids": 13.0,
+      "long_output_count": 206,
+      "terminal_eos_count": 4860,
+      "reached128_without_terminal_eos_count": 140,
+      "high_repeat4_count": 104,
+      "source_result_sha256": "1e94bf06fb46d8a705f1be36185fccc8bbf7fee319e2d83735ec829fee73fb59"
+    },
+    "mean-high": {
+      "questions": 5000,
+      "score_percent": 63.912,
+      "mean_generated_token_ids": 6.5226,
+      "median_generated_token_ids": 4.0,
+      "p95_generated_token_ids": 11.0,
+      "long_output_count": 141,
+      "terminal_eos_count": 4923,
+      "reached128_without_terminal_eos_count": 77,
+      "high_repeat4_count": 61,
+      "source_result_sha256": "300418f555ff1cf2c94adbf81772d24fb2ebd9f1560daf0d403a8f5f20afabd9"
+    },
+    "author-low": {
+      "questions": 5000,
+      "score_percent": 59.59,
+      "mean_generated_token_ids": 7.9234,
+      "median_generated_token_ids": 4.0,
+      "p95_generated_token_ids": 13.0,
+      "long_output_count": 207,
+      "terminal_eos_count": 4873,
+      "reached128_without_terminal_eos_count": 127,
+      "high_repeat4_count": 84,
+      "source_result_sha256": "bf0892c0fcec9a645aba06a6a13b4bb2789211a47d03500207845fab738a844b"
+    },
+    "mean-low": {
+      "questions": 5000,
+      "score_percent": 62.976,
+      "mean_generated_token_ids": 6.5564,
+      "median_generated_token_ids": 4.0,
+      "p95_generated_token_ids": 11.0,
+      "long_output_count": 134,
+      "terminal_eos_count": 4917,
+      "reached128_without_terminal_eos_count": 83,
+      "high_repeat4_count": 57,
+      "source_result_sha256": "e889884b0866b2d12af20125e0a5e62d9da3ac5471fe1d3321cd69cc1bea066c"
+    }
+  },
+  "paired": {
+    "high": {
+      "better_score": 647,
+      "same_score": 3826,
+      "worse_score": 527,
+      "reached128_without_terminal_eos": {
+        "author_only": 110,
+        "mean_only": 47,
+        "both": 30
+      },
+      "high_repeat4": {
+        "author_only": 85,
+        "mean_only": 42,
+        "both": 19
+      }
+    },
+    "low": {
+      "better_score": 714,
+      "same_score": 3785,
+      "worse_score": 501,
+      "reached128_without_terminal_eos": {
+        "author_only": 104,
+        "mean_only": 60,
+        "both": 23
+      },
+      "high_repeat4": {
+        "author_only": 77,
+        "mean_only": 50,
+        "both": 7
+      }
+    }
+  }
+}

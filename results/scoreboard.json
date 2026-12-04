@@ -646,17 +646,17 @@
   "active_experiments_20261204": [
     {
       "id": "author-loss-modal-low-full",
-      "state": "running on available GPU0/1/3",
+      "state": "TextVQA5000 verified59.590; OCRBench still running on GPU0",
       "scope": "Same A4 calibration loss contrast at low CMC; complete5000+1000"
     },
     {
       "id": "author-loss-docvqa",
-      "state": "registered and queued after current full jobs dispatch",
+      "state": "author-high running on GPU1; author-low queued",
       "scope": "Same observed256 pages, explanatory author-loss A4 high/low contrasts"
     },
     {
       "id": "joint-equal-modal64-a4",
-      "state": "CPU preparation registered; calibration/CMC/128 pilots queued",
+      "state": "4-step independent smoke passed; full calibration started on GPU3",
       "scope": "Separate joint coefficient1 from per-modality means; sameA4,128,2epochs,seed2,lr.05; fresh initialization"
     }
   ],
@@ -7262,6 +7262,193 @@
       "extra_tokens_per_example": 32,
       "extra_tokens": 4096,
       "no_gpu_training_started": true
+    }
+  },
+  "matched_author_loss_low_textvqa_complete_20261204": {
+    "verified": true,
+    "scope": "Complete TextVQA5000 only. Separate OCRBench still pending; no combined full-experiment completion claimed. Same registered low-CMC loss ablation and planned image-cluster comparison.",
+    "questions": 5000,
+    "author_low_textvqa_percent": 59.59,
+    "normalized_low_textvqa_percent": 62.976,
+    "normalized_minus_author": {
+      "questions": 5000,
+      "clusters": 3166,
+      "new_percent": 62.976,
+      "legacy_percent": 59.589999999999996,
+      "gain_pp": 3.3859999999999992,
+      "paired_cluster_bootstrap95_pp": [
+        2.206110298867113,
+        4.527410159727213
+      ],
+      "two_contrast_bonferroni97_5_pp": [
+        2.04230692770284,
+        4.698605799967676
+      ],
+      "replicates": 20000,
+      "seed": 20261204
+    },
+    "four_input_tensors_match": 5000,
+    "original_pilot_predictions_scores_inputs_reproduced": 128,
+    "rank_ratio": 0.05,
+    "cmc_bf16_bytes_each": 262545408,
+    "sources": {
+      "textvqa-0": {
+        "path": "/homeB/wujiaheng/masquant-author-loss-modal-low-full-20261204/attempts/textvqa-0.try001/results",
+        "done_sha256": "8f3464fab2cc1932859895cda3b506ec6378c009dff1b3a98b271ab644880bd4",
+        "questions": 500
+      },
+      "textvqa-1": {
+        "path": "/homeB/wujiaheng/masquant-author-loss-modal-low-full-20261204/attempts/textvqa-1.try001/results",
+        "done_sha256": "3e9eaed3b94e5eb93ec9415a0c858fc1fc27620e72e32beb11882395716b6718",
+        "questions": 499
+      },
+      "textvqa-2": {
+        "path": "/homeB/wujiaheng/masquant-author-loss-modal-low-full-20261204/attempts/textvqa-2.try001/results",
+        "done_sha256": "888286a7f7ec6ace173b7387e4ba66d3a8a6f8b78fbeed17f89876eb01bd6a9e",
+        "questions": 500
+      },
+      "textvqa-3": {
+        "path": "/homeB/wujiaheng/masquant-author-loss-modal-low-full-20261204/attempts/textvqa-3.try001/results",
+        "done_sha256": "7f4bcbd7cc341499c01dfd6b6ce01adf6589d0c53b24c596f39399425223a42f",
+        "questions": 500
+      },
+      "textvqa-4": {
+        "path": "/homeB/wujiaheng/masquant-author-loss-modal-low-full-20261204/attempts/textvqa-4.try001/results",
+        "done_sha256": "6d14bd3565c02ce94adaf1a0fe5de2c56e8c2018f654ea55a9e851f966108235",
+        "questions": 500
+      },
+      "textvqa-5": {
+        "path": "/homeB/wujiaheng/masquant-author-loss-modal-low-full-20261204/attempts/textvqa-5.try001/results",
+        "done_sha256": "71382252161df3e83de5acc26df8b7d6e445d9f1c12e8aaeed9c59c6e0b81a14",
+        "questions": 499
+      },
+      "textvqa-6": {
+        "path": "/homeB/wujiaheng/masquant-author-loss-modal-low-full-20261204/attempts/textvqa-6.try001/results",
+        "done_sha256": "37fd26d51058879896a4b48fc23d038c6665ca119aa5af5d043b26ef39448c38",
+        "questions": 500
+      },
+      "textvqa-7": {
+        "path": "/homeB/wujiaheng/masquant-author-loss-modal-low-full-20261204/attempts/textvqa-7.try001/results",
+        "done_sha256": "dfc3eb22a24681cbf363b6252de825c3494f87a4ce1d6b9ef06b44e2b86693e4",
+        "questions": 498
+      },
+      "textvqa-8": {
+        "path": "/homeB/wujiaheng/masquant-author-loss-modal-low-full-20261204/attempts/textvqa-8.try001/results",
+        "done_sha256": "5aa5cc5d686124e49221faf02c79c99d8cc3408d5d0c6dbf1da62f69513597d4",
+        "questions": 499
+      },
+      "textvqa-9": {
+        "path": "/homeB/wujiaheng/masquant-author-loss-modal-low-full-20261204/attempts/textvqa-9.try001/results",
+        "done_sha256": "178e8dc06d1c7bb17f1d56306da57da9b5e703b79898d723f0530a022afa5145",
+        "questions": 500
+      },
+      "textvqa-long": {
+        "path": "/homeB/wujiaheng/masquant-author-loss-modal-low-full-20261204/attempts/textvqa-long.try001/results",
+        "done_sha256": "c05181419d9156eab8b12a04552fa3ad0f65d4513b16ea559bb339b8fcb4a4c9",
+        "questions": 5
+      }
+    },
+    "registration_sha256": "95494a6d3f3dd120ead9fe5d7c4cf10b82f614d21e52e7de46d2d50db0a9092e"
+  },
+  "joint_equal_a4_smoke_20261204": {
+    "verified": true,
+    "actual_adamw_steps": 4,
+    "unstable_steps": [],
+    "independent_fp32_reduction_checks": 4,
+    "full_calibration_state": "started on GPU3; not yet complete"
+  },
+  "matched_loss_textvqa_generation_stability_20261204": {
+    "scope": "Post hoc descriptive TextVQA5000 output diagnostics. No rerun, altered decoding, independent test, or causal mechanism claim. Token lengths include any terminal EOS; reaching128 without terminal EOS is recorded literally and is not a proof of every possible stopping condition.",
+    "definitions": {
+      "long_output": "at least16 generated token IDs",
+      "repeat4_fraction": "(number of4-token windows minus unique4-token windows)/number of4-token windows, terminal EOS removed",
+      "high_repeat4": "at least16 nonterminal tokens and repeat4_fraction>=0.5",
+      "terminal_eos_ids": [
+        151643,
+        151645
+      ]
+    },
+    "arms": {
+      "author-high": {
+        "questions": 5000,
+        "score_percent": 62.032,
+        "mean_generated_token_ids": 8.2286,
+        "median_generated_token_ids": 4.0,
+        "p95_generated_token_ids": 13.0,
+        "long_output_count": 206,
+        "terminal_eos_count": 4860,
+        "reached128_without_terminal_eos_count": 140,
+        "high_repeat4_count": 104,
+        "source_result_sha256": "1e94bf06fb46d8a705f1be36185fccc8bbf7fee319e2d83735ec829fee73fb59"
+      },
+      "mean-high": {
+        "questions": 5000,
+        "score_percent": 63.912,
+        "mean_generated_token_ids": 6.5226,
+        "median_generated_token_ids": 4.0,
+        "p95_generated_token_ids": 11.0,
+        "long_output_count": 141,
+        "terminal_eos_count": 4923,
+        "reached128_without_terminal_eos_count": 77,
+        "high_repeat4_count": 61,
+        "source_result_sha256": "300418f555ff1cf2c94adbf81772d24fb2ebd9f1560daf0d403a8f5f20afabd9"
+      },
+      "author-low": {
+        "questions": 5000,
+        "score_percent": 59.59,
+        "mean_generated_token_ids": 7.9234,
+        "median_generated_token_ids": 4.0,
+        "p95_generated_token_ids": 13.0,
+        "long_output_count": 207,
+        "terminal_eos_count": 4873,
+        "reached128_without_terminal_eos_count": 127,
+        "high_repeat4_count": 84,
+        "source_result_sha256": "bf0892c0fcec9a645aba06a6a13b4bb2789211a47d03500207845fab738a844b"
+      },
+      "mean-low": {
+        "questions": 5000,
+        "score_percent": 62.976,
+        "mean_generated_token_ids": 6.5564,
+        "median_generated_token_ids": 4.0,
+        "p95_generated_token_ids": 11.0,
+        "long_output_count": 134,
+        "terminal_eos_count": 4917,
+        "reached128_without_terminal_eos_count": 83,
+        "high_repeat4_count": 57,
+        "source_result_sha256": "e889884b0866b2d12af20125e0a5e62d9da3ac5471fe1d3321cd69cc1bea066c"
+      }
+    },
+    "paired": {
+      "high": {
+        "better_score": 647,
+        "same_score": 3826,
+        "worse_score": 527,
+        "reached128_without_terminal_eos": {
+          "author_only": 110,
+          "mean_only": 47,
+          "both": 30
+        },
+        "high_repeat4": {
+          "author_only": 85,
+          "mean_only": 42,
+          "both": 19
+        }
+      },
+      "low": {
+        "better_score": 714,
+        "same_score": 3785,
+        "worse_score": 501,
+        "reached128_without_terminal_eos": {
+          "author_only": 104,
+          "mean_only": 60,
+          "both": 23
+        },
+        "high_repeat4": {
+          "author_only": 77,
+          "mean_only": 50,
+          "both": 7
+        }
+      }
     }
   }
 }
