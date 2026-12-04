@@ -1,0 +1,12 @@
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+You have video processor config saved in `preprocessor.json` file which is deprecated. Video processor configs should be saved in their own `video_preprocessor.json` file. You can rename the file or load and save the processor back which renames it automatically. Loading from `preprocessor.json` will be removed in v5.0.
+Traceback (most recent call last):
+  File "/homeB/wujiaheng/masquant-factorial-20261204/audit_prompt_only_calibration.py", line 92, in <module>
+    main()
+  File "/homeB/wujiaheng/masquant-factorial-20261204/audit_prompt_only_calibration.py", line 69, in main
+    actual = processor(text=[text], images=images, videos=videos, padding=True, return_tensors='pt')
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/homeC/wujiaheng/masquant-repro/.venv-fa312/lib/python3.12/site-packages/transformers/models/qwen2_5_vl/processing_qwen2_5_vl.py", line 178, in __call__
+    text[i] = text[i].replace("<|placeholder|>", self.image_token)
+              ^^^^^^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'replace'

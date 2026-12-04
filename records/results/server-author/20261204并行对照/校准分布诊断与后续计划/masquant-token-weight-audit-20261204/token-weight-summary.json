@@ -1,0 +1,226 @@
+{
+  "scope": "CPU descriptive token-count and algebraic loss-coefficient audit. Native image mask is input_ids==image_token_id, text mask its complement. Counts do not establish gradient ratios or causal QA effects.",
+  "source_sha256": {
+    "calibration_cache": "ae7db6a9abae5b97d0150cf1dd28ed157ce39d6a3a7bfcdb36845188c084c48e",
+    "model_config": "7ed3eed5be6924cc800e8a5e53fc405c1aab1aaf36bad65c33403b36c56827f5",
+    "native_mask_implementation": "fde9dd8049efb0750ba1d30a694c035e9f3f2e4a38d2c58975913cb31410c37e",
+    "full_aggregate": "e889884b0866b2d12af20125e0a5e62d9da3ac5471fe1d3321cd69cc1bea066c"
+  },
+  "calibration": {
+    "examples": 128,
+    "text_total": 3873,
+    "vision_total": 43658,
+    "pooled_vision_to_text": 11.272398657371546,
+    "text_tokens": {
+      "mean": 30.2578125,
+      "median": 30.0,
+      "min": 26.0,
+      "max": 33.0,
+      "p10": 27.0,
+      "p90": 33.0
+    },
+    "vision_tokens": {
+      "mean": 341.078125,
+      "median": 345.0,
+      "min": 112.0,
+      "max": 484.0,
+      "p10": 234.0,
+      "p90": 391.0
+    },
+    "vision_to_text": {
+      "mean": 11.31704690708597,
+      "median": 11.5,
+      "min": 3.7333333333333334,
+      "max": 16.428571428571427,
+      "p10": 7.362980769230769,
+      "p90": 14.153846153846153
+    },
+    "public_text_mean_coefficient": {
+      "mean": 0.08508744369397539,
+      "median": 0.08,
+      "min": 0.05737704918032787,
+      "max": 0.2112676056338028,
+      "p10": 0.06598984771573604,
+      "p90": 0.11957646409601987
+    },
+    "public_vision_mean_coefficient": {
+      "mean": 0.4574562781530123,
+      "median": 0.46,
+      "min": 0.39436619718309857,
+      "max": 0.4713114754098361,
+      "p10": 0.4402117679519901,
+      "p90": 0.467005076142132
+    }
+  },
+  "calibration_padding_positions": 0,
+  "spatial_merge_area": 4,
+  "textvqa_direct_token_id_count_checks": 5000,
+  "tasks": {
+    "textvqa": {
+      "counts": {
+        "examples": 5000,
+        "text_total": 196656,
+        "vision_total": 4925118,
+        "pooled_vision_to_text": 25.044331217964363,
+        "text_tokens": {
+          "mean": 39.3312,
+          "median": 39.0,
+          "min": 34.0,
+          "max": 70.0,
+          "p10": 37.0,
+          "p90": 43.0
+        },
+        "vision_tokens": {
+          "mean": 985.0236,
+          "median": 999.0,
+          "min": 333.0,
+          "max": 16170.0,
+          "p10": 851.0,
+          "p90": 1221.0
+        },
+        "vision_to_text": {
+          "mean": 25.135791680413202,
+          "median": 24.342105263157894,
+          "min": 9.0,
+          "max": 414.61538461538464,
+          "p10": 20.651162790697676,
+          "p90": 31.01136363636368
+        },
+        "public_text_mean_coefficient": {
+          "mean": 0.039613960605455495,
+          "median": 0.03946002076843198,
+          "min": 0.0024060707014621507,
+          "max": 0.1,
+          "p10": 0.031238941967445154,
+          "p90": 0.04618689581095596
+        },
+        "public_vision_mean_coefficient": {
+          "mean": 0.4801930196972723,
+          "median": 0.480269989615784,
+          "min": 0.45,
+          "max": 0.4987969646492689,
+          "p10": 0.47690655209452204,
+          "p90": 0.48438052901627743
+        }
+      },
+      "post_hoc_fixed_ratio_bins": [
+        {
+          "ratio_lower": 0,
+          "ratio_upper": 8,
+          "questions": 0,
+          "new_score_percent": null,
+          "legacy_score_percent": null,
+          "gain_pp": null
+        },
+        {
+          "ratio_lower": 8,
+          "ratio_upper": 16,
+          "questions": 69,
+          "new_score_percent": 62.46376811594202,
+          "legacy_score_percent": 56.95652173913043,
+          "gain_pp": 5.507246376811596
+        },
+        {
+          "ratio_lower": 16,
+          "ratio_upper": 32,
+          "questions": 4465,
+          "new_score_percent": 62.99888017917134,
+          "legacy_score_percent": 59.76035834266518,
+          "gain_pp": 3.2385218365061585
+        },
+        {
+          "ratio_lower": 32,
+          "ratio_upper": null,
+          "questions": 466,
+          "new_score_percent": 62.832618025751074,
+          "legacy_score_percent": 61.1587982832618,
+          "gain_pp": 1.67381974248927
+        }
+      ],
+      "bin_scope": "Descriptive grouping, not independent tests; image resolution, question type and answer properties may differ between bins."
+    },
+    "ocrbench": {
+      "counts": {
+        "examples": 1000,
+        "text_total": 33478,
+        "vision_total": 992956,
+        "pooled_vision_to_text": 29.659955791863315,
+        "text_tokens": {
+          "mean": 33.478,
+          "median": 30.0,
+          "min": 25.0,
+          "max": 62.0,
+          "p10": 28.0,
+          "p90": 44.0
+        },
+        "vision_tokens": {
+          "mean": 992.956,
+          "median": 216.0,
+          "min": 4.0,
+          "max": 16296.0,
+          "p10": 8.0,
+          "p90": 2211.0
+        },
+        "vision_to_text": {
+          "mean": 28.53492455935941,
+          "median": 7.448275862068965,
+          "min": 0.1111111111111111,
+          "max": 598.8148148148148,
+          "p10": 0.2777777777777778,
+          "p90": 56.81000000000002
+        },
+        "public_text_mean_coefficient": {
+          "mean": 0.2969252959096754,
+          "median": 0.11836734693877551,
+          "min": 0.001667181228774313,
+          "max": 0.9,
+          "p10": 0.01729831625905529,
+          "p90": 0.782608695652174
+        },
+        "public_vision_mean_coefficient": {
+          "mean": 0.3515373520451623,
+          "median": 0.44081632653061226,
+          "min": 0.05,
+          "max": 0.49916640938561285,
+          "p10": 0.10869565217391304,
+          "p90": 0.49135084187047234
+        }
+      },
+      "post_hoc_fixed_ratio_bins": [
+        {
+          "ratio_lower": 0,
+          "ratio_upper": 8,
+          "questions": 511,
+          "new_score_percent": 64.57925636007828,
+          "legacy_score_percent": 60.861056751467714,
+          "gain_pp": 3.7181996086105675
+        },
+        {
+          "ratio_lower": 8,
+          "ratio_upper": 16,
+          "questions": 135,
+          "new_score_percent": 77.77777777777779,
+          "legacy_score_percent": 69.62962962962963,
+          "gain_pp": 8.148148148148149
+        },
+        {
+          "ratio_lower": 16,
+          "ratio_upper": 32,
+          "questions": 177,
+          "new_score_percent": 68.92655367231639,
+          "legacy_score_percent": 66.10169491525424,
+          "gain_pp": 2.824858757062147
+        },
+        {
+          "ratio_lower": 32,
+          "ratio_upper": null,
+          "questions": 177,
+          "new_score_percent": 68.36158192090396,
+          "legacy_score_percent": 66.10169491525424,
+          "gain_pp": 2.2598870056497176
+        }
+      ],
+      "bin_scope": "Descriptive grouping, not independent tests; image resolution, question type and answer properties may differ between bins."
+    }
+  }
+}

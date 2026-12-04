@@ -1,0 +1,1695 @@
+{
+  "verified": true,
+  "scope": "Original pinned upstream text-vision AST equals active branch after only the two path assignments are normalized. Reprocessed the original first 128 source image/user prompts and compared all four input tensors with the frozen cache. No assistant answer body is inserted by this loader.",
+  "upstream_commit": "3d32ae427eec57166ea67f3018cd4568be84496f",
+  "source_sha256": {
+    "/homeB/wujiaheng/masquant-token-weight-audit-20261204/upstream-custom_dataset-3d32ae4.py": "477eddae4f2f8b0231eec4c5209057abfa88dbfa50e365743753eeec78281b2b",
+    "/homeC/wujiaheng/masquant-repro/author/masquant/custom_dataset.py": "c7c3a97cb7e057b9c5fc3e1f06aeefccfc14c8550527fa08b96a571478576739",
+    "/homeC/wujiaheng/masquant-repro/author/masquant/dataset/sharegpt4v_instruct_gpt4-vision_cap100k_filtered_coco_image.json": "da60fbf2cc68b747e26cd5502f2e15ef4fe80db7528cb251e9f761aad06c93c3",
+    "/homeC/wujiaheng/masquant-repro/author/masquant/cache/dataloader_Qwen2.5-VL-3B-Instruct_text-vision_128.cache": "ae7db6a9abae5b97d0150cf1dd28ed157ce39d6a3a7bfcdb36845188c084c48e"
+  },
+  "samples": 128,
+  "assistant_header_token_ids": [
+    151644,
+    77091,
+    198
+  ],
+  "matched_fields": [
+    "input_ids",
+    "attention_mask",
+    "pixel_values",
+    "image_grid_thw"
+  ],
+  "audit_api_adapter": "Keep template-returned text list flat for installed Transformers; original upstream loader source remains unchanged.",
+  "upstream_branch_lines": [
+    93,
+    146
+  ],
+  "records": [
+    {
+      "index": 0,
+      "image": "coco/train2017/000000140289.jpg",
+      "reference_answer_characters": 713,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 1,
+      "image": "coco/train2017/000000061825.jpg",
+      "reference_answer_characters": 917,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 2,
+      "image": "coco/train2017/000000022680.jpg",
+      "reference_answer_characters": 1042,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 3,
+      "image": "coco/train2017/000000219594.jpg",
+      "reference_answer_characters": 816,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 4,
+      "image": "coco/train2017/000000111750.jpg",
+      "reference_answer_characters": 973,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 5,
+      "image": "coco/train2017/000000085501.jpg",
+      "reference_answer_characters": 800,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 6,
+      "image": "coco/train2017/000000145186.jpg",
+      "reference_answer_characters": 848,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 7,
+      "image": "coco/train2017/000000155806.jpg",
+      "reference_answer_characters": 743,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 8,
+      "image": "coco/train2017/000000021075.jpg",
+      "reference_answer_characters": 694,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 9,
+      "image": "coco/train2017/000000228525.jpg",
+      "reference_answer_characters": 894,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 10,
+      "image": "coco/train2017/000000139108.jpg",
+      "reference_answer_characters": 958,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 11,
+      "image": "coco/train2017/000000189600.jpg",
+      "reference_answer_characters": 679,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 12,
+      "image": "coco/train2017/000000137109.jpg",
+      "reference_answer_characters": 682,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 13,
+      "image": "coco/train2017/000000083690.jpg",
+      "reference_answer_characters": 882,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 14,
+      "image": "coco/train2017/000000073256.jpg",
+      "reference_answer_characters": 964,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 15,
+      "image": "coco/train2017/000000141922.jpg",
+      "reference_answer_characters": 853,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 16,
+      "image": "coco/train2017/000000047131.jpg",
+      "reference_answer_characters": 1076,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 17,
+      "image": "coco/train2017/000000186441.jpg",
+      "reference_answer_characters": 978,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 18,
+      "image": "coco/train2017/000000235624.jpg",
+      "reference_answer_characters": 803,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 19,
+      "image": "coco/train2017/000000168114.jpg",
+      "reference_answer_characters": 1187,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 20,
+      "image": "coco/train2017/000000186103.jpg",
+      "reference_answer_characters": 1051,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 21,
+      "image": "coco/train2017/000000000034.jpg",
+      "reference_answer_characters": 1057,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 22,
+      "image": "coco/train2017/000000193386.jpg",
+      "reference_answer_characters": 970,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 23,
+      "image": "coco/train2017/000000094746.jpg",
+      "reference_answer_characters": 793,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 24,
+      "image": "coco/train2017/000000222295.jpg",
+      "reference_answer_characters": 653,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 25,
+      "image": "coco/train2017/000000118188.jpg",
+      "reference_answer_characters": 1105,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 26,
+      "image": "coco/train2017/000000047659.jpg",
+      "reference_answer_characters": 649,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 27,
+      "image": "coco/train2017/000000029014.jpg",
+      "reference_answer_characters": 1138,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 28,
+      "image": "coco/train2017/000000076973.jpg",
+      "reference_answer_characters": 842,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 29,
+      "image": "coco/train2017/000000139921.jpg",
+      "reference_answer_characters": 1152,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 30,
+      "image": "coco/train2017/000000107197.jpg",
+      "reference_answer_characters": 850,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 31,
+      "image": "coco/train2017/000000220932.jpg",
+      "reference_answer_characters": 562,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 32,
+      "image": "coco/train2017/000000243029.jpg",
+      "reference_answer_characters": 852,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 33,
+      "image": "coco/train2017/000000139109.jpg",
+      "reference_answer_characters": 678,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 34,
+      "image": "coco/train2017/000000038801.jpg",
+      "reference_answer_characters": 631,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 35,
+      "image": "coco/train2017/000000101234.jpg",
+      "reference_answer_characters": 894,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 36,
+      "image": "coco/train2017/000000122605.jpg",
+      "reference_answer_characters": 914,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 37,
+      "image": "coco/train2017/000000097513.jpg",
+      "reference_answer_characters": 872,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 38,
+      "image": "coco/train2017/000000167355.jpg",
+      "reference_answer_characters": 1015,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 39,
+      "image": "coco/train2017/000000049814.jpg",
+      "reference_answer_characters": 760,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 40,
+      "image": "coco/train2017/000000194620.jpg",
+      "reference_answer_characters": 1063,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 41,
+      "image": "coco/train2017/000000002270.jpg",
+      "reference_answer_characters": 1060,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 42,
+      "image": "coco/train2017/000000102190.jpg",
+      "reference_answer_characters": 842,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 43,
+      "image": "coco/train2017/000000141382.jpg",
+      "reference_answer_characters": 1174,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 44,
+      "image": "coco/train2017/000000203511.jpg",
+      "reference_answer_characters": 916,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 45,
+      "image": "coco/train2017/000000109290.jpg",
+      "reference_answer_characters": 652,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 46,
+      "image": "coco/train2017/000000203040.jpg",
+      "reference_answer_characters": 1095,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 47,
+      "image": "coco/train2017/000000043546.jpg",
+      "reference_answer_characters": 601,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 48,
+      "image": "coco/train2017/000000160840.jpg",
+      "reference_answer_characters": 597,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 49,
+      "image": "coco/train2017/000000237791.jpg",
+      "reference_answer_characters": 941,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 50,
+      "image": "coco/train2017/000000247351.jpg",
+      "reference_answer_characters": 970,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 51,
+      "image": "coco/train2017/000000041998.jpg",
+      "reference_answer_characters": 530,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 52,
+      "image": "coco/train2017/000000193720.jpg",
+      "reference_answer_characters": 854,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 53,
+      "image": "coco/train2017/000000182121.jpg",
+      "reference_answer_characters": 1212,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 54,
+      "image": "coco/train2017/000000049402.jpg",
+      "reference_answer_characters": 967,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 55,
+      "image": "coco/train2017/000000022176.jpg",
+      "reference_answer_characters": 939,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 56,
+      "image": "coco/train2017/000000136820.jpg",
+      "reference_answer_characters": 840,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 57,
+      "image": "coco/train2017/000000070490.jpg",
+      "reference_answer_characters": 927,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 58,
+      "image": "coco/train2017/000000190861.jpg",
+      "reference_answer_characters": 862,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 59,
+      "image": "coco/train2017/000000086407.jpg",
+      "reference_answer_characters": 1142,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 60,
+      "image": "coco/train2017/000000144725.jpg",
+      "reference_answer_characters": 911,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 61,
+      "image": "coco/train2017/000000145855.jpg",
+      "reference_answer_characters": 945,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 62,
+      "image": "coco/train2017/000000065353.jpg",
+      "reference_answer_characters": 939,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 63,
+      "image": "coco/train2017/000000134778.jpg",
+      "reference_answer_characters": 849,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 64,
+      "image": "coco/train2017/000000031919.jpg",
+      "reference_answer_characters": 922,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 65,
+      "image": "coco/train2017/000000099548.jpg",
+      "reference_answer_characters": 1227,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 66,
+      "image": "coco/train2017/000000141996.jpg",
+      "reference_answer_characters": 1037,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 67,
+      "image": "coco/train2017/000000015690.jpg",
+      "reference_answer_characters": 897,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 68,
+      "image": "coco/train2017/000000177749.jpg",
+      "reference_answer_characters": 609,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 69,
+      "image": "coco/train2017/000000135210.jpg",
+      "reference_answer_characters": 972,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 70,
+      "image": "coco/train2017/000000061717.jpg",
+      "reference_answer_characters": 1206,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 71,
+      "image": "coco/train2017/000000181661.jpg",
+      "reference_answer_characters": 661,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 72,
+      "image": "coco/train2017/000000194299.jpg",
+      "reference_answer_characters": 767,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 73,
+      "image": "coco/train2017/000000221899.jpg",
+      "reference_answer_characters": 1220,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 74,
+      "image": "coco/train2017/000000071713.jpg",
+      "reference_answer_characters": 754,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 75,
+      "image": "coco/train2017/000000162114.jpg",
+      "reference_answer_characters": 1168,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 76,
+      "image": "coco/train2017/000000115250.jpg",
+      "reference_answer_characters": 1297,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 77,
+      "image": "coco/train2017/000000120518.jpg",
+      "reference_answer_characters": 601,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 78,
+      "image": "coco/train2017/000000094121.jpg",
+      "reference_answer_characters": 1013,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 79,
+      "image": "coco/train2017/000000191879.jpg",
+      "reference_answer_characters": 992,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 80,
+      "image": "coco/train2017/000000080599.jpg",
+      "reference_answer_characters": 1103,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 81,
+      "image": "coco/train2017/000000184820.jpg",
+      "reference_answer_characters": 814,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 82,
+      "image": "coco/train2017/000000183287.jpg",
+      "reference_answer_characters": 607,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 83,
+      "image": "coco/train2017/000000002209.jpg",
+      "reference_answer_characters": 921,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 84,
+      "image": "coco/train2017/000000024996.jpg",
+      "reference_answer_characters": 932,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 85,
+      "image": "coco/train2017/000000106100.jpg",
+      "reference_answer_characters": 761,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 86,
+      "image": "coco/train2017/000000151084.jpg",
+      "reference_answer_characters": 944,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 87,
+      "image": "coco/train2017/000000098658.jpg",
+      "reference_answer_characters": 1113,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 88,
+      "image": "coco/train2017/000000076781.jpg",
+      "reference_answer_characters": 855,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 89,
+      "image": "coco/train2017/000000135800.jpg",
+      "reference_answer_characters": 992,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 90,
+      "image": "coco/train2017/000000195513.jpg",
+      "reference_answer_characters": 978,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 91,
+      "image": "coco/train2017/000000201630.jpg",
+      "reference_answer_characters": 521,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 92,
+      "image": "coco/train2017/000000018432.jpg",
+      "reference_answer_characters": 921,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 93,
+      "image": "coco/train2017/000000140490.jpg",
+      "reference_answer_characters": 1011,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 94,
+      "image": "coco/train2017/000000052543.jpg",
+      "reference_answer_characters": 936,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 95,
+      "image": "coco/train2017/000000179823.jpg",
+      "reference_answer_characters": 1052,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 96,
+      "image": "coco/train2017/000000121052.jpg",
+      "reference_answer_characters": 697,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 97,
+      "image": "coco/train2017/000000050239.jpg",
+      "reference_answer_characters": 1073,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 98,
+      "image": "coco/train2017/000000216378.jpg",
+      "reference_answer_characters": 1141,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 99,
+      "image": "coco/train2017/000000027191.jpg",
+      "reference_answer_characters": 920,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 100,
+      "image": "coco/train2017/000000090341.jpg",
+      "reference_answer_characters": 1046,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 101,
+      "image": "coco/train2017/000000085112.jpg",
+      "reference_answer_characters": 931,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 102,
+      "image": "coco/train2017/000000181574.jpg",
+      "reference_answer_characters": 615,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 103,
+      "image": "coco/train2017/000000128891.jpg",
+      "reference_answer_characters": 749,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 104,
+      "image": "coco/train2017/000000232875.jpg",
+      "reference_answer_characters": 1361,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 105,
+      "image": "coco/train2017/000000013175.jpg",
+      "reference_answer_characters": 1349,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 106,
+      "image": "coco/train2017/000000101467.jpg",
+      "reference_answer_characters": 939,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 107,
+      "image": "coco/train2017/000000129631.jpg",
+      "reference_answer_characters": 797,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 108,
+      "image": "coco/train2017/000000085045.jpg",
+      "reference_answer_characters": 970,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 109,
+      "image": "coco/train2017/000000143621.jpg",
+      "reference_answer_characters": 579,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 110,
+      "image": "coco/train2017/000000081286.jpg",
+      "reference_answer_characters": 881,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 111,
+      "image": "coco/train2017/000000030600.jpg",
+      "reference_answer_characters": 924,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 112,
+      "image": "coco/train2017/000000167443.jpg",
+      "reference_answer_characters": 1108,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 113,
+      "image": "coco/train2017/000000076578.jpg",
+      "reference_answer_characters": 948,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 114,
+      "image": "coco/train2017/000000016775.jpg",
+      "reference_answer_characters": 1063,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 115,
+      "image": "coco/train2017/000000081361.jpg",
+      "reference_answer_characters": 826,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 116,
+      "image": "coco/train2017/000000127654.jpg",
+      "reference_answer_characters": 755,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 117,
+      "image": "coco/train2017/000000192714.jpg",
+      "reference_answer_characters": 1105,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 118,
+      "image": "coco/train2017/000000162989.jpg",
+      "reference_answer_characters": 857,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 119,
+      "image": "coco/train2017/000000066761.jpg",
+      "reference_answer_characters": 1014,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 120,
+      "image": "coco/train2017/000000180641.jpg",
+      "reference_answer_characters": 925,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 121,
+      "image": "coco/train2017/000000085646.jpg",
+      "reference_answer_characters": 999,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 122,
+      "image": "coco/train2017/000000036503.jpg",
+      "reference_answer_characters": 541,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 123,
+      "image": "coco/train2017/000000073510.jpg",
+      "reference_answer_characters": 696,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 124,
+      "image": "coco/train2017/000000107313.jpg",
+      "reference_answer_characters": 840,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 125,
+      "image": "coco/train2017/000000150361.jpg",
+      "reference_answer_characters": 901,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 126,
+      "image": "coco/train2017/000000191978.jpg",
+      "reference_answer_characters": 889,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    },
+    {
+      "index": 127,
+      "image": "coco/train2017/000000223089.jpg",
+      "reference_answer_characters": 513,
+      "nonempty_reference_answer": true,
+      "cached_four_tensors_equal_reprocessed_source": {
+        "input_ids": true,
+        "attention_mask": true,
+        "pixel_values": true,
+        "image_grid_thw": true
+      },
+      "ends_at_assistant_header": true
+    }
+  ],
+  "interpretation": "Prompt-only calibration is verified for this pinned code/cache. This audit does not establish that adding assistant tokens improves quantized generation."
+}

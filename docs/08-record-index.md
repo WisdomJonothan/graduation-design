@@ -17,6 +17,7 @@
 | [全量验证完成](../records/results/server-author/20261204并行对照/全量验证完成) | 272 | 22.13 MiB |
 | [图表](../records/results/server-author/20261204并行对照/图表) | 10 | 0.82 MiB |
 | [文档确认完成与低预算准备](../records/results/server-author/20261204并行对照/文档确认完成与低预算准备) | 82 | 3.31 MiB |
+| [校准分布诊断与后续计划](../records/results/server-author/20261204并行对照/校准分布诊断与后续计划) | 22 | 0.81 MiB |
 | [独立新文档确认](../records/results/server-author/20261204并行对照/独立新文档确认) | 5 | 0.06 MiB |
 | [量化路径代码核对](../records/results/server-author/20261204并行对照/量化路径代码核对) | 5 | 0.05 MiB |
 | [问答完成快照](../records/results/server-author/20261204并行对照/问答完成快照) | 268 | 7.03 MiB |
