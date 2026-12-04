@@ -1,0 +1,45 @@
+{
+  "verified": true,
+  "scope": "Post hoc interaction of loss and CMC budget: (mean-low minus author-low) minus (mean-high minus author-high). All arms use matched A4 calibration and fixed ordering. Positive means the observed loss gain is larger at low compensation storage; not independent confirmation.",
+  "all_four_input_tensors_match_across_four_arms": true,
+  "results": {
+    "textvqa": {
+      "interaction_pp": 1.5060000000000002,
+      "paired_cluster95_pp": [
+        -0.0417759622604079,
+        3.0472366172542844
+      ],
+      "family_two_tasks97_5_pp": [
+        -0.2610803108162043,
+        3.2810196043034514
+      ],
+      "clusters": 3166,
+      "questions": 5000,
+      "loss_gain_high_pp": 1.8799999999999997,
+      "loss_gain_low_pp": 3.3859999999999992
+    },
+    "ocrbench": {
+      "interaction_pp": 2.9000000000000004,
+      "paired_cluster95_pp": [
+        -0.39605924878202103,
+        6.2
+      ],
+      "family_two_tasks97_5_pp": [
+        -0.8089286410146499,
+        6.659921448087437
+      ],
+      "clusters": 930,
+      "questions": 1000,
+      "loss_gain_high_pp": -1.5,
+      "loss_gain_low_pp": 1.4000000000000001
+    }
+  },
+  "bootstrap_replicates": 20000,
+  "seed": 20261204,
+  "source_sha256": {
+    "/homeB/wujiaheng/masquant-author-loss-modal-full-20261204/full-results.json": "1e94bf06fb46d8a705f1be36185fccc8bbf7fee319e2d83735ec829fee73fb59",
+    "/homeB/wujiaheng/masquant-normalized-modal-full-20261204/full-results.json": "300418f555ff1cf2c94adbf81772d24fb2ebd9f1560daf0d403a8f5f20afabd9",
+    "/homeB/wujiaheng/masquant-author-loss-modal-low-full-20261204/full-results.json": "e9894ec37802d7fe09b0d7fc03e996a832a1eab75212afc4ef8f489ead3ebff6",
+    "/homeB/wujiaheng/masquant-normalized-modal-low-full-20261204/full-results.json": "e889884b0866b2d12af20125e0a5e62d9da3ac5471fe1d3321cd69cc1bea066c"
+  }
+}

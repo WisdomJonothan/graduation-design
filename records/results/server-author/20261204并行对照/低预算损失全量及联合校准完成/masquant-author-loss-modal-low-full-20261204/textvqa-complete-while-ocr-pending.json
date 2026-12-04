@@ -1,0 +1,86 @@
+{
+  "verified": true,
+  "scope": "Complete TextVQA5000 only. Separate OCRBench still pending; no combined full-experiment completion claimed. Same registered low-CMC loss ablation and planned image-cluster comparison.",
+  "questions": 5000,
+  "author_low_textvqa_percent": 59.59,
+  "normalized_low_textvqa_percent": 62.976,
+  "normalized_minus_author": {
+    "questions": 5000,
+    "clusters": 3166,
+    "new_percent": 62.976,
+    "legacy_percent": 59.589999999999996,
+    "gain_pp": 3.3859999999999992,
+    "paired_cluster_bootstrap95_pp": [
+      2.206110298867113,
+      4.527410159727213
+    ],
+    "two_contrast_bonferroni97_5_pp": [
+      2.04230692770284,
+      4.698605799967676
+    ],
+    "replicates": 20000,
+    "seed": 20261204
+  },
+  "four_input_tensors_match": 5000,
+  "original_pilot_predictions_scores_inputs_reproduced": 128,
+  "rank_ratio": 0.05,
+  "cmc_bf16_bytes_each": 262545408,
+  "sources": {
+    "textvqa-0": {
+      "path": "/homeB/wujiaheng/masquant-author-loss-modal-low-full-20261204/attempts/textvqa-0.try001/results",
+      "done_sha256": "8f3464fab2cc1932859895cda3b506ec6378c009dff1b3a98b271ab644880bd4",
+      "questions": 500
+    },
+    "textvqa-1": {
+      "path": "/homeB/wujiaheng/masquant-author-loss-modal-low-full-20261204/attempts/textvqa-1.try001/results",
+      "done_sha256": "3e9eaed3b94e5eb93ec9415a0c858fc1fc27620e72e32beb11882395716b6718",
+      "questions": 499
+    },
+    "textvqa-2": {
+      "path": "/homeB/wujiaheng/masquant-author-loss-modal-low-full-20261204/attempts/textvqa-2.try001/results",
+      "done_sha256": "888286a7f7ec6ace173b7387e4ba66d3a8a6f8b78fbeed17f89876eb01bd6a9e",
+      "questions": 500
+    },
+    "textvqa-3": {
+      "path": "/homeB/wujiaheng/masquant-author-loss-modal-low-full-20261204/attempts/textvqa-3.try001/results",
+      "done_sha256": "7f4bcbd7cc341499c01dfd6b6ce01adf6589d0c53b24c596f39399425223a42f",
+      "questions": 500
+    },
+    "textvqa-4": {
+      "path": "/homeB/wujiaheng/masquant-author-loss-modal-low-full-20261204/attempts/textvqa-4.try001/results",
+      "done_sha256": "6d14bd3565c02ce94adaf1a0fe5de2c56e8c2018f654ea55a9e851f966108235",
+      "questions": 500
+    },
+    "textvqa-5": {
+      "path": "/homeB/wujiaheng/masquant-author-loss-modal-low-full-20261204/attempts/textvqa-5.try001/results",
+      "done_sha256": "71382252161df3e83de5acc26df8b7d6e445d9f1c12e8aaeed9c59c6e0b81a14",
+      "questions": 499
+    },
+    "textvqa-6": {
+      "path": "/homeB/wujiaheng/masquant-author-loss-modal-low-full-20261204/attempts/textvqa-6.try001/results",
+      "done_sha256": "37fd26d51058879896a4b48fc23d038c6665ca119aa5af5d043b26ef39448c38",
+      "questions": 500
+    },
+    "textvqa-7": {
+      "path": "/homeB/wujiaheng/masquant-author-loss-modal-low-full-20261204/attempts/textvqa-7.try001/results",
+      "done_sha256": "dfc3eb22a24681cbf363b6252de825c3494f87a4ce1d6b9ef06b44e2b86693e4",
+      "questions": 498
+    },
+    "textvqa-8": {
+      "path": "/homeB/wujiaheng/masquant-author-loss-modal-low-full-20261204/attempts/textvqa-8.try001/results",
+      "done_sha256": "5aa5cc5d686124e49221faf02c79c99d8cc3408d5d0c6dbf1da62f69513597d4",
+      "questions": 499
+    },
+    "textvqa-9": {
+      "path": "/homeB/wujiaheng/masquant-author-loss-modal-low-full-20261204/attempts/textvqa-9.try001/results",
+      "done_sha256": "178e8dc06d1c7bb17f1d56306da57da9b5e703b79898d723f0530a022afa5145",
+      "questions": 500
+    },
+    "textvqa-long": {
+      "path": "/homeB/wujiaheng/masquant-author-loss-modal-low-full-20261204/attempts/textvqa-long.try001/results",
+      "done_sha256": "c05181419d9156eab8b12a04552fa3ad0f65d4513b16ea559bb339b8fcb4a4c9",
+      "questions": 5
+    }
+  },
+  "registration_sha256": "95494a6d3f3dd120ead9fe5d7c4cf10b82f614d21e52e7de46d2d50db0a9092e"
+}

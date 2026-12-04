@@ -7,3 +7,5 @@ Qwen2.5-VL模型、SplitQ实现、lmms-eval评测器以及TextVQA、OCRBench、D
 结果样本包含评测所需的题号、问题、参考答案、模型输出和逐题分数，其用途为核查实验。原始数据来源与revision见各轮配置。历史脚本和归档保留其来源标签，不把上游贡献声明为本项目原创。
 
 历史对照中也保留RPTQ4LLM和SplitQ的部分实现，原MIT许可分别见records/local-output/dec01-study/RPTQ4LLM/LICENSE和records/local-output/dec01-study/SplitQ/LICENSE。
+
+本次静态代码比较另外保留thu-nics/MBQ的七份固定源码/配置文件，commit a4d460dfb4b1c07b5d1f3ddda6e86d1c90d6e7f1；原MIT许可见MBQ-LICENSE及记录目录的LICENSE。上游贡献保持其归属，静态审查不等于本项目已复现MBQ。

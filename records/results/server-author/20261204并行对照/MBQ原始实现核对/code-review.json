@@ -1,0 +1,54 @@
+{
+  "repository": "https://github.com/thu-nics/MBQ",
+  "commit": "a4d460dfb4b1c07b5d1f3ddda6e86d1c90d6e7f1",
+  "files_checked": 7,
+  "all_git_blob_ids_and_sha256_verified": true,
+  "scope": "Static code review of these seven pinned files only, not a completed MBQ reproduction or a full-paper novelty review.",
+  "findings": [
+    {
+      "file": "qmllm/models/qwen2_vl/qwen2_vl.py",
+      "lines": [
+        118,
+        178
+      ],
+      "finding": "convert_data_item includes both user and assistant reference answer. preprocess_data uses add_generation_prompt=False and labels ignore the user prefix."
+    },
+    {
+      "file": "qmllm/models/qwen2_vl/qwen2_vl.py",
+      "lines": [
+        307,
+        335
+      ],
+      "finding": "vision_mask uses image_token_id; caption_mask uses labels!=-100 rather than the MAS all-nonvision text mask."
+    },
+    {
+      "file": "qmllm/calibration/coco_vl.py",
+      "lines": [
+        75,
+        101
+      ],
+      "finding": "Optional interleave mode uses512 pure-text tokens between image/text pairs; extra text is an existing calibration technique."
+    },
+    {
+      "file": "qmllm/methods/mbq/quantize/auto_scale_wa.py",
+      "lines": [
+        152,
+        190
+      ],
+      "finding": "With both masks and reweight ratio present, MSE uses separate answer and vision means; MAE uses weighted sums divided by their combined mask count. Do not describe all branches as the same loss."
+    },
+    {
+      "file": "qmllm/methods/mbq/quantize/pre_quant.py",
+      "lines": [
+        265,
+        305
+      ],
+      "finding": "Reweight estimates gradient ratios between visual and caption positions; inspected source constructs attention/MLP median ratios."
+    },
+    {
+      "file": "configs/qwen2_vl/MBQ_search/7b_weight_activation.yaml",
+      "finding": "The inspected official configuration is Qwen2-VL-7B,W4A8,128samples,reweight=True,MAE,interleave=False. It is not an already provided Qwen2.5-VL-3B W4A4 result."
+    }
+  ],
+  "implication": "Matched/shuffled answer-prefix candidate remains a controlled diagnostic. Any eventual contribution must distinguish its model, target, compute path, budget, cost, and generalization from existing answer-conditioned or modality-balanced calibration."
+}

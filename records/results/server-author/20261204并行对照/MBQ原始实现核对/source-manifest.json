@@ -1,0 +1,55 @@
+{
+  "repository": "https://github.com/thu-nics/MBQ",
+  "commit": "a4d460dfb4b1c07b5d1f3ddda6e86d1c90d6e7f1",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 7626,
+      "sha256": "dc6aac694d5a1f294bf6b85a62c0c5df346d2727fe0b24df9c5677aeb5457a13",
+      "git_blob_sha": "031ad99b2b8fc2c7a9e53c2464bb758589d132ef",
+      "url": "https://github.com/thu-nics/MBQ/blob/a4d460dfb4b1c07b5d1f3ddda6e86d1c90d6e7f1/README.md"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1056,
+      "sha256": "75486ea0af9309140ca6e2c401d7e67bea8f4892344e5707f6394dc5e83dfc44",
+      "git_blob_sha": "c13f99117e366fd54b4c097b67ca34dfb1fb8ba1",
+      "url": "https://github.com/thu-nics/MBQ/blob/a4d460dfb4b1c07b5d1f3ddda6e86d1c90d6e7f1/LICENSE"
+    },
+    {
+      "path": "qmllm/calibration/coco_vl.py",
+      "bytes": 3168,
+      "sha256": "e80f890f85bf9bc55c0950509758cbb708b123caae4431c760b847c443a6c4d7",
+      "git_blob_sha": "af4a742796ddf2175436960f9fffe8ec52314fbd",
+      "url": "https://github.com/thu-nics/MBQ/blob/a4d460dfb4b1c07b5d1f3ddda6e86d1c90d6e7f1/qmllm/calibration/coco_vl.py"
+    },
+    {
+      "path": "qmllm/models/qwen2_vl/qwen2_vl.py",
+      "bytes": 16772,
+      "sha256": "d5e8459c517d53d4ac74070670afe1a703d61aec7b9935442290aac76cb0fd98",
+      "git_blob_sha": "98ccd116850fc3704183701498c0f9abe55ff824",
+      "url": "https://github.com/thu-nics/MBQ/blob/a4d460dfb4b1c07b5d1f3ddda6e86d1c90d6e7f1/qmllm/models/qwen2_vl/qwen2_vl.py"
+    },
+    {
+      "path": "qmllm/methods/mbq/quantize/pre_quant.py",
+      "bytes": 17995,
+      "sha256": "84b604a8f788795ba7a71241ae3bbfad5b4200cde08a9a937bb70e34909cbb1e",
+      "git_blob_sha": "1c0d620c4bb6c003a97f285143c5382d0c055006",
+      "url": "https://github.com/thu-nics/MBQ/blob/a4d460dfb4b1c07b5d1f3ddda6e86d1c90d6e7f1/qmllm/methods/mbq/quantize/pre_quant.py"
+    },
+    {
+      "path": "qmllm/methods/mbq/quantize/auto_scale_wa.py",
+      "bytes": 24562,
+      "sha256": "6248bfb52924138d598d266050e831615dc58d4f0bfc30a7adb046f3b20c82bc",
+      "git_blob_sha": "bb0f287ad6bc4085b9c4055cdc82d2a570caec1d",
+      "url": "https://github.com/thu-nics/MBQ/blob/a4d460dfb4b1c07b5d1f3ddda6e86d1c90d6e7f1/qmllm/methods/mbq/quantize/auto_scale_wa.py"
+    },
+    {
+      "path": "configs/qwen2_vl/MBQ_search/7b_weight_activation.yaml",
+      "bytes": 799,
+      "sha256": "a8c65bd06c335e7d0be73cc1bde1f23476e9d6c82d82ce0a316406d10494f11a",
+      "git_blob_sha": "fa8e06d6c012ef600211b45ad7710f6793e3f4fc",
+      "url": "https://github.com/thu-nics/MBQ/blob/a4d460dfb4b1c07b5d1f3ddda6e86d1c90d6e7f1/configs/qwen2_vl/MBQ_search/7b_weight_activation.yaml"
+    }
+  ]
+}
