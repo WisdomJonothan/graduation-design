@@ -1,0 +1,21 @@
+{
+  "registration_sha256": "999e4007536c04269e26a3a02d265c0bf1518ce1061b29662a81630bfe23cc31",
+  "phase": "smoke",
+  "attempt": "/homeB/wujiaheng/masquant-train-modal64-20261204/attempts/smoke-20261204T060312500920Z",
+  "log": "/homeB/wujiaheng/masquant-train-modal64-20261204/attempts/smoke-20261204T060312500920Z/train.log",
+  "returncode": 0,
+  "elapsed_process_seconds": 46.90023697819561,
+  "command": [
+    "/homeC/wujiaheng/masquant-repro/.venv-fa312/bin/python",
+    "-u",
+    "/homeB/wujiaheng/masquant-train-modal64-20261204/launch_train_modal64.py",
+    "--stage",
+    "/homeB/wujiaheng/masquant-train-modal64-20261204",
+    "--project",
+    "/homeC/wujiaheng/masquant-repro",
+    "--phase",
+    "smoke",
+    "--worker-attempt",
+    "/homeB/wujiaheng/masquant-train-modal64-20261204/attempts/smoke-20261204T060312500920Z"
+  ]
+}

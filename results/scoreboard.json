@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-12-03",
+  "snapshot_date": "2026-12-04",
   "units": "percent; OCRBench 74.9 = 749/1000",
   "full_3b": [
     {
@@ -146,5 +146,51 @@
     "Author W4A8 paper numbers remain unmatched.",
     "W4A4 rank experiments use A8 smoothing, unlike new A4 grouped calibration.",
     "SplitQ and MAS calibration and correction structures differ."
+  ],
+  "calibration_factorial_20261204": [
+    {
+      "stage": "masquant-train-modal64-20261204",
+      "label": "A4固定模态排序、作者损失",
+      "training_gpu": 1,
+      "verified_training": true,
+      "actual_adamw_steps": 9216,
+      "training_seconds": 889.4106756518595,
+      "checkpoint_sha256": "99e4aa3108825e95600343df9740cb5369d8c443b6cf129ea53701a4baea934f",
+      "qa_score": null,
+      "qa_status": "CMC and frozen128 evaluation pending in this snapshot"
+    },
+    {
+      "stage": "masquant-normalized-contig64-a4-20261204",
+      "label": "A4连续分组、逐模态均值",
+      "training_gpu": 0,
+      "verified_training": true,
+      "actual_adamw_steps": 9216,
+      "training_seconds": 859.0218521379866,
+      "checkpoint_sha256": "dfd97ba628347c7fad702d844ecd8a27e95d4fd1288641a7af22f5fd160dbe12",
+      "qa_score": null,
+      "qa_status": "CMC and frozen128 evaluation pending in this snapshot"
+    },
+    {
+      "stage": "masquant-normalized-modal64-a4-20261204",
+      "label": "A4固定模态排序、逐模态均值",
+      "training_gpu": 3,
+      "verified_training": true,
+      "actual_adamw_steps": 9216,
+      "training_seconds": 902.1076546069235,
+      "checkpoint_sha256": "9d08a580696cbb2b39c52d6333e0e84437f1e8a725dc46adf2c60a4c12308272",
+      "qa_score": null,
+      "qa_status": "CMC and frozen128 evaluation pending in this snapshot"
+    },
+    {
+      "stage": "masquant-normalized-global-a8-20261204",
+      "label": "A8全局量化、逐模态均值",
+      "training_gpu": 2,
+      "verified_training": true,
+      "actual_adamw_steps": 9216,
+      "training_seconds": 850.3037467417307,
+      "checkpoint_sha256": "f121e1e637873316a810bdc146349c7f1c6f7eb9428828222c08590860bb144f",
+      "qa_score": null,
+      "qa_status": "CMC and frozen128 evaluation pending in this snapshot"
+    }
   ]
 }

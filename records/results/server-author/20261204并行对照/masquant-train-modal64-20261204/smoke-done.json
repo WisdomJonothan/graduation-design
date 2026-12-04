@@ -1,0 +1,106 @@
+{
+  "phase": "smoke",
+  "args": [
+    "--model",
+    "/homeC/wujiaheng/masquant-repro/models/Qwen2.5-VL-3B-Instruct",
+    "--mode",
+    "train",
+    "--epochs",
+    "2",
+    "--wbits",
+    "4",
+    "--abits",
+    "4",
+    "--let",
+    "--loss_multi_modal_mae_alpha",
+    "--dataset-type",
+    "text-vision",
+    "--nsamples",
+    "128",
+    "--seed",
+    "2",
+    "--batch_size",
+    "1",
+    "--let_lr",
+    "0.05",
+    "--symmetric",
+    "--group_size",
+    "0",
+    "--act-scales",
+    "/homeC/wujiaheng/masquant-repro/results/w4a8-work/Qwen2.5-VL-3B-Instruct-text-vision-128.pt",
+    "--output_dir",
+    "/homeB/wujiaheng/masquant-train-modal64-20261204/attempts/smoke-20261204T060312500920Z/training"
+  ],
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "visible_device": "1",
+  "allocator_limit_mib": 8192,
+  "torch_cuda": "12.6",
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "packages": {
+    "torch": "2.9.0+cu126",
+    "torchvision": "0.24.0+cu126",
+    "transformers": "4.52.0",
+    "flash-attn": "2.8.3"
+  },
+  "registration_sha256": "999e4007536c04269e26a3a02d265c0bf1518ce1061b29662a81630bfe23cc31",
+  "verified": true,
+  "elapsed_training_seconds": 22.135629599448293,
+  "quantizer_calls": {
+    "audio": 28,
+    "vision": 28,
+    "text": 28
+  },
+  "quantizer_group_rows_including_masked": {
+    "audio": 571844,
+    "vision": 571844,
+    "text": 571844
+  },
+  "actual_adamw_steps": 4,
+  "attempted_steps": 4,
+  "unstable_steps": [],
+  "smoke_gradients": [
+    {
+      "step": 1,
+      "gradient_squared_norm": 1.3189180505523979e-06,
+      "active_tensors": 18,
+      "changed_parameter_elements": 24325
+    },
+    {
+      "step": 2,
+      "gradient_squared_norm": 1.1932138680587068e-06,
+      "active_tensors": 18,
+      "changed_parameter_elements": 23199
+    },
+    {
+      "step": 3,
+      "gradient_squared_norm": 1.3674376238559383e-06,
+      "active_tensors": 18,
+      "changed_parameter_elements": 22483
+    },
+    {
+      "step": 4,
+      "gradient_squared_norm": 5.156413352691569e-07,
+      "active_tensors": 18,
+      "changed_parameter_elements": 21922
+    }
+  ],
+  "peak_torch_allocated_mib": 3704.34521484375,
+  "peak_torch_reserved_mib": 3784.0,
+  "attempt": "/homeB/wujiaheng/masquant-train-modal64-20261204/attempts/smoke-20261204T060312500920Z",
+  "log": "/homeB/wujiaheng/masquant-train-modal64-20261204/attempts/smoke-20261204T060312500920Z/train.log",
+  "returncode": 0,
+  "elapsed_process_seconds": 46.90023697819561,
+  "command": [
+    "/homeC/wujiaheng/masquant-repro/.venv-fa312/bin/python",
+    "-u",
+    "/homeB/wujiaheng/masquant-train-modal64-20261204/launch_train_modal64.py",
+    "--stage",
+    "/homeB/wujiaheng/masquant-train-modal64-20261204",
+    "--project",
+    "/homeC/wujiaheng/masquant-repro",
+    "--phase",
+    "smoke",
+    "--worker-attempt",
+    "/homeB/wujiaheng/masquant-train-modal64-20261204/attempts/smoke-20261204T060312500920Z"
+  ]
+}

@@ -1,0 +1,3914 @@
+{
+  "text": {
+    "elements": 442368,
+    "nonfinite": 0,
+    "zeros": 0,
+    "negatives": 709,
+    "nonzero_abs_le_1e-5": 1,
+    "min_abs": 4.857778549194336e-06,
+    "rows": [
+      {
+        "name": "model.language_model.layers.0.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.38671875
+      },
+      {
+        "name": "model.language_model.layers.0.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.5625
+      },
+      {
+        "name": "model.language_model.layers.0.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 1.125
+      },
+      {
+        "name": "model.language_model.layers.0.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.7578125
+      },
+      {
+        "name": "model.language_model.layers.0.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 25,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.032958984375
+      },
+      {
+        "name": "model.language_model.layers.0.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 14,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.05810546875
+      },
+      {
+        "name": "model.language_model.layers.1.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 18,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.0218505859375
+      },
+      {
+        "name": "model.language_model.layers.1.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 12,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.027099609375
+      },
+      {
+        "name": "model.language_model.layers.1.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 9,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.0218505859375
+      },
+      {
+        "name": "model.language_model.layers.1.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.35546875
+      },
+      {
+        "name": "model.language_model.layers.1.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.328125
+      },
+      {
+        "name": "model.language_model.layers.1.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 1,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.3203125
+      },
+      {
+        "name": "model.language_model.layers.2.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 5,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.021484375
+      },
+      {
+        "name": "model.language_model.layers.2.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 3,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.021484375
+      },
+      {
+        "name": "model.language_model.layers.2.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 3,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.021484375
+      },
+      {
+        "name": "model.language_model.layers.2.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.546875
+      },
+      {
+        "name": "model.language_model.layers.2.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.275390625
+      },
+      {
+        "name": "model.language_model.layers.2.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.275390625
+      },
+      {
+        "name": "model.language_model.layers.3.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.0986328125
+      },
+      {
+        "name": "model.language_model.layers.3.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 7,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.003143310546875
+      },
+      {
+        "name": "model.language_model.layers.3.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 1,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.0986328125
+      },
+      {
+        "name": "model.language_model.layers.3.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.640625
+      },
+      {
+        "name": "model.language_model.layers.3.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.361328125
+      },
+      {
+        "name": "model.language_model.layers.3.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.2451171875
+      },
+      {
+        "name": "model.language_model.layers.4.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 2,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.05029296875
+      },
+      {
+        "name": "model.language_model.layers.4.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 23,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.004608154296875
+      },
+      {
+        "name": "model.language_model.layers.4.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.0947265625
+      },
+      {
+        "name": "model.language_model.layers.4.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.5078125
+      },
+      {
+        "name": "model.language_model.layers.4.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.138671875
+      },
+      {
+        "name": "model.language_model.layers.4.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1474609375
+      },
+      {
+        "name": "model.language_model.layers.5.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 1,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.0947265625
+      },
+      {
+        "name": "model.language_model.layers.5.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 8,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.07666015625
+      },
+      {
+        "name": "model.language_model.layers.5.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 2,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.169921875
+      },
+      {
+        "name": "model.language_model.layers.5.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 18,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.017333984375
+      },
+      {
+        "name": "model.language_model.layers.5.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.057861328125
+      },
+      {
+        "name": "model.language_model.layers.5.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1865234375
+      },
+      {
+        "name": "model.language_model.layers.6.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.06787109375
+      },
+      {
+        "name": "model.language_model.layers.6.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 4,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.2080078125
+      },
+      {
+        "name": "model.language_model.layers.6.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 1,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.00341796875
+      },
+      {
+        "name": "model.language_model.layers.6.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.65625
+      },
+      {
+        "name": "model.language_model.layers.6.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.18359375
+      },
+      {
+        "name": "model.language_model.layers.6.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.18359375
+      },
+      {
+        "name": "model.language_model.layers.7.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.0654296875
+      },
+      {
+        "name": "model.language_model.layers.7.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 2,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.11669921875
+      },
+      {
+        "name": "model.language_model.layers.7.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.0654296875
+      },
+      {
+        "name": "model.language_model.layers.7.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.58984375
+      },
+      {
+        "name": "model.language_model.layers.7.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 1,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.333984375
+      },
+      {
+        "name": "model.language_model.layers.7.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1728515625
+      },
+      {
+        "name": "model.language_model.layers.8.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.07080078125
+      },
+      {
+        "name": "model.language_model.layers.8.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.07080078125
+      },
+      {
+        "name": "model.language_model.layers.8.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.07080078125
+      },
+      {
+        "name": "model.language_model.layers.8.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.482421875
+      },
+      {
+        "name": "model.language_model.layers.8.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 1,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.2734375
+      },
+      {
+        "name": "model.language_model.layers.8.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.236328125
+      },
+      {
+        "name": "model.language_model.layers.9.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1484375
+      },
+      {
+        "name": "model.language_model.layers.9.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 7,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.349609375
+      },
+      {
+        "name": "model.language_model.layers.9.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.2734375
+      },
+      {
+        "name": "model.language_model.layers.9.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.609375
+      },
+      {
+        "name": "model.language_model.layers.9.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.047607421875
+      },
+      {
+        "name": "model.language_model.layers.9.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.12890625
+      },
+      {
+        "name": "model.language_model.layers.10.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.34765625
+      },
+      {
+        "name": "model.language_model.layers.10.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1171875
+      },
+      {
+        "name": "model.language_model.layers.10.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.322265625
+      },
+      {
+        "name": "model.language_model.layers.10.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.361328125
+      },
+      {
+        "name": "model.language_model.layers.10.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.255859375
+      },
+      {
+        "name": "model.language_model.layers.10.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.26953125
+      },
+      {
+        "name": "model.language_model.layers.11.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.259765625
+      },
+      {
+        "name": "model.language_model.layers.11.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.224609375
+      },
+      {
+        "name": "model.language_model.layers.11.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.18359375
+      },
+      {
+        "name": "model.language_model.layers.11.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.35546875
+      },
+      {
+        "name": "model.language_model.layers.11.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.357421875
+      },
+      {
+        "name": "model.language_model.layers.11.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.314453125
+      },
+      {
+        "name": "model.language_model.layers.12.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.11279296875
+      },
+      {
+        "name": "model.language_model.layers.12.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 1,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.2490234375
+      },
+      {
+        "name": "model.language_model.layers.12.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.11279296875
+      },
+      {
+        "name": "model.language_model.layers.12.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.515625
+      },
+      {
+        "name": "model.language_model.layers.12.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.2578125
+      },
+      {
+        "name": "model.language_model.layers.12.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.26171875
+      },
+      {
+        "name": "model.language_model.layers.13.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.2041015625
+      },
+      {
+        "name": "model.language_model.layers.13.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.11474609375
+      },
+      {
+        "name": "model.language_model.layers.13.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1943359375
+      },
+      {
+        "name": "model.language_model.layers.13.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.28515625
+      },
+      {
+        "name": "model.language_model.layers.13.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.359375
+      },
+      {
+        "name": "model.language_model.layers.13.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.2392578125
+      },
+      {
+        "name": "model.language_model.layers.14.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.2734375
+      },
+      {
+        "name": "model.language_model.layers.14.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.400390625
+      },
+      {
+        "name": "model.language_model.layers.14.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.609375
+      },
+      {
+        "name": "model.language_model.layers.14.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.59375
+      },
+      {
+        "name": "model.language_model.layers.14.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.314453125
+      },
+      {
+        "name": "model.language_model.layers.14.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.390625
+      },
+      {
+        "name": "model.language_model.layers.15.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.2041015625
+      },
+      {
+        "name": "model.language_model.layers.15.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1728515625
+      },
+      {
+        "name": "model.language_model.layers.15.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.349609375
+      },
+      {
+        "name": "model.language_model.layers.15.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.3515625
+      },
+      {
+        "name": "model.language_model.layers.15.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.24609375
+      },
+      {
+        "name": "model.language_model.layers.15.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.55078125
+      },
+      {
+        "name": "model.language_model.layers.16.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.21875
+      },
+      {
+        "name": "model.language_model.layers.16.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 1,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1728515625
+      },
+      {
+        "name": "model.language_model.layers.16.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.031494140625
+      },
+      {
+        "name": "model.language_model.layers.16.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.55859375
+      },
+      {
+        "name": "model.language_model.layers.16.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.80859375
+      },
+      {
+        "name": "model.language_model.layers.16.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.5078125
+      },
+      {
+        "name": "model.language_model.layers.17.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.2275390625
+      },
+      {
+        "name": "model.language_model.layers.17.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.197265625
+      },
+      {
+        "name": "model.language_model.layers.17.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.21484375
+      },
+      {
+        "name": "model.language_model.layers.17.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.058349609375
+      },
+      {
+        "name": "model.language_model.layers.17.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 1.0
+      },
+      {
+        "name": "model.language_model.layers.17.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 1.0
+      },
+      {
+        "name": "model.language_model.layers.18.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.328125
+      },
+      {
+        "name": "model.language_model.layers.18.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.25390625
+      },
+      {
+        "name": "model.language_model.layers.18.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.2041015625
+      },
+      {
+        "name": "model.language_model.layers.18.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.4921875
+      },
+      {
+        "name": "model.language_model.layers.18.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.4765625
+      },
+      {
+        "name": "model.language_model.layers.18.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.6015625
+      },
+      {
+        "name": "model.language_model.layers.19.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.12451171875
+      },
+      {
+        "name": "model.language_model.layers.19.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.35546875
+      },
+      {
+        "name": "model.language_model.layers.19.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 1,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.35546875
+      },
+      {
+        "name": "model.language_model.layers.19.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.169921875
+      },
+      {
+        "name": "model.language_model.layers.19.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.33203125
+      },
+      {
+        "name": "model.language_model.layers.19.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 1.1328125
+      },
+      {
+        "name": "model.language_model.layers.20.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.189453125
+      },
+      {
+        "name": "model.language_model.layers.20.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.240234375
+      },
+      {
+        "name": "model.language_model.layers.20.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.189453125
+      },
+      {
+        "name": "model.language_model.layers.20.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1943359375
+      },
+      {
+        "name": "model.language_model.layers.20.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.26953125
+      },
+      {
+        "name": "model.language_model.layers.20.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.40625
+      },
+      {
+        "name": "model.language_model.layers.21.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1279296875
+      },
+      {
+        "name": "model.language_model.layers.21.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1796875
+      },
+      {
+        "name": "model.language_model.layers.21.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 1,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.2373046875
+      },
+      {
+        "name": "model.language_model.layers.21.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.6328125
+      },
+      {
+        "name": "model.language_model.layers.21.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.19140625
+      },
+      {
+        "name": "model.language_model.layers.21.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.431640625
+      },
+      {
+        "name": "model.language_model.layers.22.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.3046875
+      },
+      {
+        "name": "model.language_model.layers.22.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 1,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.3046875
+      },
+      {
+        "name": "model.language_model.layers.22.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.212890625
+      },
+      {
+        "name": "model.language_model.layers.22.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.296875
+      },
+      {
+        "name": "model.language_model.layers.22.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 1.0234375
+      },
+      {
+        "name": "model.language_model.layers.22.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 1,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.54296875
+      },
+      {
+        "name": "model.language_model.layers.23.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.369140625
+      },
+      {
+        "name": "model.language_model.layers.23.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 3,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.205078125
+      },
+      {
+        "name": "model.language_model.layers.23.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.337890625
+      },
+      {
+        "name": "model.language_model.layers.23.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.3125
+      },
+      {
+        "name": "model.language_model.layers.23.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.9921875
+      },
+      {
+        "name": "model.language_model.layers.23.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.93359375
+      },
+      {
+        "name": "model.language_model.layers.24.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1826171875
+      },
+      {
+        "name": "model.language_model.layers.24.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1123046875
+      },
+      {
+        "name": "model.language_model.layers.24.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1826171875
+      },
+      {
+        "name": "model.language_model.layers.24.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.51171875
+      },
+      {
+        "name": "model.language_model.layers.24.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 1.0
+      },
+      {
+        "name": "model.language_model.layers.24.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.345703125
+      },
+      {
+        "name": "model.language_model.layers.25.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1650390625
+      },
+      {
+        "name": "model.language_model.layers.25.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1962890625
+      },
+      {
+        "name": "model.language_model.layers.25.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.072265625
+      },
+      {
+        "name": "model.language_model.layers.25.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 11,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1494140625
+      },
+      {
+        "name": "model.language_model.layers.25.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 1,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.21875
+      },
+      {
+        "name": "model.language_model.layers.25.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.2001953125
+      },
+      {
+        "name": "model.language_model.layers.26.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.232421875
+      },
+      {
+        "name": "model.language_model.layers.26.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 2,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.248046875
+      },
+      {
+        "name": "model.language_model.layers.26.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 2,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.11376953125
+      },
+      {
+        "name": "model.language_model.layers.26.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.5
+      },
+      {
+        "name": "model.language_model.layers.26.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.4765625
+      },
+      {
+        "name": "model.language_model.layers.26.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.298828125
+      },
+      {
+        "name": "model.language_model.layers.27.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.287109375
+      },
+      {
+        "name": "model.language_model.layers.27.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 1,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.236328125
+      },
+      {
+        "name": "model.language_model.layers.27.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 2,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.0439453125
+      },
+      {
+        "name": "model.language_model.layers.27.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.453125
+      },
+      {
+        "name": "model.language_model.layers.27.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 1,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1982421875
+      },
+      {
+        "name": "model.language_model.layers.27.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.25390625
+      },
+      {
+        "name": "model.language_model.layers.28.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 1,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.28515625
+      },
+      {
+        "name": "model.language_model.layers.28.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 6,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.26171875
+      },
+      {
+        "name": "model.language_model.layers.28.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.390625
+      },
+      {
+        "name": "model.language_model.layers.28.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.35546875
+      },
+      {
+        "name": "model.language_model.layers.28.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.314453125
+      },
+      {
+        "name": "model.language_model.layers.28.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.259765625
+      },
+      {
+        "name": "model.language_model.layers.29.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.08251953125
+      },
+      {
+        "name": "model.language_model.layers.29.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.08251953125
+      },
+      {
+        "name": "model.language_model.layers.29.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 2,
+        "nonzero_abs_le_1e-5": 1,
+        "min_abs": 4.857778549194336e-06
+      },
+      {
+        "name": "model.language_model.layers.29.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.51953125
+      },
+      {
+        "name": "model.language_model.layers.29.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.25390625
+      },
+      {
+        "name": "model.language_model.layers.29.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 1,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.248046875
+      },
+      {
+        "name": "model.language_model.layers.30.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.373046875
+      },
+      {
+        "name": "model.language_model.layers.30.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 1,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.26953125
+      },
+      {
+        "name": "model.language_model.layers.30.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 8,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.06494140625
+      },
+      {
+        "name": "model.language_model.layers.30.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.5078125
+      },
+      {
+        "name": "model.language_model.layers.30.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.267578125
+      },
+      {
+        "name": "model.language_model.layers.30.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.408203125
+      },
+      {
+        "name": "model.language_model.layers.31.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 2,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.2119140625
+      },
+      {
+        "name": "model.language_model.layers.31.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 19,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.056640625
+      },
+      {
+        "name": "model.language_model.layers.31.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 13,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.03662109375
+      },
+      {
+        "name": "model.language_model.layers.31.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.44140625
+      },
+      {
+        "name": "model.language_model.layers.31.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.189453125
+      },
+      {
+        "name": "model.language_model.layers.31.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.29296875
+      },
+      {
+        "name": "model.language_model.layers.32.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 2,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1201171875
+      },
+      {
+        "name": "model.language_model.layers.32.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 47,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.0211181640625
+      },
+      {
+        "name": "model.language_model.layers.32.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 172,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.0002574920654296875
+      },
+      {
+        "name": "model.language_model.layers.32.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 1.0234375
+      },
+      {
+        "name": "model.language_model.layers.32.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.0245361328125
+      },
+      {
+        "name": "model.language_model.layers.32.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.0245361328125
+      },
+      {
+        "name": "model.language_model.layers.33.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 13,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.01220703125
+      },
+      {
+        "name": "model.language_model.layers.33.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 55,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.0040283203125
+      },
+      {
+        "name": "model.language_model.layers.33.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 154,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.000732421875
+      },
+      {
+        "name": "model.language_model.layers.33.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 1.0546875
+      },
+      {
+        "name": "model.language_model.layers.33.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1142578125
+      },
+      {
+        "name": "model.language_model.layers.33.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1142578125
+      },
+      {
+        "name": "model.language_model.layers.34.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 1,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.255859375
+      },
+      {
+        "name": "model.language_model.layers.34.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 6,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.07373046875
+      },
+      {
+        "name": "model.language_model.layers.34.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.671875
+      },
+      {
+        "name": "model.language_model.layers.34.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.376953125
+      },
+      {
+        "name": "model.language_model.layers.34.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.154296875
+      },
+      {
+        "name": "model.language_model.layers.34.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.154296875
+      },
+      {
+        "name": "model.language_model.layers.35.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 3,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.00225830078125
+      },
+      {
+        "name": "model.language_model.layers.35.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 6,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1650390625
+      },
+      {
+        "name": "model.language_model.layers.35.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.451171875
+      },
+      {
+        "name": "model.language_model.layers.35.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.54296875
+      },
+      {
+        "name": "model.language_model.layers.35.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.68359375
+      },
+      {
+        "name": "model.language_model.layers.35.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.7421875
+      }
+    ]
+  },
+  "vision": {
+    "elements": 442368,
+    "nonfinite": 0,
+    "zeros": 0,
+    "negatives": 223,
+    "nonzero_abs_le_1e-5": 0,
+    "min_abs": 0.002227783203125,
+    "rows": [
+      {
+        "name": "model.language_model.layers.0.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.71875
+      },
+      {
+        "name": "model.language_model.layers.0.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1083984375
+      },
+      {
+        "name": "model.language_model.layers.0.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.71875
+      },
+      {
+        "name": "model.language_model.layers.0.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.69140625
+      },
+      {
+        "name": "model.language_model.layers.0.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 10,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.0162353515625
+      },
+      {
+        "name": "model.language_model.layers.0.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 15,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.002227783203125
+      },
+      {
+        "name": "model.language_model.layers.1.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 14,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.027099609375
+      },
+      {
+        "name": "model.language_model.layers.1.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 22,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.027099609375
+      },
+      {
+        "name": "model.language_model.layers.1.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 12,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.027099609375
+      },
+      {
+        "name": "model.language_model.layers.1.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.234375
+      },
+      {
+        "name": "model.language_model.layers.1.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 1,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.390625
+      },
+      {
+        "name": "model.language_model.layers.1.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.2080078125
+      },
+      {
+        "name": "model.language_model.layers.2.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.017578125
+      },
+      {
+        "name": "model.language_model.layers.2.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 3,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.017578125
+      },
+      {
+        "name": "model.language_model.layers.2.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 1,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.017578125
+      },
+      {
+        "name": "model.language_model.layers.2.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.451171875
+      },
+      {
+        "name": "model.language_model.layers.2.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.28515625
+      },
+      {
+        "name": "model.language_model.layers.2.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.28515625
+      },
+      {
+        "name": "model.language_model.layers.3.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.10693359375
+      },
+      {
+        "name": "model.language_model.layers.3.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 18,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.10693359375
+      },
+      {
+        "name": "model.language_model.layers.3.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.10693359375
+      },
+      {
+        "name": "model.language_model.layers.3.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.62109375
+      },
+      {
+        "name": "model.language_model.layers.3.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.146484375
+      },
+      {
+        "name": "model.language_model.layers.3.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1845703125
+      },
+      {
+        "name": "model.language_model.layers.4.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1044921875
+      },
+      {
+        "name": "model.language_model.layers.4.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 7,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1044921875
+      },
+      {
+        "name": "model.language_model.layers.4.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1044921875
+      },
+      {
+        "name": "model.language_model.layers.4.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.35546875
+      },
+      {
+        "name": "model.language_model.layers.4.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1259765625
+      },
+      {
+        "name": "model.language_model.layers.4.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1259765625
+      },
+      {
+        "name": "model.language_model.layers.5.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.06640625
+      },
+      {
+        "name": "model.language_model.layers.5.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 14,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.0032806396484375
+      },
+      {
+        "name": "model.language_model.layers.5.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 1,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1455078125
+      },
+      {
+        "name": "model.language_model.layers.5.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 4,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.0703125
+      },
+      {
+        "name": "model.language_model.layers.5.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1357421875
+      },
+      {
+        "name": "model.language_model.layers.5.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1357421875
+      },
+      {
+        "name": "model.language_model.layers.6.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.061279296875
+      },
+      {
+        "name": "model.language_model.layers.6.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.061279296875
+      },
+      {
+        "name": "model.language_model.layers.6.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 1,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.061279296875
+      },
+      {
+        "name": "model.language_model.layers.6.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.37109375
+      },
+      {
+        "name": "model.language_model.layers.6.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1787109375
+      },
+      {
+        "name": "model.language_model.layers.6.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1787109375
+      },
+      {
+        "name": "model.language_model.layers.7.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.060546875
+      },
+      {
+        "name": "model.language_model.layers.7.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.060546875
+      },
+      {
+        "name": "model.language_model.layers.7.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.060546875
+      },
+      {
+        "name": "model.language_model.layers.7.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.251953125
+      },
+      {
+        "name": "model.language_model.layers.7.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.11474609375
+      },
+      {
+        "name": "model.language_model.layers.7.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.11474609375
+      },
+      {
+        "name": "model.language_model.layers.8.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.08349609375
+      },
+      {
+        "name": "model.language_model.layers.8.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.08349609375
+      },
+      {
+        "name": "model.language_model.layers.8.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.08349609375
+      },
+      {
+        "name": "model.language_model.layers.8.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.5625
+      },
+      {
+        "name": "model.language_model.layers.8.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.291015625
+      },
+      {
+        "name": "model.language_model.layers.8.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.291015625
+      },
+      {
+        "name": "model.language_model.layers.9.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1474609375
+      },
+      {
+        "name": "model.language_model.layers.9.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1474609375
+      },
+      {
+        "name": "model.language_model.layers.9.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1474609375
+      },
+      {
+        "name": "model.language_model.layers.9.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.46484375
+      },
+      {
+        "name": "model.language_model.layers.9.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.049072265625
+      },
+      {
+        "name": "model.language_model.layers.9.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.049072265625
+      },
+      {
+        "name": "model.language_model.layers.10.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.37109375
+      },
+      {
+        "name": "model.language_model.layers.10.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.37109375
+      },
+      {
+        "name": "model.language_model.layers.10.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.37109375
+      },
+      {
+        "name": "model.language_model.layers.10.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.56640625
+      },
+      {
+        "name": "model.language_model.layers.10.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.2060546875
+      },
+      {
+        "name": "model.language_model.layers.10.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.2060546875
+      },
+      {
+        "name": "model.language_model.layers.11.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.279296875
+      },
+      {
+        "name": "model.language_model.layers.11.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.279296875
+      },
+      {
+        "name": "model.language_model.layers.11.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.279296875
+      },
+      {
+        "name": "model.language_model.layers.11.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.3828125
+      },
+      {
+        "name": "model.language_model.layers.11.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.2021484375
+      },
+      {
+        "name": "model.language_model.layers.11.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.2021484375
+      },
+      {
+        "name": "model.language_model.layers.12.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.052734375
+      },
+      {
+        "name": "model.language_model.layers.12.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.052734375
+      },
+      {
+        "name": "model.language_model.layers.12.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.052734375
+      },
+      {
+        "name": "model.language_model.layers.12.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.57421875
+      },
+      {
+        "name": "model.language_model.layers.12.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.12353515625
+      },
+      {
+        "name": "model.language_model.layers.12.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.12353515625
+      },
+      {
+        "name": "model.language_model.layers.13.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1513671875
+      },
+      {
+        "name": "model.language_model.layers.13.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1513671875
+      },
+      {
+        "name": "model.language_model.layers.13.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1513671875
+      },
+      {
+        "name": "model.language_model.layers.13.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.3125
+      },
+      {
+        "name": "model.language_model.layers.13.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.16796875
+      },
+      {
+        "name": "model.language_model.layers.13.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1796875
+      },
+      {
+        "name": "model.language_model.layers.14.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.267578125
+      },
+      {
+        "name": "model.language_model.layers.14.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.267578125
+      },
+      {
+        "name": "model.language_model.layers.14.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.267578125
+      },
+      {
+        "name": "model.language_model.layers.14.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.326171875
+      },
+      {
+        "name": "model.language_model.layers.14.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.392578125
+      },
+      {
+        "name": "model.language_model.layers.14.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.5
+      },
+      {
+        "name": "model.language_model.layers.15.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.0849609375
+      },
+      {
+        "name": "model.language_model.layers.15.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.0849609375
+      },
+      {
+        "name": "model.language_model.layers.15.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.0849609375
+      },
+      {
+        "name": "model.language_model.layers.15.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.37890625
+      },
+      {
+        "name": "model.language_model.layers.15.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.31640625
+      },
+      {
+        "name": "model.language_model.layers.15.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.408203125
+      },
+      {
+        "name": "model.language_model.layers.16.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.234375
+      },
+      {
+        "name": "model.language_model.layers.16.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.234375
+      },
+      {
+        "name": "model.language_model.layers.16.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.234375
+      },
+      {
+        "name": "model.language_model.layers.16.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.7421875
+      },
+      {
+        "name": "model.language_model.layers.16.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.09228515625
+      },
+      {
+        "name": "model.language_model.layers.16.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.09228515625
+      },
+      {
+        "name": "model.language_model.layers.17.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.103515625
+      },
+      {
+        "name": "model.language_model.layers.17.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.103515625
+      },
+      {
+        "name": "model.language_model.layers.17.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.103515625
+      },
+      {
+        "name": "model.language_model.layers.17.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 1.0078125
+      },
+      {
+        "name": "model.language_model.layers.17.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.201171875
+      },
+      {
+        "name": "model.language_model.layers.17.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.201171875
+      },
+      {
+        "name": "model.language_model.layers.18.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.24609375
+      },
+      {
+        "name": "model.language_model.layers.18.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.24609375
+      },
+      {
+        "name": "model.language_model.layers.18.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.24609375
+      },
+      {
+        "name": "model.language_model.layers.18.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.80859375
+      },
+      {
+        "name": "model.language_model.layers.18.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.15625
+      },
+      {
+        "name": "model.language_model.layers.18.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.396484375
+      },
+      {
+        "name": "model.language_model.layers.19.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.0546875
+      },
+      {
+        "name": "model.language_model.layers.19.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.0546875
+      },
+      {
+        "name": "model.language_model.layers.19.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.0546875
+      },
+      {
+        "name": "model.language_model.layers.19.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 1.609375
+      },
+      {
+        "name": "model.language_model.layers.19.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1513671875
+      },
+      {
+        "name": "model.language_model.layers.19.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1513671875
+      },
+      {
+        "name": "model.language_model.layers.20.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.0830078125
+      },
+      {
+        "name": "model.language_model.layers.20.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.0830078125
+      },
+      {
+        "name": "model.language_model.layers.20.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.0830078125
+      },
+      {
+        "name": "model.language_model.layers.20.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.396484375
+      },
+      {
+        "name": "model.language_model.layers.20.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.291015625
+      },
+      {
+        "name": "model.language_model.layers.20.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.375
+      },
+      {
+        "name": "model.language_model.layers.21.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.275390625
+      },
+      {
+        "name": "model.language_model.layers.21.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.275390625
+      },
+      {
+        "name": "model.language_model.layers.21.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.275390625
+      },
+      {
+        "name": "model.language_model.layers.21.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 1.8125
+      },
+      {
+        "name": "model.language_model.layers.21.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.078125
+      },
+      {
+        "name": "model.language_model.layers.21.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.078125
+      },
+      {
+        "name": "model.language_model.layers.22.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1357421875
+      },
+      {
+        "name": "model.language_model.layers.22.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1357421875
+      },
+      {
+        "name": "model.language_model.layers.22.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1357421875
+      },
+      {
+        "name": "model.language_model.layers.22.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 2.109375
+      },
+      {
+        "name": "model.language_model.layers.22.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.12060546875
+      },
+      {
+        "name": "model.language_model.layers.22.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.12060546875
+      },
+      {
+        "name": "model.language_model.layers.23.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.263671875
+      },
+      {
+        "name": "model.language_model.layers.23.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.263671875
+      },
+      {
+        "name": "model.language_model.layers.23.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.263671875
+      },
+      {
+        "name": "model.language_model.layers.23.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.384765625
+      },
+      {
+        "name": "model.language_model.layers.23.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1884765625
+      },
+      {
+        "name": "model.language_model.layers.23.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1953125
+      },
+      {
+        "name": "model.language_model.layers.24.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.07958984375
+      },
+      {
+        "name": "model.language_model.layers.24.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.07958984375
+      },
+      {
+        "name": "model.language_model.layers.24.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.07958984375
+      },
+      {
+        "name": "model.language_model.layers.24.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.322265625
+      },
+      {
+        "name": "model.language_model.layers.24.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.44921875
+      },
+      {
+        "name": "model.language_model.layers.24.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.482421875
+      },
+      {
+        "name": "model.language_model.layers.25.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.08740234375
+      },
+      {
+        "name": "model.language_model.layers.25.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.08740234375
+      },
+      {
+        "name": "model.language_model.layers.25.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.08740234375
+      },
+      {
+        "name": "model.language_model.layers.25.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 11,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.00860595703125
+      },
+      {
+        "name": "model.language_model.layers.25.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.38671875
+      },
+      {
+        "name": "model.language_model.layers.25.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.404296875
+      },
+      {
+        "name": "model.language_model.layers.26.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.314453125
+      },
+      {
+        "name": "model.language_model.layers.26.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.314453125
+      },
+      {
+        "name": "model.language_model.layers.26.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1259765625
+      },
+      {
+        "name": "model.language_model.layers.26.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.83984375
+      },
+      {
+        "name": "model.language_model.layers.26.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.232421875
+      },
+      {
+        "name": "model.language_model.layers.26.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.232421875
+      },
+      {
+        "name": "model.language_model.layers.27.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1650390625
+      },
+      {
+        "name": "model.language_model.layers.27.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1650390625
+      },
+      {
+        "name": "model.language_model.layers.27.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1630859375
+      },
+      {
+        "name": "model.language_model.layers.27.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.4765625
+      },
+      {
+        "name": "model.language_model.layers.27.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.07861328125
+      },
+      {
+        "name": "model.language_model.layers.27.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.07861328125
+      },
+      {
+        "name": "model.language_model.layers.28.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.328125
+      },
+      {
+        "name": "model.language_model.layers.28.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.328125
+      },
+      {
+        "name": "model.language_model.layers.28.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.328125
+      },
+      {
+        "name": "model.language_model.layers.28.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 1.0078125
+      },
+      {
+        "name": "model.language_model.layers.28.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.08642578125
+      },
+      {
+        "name": "model.language_model.layers.28.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.08642578125
+      },
+      {
+        "name": "model.language_model.layers.29.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.049072265625
+      },
+      {
+        "name": "model.language_model.layers.29.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.049072265625
+      },
+      {
+        "name": "model.language_model.layers.29.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.049072265625
+      },
+      {
+        "name": "model.language_model.layers.29.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.482421875
+      },
+      {
+        "name": "model.language_model.layers.29.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1103515625
+      },
+      {
+        "name": "model.language_model.layers.29.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1103515625
+      },
+      {
+        "name": "model.language_model.layers.30.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.38671875
+      },
+      {
+        "name": "model.language_model.layers.30.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.384765625
+      },
+      {
+        "name": "model.language_model.layers.30.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.2734375
+      },
+      {
+        "name": "model.language_model.layers.30.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.7734375
+      },
+      {
+        "name": "model.language_model.layers.30.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.251953125
+      },
+      {
+        "name": "model.language_model.layers.30.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.251953125
+      },
+      {
+        "name": "model.language_model.layers.31.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.5390625
+      },
+      {
+        "name": "model.language_model.layers.31.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.5703125
+      },
+      {
+        "name": "model.language_model.layers.31.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1650390625
+      },
+      {
+        "name": "model.language_model.layers.31.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.87890625
+      },
+      {
+        "name": "model.language_model.layers.31.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1953125
+      },
+      {
+        "name": "model.language_model.layers.31.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1953125
+      },
+      {
+        "name": "model.language_model.layers.32.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 1,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.6015625
+      },
+      {
+        "name": "model.language_model.layers.32.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 1,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.390625
+      },
+      {
+        "name": "model.language_model.layers.32.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 37,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.036865234375
+      },
+      {
+        "name": "model.language_model.layers.32.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.8515625
+      },
+      {
+        "name": "model.language_model.layers.32.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.025390625
+      },
+      {
+        "name": "model.language_model.layers.32.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.025390625
+      },
+      {
+        "name": "model.language_model.layers.33.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1904296875
+      },
+      {
+        "name": "model.language_model.layers.33.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 1,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.1474609375
+      },
+      {
+        "name": "model.language_model.layers.33.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 48,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.02197265625
+      },
+      {
+        "name": "model.language_model.layers.33.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 2.125
+      },
+      {
+        "name": "model.language_model.layers.33.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.11376953125
+      },
+      {
+        "name": "model.language_model.layers.33.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.11376953125
+      },
+      {
+        "name": "model.language_model.layers.34.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 1.1328125
+      },
+      {
+        "name": "model.language_model.layers.34.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.85546875
+      },
+      {
+        "name": "model.language_model.layers.34.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 1.109375
+      },
+      {
+        "name": "model.language_model.layers.34.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.494140625
+      },
+      {
+        "name": "model.language_model.layers.34.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.16015625
+      },
+      {
+        "name": "model.language_model.layers.34.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.16015625
+      },
+      {
+        "name": "model.language_model.layers.35.self_attn.q_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.4609375
+      },
+      {
+        "name": "model.language_model.layers.35.self_attn.k_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 1,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.66015625
+      },
+      {
+        "name": "model.language_model.layers.35.self_attn.v_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.29296875
+      },
+      {
+        "name": "model.language_model.layers.35.self_attn.o_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 1.1015625
+      },
+      {
+        "name": "model.language_model.layers.35.mlp.gate_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.283203125
+      },
+      {
+        "name": "model.language_model.layers.35.mlp.up_proj",
+        "elements": 2048,
+        "nonfinite": 0,
+        "zeros": 0,
+        "negatives": 0,
+        "nonzero_abs_le_1e-5": 0,
+        "min_abs": 0.859375
+      }
+    ]
+  },
+  "down_projections": {
+    "count": 36,
+    "definition": "Author trans_scales supplies BF16 ones"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "objective": "equal average of separate text/vision means",
+  "checks": [
+    {
+      "sample": 0,
+      "native_loss": 0.1357421875,
+      "independent_fp32_modal_mean": 0.13557939231395721,
+      "relative_error": 0.001200736965984106
+    },
+    {
+      "sample": 1,
+      "native_loss": 0.1328125,
+      "independent_fp32_modal_mean": 0.13364000618457794,
+      "relative_error": 0.006192054599523544
+    },
+    {
+      "sample": 2,
+      "native_loss": 0.1259765625,
+      "independent_fp32_modal_mean": 0.12596511840820312,
+      "relative_error": 9.08512738533318e-05
+    },
+    {
+      "sample": 3,
+      "native_loss": 0.1259765625,
+      "independent_fp32_modal_mean": 0.1256922483444214,
+      "relative_error": 0.0022619864903390408
+    }
+  ]
+}

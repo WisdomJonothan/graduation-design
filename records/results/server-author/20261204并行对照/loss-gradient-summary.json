@@ -1,0 +1,44 @@
+{
+  "scope": "Original W4A8 block0, first8 fixed calibration examples; no model optimizer steps",
+  "verified": true,
+  "model_parameters_unchanged": true,
+  "samples": 8,
+  "source_probe_sha256": "1e4fe33731a46d51a4a622c2487e230cfbd7888993342d2c338fa2b0ccc3d031",
+  "comparisons": {
+    "L0__L1": {
+      "gradient_cosine_median": 0.99337038397789,
+      "bf16_adam_update_cosine_median": 0.9806234240531921
+    },
+    "L1__L2": {
+      "gradient_cosine_median": 0.9334578514099121,
+      "bf16_adam_update_cosine_median": 0.9027123153209686
+    },
+    "L0__L2": {
+      "gradient_cosine_median": 0.9699338376522064,
+      "bf16_adam_update_cosine_median": 0.9255127608776093
+    }
+  },
+  "direct_native_vs_recombined_sample0": {
+    "cosine": 0.9999335408210754,
+    "relative_difference_to_first": 0.011847871355712414,
+    "direct_stats": {
+      "norm": 0.001382227404974401,
+      "zero_fraction": 0.50555419921875,
+      "unused_parameters": [
+        "self_attn.k_proj.all_in_one_smooth_scale",
+        "self_attn.v_proj.all_in_one_smooth_scale",
+        "self_attn.q_proj.all_in_one_smooth_scale",
+        "self_attn.o_proj.all_in_one_smooth_scale",
+        "mlp.gate_proj.all_in_one_smooth_scale",
+        "mlp.up_proj.all_in_one_smooth_scale"
+      ],
+      "group_norms": {
+        "text": 0.0013165086274966598,
+        "vision": 0.00042114051757380366,
+        "audio": 0.0,
+        "all_in_one": 0.0
+      }
+    }
+  },
+  "interpretation": "Separate modality means alter update direction, not only a common scalar multiplier. This gradient diagnostic does not establish a QA gain."
+}

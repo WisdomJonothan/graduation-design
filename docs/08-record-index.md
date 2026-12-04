@@ -96,3 +96,14 @@
 ## 历史归档
 
 [展开后的历史归档](../records/archive-members)保留压缩包内相对路径。[归档成员清单](../manifests/archive-members.json)可核对每份原压缩包的SHA和成员是否发布。原始压缩包未重复放入Git。
+
+## 12月4日并行对照
+
+| 实验目录 | 文件数 | 发布文件大小 |
+|---|---:|---:|
+| [masquant-factorial-20261204](../records/results/server-author/20261204并行对照/masquant-factorial-20261204) | 3 | 0.10 MiB |
+| [masquant-loss-gradient-20261203](../records/results/server-author/20261204并行对照/masquant-loss-gradient-20261203) | 8 | 0.11 MiB |
+| [masquant-normalized-contig64-a4-20261204](../records/results/server-author/20261204并行对照/masquant-normalized-contig64-a4-20261204) | 28 | 0.31 MiB |
+| [masquant-normalized-global-a8-20261204](../records/results/server-author/20261204并行对照/masquant-normalized-global-a8-20261204) | 28 | 0.31 MiB |
+| [masquant-normalized-modal64-a4-20261204](../records/results/server-author/20261204并行对照/masquant-normalized-modal64-a4-20261204) | 30 | 0.31 MiB |
+| [masquant-train-modal64-20261204](../records/results/server-author/20261204并行对照/masquant-train-modal64-20261204) | 29 | 0.31 MiB |

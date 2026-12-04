@@ -1,0 +1,113 @@
+[2026-12-04 14:07:47 root] (main.py 632): INFO Namespace(model='/homeC/wujiaheng/masquant-repro/models/Qwen2.5-VL-3B-Instruct', mode='train', cache_dir='./cache', output_dir='/homeB/wujiaheng/masquant-normalized-global-a8-20261204/attempts/full-20261204T060742191279Z/training/Qwen2.5-VL-3B-Instruct-2epochs-w4a8--1204-140747.849396-split_scales', output_dir_postfix='', save_dir=None, resume=None, calib_dataset='omnibench', nsamples=128, batch_size=1, seed=2, tasks='', tasks_multimodal='', eval_ppl=False, auto_scale=False, auto_alpha=False, auto_epochs=False, loss_multi_modal=False, loss_multi_modal_mae=False, loss_multi_modal_mae_alpha=True, ppl_result='ppl_result.csv', eval_sqnr=False, sqnr_result='sqnr_result.csv', num_fewshot=0, wbits=4, abits=8, group_size=0, alpha=0.5, let_lr=0.05, lwc_lr=0.01, wd=0, epochs=2, let=True, lwc=False, aug_loss=False, symmetric=True, disable_zero_point=False, a_dynamic_method='per_token', w_dynamic_method='per_channel', limit=-1, limit_multimodal=1.0, multigpu=False, deactive_amp=True, attn_implementation='eager', net='Qwen2.5-VL-3B-Instruct', act_scales='/homeC/wujiaheng/masquant-repro/results/w4a8-work/Qwen2.5-VL-3B-Instruct-text-vision-128.pt', act_shifts=None, input_file='', output_file='', grad_info_path='', eval_omni_task=False, dataset_type='text-vision')
+[2026-12-04 14:07:47 root] (main.py 633): INFO inference_mode:  split_scales
+[2026-12-04 14:07:48 root] (main.py 696): INFO === start quantization ===
+[2026-12-04 14:07:48 root] (masquant.py 121): INFO Starting ...
+[2026-12-04 14:08:05 root] (masquant.py 357): INFO === Start quantize layer 0 ===
+[2026-12-04 14:08:16 root] (masquant.py 635): INFO layer 0 iter 0 loss:0.0869140625 norm:0.00118255615234375 max memory_allocated 3758.64892578125 
+[2026-12-04 14:08:25 root] (masquant.py 635): INFO layer 0 iter 1 loss:0.083984375 norm:0.00433349609375 max memory_allocated 3758.64892578125 
+[2026-12-04 14:08:28 root] (masquant.py 357): INFO === Start quantize layer 1 ===
+[2026-12-04 14:08:39 root] (masquant.py 635): INFO layer 1 iter 0 loss:0.09716796875 norm:0.01348876953125 max memory_allocated 3758.662109375 
+[2026-12-04 14:08:48 root] (masquant.py 635): INFO layer 1 iter 1 loss:0.0966796875 norm:0.037109375 max memory_allocated 3758.662109375 
+[2026-12-04 14:08:51 root] (masquant.py 357): INFO === Start quantize layer 2 ===
+[2026-12-04 14:09:02 root] (masquant.py 635): INFO layer 2 iter 0 loss:0.14453125 norm:0.0015869140625 max memory_allocated 3758.67529296875 
+[2026-12-04 14:09:11 root] (masquant.py 635): INFO layer 2 iter 1 loss:0.14453125 norm:0.0133056640625 max memory_allocated 3758.67529296875 
+[2026-12-04 14:09:14 root] (masquant.py 357): INFO === Start quantize layer 3 ===
+[2026-12-04 14:09:25 root] (masquant.py 635): INFO layer 3 iter 0 loss:0.166015625 norm:0.1904296875 max memory_allocated 3758.6884765625 
+[2026-12-04 14:09:34 root] (masquant.py 635): INFO layer 3 iter 1 loss:0.162109375 norm:0.10009765625 max memory_allocated 3758.6884765625 
+[2026-12-04 14:09:37 root] (masquant.py 357): INFO === Start quantize layer 4 ===
+[2026-12-04 14:09:48 root] (masquant.py 635): INFO layer 4 iter 0 loss:0.18359375 norm:0.1357421875 max memory_allocated 3758.70166015625 
+[2026-12-04 14:09:57 root] (masquant.py 635): INFO layer 4 iter 1 loss:0.177734375 norm:0.017333984375 max memory_allocated 3758.70166015625 
+[2026-12-04 14:10:00 root] (masquant.py 357): INFO === Start quantize layer 5 ===
+[2026-12-04 14:10:10 root] (masquant.py 635): INFO layer 5 iter 0 loss:0.201171875 norm:0.359375 max memory_allocated 3758.71484375 
+[2026-12-04 14:10:20 root] (masquant.py 635): INFO layer 5 iter 1 loss:0.193359375 norm:0.03076171875 max memory_allocated 3758.71484375 
+[2026-12-04 14:10:23 root] (masquant.py 357): INFO === Start quantize layer 6 ===
+[2026-12-04 14:10:33 root] (masquant.py 635): INFO layer 6 iter 0 loss:0.21484375 norm:0.006683349609375 max memory_allocated 3758.72802734375 
+[2026-12-04 14:10:43 root] (masquant.py 635): INFO layer 6 iter 1 loss:0.2099609375 norm:0.02685546875 max memory_allocated 3758.72802734375 
+[2026-12-04 14:10:46 root] (masquant.py 357): INFO === Start quantize layer 7 ===
+[2026-12-04 14:10:56 root] (masquant.py 635): INFO layer 7 iter 0 loss:0.2333984375 norm:0.003173828125 max memory_allocated 3758.7412109375 
+[2026-12-04 14:11:06 root] (masquant.py 635): INFO layer 7 iter 1 loss:0.2294921875 norm:0.0091552734375 max memory_allocated 3758.7412109375 
+[2026-12-04 14:11:09 root] (masquant.py 357): INFO === Start quantize layer 8 ===
+[2026-12-04 14:11:19 root] (masquant.py 635): INFO layer 8 iter 0 loss:0.25 norm:0.00035858154296875 max memory_allocated 3758.75439453125 
+[2026-12-04 14:11:28 root] (masquant.py 635): INFO layer 8 iter 1 loss:0.248046875 norm:0.0042724609375 max memory_allocated 3758.75439453125 
+[2026-12-04 14:11:32 root] (masquant.py 357): INFO === Start quantize layer 9 ===
+[2026-12-04 14:11:42 root] (masquant.py 635): INFO layer 9 iter 0 loss:0.271484375 norm:0.0028076171875 max memory_allocated 3758.767578125 
+[2026-12-04 14:11:52 root] (masquant.py 635): INFO layer 9 iter 1 loss:0.267578125 norm:0.0150146484375 max memory_allocated 3758.767578125 
+[2026-12-04 14:11:55 root] (masquant.py 357): INFO === Start quantize layer 10 ===
+[2026-12-04 14:12:05 root] (masquant.py 635): INFO layer 10 iter 0 loss:0.283203125 norm:0.007171630859375 max memory_allocated 3758.78076171875 
+[2026-12-04 14:12:14 root] (masquant.py 635): INFO layer 10 iter 1 loss:0.279296875 norm:0.0040283203125 max memory_allocated 3758.78076171875 
+[2026-12-04 14:12:18 root] (masquant.py 357): INFO === Start quantize layer 11 ===
+[2026-12-04 14:12:28 root] (masquant.py 635): INFO layer 11 iter 0 loss:0.306640625 norm:0.01556396484375 max memory_allocated 3758.7939453125 
+[2026-12-04 14:12:37 root] (masquant.py 635): INFO layer 11 iter 1 loss:0.3046875 norm:0.0126953125 max memory_allocated 3758.7939453125 
+[2026-12-04 14:12:41 root] (masquant.py 357): INFO === Start quantize layer 12 ===
+[2026-12-04 14:12:51 root] (masquant.py 635): INFO layer 12 iter 0 loss:0.3046875 norm:0.0024566650390625 max memory_allocated 3758.80712890625 
+[2026-12-04 14:13:00 root] (masquant.py 635): INFO layer 12 iter 1 loss:0.302734375 norm:0.027099609375 max memory_allocated 3758.80712890625 
+[2026-12-04 14:13:04 root] (masquant.py 357): INFO === Start quantize layer 13 ===
+[2026-12-04 14:13:14 root] (masquant.py 635): INFO layer 13 iter 0 loss:0.314453125 norm:0.003753662109375 max memory_allocated 3758.8203125 
+[2026-12-04 14:13:24 root] (masquant.py 635): INFO layer 13 iter 1 loss:0.3125 norm:0.007293701171875 max memory_allocated 3758.8203125 
+[2026-12-04 14:13:27 root] (masquant.py 357): INFO === Start quantize layer 14 ===
+[2026-12-04 14:13:37 root] (masquant.py 635): INFO layer 14 iter 0 loss:0.31640625 norm:0.0004825592041015625 max memory_allocated 3758.83349609375 
+[2026-12-04 14:13:46 root] (masquant.py 635): INFO layer 14 iter 1 loss:0.314453125 norm:0.01190185546875 max memory_allocated 3758.83349609375 
+[2026-12-04 14:13:50 root] (masquant.py 357): INFO === Start quantize layer 15 ===
+[2026-12-04 14:14:00 root] (masquant.py 635): INFO layer 15 iter 0 loss:0.32421875 norm:0.001800537109375 max memory_allocated 3758.8466796875 
+[2026-12-04 14:14:09 root] (masquant.py 635): INFO layer 15 iter 1 loss:0.32421875 norm:0.0048828125 max memory_allocated 3758.8466796875 
+[2026-12-04 14:14:13 root] (masquant.py 357): INFO === Start quantize layer 16 ===
+[2026-12-04 14:14:23 root] (masquant.py 635): INFO layer 16 iter 0 loss:0.330078125 norm:0.0003032684326171875 max memory_allocated 3758.85986328125 
+[2026-12-04 14:14:32 root] (masquant.py 635): INFO layer 16 iter 1 loss:0.330078125 norm:0.0026397705078125 max memory_allocated 3758.85986328125 
+[2026-12-04 14:14:36 root] (masquant.py 357): INFO === Start quantize layer 17 ===
+[2026-12-04 14:14:46 root] (masquant.py 635): INFO layer 17 iter 0 loss:0.34765625 norm:0.0244140625 max memory_allocated 3758.873046875 
+[2026-12-04 14:14:56 root] (masquant.py 635): INFO layer 17 iter 1 loss:0.345703125 norm:0.026611328125 max memory_allocated 3758.873046875 
+[2026-12-04 14:14:59 root] (masquant.py 357): INFO === Start quantize layer 18 ===
+[2026-12-04 14:15:10 root] (masquant.py 635): INFO layer 18 iter 0 loss:0.359375 norm:0.000858306884765625 max memory_allocated 3758.88623046875 
+[2026-12-04 14:15:20 root] (masquant.py 635): INFO layer 18 iter 1 loss:0.357421875 norm:0.01214599609375 max memory_allocated 3758.88623046875 
+[2026-12-04 14:15:23 root] (masquant.py 357): INFO === Start quantize layer 19 ===
+[2026-12-04 14:15:33 root] (masquant.py 635): INFO layer 19 iter 0 loss:0.37890625 norm:0.000316619873046875 max memory_allocated 3758.8994140625 
+[2026-12-04 14:15:43 root] (masquant.py 635): INFO layer 19 iter 1 loss:0.376953125 norm:0.0030670166015625 max memory_allocated 3758.8994140625 
+[2026-12-04 14:15:46 root] (masquant.py 357): INFO === Start quantize layer 20 ===
+[2026-12-04 14:15:56 root] (masquant.py 635): INFO layer 20 iter 0 loss:0.388671875 norm:0.00634765625 max memory_allocated 3758.91259765625 
+[2026-12-04 14:16:06 root] (masquant.py 635): INFO layer 20 iter 1 loss:0.38671875 norm:0.0078125 max memory_allocated 3758.91259765625 
+[2026-12-04 14:16:09 root] (masquant.py 357): INFO === Start quantize layer 21 ===
+[2026-12-04 14:16:19 root] (masquant.py 635): INFO layer 21 iter 0 loss:0.40234375 norm:0.000530242919921875 max memory_allocated 3758.92578125 
+[2026-12-04 14:16:28 root] (masquant.py 635): INFO layer 21 iter 1 loss:0.40234375 norm:0.0011749267578125 max memory_allocated 3758.92578125 
+[2026-12-04 14:16:32 root] (masquant.py 357): INFO === Start quantize layer 22 ===
+[2026-12-04 14:16:42 root] (masquant.py 635): INFO layer 22 iter 0 loss:0.41796875 norm:0.005828857421875 max memory_allocated 3758.93896484375 
+[2026-12-04 14:16:51 root] (masquant.py 635): INFO layer 22 iter 1 loss:0.41796875 norm:0.01153564453125 max memory_allocated 3758.93896484375 
+[2026-12-04 14:16:55 root] (masquant.py 357): INFO === Start quantize layer 23 ===
+[2026-12-04 14:17:05 root] (masquant.py 635): INFO layer 23 iter 0 loss:0.44921875 norm:0.00079345703125 max memory_allocated 3758.9521484375 
+[2026-12-04 14:17:14 root] (masquant.py 635): INFO layer 23 iter 1 loss:0.447265625 norm:0.0072021484375 max memory_allocated 3758.9521484375 
+[2026-12-04 14:17:18 root] (masquant.py 357): INFO === Start quantize layer 24 ===
+[2026-12-04 14:17:28 root] (masquant.py 635): INFO layer 24 iter 0 loss:0.46875 norm:0.0018768310546875 max memory_allocated 3758.96533203125 
+[2026-12-04 14:17:37 root] (masquant.py 635): INFO layer 24 iter 1 loss:0.46875 norm:0.0107421875 max memory_allocated 3758.96533203125 
+[2026-12-04 14:17:41 root] (masquant.py 357): INFO === Start quantize layer 25 ===
+[2026-12-04 14:17:51 root] (masquant.py 635): INFO layer 25 iter 0 loss:0.5 norm:0.0028533935546875 max memory_allocated 3758.978515625 
+[2026-12-04 14:18:00 root] (masquant.py 635): INFO layer 25 iter 1 loss:0.5 norm:0.0014495849609375 max memory_allocated 3758.978515625 
+[2026-12-04 14:18:04 root] (masquant.py 357): INFO === Start quantize layer 26 ===
+[2026-12-04 14:18:14 root] (masquant.py 635): INFO layer 26 iter 0 loss:0.53515625 norm:0.00183868408203125 max memory_allocated 3758.99169921875 
+[2026-12-04 14:18:23 root] (masquant.py 635): INFO layer 26 iter 1 loss:0.53515625 norm:0.01068115234375 max memory_allocated 3758.99169921875 
+[2026-12-04 14:18:27 root] (masquant.py 357): INFO === Start quantize layer 27 ===
+[2026-12-04 14:18:37 root] (masquant.py 635): INFO layer 27 iter 0 loss:0.58203125 norm:0.00482177734375 max memory_allocated 3759.0048828125 
+[2026-12-04 14:18:46 root] (masquant.py 635): INFO layer 27 iter 1 loss:0.578125 norm:0.01165771484375 max memory_allocated 3759.0048828125 
+[2026-12-04 14:18:49 root] (masquant.py 357): INFO === Start quantize layer 28 ===
+[2026-12-04 14:19:00 root] (masquant.py 635): INFO layer 28 iter 0 loss:0.640625 norm:0.00738525390625 max memory_allocated 3759.01806640625 
+[2026-12-04 14:19:09 root] (masquant.py 635): INFO layer 28 iter 1 loss:0.63671875 norm:0.00653076171875 max memory_allocated 3759.01806640625 
+[2026-12-04 14:19:12 root] (masquant.py 357): INFO === Start quantize layer 29 ===
+[2026-12-04 14:19:23 root] (masquant.py 635): INFO layer 29 iter 0 loss:0.734375 norm:0.002410888671875 max memory_allocated 3759.03125 
+[2026-12-04 14:19:32 root] (masquant.py 635): INFO layer 29 iter 1 loss:0.734375 norm:0.0166015625 max memory_allocated 3759.03125 
+[2026-12-04 14:19:35 root] (masquant.py 357): INFO === Start quantize layer 30 ===
+[2026-12-04 14:19:46 root] (masquant.py 635): INFO layer 30 iter 0 loss:1.1171875 norm:0.0123291015625 max memory_allocated 3759.04443359375 
+[2026-12-04 14:19:55 root] (masquant.py 635): INFO layer 30 iter 1 loss:1.1015625 norm:0.0400390625 max memory_allocated 3759.04443359375 
+[2026-12-04 14:19:58 root] (masquant.py 357): INFO === Start quantize layer 31 ===
+[2026-12-04 14:20:09 root] (masquant.py 635): INFO layer 31 iter 0 loss:1.28125 norm:0.0771484375 max memory_allocated 3759.0576171875 
+[2026-12-04 14:20:19 root] (masquant.py 635): INFO layer 31 iter 1 loss:1.2734375 norm:0.06640625 max memory_allocated 3759.0576171875 
+[2026-12-04 14:20:22 root] (masquant.py 357): INFO === Start quantize layer 32 ===
+[2026-12-04 14:20:33 root] (masquant.py 635): INFO layer 32 iter 0 loss:1.5546875 norm:1.4609375 max memory_allocated 3759.07080078125 
+[2026-12-04 14:20:42 root] (masquant.py 635): INFO layer 32 iter 1 loss:1.53125 norm:0.57421875 max memory_allocated 3759.07080078125 
+[2026-12-04 14:20:45 root] (masquant.py 357): INFO === Start quantize layer 33 ===
+[2026-12-04 14:20:56 root] (masquant.py 635): INFO layer 33 iter 0 loss:1.84375 norm:2.0625 max memory_allocated 3759.083984375 
+[2026-12-04 14:21:05 root] (masquant.py 635): INFO layer 33 iter 1 loss:1.8125 norm:0.5390625 max memory_allocated 3759.083984375 
+[2026-12-04 14:21:09 root] (masquant.py 357): INFO === Start quantize layer 34 ===
+[2026-12-04 14:21:19 root] (masquant.py 635): INFO layer 34 iter 0 loss:2.125 norm:0.01458740234375 max memory_allocated 3759.09716796875 
+[2026-12-04 14:21:28 root] (masquant.py 635): INFO layer 34 iter 1 loss:2.125 norm:0.109375 max memory_allocated 3759.09716796875 
+[2026-12-04 14:21:32 root] (masquant.py 357): INFO === Start quantize layer 35 ===
+[2026-12-04 14:21:42 root] (masquant.py 635): INFO layer 35 iter 0 loss:2.65625 norm:0.015625 max memory_allocated 3759.1103515625 
+[2026-12-04 14:21:51 root] (masquant.py 635): INFO layer 35 iter 1 loss:2.640625 norm:0.0341796875 max memory_allocated 3759.1103515625 
+[2026-12-04 14:21:55 root] (main.py 737): INFO 847.0876226425171

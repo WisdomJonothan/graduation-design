@@ -1,0 +1,20 @@
+auto_gptq is required for real quantization
+->>>>> output_dir is: /homeB/wujiaheng/masquant-train-modal64-20261204/attempts/smoke-20261204T060312500920Z/training/Qwen2.5-VL-3B-Instruct-2epochs-w4a4--1204-140335.789599-split_scales/mas_parameters.pth 
+[2026-12-04 14:03:35 root](main.py 632): INFO Namespace(model='/homeC/wujiaheng/masquant-repro/models/Qwen2.5-VL-3B-Instruct', mode='train', cache_dir='./cache', output_dir='/homeB/wujiaheng/masquant-train-modal64-20261204/attempts/smoke-20261204T060312500920Z/training/Qwen2.5-VL-3B-Instruct-2epochs-w4a4--1204-140335.789599-split_scales', output_dir_postfix='', save_dir=None, resume=None, calib_dataset='omnibench', nsamples=128, batch_size=1, seed=2, tasks='', tasks_multimodal='', eval_ppl=False, auto_scale=False, auto_alpha=False, auto_epochs=False, loss_multi_modal=False, loss_multi_modal_mae=False, loss_multi_modal_mae_alpha=True, ppl_result='ppl_result.csv', eval_sqnr=False, sqnr_result='sqnr_result.csv', num_fewshot=0, wbits=4, abits=4, group_size=0, alpha=0.5, let_lr=0.05, lwc_lr=0.01, wd=0, epochs=2, let=True, lwc=False, aug_loss=False, symmetric=True, disable_zero_point=False, a_dynamic_method='per_token', w_dynamic_method='per_channel', limit=-1, limit_multimodal=1.0, multigpu=False, deactive_amp=True, attn_implementation='eager', net='Qwen2.5-VL-3B-Instruct', act_scales='/homeC/wujiaheng/masquant-repro/results/w4a8-work/Qwen2.5-VL-3B-Instruct-text-vision-128.pt', act_shifts=None, input_file='', output_file='', grad_info_path='', eval_omni_task=False, dataset_type='text-vision')
+[2026-12-04 14:03:35 root](main.py 633): INFO inference_mode:  split_scales
+🚨 `multi_modal_mask` is part of Qwen2_5_VLTextModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in /homeB/wujiaheng/masquant-train-modal64-20261204/source/models/modeling_qwen2_5_vl.py.
+You are attempting to use Flash Attention 2.0 with a model not initialized on GPU. Make sure to move the model to GPU after initializing it on CPU with `model.to('cuda')`.
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 20.41it/s]
+vocab size:  151643
+[2026-12-04 14:03:36 root](main.py 696): INFO === start quantization ===
+try to load cache from: ./cache/dataloader_Qwen2.5-VL-3B-Instruct_text-vision_128.cache
+load calibration from ./cache/dataloader_Qwen2.5-VL-3B-Instruct_text-vision_128.cache
+[2026-12-04 14:03:37 root](masquant.py 121): INFO Starting ...
+[2026-12-04 14:03:55 root](masquant.py 357): INFO === Start quantize layer 0 ===
+register scales for model.language_model.layers.0.self_attn.q_proj
+register scales for model.language_model.layers.0.self_attn.o_proj
+register scales for model.language_model.layers.0.mlp.up_proj
+reuse scale for self_attn.k_proj with q_proj , but update independently. 
+reuse scale for self_attn.v_proj with q_proj , but update independently. 
+reuse scale for mlp.gate_proj with up_proj, but update independently.  
+[W1204 14:03:59.930098540 AllocatorConfig.cpp:28] Warning: PYTORCH_CUDA_ALLOC_CONF is deprecated, use PYTORCH_ALLOC_CONF instead (function operator())

@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "cases": [
+    "train/vl",
+    "train/mixed",
+    "train/unmasked",
+    "train/decode",
+    "infer/vl",
+    "infer/mixed",
+    "infer/unmasked",
+    "infer/decode"
+  ],
+  "rng_unchanged_by_binding": true,
+  "state_dict_keys_unchanged": true,
+  "bf16_outputs_input_gradients_and_smoothing_gradients_exact": true,
+  "independent_reference": "permutation, separate 64-channel calls to native quantizer, inverse permutation",
+  "scope": "Small native-author QuantLinear with all three routes, bias and nonzero CMC; not a model-quality test."
+}
