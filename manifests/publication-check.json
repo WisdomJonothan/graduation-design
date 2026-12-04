@@ -1,13 +1,13 @@
 {
-  "files": 7366,
-  "bytes": 415092989,
-  "manifest_records": 7211,
+  "files": 7855,
+  "bytes": 454941144,
+  "manifest_records": 7689,
   "text_files_scanned": 6321,
   "additional_redacted_files": [],
   "broken_guide_links": [],
   "oversized_git_files": [],
-  "latest_completed_experiment": "All four fresh DocVQA arms complete; high+2.3402, secondary low+5.6079; low corrected CI positive; author-loss full running, low full queued",
-  "indexed_experiment_directories": 87,
+  "latest_completed_experiment": "Normalized low full62.976/67.8; matched author-loss high62.032/69.9. Three further loss controls queued/running; GPU2 reserved.",
+  "indexed_experiment_directories": 90,
   "binary_reports_checked": 7,
   "snapshot_date": "2026-12-04",
   "dec04_text_files_checked": 128,
@@ -15,7 +15,7 @@
   "dec04_completed_archive_files": 264,
   "dec04_immutable_sha_matches": 263,
   "dec04_live_metadata_changed": 1,
-  "dec04_additional_text_files_scanned": 900,
+  "dec04_additional_text_files_scanned": 1387,
   "credential_pattern_hits": [],
   "docvqa_upload_sha256_matches": true,
   "full_manifest_verified_records_before_increment": 6849,
@@ -24,5 +24,9 @@
   "dec04_full_sha256_matches": 270,
   "dec04_new_publication_records_sha256_checked": 278,
   "docvqa_complete_archive_files": 80,
-  "docvqa_complete_sha256_matches": 80
+  "docvqa_complete_sha256_matches": 80,
+  "low_loss_archive_files": 465,
+  "low_loss_archive_sha256_matches": 465,
+  "new_or_refreshed_records_sha256_checked": 481,
+  "source_quantization_audit_files_sha_verified": 4
 }

@@ -6,16 +6,19 @@
 
 | 实验目录 | 文件数 | 发布文件大小 |
 |---|---:|---:|
+| [GPU2让出记录](../records/results/server-author/20261204并行对照/GPU2让出记录) | 4 | 0.00 MiB |
 | [masquant-factorial-20261204](../records/results/server-author/20261204并行对照/masquant-factorial-20261204) | 3 | 0.10 MiB |
 | [masquant-loss-gradient-20261203](../records/results/server-author/20261204并行对照/masquant-loss-gradient-20261203) | 8 | 0.11 MiB |
 | [masquant-normalized-contig64-a4-20261204](../records/results/server-author/20261204并行对照/masquant-normalized-contig64-a4-20261204) | 28 | 0.31 MiB |
 | [masquant-normalized-global-a8-20261204](../records/results/server-author/20261204并行对照/masquant-normalized-global-a8-20261204) | 28 | 0.31 MiB |
 | [masquant-normalized-modal64-a4-20261204](../records/results/server-author/20261204并行对照/masquant-normalized-modal64-a4-20261204) | 30 | 0.31 MiB |
 | [masquant-train-modal64-20261204](../records/results/server-author/20261204并行对照/masquant-train-modal64-20261204) | 29 | 0.31 MiB |
+| [低预算与损失消融全量完成](../records/results/server-author/20261204并行对照/低预算与损失消融全量完成) | 467 | 37.33 MiB |
 | [全量验证完成](../records/results/server-author/20261204并行对照/全量验证完成) | 272 | 22.13 MiB |
-| [图表](../records/results/server-author/20261204并行对照/图表) | 8 | 0.57 MiB |
+| [图表](../records/results/server-author/20261204并行对照/图表) | 10 | 0.82 MiB |
 | [文档确认完成与低预算准备](../records/results/server-author/20261204并行对照/文档确认完成与低预算准备) | 82 | 3.31 MiB |
 | [独立新文档确认](../records/results/server-author/20261204并行对照/独立新文档确认) | 5 | 0.06 MiB |
+| [量化路径代码核对](../records/results/server-author/20261204并行对照/量化路径代码核对) | 5 | 0.05 MiB |
 | [问答完成快照](../records/results/server-author/20261204并行对照/问答完成快照) | 268 | 7.03 MiB |
 
 ## 最近阶段

@@ -1,0 +1,101 @@
+{
+  "method": "group64-modal",
+  "fit": "fit",
+  "dataset": "textvqa",
+  "mode": "W4A4 simulated",
+  "scales_per_token": 13104,
+  "width_map_sha256": "d1c838c03fe1d51fa56be21ca8c0b300f3e255242033a43e35d84c48b4b6dd73",
+  "smoothing_sha256": "99e4aa3108825e95600343df9740cb5369d8c443b6cf129ea53701a4baea934f",
+  "mapping_sha256": "26bee7ec1f0ec61efee677ab8621be361e5bd814fa3100798897b6c6563e488f",
+  "cmc": "/homeB/wujiaheng/masquant-train-modal64-20261204/cmc-attempts/20261204T061957974294Z/cmc.pt",
+  "rank_ratio": 0.2,
+  "cmc_bf16_bytes": 1027104768,
+  "dtype": "torch.bfloat16",
+  "eos_bias": 0,
+  "max_new_tokens": 128,
+  "weight_loader": "validated streaming conversion",
+  "smoke": {
+    "image_text": {
+      "prefix_tokens": 378,
+      "decode_steps": 3,
+      "projections": 252,
+      "generated_ids": [
+        641,
+        279,
+        2168,
+        11
+      ]
+    },
+    "text_only": {
+      "prefix_tokens": 7,
+      "decode_steps": 3,
+      "projections": 252,
+      "generated_ids": [
+        576,
+        2701,
+        374,
+        264
+      ]
+    }
+  },
+  "fast_decode": {
+    "group": null,
+    "samples": [
+      {
+        "index": 0,
+        "exact": true,
+        "decode_positions": 4,
+        "generated_tokens": 5
+      },
+      {
+        "index": 1,
+        "exact": true,
+        "decode_positions": 4,
+        "generated_tokens": 5
+      },
+      {
+        "index": 2,
+        "exact": true,
+        "decode_positions": 4,
+        "generated_tokens": 5
+      },
+      {
+        "index": 3,
+        "exact": true,
+        "decode_positions": 4,
+        "generated_tokens": 5
+      }
+    ],
+    "gate": "exact projections and full last-position logits",
+    "timings_scope": "paired generate incl prefill; CUDA synchronization, no hooks during timed repeats",
+    "passed": true,
+    "projection_shadow_checks": 4032,
+    "mismatches": [],
+    "seconds_per_generate": {
+      "False": 1.7220541803787153,
+      "True": 0.9305031800953051
+    }
+  },
+  "seconds": 978.9765013167635,
+  "peak_allocated_mib": 8906.458984375,
+  "peak_reserved_mib": 10012.0,
+  "failures": 0,
+  "profile": {
+    "activation_bits": 4,
+    "order": "modal",
+    "loss": "author_half",
+    "artifact_volume": "homeB"
+  },
+  "full_registration_sha256": "3d5a702f4a8e5151775bf410be567de88fd27040fdd4d8fb4aa15aaf2d14c847",
+  "part": "textvqa-5",
+  "questions": 499,
+  "calibration_stage": "/homeB/wujiaheng/masquant-train-modal64-20261204",
+  "evaluation_wrapper_sha256": "df135ea445a687d1fde99eac3ac6afae288409284c6c868be24e65f24cfe4190",
+  "cmc_sha256": "3baefccf85facd857677f2038f8125e39cc01dfe8b75ec17e47d1c508af2c50d",
+  "ordering_origin_sha256": "bfb7e957e77d7289ac10be18878dd0dac8a50ba5e6ddf66e27c6d9ac75148621",
+  "zero_weight_mask": false,
+  "verified": true,
+  "official_score_percent": 60.02004008016032,
+  "input_tensor_trace_sha256": "fd7af39f9db6cf6767e0a9f205596ef9ae0772fde0193957700e7df0f2f2d579",
+  "per_question_scores_sha256": "aa1450f788d078dd847f3f6317c6d47fb64962edd50bbc55bd34e46bd9f8363a"
+}

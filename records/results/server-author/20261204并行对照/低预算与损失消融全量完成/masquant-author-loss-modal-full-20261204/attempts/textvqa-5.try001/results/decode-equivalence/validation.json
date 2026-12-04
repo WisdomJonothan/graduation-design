@@ -1,0 +1,38 @@
+{
+  "group": null,
+  "samples": [
+    {
+      "index": 0,
+      "exact": true,
+      "decode_positions": 4,
+      "generated_tokens": 5
+    },
+    {
+      "index": 1,
+      "exact": true,
+      "decode_positions": 4,
+      "generated_tokens": 5
+    },
+    {
+      "index": 2,
+      "exact": true,
+      "decode_positions": 4,
+      "generated_tokens": 5
+    },
+    {
+      "index": 3,
+      "exact": true,
+      "decode_positions": 4,
+      "generated_tokens": 5
+    }
+  ],
+  "gate": "exact projections and full last-position logits",
+  "timings_scope": "paired generate incl prefill; CUDA synchronization, no hooks during timed repeats",
+  "passed": true,
+  "projection_shadow_checks": 4032,
+  "mismatches": [],
+  "seconds_per_generate": {
+    "False": 1.7220541803787153,
+    "True": 0.9305031800953051
+  }
+}

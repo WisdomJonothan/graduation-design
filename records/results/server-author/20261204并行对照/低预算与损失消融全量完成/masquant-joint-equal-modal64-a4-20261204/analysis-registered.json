@@ -1,0 +1,17 @@
+{
+  "registered_at": "2026-12-04T22:09:07.875694",
+  "scope": "Missing same-A4 modal calibration joint-equal loss control",
+  "three_objectives": {
+    "public_code": "(Et+0.5Ev)/(dt+dv)",
+    "joint_equal": "(Et+Ev)/(dt+dv)",
+    "separate_means": "0.5*(Et/dt+Ev/dv)"
+  },
+  "known_results": "Public-code and separate-mean full outcomes already observed; earlier equal-coefficient A8-trained controls not equivalent to this A4 calibration. New joint-equal outputs not generated.",
+  "fixed": "Original initialization,same128 cache,2epochs,batch1,seed2,lr0.05,group64 modal order; own white/CMC; no warm-start",
+  "plan": "4-step independent first-layer loss check; fresh full calibration, own author CMC, fixed128 pilots at ranks.2/.05; preserve both outcomes; review before full expansion",
+  "allowed_gpus": [
+    0,
+    1,
+    3
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "verified": true,
+  "questions": {
+    "textvqa": 5000,
+    "ocrbench": 1000
+  },
+  "official_score_percent": {
+    "textvqa": 62.976,
+    "ocrbench": 67.8
+  },
+  "rank_ratio": 0.05,
+  "cmc_bf16_bytes": 262545408,
+  "smoothing_sha256": "9d08a580696cbb2b39c52d6333e0e84437f1e8a725dc46adf2c60a4c12308272",
+  "cmc_sha256": "6935f8ed66517a99aaa2962b218d7f70eac649f3e66a4ebb5c910951ff4190e0",
+  "fixed_development_pilot_reproduced": 128,
+  "actual_input_tensors_identical": true,
+  "sources": {
+    "textvqa-0": {
+      "path": "/homeB/wujiaheng/masquant-normalized-modal-low-full-20261204/attempts/textvqa-0.try002/results",
+      "done_sha256": "f529224ecee668dddd598d8ea3123e6ade5dd8cc0a0ffd57f01dc7ef95d78477",
+      "n": 500,
+      "official_percent": 63.28
+    },
+    "textvqa-1": {
+      "path": "/homeB/wujiaheng/masquant-normalized-modal-low-full-20261204/attempts/textvqa-1.try001/results",
+      "done_sha256": "5d7f0f42a65826dec05123d3051e522e89ffd3035e057c65043110c13a1327b6",
+      "n": 499,
+      "official_percent": 63.10621242484971
+    },
+    "textvqa-2": {
+      "path": "/homeB/wujiaheng/masquant-normalized-modal-low-full-20261204/attempts/textvqa-2.try001/results",
+      "done_sha256": "23a7dcb7011bcfd4ef8149c83ead878a4cd107294c07ef428d310e6ffaef1647",
+      "n": 500,
+      "official_percent": 63.22
+    },
+    "textvqa-3": {
+      "path": "/homeB/wujiaheng/masquant-normalized-modal-low-full-20261204/attempts/textvqa-3.try001/results",
+      "done_sha256": "2967236880b3d4e796cbd33a4d8d9d2ed504c7ae6b845179a882d2a41213c820",
+      "n": 500,
+      "official_percent": 62.96000000000001
+    },
+    "textvqa-4": {
+      "path": "/homeB/wujiaheng/masquant-normalized-modal-low-full-20261204/attempts/textvqa-4.try001/results",
+      "done_sha256": "af45aac5e44e1680a6a8f2a3ab244bdf0eb73b0f0e6ba2e0761766e2b051925d",
+      "n": 500,
+      "official_percent": 64.52
+    },
+    "textvqa-5": {
+      "path": "/homeB/wujiaheng/masquant-normalized-modal-low-full-20261204/attempts/textvqa-5.try001/results",
+      "done_sha256": "4070d4c6f918155b2b473b12ef95b3522ad0ae5ad5cbda6ddea27d4c3b07190e",
+      "n": 499,
+      "official_percent": 61.34268537074148
+    },
+    "textvqa-6": {
+      "path": "/homeB/wujiaheng/masquant-normalized-modal-low-full-20261204/attempts/textvqa-6.try001/results",
+      "done_sha256": "32408fcd21555f3b0cd062898b372bff3e5743d245a175d5ed8c1977a1371596",
+      "n": 500,
+      "official_percent": 64.14
+    },
+    "textvqa-7": {
+      "path": "/homeB/wujiaheng/masquant-normalized-modal-low-full-20261204/attempts/textvqa-7.try001/results",
+      "done_sha256": "4b5d078c8715b9b59a0a46deb56238e7cf9e5a489cf22998aa0a59581985600f",
+      "n": 498,
+      "official_percent": 62.048192771084345
+    },
+    "textvqa-8": {
+      "path": "/homeB/wujiaheng/masquant-normalized-modal-low-full-20261204/attempts/textvqa-8.try001/results",
+      "done_sha256": "b3d6bf07ce6c2b6a6ff2f47b24f51a207e975c445d1f0c20e4f08ca1ed7e616d",
+      "n": 499,
+      "official_percent": 61.66332665330662
+    },
+    "textvqa-9": {
+      "path": "/homeB/wujiaheng/masquant-normalized-modal-low-full-20261204/attempts/textvqa-9.try001/results",
+      "done_sha256": "782efb922fa024d1180631c8132b020666971cafea7a1b37b60caba88e306ef4",
+      "n": 500,
+      "official_percent": 63.52000000000001
+    },
+    "textvqa-long": {
+      "path": "/homeB/wujiaheng/masquant-normalized-modal-low-full-20261204/attempts/textvqa-long.try001/results",
+      "done_sha256": "e6f79819ee4f07d338f0f006d074444a2f9ead202e4c15a25ecc8c03183781ef",
+      "n": 5,
+      "official_percent": 57.99999999999999
+    },
+    "ocrbench": {
+      "path": "/homeB/wujiaheng/masquant-normalized-modal-low-full-20261204/attempts/ocrbench.try001/results",
+      "done_sha256": "0045a6258a0e9e2ec8519b560c183723ecedec28e276e84f6ede84e2b5e2dcb2",
+      "n": 1000,
+      "official_percent": 67.80000000000001
+    }
+  },
+  "registered_sha256": "eb20164c2be91d2b9610c5c53aca1186a05b84f1bd3a540783dad87835ceac68",
+  "scope": "Complete official validation sets; includes the previously used 128-question development cohort; not an independent test set"
+}

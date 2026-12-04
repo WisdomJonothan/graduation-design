@@ -186,6 +186,26 @@
         "new_aggregate_sha256": "300418f555ff1cf2c94adbf81772d24fb2ebd9f1560daf0d403a8f5f20afabd9",
         "scope": "Complete validation comparison of the entire new calibration. Same group64 ordering and CMC storage; historical control uses A8-trained smoothing, new candidate A4 training plus separate modality means. Excluding development images is a sensitivity analysis, not an independent dataset. Historical pixels were not tensor-hashed."
       }
+    },
+    {
+      "id": "normalized-modal-a4-low",
+      "configuration": "A4模态分组校准，逐模态均值，CMC.05",
+      "textvqa": 62.976,
+      "textvqa_questions": 5000,
+      "ocrbench": 67.8,
+      "ocrbench_questions": 1000,
+      "cmc_bf16_bytes": 262545408,
+      "notes": "同预算旧配置59.852/63.9；两项比较校正后均正向；不是单独损失消融"
+    },
+    {
+      "id": "author-loss-modal-a4-high",
+      "configuration": "A4模态分组校准，作者联合0.5损失，CMC.20",
+      "textvqa": 62.032,
+      "textvqa_questions": 5000,
+      "ocrbench": 69.9,
+      "ocrbench_questions": 1000,
+      "cmc_bf16_bytes": 1027104768,
+      "notes": "与新损失同A4校准、排序、预算；新损失Text+1.88/OCR-1.5，后者区间跨零"
     }
   ],
   "feedback128": {
@@ -233,8 +253,11 @@
       "actual_adamw_steps": 9216,
       "training_seconds": 889.4106756518595,
       "checkpoint_sha256": "99e4aa3108825e95600343df9740cb5369d8c443b6cf129ea53701a4baea934f",
-      "qa_score": null,
-      "qa_status": "Frozen128 pilot completed; see factorial_pilots_20261204; not a full-task result"
+      "qa_score": {
+        "textvqa_full": 62.032,
+        "ocrbench_full": 69.9
+      },
+      "qa_status": "High-rank full verified; low-rank full running"
     },
     {
       "stage": "masquant-normalized-contig64-a4-20261204",
@@ -259,7 +282,17 @@
         "textvqa_full": 63.912,
         "ocrbench_full": 68.4
       },
-      "qa_status": "Full high-rank evaluation verified; fixed128 low-rank also completed"
+      "qa_status": "Full high-rank evaluation verified; fixed128 low-rank also completed",
+      "qa_full_by_rank": {
+        ".2": {
+          "textvqa": 63.912,
+          "ocrbench": 68.4
+        },
+        ".05": {
+          "textvqa": 62.976,
+          "ocrbench": 67.8
+        }
+      }
     },
     {
       "stage": "masquant-normalized-global-a8-20261204",
@@ -612,15 +645,19 @@
   },
   "active_experiments_20261204": [
     {
-      "id": "author-loss-modal-full",
-      "scope": "Same A4 calibration and group64 ordering, author loss vs normalized loss; full5000+1000",
-      "state": "running; explanatory registration after normalized full TextVQA observed"
+      "id": "author-loss-modal-low-full",
+      "state": "running on available GPU0/1/3",
+      "scope": "Same A4 calibration loss contrast at low CMC; complete5000+1000"
     },
     {
-      "id": "normalized-modal-low-full",
-      "scope": "Low-CMC TextVQA5000/OCRBench1000 generalization after fresh DocVQA result; reused TextVQA128 pilot did not improve",
-      "state": "registered and queued; follows dispatch of all author-loss full partitions",
-      "cmc_bf16_bytes": 262545408
+      "id": "author-loss-docvqa",
+      "state": "registered and queued after current full jobs dispatch",
+      "scope": "Same observed256 pages, explanatory author-loss A4 high/low contrasts"
+    },
+    {
+      "id": "joint-equal-modal64-a4",
+      "state": "CPU preparation registered; calibration/CMC/128 pilots queued",
+      "scope": "Separate joint coefficient1 from per-modality means; sameA4,128,2epochs,seed2,lr.05; fresh initialization"
     }
   ],
   "docvqa_fresh_complete_20261204": {
@@ -6831,5 +6868,334 @@
         "aggregate_normalized_full.py": "492dda4980069d096a0b0187b2f2b8006ac772a243f4e9275c9688d843d266e0"
       }
     }
+  },
+  "normalized_low_full_20261204": {
+    "verified": true,
+    "questions": {
+      "textvqa": 5000,
+      "ocrbench": 1000
+    },
+    "official_score_percent": {
+      "textvqa": 62.976,
+      "ocrbench": 67.8
+    },
+    "rank_ratio": 0.05,
+    "cmc_bf16_bytes": 262545408,
+    "smoothing_sha256": "9d08a580696cbb2b39c52d6333e0e84437f1e8a725dc46adf2c60a4c12308272",
+    "cmc_sha256": "6935f8ed66517a99aaa2962b218d7f70eac649f3e66a4ebb5c910951ff4190e0",
+    "fixed_development_pilot_reproduced": 128,
+    "actual_input_tensors_identical": true,
+    "sources": {
+      "textvqa-0": {
+        "path": "/homeB/wujiaheng/masquant-normalized-modal-low-full-20261204/attempts/textvqa-0.try002/results",
+        "done_sha256": "f529224ecee668dddd598d8ea3123e6ade5dd8cc0a0ffd57f01dc7ef95d78477",
+        "n": 500,
+        "official_percent": 63.28
+      },
+      "textvqa-1": {
+        "path": "/homeB/wujiaheng/masquant-normalized-modal-low-full-20261204/attempts/textvqa-1.try001/results",
+        "done_sha256": "5d7f0f42a65826dec05123d3051e522e89ffd3035e057c65043110c13a1327b6",
+        "n": 499,
+        "official_percent": 63.10621242484971
+      },
+      "textvqa-2": {
+        "path": "/homeB/wujiaheng/masquant-normalized-modal-low-full-20261204/attempts/textvqa-2.try001/results",
+        "done_sha256": "23a7dcb7011bcfd4ef8149c83ead878a4cd107294c07ef428d310e6ffaef1647",
+        "n": 500,
+        "official_percent": 63.22
+      },
+      "textvqa-3": {
+        "path": "/homeB/wujiaheng/masquant-normalized-modal-low-full-20261204/attempts/textvqa-3.try001/results",
+        "done_sha256": "2967236880b3d4e796cbd33a4d8d9d2ed504c7ae6b845179a882d2a41213c820",
+        "n": 500,
+        "official_percent": 62.96000000000001
+      },
+      "textvqa-4": {
+        "path": "/homeB/wujiaheng/masquant-normalized-modal-low-full-20261204/attempts/textvqa-4.try001/results",
+        "done_sha256": "af45aac5e44e1680a6a8f2a3ab244bdf0eb73b0f0e6ba2e0761766e2b051925d",
+        "n": 500,
+        "official_percent": 64.52
+      },
+      "textvqa-5": {
+        "path": "/homeB/wujiaheng/masquant-normalized-modal-low-full-20261204/attempts/textvqa-5.try001/results",
+        "done_sha256": "4070d4c6f918155b2b473b12ef95b3522ad0ae5ad5cbda6ddea27d4c3b07190e",
+        "n": 499,
+        "official_percent": 61.34268537074148
+      },
+      "textvqa-6": {
+        "path": "/homeB/wujiaheng/masquant-normalized-modal-low-full-20261204/attempts/textvqa-6.try001/results",
+        "done_sha256": "32408fcd21555f3b0cd062898b372bff3e5743d245a175d5ed8c1977a1371596",
+        "n": 500,
+        "official_percent": 64.14
+      },
+      "textvqa-7": {
+        "path": "/homeB/wujiaheng/masquant-normalized-modal-low-full-20261204/attempts/textvqa-7.try001/results",
+        "done_sha256": "4b5d078c8715b9b59a0a46deb56238e7cf9e5a489cf22998aa0a59581985600f",
+        "n": 498,
+        "official_percent": 62.048192771084345
+      },
+      "textvqa-8": {
+        "path": "/homeB/wujiaheng/masquant-normalized-modal-low-full-20261204/attempts/textvqa-8.try001/results",
+        "done_sha256": "b3d6bf07ce6c2b6a6ff2f47b24f51a207e975c445d1f0c20e4f08ca1ed7e616d",
+        "n": 499,
+        "official_percent": 61.66332665330662
+      },
+      "textvqa-9": {
+        "path": "/homeB/wujiaheng/masquant-normalized-modal-low-full-20261204/attempts/textvqa-9.try001/results",
+        "done_sha256": "782efb922fa024d1180631c8132b020666971cafea7a1b37b60caba88e306ef4",
+        "n": 500,
+        "official_percent": 63.52000000000001
+      },
+      "textvqa-long": {
+        "path": "/homeB/wujiaheng/masquant-normalized-modal-low-full-20261204/attempts/textvqa-long.try001/results",
+        "done_sha256": "e6f79819ee4f07d338f0f006d074444a2f9ead202e4c15a25ecc8c03183781ef",
+        "n": 5,
+        "official_percent": 57.99999999999999
+      },
+      "ocrbench": {
+        "path": "/homeB/wujiaheng/masquant-normalized-modal-low-full-20261204/attempts/ocrbench.try001/results",
+        "done_sha256": "0045a6258a0e9e2ec8519b560c183723ecedec28e276e84f6ede84e2b5e2dcb2",
+        "n": 1000,
+        "official_percent": 67.80000000000001
+      }
+    },
+    "registered_sha256": "eb20164c2be91d2b9610c5c53aca1186a05b84f1bd3a540783dad87835ceac68",
+    "scope": "Complete official validation sets; includes the previously used 128-question development cohort; not an independent test set"
+  },
+  "normalized_low_paired_20261204": {
+    "verified": true,
+    "rank_ratio": 0.05,
+    "cmc_bf16_bytes_each": 262545408,
+    "textvqa_primary": {
+      "questions": 5000,
+      "clusters": 3166,
+      "new_percent": 62.976,
+      "legacy_percent": 59.852,
+      "gain_pp": 3.1239999999999997,
+      "paired_cluster_bootstrap95_pp": [
+        1.9000687523009039,
+        4.349042954231708
+      ],
+      "two_contrast_bonferroni97_5_pp": [
+        1.7353005022761716,
+        4.534102716249553
+      ],
+      "replicates": 20000,
+      "seed": 20261204
+    },
+    "ocrbench_secondary": {
+      "questions": 1000,
+      "clusters": 930,
+      "new_percent": 67.80000000000001,
+      "legacy_percent": 63.9,
+      "gain_pp": 3.9,
+      "paired_cluster_bootstrap95_pp": [
+        1.394387623634814,
+        6.41925777331996
+      ],
+      "two_contrast_bonferroni97_5_pp": [
+        1.0060109653907379,
+        6.800051546391756
+      ],
+      "replicates": 20000,
+      "seed": 20261204
+    },
+    "textvqa_excluding_development_images_sensitivity": {
+      "questions": 4794,
+      "clusters": 3038,
+      "new_percent": 63.00166875260743,
+      "legacy_percent": 59.71214017521902,
+      "gain_pp": 3.289528577388402,
+      "paired_cluster_bootstrap95_pp": [
+        2.051275404396516,
+        4.5522077695379775
+      ],
+      "two_contrast_bonferroni97_5_pp": [
+        1.8913248954903243,
+        4.7170784679708895
+      ],
+      "replicates": 20000,
+      "seed": 20261204
+    },
+    "textvqa_question_image_prompt_matches": 5000,
+    "registered_sha256": "eb20164c2be91d2b9610c5c53aca1186a05b84f1bd3a540783dad87835ceac68",
+    "new_aggregate_sha256": "e889884b0866b2d12af20125e0a5e62d9da3ac5471fe1d3321cd69cc1bea066c",
+    "historical_sources": {
+      "/homeB/wujiaheng/masquant-budget-20261202/rank05-full-text-part0": {
+        "done_sha256": "71d0d3dcb9df8805e9e1cda40fa068d2f604766f30366c6d7f461b4d0e025c65",
+        "samples_sha256": "a88c43742e89675af998f4019e01afd7ea005545e7f1f11954c07a21d84d9086",
+        "token_trace_sha256": "c5e924a4ad3ca80c56680b63bc3946e5221c40709a4faccdd2ebb6d40b0351e0"
+      },
+      "/homeB/wujiaheng/masquant-budget-20261202/rank05-full-text-part1": {
+        "done_sha256": "0a7e72cfeb3c065661cf11a83eafc9f7c49ee05b09683103689c4d27a5fb5d70",
+        "samples_sha256": "575b2775020e339aeec521048cfaef1d4e5ebc3f5ada7f648e00121d50ce6ffb",
+        "token_trace_sha256": "c65dcd0c3381a17afb4a88cd912c9efdd937c398b24599c0e83c112e06ace37c"
+      },
+      "/homeB/wujiaheng/masquant-budget-20261202/rank05-full-text-part2": {
+        "done_sha256": "a1ee8d585725ed01bba94780be53a9e98b7dd5b0d34aff9553707c27937825fe",
+        "samples_sha256": "3ee49dfb58cd1f4d565aad0b91ca002c60aaf548f6e0ab28d299b78fe96893bb",
+        "token_trace_sha256": "af316da4abfb945980cc971d50e24d22301b83ceba0dfed26e087ec729399ac4"
+      },
+      "/homeB/wujiaheng/masquant-budget-20261202/rank05-full-text-part3": {
+        "done_sha256": "365c99c0359e2bc3c815cefee66ef481c2a8748f74b313882d96c91d722cae87",
+        "samples_sha256": "b58126c547cf05532c39d0dc18287b83c61ac9aaf86b8e4efd072e707bc80492",
+        "token_trace_sha256": "cfb37a0baab8070a8e579f93f9040cce32a5d1436b6033d0d6b8ecfa73ee8259"
+      },
+      "/homeB/wujiaheng/masquant-budget-20261202/rank05-full-ocrbench": {
+        "done_sha256": "892a9abd61fff63f455f847dd6f11aede971b07925e70117512ad74ac5295f00",
+        "samples_sha256": "aaa5899335451abd6011b38e67f62523f536503176ef8dd5a688bff7e7722b26"
+      }
+    },
+    "scope": "Full low-budget characterization after fresh DocVQA secondary gain; known development pilot was slightly worse. Same inference grouping and CMC storage, but calibration activation width and modality loss both changed; historical pixels not tensor-hashed. Report both tasks without winner selection."
+  },
+  "matched_author_loss_high_full_20261204": {
+    "verified": true,
+    "questions": {
+      "textvqa": 5000,
+      "ocrbench": 1000
+    },
+    "official_score_percent": {
+      "textvqa": 62.032,
+      "ocrbench": 69.9
+    },
+    "rank_ratio": 0.2,
+    "cmc_bf16_bytes": 1027104768,
+    "smoothing_sha256": "99e4aa3108825e95600343df9740cb5369d8c443b6cf129ea53701a4baea934f",
+    "cmc_sha256": "3baefccf85facd857677f2038f8125e39cc01dfe8b75ec17e47d1c508af2c50d",
+    "fixed_development_pilot_reproduced": 128,
+    "actual_input_tensors_identical": true,
+    "sources": {
+      "textvqa-0": {
+        "path": "/homeB/wujiaheng/masquant-author-loss-modal-full-20261204/attempts/textvqa-0.try001/results",
+        "done_sha256": "ad2d9e458d010d91b2586391ebfa91322f370e96e583e0a9be908d53385b8717",
+        "n": 500,
+        "official_percent": 62.14000000000001
+      },
+      "textvqa-1": {
+        "path": "/homeB/wujiaheng/masquant-author-loss-modal-full-20261204/attempts/textvqa-1.try001/results",
+        "done_sha256": "376ad9574a6d42bf396f8169d43cd64213badd3da4fd974f8184cc535b8fc22e",
+        "n": 499,
+        "official_percent": 60.56112224448897
+      },
+      "textvqa-2": {
+        "path": "/homeB/wujiaheng/masquant-author-loss-modal-full-20261204/attempts/textvqa-2.try001/results",
+        "done_sha256": "cfa1894ecf55957794bdad080778ba292a94f09a77b9a10df8e620f2f0296c50",
+        "n": 500,
+        "official_percent": 63.20000000000001
+      },
+      "textvqa-3": {
+        "path": "/homeB/wujiaheng/masquant-author-loss-modal-full-20261204/attempts/textvqa-3.try001/results",
+        "done_sha256": "e866e10eb5ea59ded5adfadfff6e37715c046741e4d9c9eb60fb0720cee55b54",
+        "n": 500,
+        "official_percent": 62.999999999999986
+      },
+      "textvqa-4": {
+        "path": "/homeB/wujiaheng/masquant-author-loss-modal-full-20261204/attempts/textvqa-4.try001/results",
+        "done_sha256": "b0cc865c0fe1798578a6c675d57a342c8901bdc998a0b5a4eeb33972939ef63e",
+        "n": 500,
+        "official_percent": 63.0
+      },
+      "textvqa-5": {
+        "path": "/homeB/wujiaheng/masquant-author-loss-modal-full-20261204/attempts/textvqa-5.try001/results",
+        "done_sha256": "97248dc129367ffbbe58fe93ef159d4f55a4177a1e86bc5336f3e4459fce5d8a",
+        "n": 499,
+        "official_percent": 60.02004008016032
+      },
+      "textvqa-6": {
+        "path": "/homeB/wujiaheng/masquant-author-loss-modal-full-20261204/attempts/textvqa-6.try001/results",
+        "done_sha256": "c0b25bd582ff92fb9a903296382d0e519df6e239f6b9bf571803254ec6e949aa",
+        "n": 500,
+        "official_percent": 62.1
+      },
+      "textvqa-7": {
+        "path": "/homeB/wujiaheng/masquant-author-loss-modal-full-20261204/attempts/textvqa-7.try001/results",
+        "done_sha256": "0839497180a20fcfd111ca11549fd449becd7e7a8e518308a255c2b0fe1daf7e",
+        "n": 498,
+        "official_percent": 62.89156626506024
+      },
+      "textvqa-8": {
+        "path": "/homeB/wujiaheng/masquant-author-loss-modal-full-20261204/attempts/textvqa-8.try001/results",
+        "done_sha256": "25cce0af0c975b2d9ca7d9c4d9de67cb85fb641be2c128a91fa2102d135b0dcf",
+        "n": 499,
+        "official_percent": 63.366733466933866
+      },
+      "textvqa-9": {
+        "path": "/homeB/wujiaheng/masquant-author-loss-modal-full-20261204/attempts/textvqa-9.try001/results",
+        "done_sha256": "8a829c3c458cf4ca539b03cb4ce1eb9ebf04ccf30973c6fbc305a6c20b9ada87",
+        "n": 500,
+        "official_percent": 59.86
+      },
+      "textvqa-long": {
+        "path": "/homeB/wujiaheng/masquant-author-loss-modal-full-20261204/attempts/textvqa-long.try001/results",
+        "done_sha256": "548e0f3f244fd71e701beb6ca124f0fa600e1f35bf02156f3ef5be0836fd59c6",
+        "n": 5,
+        "official_percent": 80.0
+      },
+      "ocrbench": {
+        "path": "/homeB/wujiaheng/masquant-author-loss-modal-full-20261204/attempts/ocrbench.try001/results",
+        "done_sha256": "0dcf0a5ee0ac93abf9546c16cecb9de9b3374e752310a2cdcc6c50b49de2d1fe",
+        "n": 1000,
+        "official_percent": 69.89999999999999
+      }
+    },
+    "registered_sha256": "3d5a702f4a8e5151775bf410be567de88fd27040fdd4d8fb4aa15aaf2d14c847",
+    "scope": "Complete official validation sets; includes the previously used 128-question development cohort; not an independent test set"
+  },
+  "matched_high_loss_ablation_20261204": {
+    "verified": true,
+    "normalized_minus_author_loss": {
+      "textvqa": {
+        "questions": 5000,
+        "clusters": 3166,
+        "candidate_percent": 63.912,
+        "historical_percent": 62.032,
+        "gain_pp": 1.8799999999999997,
+        "paired_cluster_bootstrap95_pp": [
+          0.6966827599754185,
+          3.0499333175492267
+        ],
+        "replicates": 20000,
+        "seed": 20261204
+      },
+      "ocrbench": {
+        "questions": 1000,
+        "clusters": 930,
+        "candidate_percent": 68.4,
+        "historical_percent": 69.89999999999999,
+        "gain_pp": -1.5,
+        "paired_cluster_bootstrap95_pp": [
+          -4.028298898742812,
+          0.998003992015968
+        ],
+        "replicates": 20000,
+        "seed": 20261204
+      }
+    },
+    "four_actual_input_tensors_match": {
+      "textvqa": 5000,
+      "ocrbench": 1000
+    },
+    "cmc_bf16_bytes_each": 1027104768,
+    "registered_sha256": "3d5a702f4a8e5151775bf410be567de88fd27040fdd4d8fb4aa15aaf2d14c847",
+    "candidate_aggregate_sha256": "300418f555ff1cf2c94adbf81772d24fb2ebd9f1560daf0d403a8f5f20afabd9",
+    "control_aggregate_sha256": "1e94bf06fb46d8a705f1be36185fccc8bbf7fee319e2d83735ec829fee73fb59",
+    "scope": "Same A4 calibration, grouping, sample cache, optimizer schedule and fixed CMC storage; loss change and its resulting recalibration. Explanatory full-validation ablation registered after normalized candidate full TextVQA was observed; earlier development pilots known. TextVQA primary, OCRBench secondary."
+  },
+  "resource_policy": {
+    "updated_on": "2026-12-04",
+    "user_instruction": "空一张出来吧，有别人需要",
+    "allowed_server_gpus": [
+      0,
+      1,
+      3
+    ],
+    "reserved_for_other_users": [
+      2
+    ],
+    "resume_gpu2_only_after_explicit_user_instruction": true,
+    "shared_reservation_file": "/homeB/wujiaheng/masquant-full-groups-20261201/gpu-reservations.json",
+    "reservation_holder_pid": 3319619,
+    "reservation_holder_has_no_cuda_context": true,
+    "notes": "Do not reclaim GPU2 merely because it appears idle. Keep all our new jobs on GPU0/1/3 and respect shared primary GPU leases."
   }
 }

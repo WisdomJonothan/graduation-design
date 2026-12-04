@@ -28,7 +28,7 @@ def main():
         time.sleep(30)
     complete=read(w/'full-results.json');spec=read(w/'registered.json');assert complete['verified'] and complete['rank_ratio']==.05 and complete['cmc_bf16_bytes']==262545408
     base=w.parent/'masquant-budget-20261202';old={};sources={};prompt_matches=0
-    traces={r['original_doc_id']:r['inputs'] for f in sorted((w/'attempts').glob('textvqa*.try001/results/input_tensor_trace.jsonl')) for r in lines(f)}
+    traces={r['original_doc_id']:r['inputs'] for name,source in complete['sources'].items() if name.startswith('textvqa') for r in lines(Path(source['path'])/'input_tensor_trace.jsonl')}
     for i in range(4):
         p=base/f'rank05-full-text-part{i}';done=read(p/'done.json');plan=read(p/'holdout_manifest.json');samples=read(p/'samples.json')['textvqa_val'];tokens=lines(p/'token_trace.jsonl')
         assert done['rank_ratio']==.05 and done['cmc_bf16_bytes']==262545408 and done['scales_per_token']==13104 and done['eos_bias']==0 and not lines(p/'failures.jsonl')

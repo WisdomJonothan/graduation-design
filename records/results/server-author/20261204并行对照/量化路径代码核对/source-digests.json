@@ -1,0 +1,31 @@
+{
+  "files": [
+    {
+      "source": "/homeC/wujiaheng/masquant-repro/author/masquant/quantize/int_linear.py",
+      "snapshot": "mas-int-linear.py",
+      "sha256": "79bb2b22e36d73b94058a7aa556c7702642939a5784d0bd4710b28ff50887920",
+      "bytes": 14950
+    },
+    {
+      "source": "/homeC/wujiaheng/masquant-repro/author/masquant/quantize/quantizer.py",
+      "snapshot": "mas-quantizer.py",
+      "sha256": "f6ec0b039698a3b06209723c5f4a0c3d3541f499fb74eb15b856e4eae0bb5c16",
+      "bytes": 6264
+    },
+    {
+      "source": "/homeB/wujiaheng/masquant-splitq-stage-20261202/SplitQ/src/splitq/quantization/linear.py",
+      "snapshot": "splitq-linear.py",
+      "sha256": "466a1333faac5ad27dbdf136acd1f8aba3eafab5acdf128548603f55a55ed0a8",
+      "bytes": 16923
+    },
+    {
+      "source": "/homeB/wujiaheng/masquant-splitq-stage-20261202/SplitQ/src/splitq/quantization/quantizers.py",
+      "snapshot": "splitq-quantizers.py",
+      "sha256": "092f3df55770151261ca65b4d151482aba3bc50e873a7fd5fe2c06b30e9f0b0d",
+      "bytes": 8272
+    }
+  ],
+  "mas_lwc_flag": false,
+  "splitq_live_projection_count": 252,
+  "scope": "Source audit only; no numerical intervention or GPU use"
+}

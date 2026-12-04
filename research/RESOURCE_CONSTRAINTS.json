@@ -1,0 +1,11 @@
+{
+  "updated_on": "2026-12-04",
+  "user_instruction": "空一张出来吧，有别人需要",
+  "allowed_server_gpus": [0, 1, 3],
+  "reserved_for_other_users": [2],
+  "resume_gpu2_only_after_explicit_user_instruction": true,
+  "shared_reservation_file": "/homeB/wujiaheng/masquant-full-groups-20261201/gpu-reservations.json",
+  "reservation_holder_pid": 3319619,
+  "reservation_holder_has_no_cuda_context": true,
+  "notes": "Do not reclaim GPU2 merely because it appears idle. Keep all our new jobs on GPU0/1/3 and respect shared primary GPU leases."
+}

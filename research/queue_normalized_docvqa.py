@@ -37,6 +37,8 @@ def main():
             if len(dispatched)==12:
                 for gpu in range(4):
                     if not pending:break
+                    reservation=LOCKS/'gpu-reservations.json'
+                    if reservation.exists() and str(gpu) in json.loads(reservation.read_text()):continue
                     lease=(LOCKS/f'gpu-{gpu}.lock').open('a')
                     try:fcntl.flock(lease,fcntl.LOCK_EX|fcntl.LOCK_NB)
                     except BlockingIOError:lease.close();continue
