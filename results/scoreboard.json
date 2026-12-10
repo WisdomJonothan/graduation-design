@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-12-04",
+  "snapshot_date": "2026-12-10",
   "units": "percent; OCRBench 74.9 = 749/1000",
   "full_3b": [
     {
@@ -216,6 +216,52 @@
       "ocrbench_questions": 1000,
       "cmc_bf16_bytes": 262545408,
       "notes": "匹配A4低预算损失控制；均值损失Text+3.386/OCR+1.4，后者区间跨零"
+    },
+    {
+      "id": "mas-a4-bt25",
+      "configuration": "A4模态校准＋逐模态均值损失＋文本尺度插值α=.25（bt25），高秩.20",
+      "textvqa": 67.411,
+      "textvqa_questions": 4995,
+      "ocrbench": 71.07,
+      "ocrbench_questions": 999,
+      "cmc_bf16_bytes": 1027104768,
+      "notes": "不重训、只重建CMC；对作者损失+5.397[4.286,6.489]，对逐模态均值+3.495[2.398,4.618]；10/10分片为正；OCRBench 1题OOM"
+    },
+    {
+      "id": "mas-a4-bt25-low",
+      "configuration": "同上，低秩.05",
+      "textvqa": 66.45,
+      "textvqa_questions": 4995,
+      "ocrbench": 69.07,
+      "ocrbench_questions": 986,
+      "cmc_bf16_bytes": 262545408,
+      "notes": "同检查点降预算；OCRBench 14题OOM按986题计分"
+    },
+    {
+      "id": "mas-a4-bt35-text",
+      "configuration": "A4模态校准＋逐模态均值损耗＋文本尺度插值α=.35",
+      "textvqa": 65.085,
+      "textvqa_questions": 4995,
+      "cmc_bf16_bytes": 1027104768,
+      "notes": "与文本+视觉同插值α=.35等效；视觉侧可去掉"
+    },
+    {
+      "id": "a4-norm-draw2",
+      "configuration": "A4模态校准＋逐模态均值损失，draw2校准图（第128–255条）",
+      "textvqa": 64.412,
+      "textvqa_questions": 4995,
+      "ocrbench": 71.8,
+      "ocrbench_questions": 1000,
+      "cmc_bf16_bytes": 1027104768,
+      "notes": "2×2第二套抽样；与draw1的+0.496不显著"
+    },
+    {
+      "id": "a4-author-draw2",
+      "configuration": "A4模态校准＋作者损失，draw2校准图",
+      "textvqa": 62.128,
+      "textvqa_questions": 4995,
+      "cmc_bf16_bytes": 1027104768,
+      "notes": "2×2缺格补齐；抽样效应+0.114不显著"
     }
   ],
   "feedback128": {
@@ -7734,6 +7780,122 @@
       "full",
       "--worker-attempt",
       "/homeB/wujiaheng/masquant-joint-equal-modal64-a4-20261204/attempts/full-20261204T152102382355Z"
+    ]
+  },
+  "twobytwo_20261210": {
+    "design": "{作者损失,逐模态均值}×{draw1前128张,draw2第128-255张}，同训练/分组/CMC流程",
+    "arms": {
+      "L0": 62.014,
+      "Lm": 63.916,
+      "作者×draw2": 62.128,
+      "归一化×draw2": 64.412
+    },
+    "effects_pp_95ci": {
+      "loss@draw1": [
+        1.902,
+        0.722,
+        3.022
+      ],
+      "loss@draw2": [
+        2.284,
+        1.091,
+        3.511
+      ],
+      "draw@author": [
+        0.114,
+        -1.026,
+        1.248
+      ],
+      "draw@normalized": [
+        0.496,
+        -0.647,
+        1.597
+      ],
+      "loss+draw_vs_L0": [
+        2.398,
+        1.174,
+        3.518
+      ]
+    },
+    "n_questions": 4995,
+    "n_image_clusters": 3162,
+    "conclusion": "抽样效应均跨零、损失效应两套抽样均显著；换图效应≈损失效应的质疑不成立"
+  },
+  "blend_bt25_20261210": {
+    "method": "S_bt(α)=(1-α)S_Lm+αS_L0，只作用于216个文本平滑尺度，带符号线性+近零回退，只重建CMC",
+    "alpha_grid": {
+      "0.15": [
+        66.743,
+        1999
+      ],
+      "0.25": [
+        67.411,
+        4995
+      ],
+      "0.30": [
+        66.753,
+        1999
+      ],
+      "0.35": [
+        65.085,
+        4995
+      ]
+    },
+    "controls": {
+      "bmix_all_scale_avg": [
+        60.22,
+        999
+      ],
+      "btavg_text_avg": [
+        59.56,
+        1999
+      ],
+      "sv25_vk_only": [
+        64.872,
+        1999
+      ],
+      "ts75_scale_only": [
+        63.762,
+        1999
+      ],
+      "bd25_on_draw2": [
+        65.744,
+        4995
+      ]
+    },
+    "mechanism": {
+      "1word": -1.387,
+      "2-3word": 7.464,
+      "4-8word": 19.299,
+      "9+word": 25.333,
+      "hallucination_rate": [
+        16.94,
+        14.97
+      ],
+      "mean_words": [
+        2.36,
+        2.03
+      ]
+    },
+    "out_of_selection_check": "剔除选α的textvqa-0后4495题仍+5.41"
+  },
+  "docvqa_bt25_20261210": {
+    "n": 256,
+    "documents": 243,
+    "anls": {
+      "L0": 78.366,
+      "Lm": 79.573,
+      "bt25": 81.825
+    },
+    "paired_vs_L0": [
+      3.459,
+      -1.309,
+      8.058
+    ],
+    "paired_vs_Lm": [
+      2.252,
+      -0.902,
+      5.468
     ]
   }
 }
