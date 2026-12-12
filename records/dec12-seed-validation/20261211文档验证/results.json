@@ -1,0 +1,56 @@
+{
+  "questions": 226,
+  "recovered_original_indices": [
+    25,
+    37,
+    43,
+    79,
+    147,
+    198,
+    218,
+    219
+  ],
+  "arms": {
+    "author-high": {
+      "anls_percent": 82.5532290447387,
+      "n": 226
+    },
+    "mean-high": {
+      "anls_percent": 83.01177795600859,
+      "n": 226
+    },
+    "bt25-high": {
+      "anls_percent": 86.47850285159538,
+      "n": 226
+    }
+  },
+  "paired": {
+    "bt25-high minus mean-high": {
+      "delta_pp": 3.4667248955868137,
+      "ci95_pp": [
+        -0.19572412149105234,
+        7.122863227144835
+      ],
+      "n_documents": 226
+    },
+    "bt25-high minus author-high": {
+      "delta_pp": 3.9252738068566946,
+      "ci95_pp": [
+        -0.09602487125355533,
+        8.013185617102637
+      ],
+      "n_documents": 226
+    },
+    "mean-high minus author-high": {
+      "delta_pp": 0.4585489112698804,
+      "ci95_pp": [
+        -3.6274445918034095,
+        4.663382336796295
+      ],
+      "n_documents": 226
+    }
+  },
+  "input_tensors_equal_across_all_arms": true,
+  "scorer": "Installed lmms_eval.api.metrics.anls; recovery scores cross-checked against official samples",
+  "bootstrap_seed": 20261211
+}

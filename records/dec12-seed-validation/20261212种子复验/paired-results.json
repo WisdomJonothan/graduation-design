@@ -1,0 +1,34 @@
+{
+  "seed": 3,
+  "n": 226,
+  "arms": {
+    "author": 82.43022850796949,
+    "mean": 83.06201654066818,
+    "bt25": 85.35727872900591
+  },
+  "paired": {
+    "bt25 minus mean": {
+      "delta_pp": 2.29526218833773,
+      "ci95": [
+        -1.6235221567040414,
+        6.245065140101442
+      ]
+    },
+    "bt25 minus author": {
+      "delta_pp": 2.9270502210364224,
+      "ci95": [
+        -1.0309843130268066,
+        6.920376742574077
+      ]
+    },
+    "mean minus author": {
+      "delta_pp": 0.631788032698693,
+      "ci95": [
+        -3.792065042938734,
+        5.074663039328677
+      ]
+    }
+  },
+  "actual_inputs_identical": true,
+  "note": "Same frozen226 documents as seed2; reproducibility on reused cohort."
+}
