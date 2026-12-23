@@ -1,5 +1,15 @@
 # MASQuant复现与W4A4性能研究
 
+**最新结果**　[30 组选择与生成复验](docs/39-real256.md) · [9 组单步纠正](docs/40-repair.md) · [实验清单](docs/36-experiment-ledger.md) · [Excel 总表](outputs/masquant-review-20261222/MASQuant实验总表.xlsx)
+
+另 256 张真实照片中，提前知道首次出错的位置并改用浮点选择后，两批 MASQuant 分别恢复 35/42、34/42 道错题。这是原因分析，实际推理尚不能自动定位。
+
+**2026 年 12 月 23 日更新**　[导师汇报提纲](docs/38-advisor-brief.md) · [三页简报](output/pdf/MASQuant研究线索与导师汇报.pdf) · [自由回答与选择题对照设计](docs/37-answer-choice.md)
+
+**2026 年 12 月 22 日更新**　[研究复盘](docs/35-project-review.md) · [按编号查看实验目的和结果](docs/36-experiment-ledger.md) · [筛选 Excel 总表](outputs/masquant-review-20261222/MASQuant实验总表.xlsx)
+
+下方保留 12 月 10 日的阶段快照。后续六组复验、跨任务验证和最新的换图测试见上方复盘。
+
 毕业设计研究记录：复现 **MASQuant** 的视觉语言模型结果，研究 **W4A4** 下的精度改善，并积累面向期刊论文的可核验证据。
 
 主模型为 **Qwen2.5-VL-3B**，扩展模型为 **Qwen2.5-VL-7B**。当前范围为图像＋文本。结果快照日期：**2026-12-10**。

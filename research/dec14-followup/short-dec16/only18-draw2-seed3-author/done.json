@@ -1,0 +1,86 @@
+{
+  "method": "group64-modal",
+  "fit": "fit",
+  "dataset": "textvqa",
+  "mode": "W4A4 simulated",
+  "scales_per_token": 13104,
+  "width_map_sha256": "8ec7dda02211e7cf2bd4e8d2a4d2d00e90a41e262b64da35f9f3b4b8844e15bc",
+  "smoothing_sha256": "6de7c1c587ebf61f9211f9d4de1d36a676df3da67cd206f1c318fc6f1f8035fa",
+  "mapping_sha256": "2049958f6c4d0e0cf9f462115301aa68b2518b877d3d5a1f5b23b8adb04573d2",
+  "cmc": "/homeB/Public/wujiaheng-masquant-20261210/seed3-author/cmc-attempts/20261211T111149/cmc.pt",
+  "rank_ratio": 0.2,
+  "cmc_bf16_bytes": 1027104768,
+  "dtype": "torch.bfloat16",
+  "eos_bias": 0,
+  "max_new_tokens": 128,
+  "weight_loader": "validated streaming conversion",
+  "smoke": {
+    "image_text": {
+      "prefix_tokens": 375,
+      "decode_steps": 3,
+      "projections": 252,
+      "generated_ids": [
+        1925,
+        279,
+        1965,
+        11
+      ]
+    },
+    "text_only": {
+      "prefix_tokens": 7,
+      "decode_steps": 3,
+      "projections": 252,
+      "generated_ids": [
+        576,
+        23268,
+        374,
+        264
+      ]
+    }
+  },
+  "fast_decode": {
+    "group": null,
+    "samples": [
+      {
+        "index": 0,
+        "exact": true,
+        "decode_positions": 4,
+        "generated_tokens": 5
+      },
+      {
+        "index": 1,
+        "exact": true,
+        "decode_positions": 4,
+        "generated_tokens": 5
+      },
+      {
+        "index": 2,
+        "exact": true,
+        "decode_positions": 4,
+        "generated_tokens": 5
+      },
+      {
+        "index": 3,
+        "exact": true,
+        "decode_positions": 4,
+        "generated_tokens": 5
+      }
+    ],
+    "gate": "exact projections and full last-position logits",
+    "timings_scope": "paired generate incl prefill; CUDA synchronization, no hooks during timed repeats",
+    "passed": true,
+    "projection_shadow_checks": 4032,
+    "mismatches": [],
+    "seconds_per_generate": {
+      "False": 1.652379143672685,
+      "True": 0.9023612663537884
+    }
+  },
+  "seconds": 1904.0380403490271,
+  "peak_allocated_mib": 8907.310546875,
+  "peak_reserved_mib": 10340.0,
+  "failures": 0,
+  "verified": true,
+  "questions": 1000,
+  "official_score_percent": 63.279999999999994
+}

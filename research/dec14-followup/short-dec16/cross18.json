@@ -1,0 +1,102 @@
+{
+  "ocrbench": {
+    "base": {
+      "score": 684.0,
+      "delta": 0.0,
+      "better": 0,
+      "worse": 0,
+      "categories": {
+        "Artistic Text Recognition": 44.0,
+        "Digit String Recognition": 34.0,
+        "Doc-oriented VQA": 127.0,
+        "Handwriting Recognition": 33.0,
+        "Handwritten Mathematical Expression Recognition": 19.0,
+        "Irregular Text Recognition": 45.0,
+        "Key Information Extraction": 152.0,
+        "Non-Semantic Text Recognition": 36.0,
+        "Regular Text Recognition": 45.0,
+        "Scene Text-centric VQA": 149.0
+      }
+    },
+    "scale": {
+      "score": 678.0,
+      "delta": -6.000000000000005,
+      "better": 60,
+      "worse": 66,
+      "categories": {
+        "Artistic Text Recognition": 44.0,
+        "Digit String Recognition": 32.0,
+        "Doc-oriented VQA": 123.0,
+        "Handwriting Recognition": 35.0,
+        "Handwritten Mathematical Expression Recognition": 21.0,
+        "Irregular Text Recognition": 44.0,
+        "Key Information Extraction": 144.0,
+        "Non-Semantic Text Recognition": 35.0,
+        "Regular Text Recognition": 46.0,
+        "Scene Text-centric VQA": 154.0
+      }
+    },
+    "rank": {
+      "score": 689.0,
+      "delta": 4.999999999999893,
+      "better": 9,
+      "worse": 4,
+      "categories": {
+        "Artistic Text Recognition": 44.0,
+        "Digit String Recognition": 35.0,
+        "Doc-oriented VQA": 127.0,
+        "Handwriting Recognition": 34.0,
+        "Handwritten Mathematical Expression Recognition": 20.0,
+        "Irregular Text Recognition": 45.0,
+        "Key Information Extraction": 154.0,
+        "Non-Semantic Text Recognition": 35.0,
+        "Regular Text Recognition": 46.0,
+        "Scene Text-centric VQA": 149.0
+      }
+    },
+    "both": {
+      "score": 685.0,
+      "delta": 1.0000000000000009,
+      "better": 63,
+      "worse": 62,
+      "categories": {
+        "Artistic Text Recognition": 44.0,
+        "Digit String Recognition": 32.0,
+        "Doc-oriented VQA": 125.0,
+        "Handwriting Recognition": 35.0,
+        "Handwritten Mathematical Expression Recognition": 24.0,
+        "Irregular Text Recognition": 44.0,
+        "Key Information Extraction": 145.0,
+        "Non-Semantic Text Recognition": 36.0,
+        "Regular Text Recognition": 46.0,
+        "Scene Text-centric VQA": 154.0
+      }
+    }
+  },
+  "docvqa_val": {
+    "base": {
+      "score": 81.66636272167104,
+      "delta": 0.0,
+      "better": 0,
+      "worse": 0
+    },
+    "scale": {
+      "score": 84.64483624863199,
+      "delta": 2.9784735269609564,
+      "better": 27,
+      "worse": 12
+    },
+    "rank": {
+      "score": 82.39437119304235,
+      "delta": 0.7280084713713109,
+      "better": 6,
+      "worse": 1
+    },
+    "both": {
+      "score": 84.21913246941169,
+      "delta": 2.5527697477406464,
+      "better": 28,
+      "worse": 14
+    }
+  }
+}

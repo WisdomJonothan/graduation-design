@@ -1,0 +1,287 @@
+{
+  "mas": {
+    "small": {
+      "counts": {
+        "same_token_prefix": 4,
+        "other": 5
+      },
+      "details": [
+        {
+          "id": "dev-room-02",
+          "side": "a",
+          "before": "989",
+          "after": "9899",
+          "kind": "same_token_prefix",
+          "quant_position": 3,
+          "stop_gap": 0.125,
+          "tied": false,
+          "ahead_of_stop": 1
+        },
+        {
+          "id": "dev-code-03",
+          "side": "b",
+          "before": "53954",
+          "after": "539554",
+          "kind": "other"
+        },
+        {
+          "id": "dev-room-03",
+          "side": "a",
+          "before": "763",
+          "after": "7637637637637637",
+          "kind": "same_token_prefix",
+          "quant_position": 3,
+          "stop_gap": -0.0,
+          "tied": true,
+          "ahead_of_stop": 0
+        },
+        {
+          "id": "dev-code-04",
+          "side": "a",
+          "before": "79571",
+          "after": "795571",
+          "kind": "other"
+        },
+        {
+          "id": "dev-year-08",
+          "side": "a",
+          "before": "2076",
+          "after": "2017",
+          "kind": "other"
+        },
+        {
+          "id": "dev-year-08",
+          "side": "b",
+          "before": "2070",
+          "after": "2017",
+          "kind": "other"
+        },
+        {
+          "id": "dev-code-10",
+          "side": "a",
+          "before": "24333",
+          "after": "243333",
+          "kind": "same_token_prefix",
+          "quant_position": 5,
+          "stop_gap": 2.25,
+          "tied": false,
+          "ahead_of_stop": 1
+        },
+        {
+          "id": "dev-code-12",
+          "side": "b",
+          "before": "79441",
+          "after": "7944111111111111",
+          "kind": "same_token_prefix",
+          "quant_position": 5,
+          "stop_gap": 1.75,
+          "tied": false,
+          "ahead_of_stop": 2
+        },
+        {
+          "id": "dev-year-16",
+          "side": "b",
+          "before": "2058",
+          "after": "2018",
+          "kind": "other"
+        }
+      ]
+    },
+    "real": {
+      "counts": {
+        "other": 8,
+        "same_text_only": 4,
+        "same_token_prefix": 1
+      },
+      "details": [
+        {
+          "id": "vqa-35125",
+          "side": "b",
+          "before": "orion",
+          "after": "beer",
+          "kind": "other"
+        },
+        {
+          "id": "vqa-34999",
+          "side": "b",
+          "before": "la",
+          "after": "Los Angeles Dodgers",
+          "kind": "other"
+        },
+        {
+          "id": "vqa-35180",
+          "side": "b",
+          "before": "la fin du monde",
+          "after": "chocolate",
+          "kind": "other"
+        },
+        {
+          "id": "vqa-38440",
+          "side": "a",
+          "before": "The Fiver",
+          "after": "theguardian.com",
+          "kind": "other"
+        },
+        {
+          "id": "vqa-36699",
+          "side": "a",
+          "before": "explorers",
+          "after": "Explore",
+          "kind": "other"
+        },
+        {
+          "id": "vqa-35643",
+          "side": "a",
+          "before": "thai",
+          "after": "Thai.",
+          "kind": "same_text_only",
+          "quant_position": 1,
+          "stop_gap": 1.75,
+          "tied": false,
+          "ahead_of_stop": 1
+        },
+        {
+          "id": "vqa-34819",
+          "side": "b",
+          "before": "10:10",
+          "after": "11:11",
+          "kind": "other"
+        },
+        {
+          "id": "vqa-34983",
+          "side": "a",
+          "before": "March",
+          "after": "March 6, 1962.",
+          "kind": "same_token_prefix",
+          "quant_position": 1,
+          "stop_gap": 1.0,
+          "tied": false,
+          "ahead_of_stop": 1
+        },
+        {
+          "id": "vqa-36259",
+          "side": "b",
+          "before": "the christmas century",
+          "after": "The Christmas Century Magazine",
+          "kind": "same_text_only",
+          "quant_position": 3,
+          "stop_gap": 0.875,
+          "tied": false,
+          "ahead_of_stop": 1
+        },
+        {
+          "id": "vqa-35100",
+          "side": "b",
+          "before": "united",
+          "after": "United Airlines",
+          "kind": "same_text_only",
+          "quant_position": 1,
+          "stop_gap": 1.0,
+          "tied": false,
+          "ahead_of_stop": 2
+        },
+        {
+          "id": "vqa-36685",
+          "side": "b",
+          "before": "commodore",
+          "after": "Commodore 1541",
+          "kind": "same_text_only",
+          "quant_position": 3,
+          "stop_gap": 2.0,
+          "tied": false,
+          "ahead_of_stop": 1
+        },
+        {
+          "id": "vqa-36969",
+          "side": "a",
+          "before": "strawberry hill",
+          "after": "red",
+          "kind": "other"
+        },
+        {
+          "id": "vqa-36902",
+          "side": "b",
+          "before": "general litter",
+          "after": "trash",
+          "kind": "other"
+        }
+      ]
+    }
+  },
+  "split": {
+    "small": {
+      "counts": {
+        "same_token_prefix": 1
+      },
+      "details": [
+        {
+          "id": "dev-code-10",
+          "side": "a",
+          "before": "24333",
+          "after": "243333",
+          "kind": "same_token_prefix",
+          "quant_position": 5,
+          "stop_gap": -0.0,
+          "tied": true,
+          "ahead_of_stop": 0
+        }
+      ]
+    },
+    "real": {
+      "counts": {
+        "other": 7
+      },
+      "details": [
+        {
+          "id": "vqa-35125",
+          "side": "b",
+          "before": "orion",
+          "after": "beer",
+          "kind": "other"
+        },
+        {
+          "id": "vqa-36357",
+          "side": "b",
+          "before": "t mobile",
+          "after": "google",
+          "kind": "other"
+        },
+        {
+          "id": "vqa-36246",
+          "side": "a",
+          "before": "world-class recordings",
+          "after": "Lazar Berman Chopin Liszt Kazhlaev",
+          "kind": "other"
+        },
+        {
+          "id": "vqa-35214",
+          "side": "a",
+          "before": "microvision",
+          "after": "iPhone",
+          "kind": "other"
+        },
+        {
+          "id": "vqa-36761",
+          "side": "b",
+          "before": "Notes on the Lectures",
+          "after": "L Ron Hubbard",
+          "kind": "other"
+        },
+        {
+          "id": "vqa-35712",
+          "side": "b",
+          "before": "Taste",
+          "after": "T Taste",
+          "kind": "other"
+        },
+        {
+          "id": "vqa-36229",
+          "side": "a",
+          "before": "phillip lopate",
+          "after": "Phill\ub9bd \ub451\uc5d0",
+          "kind": "other"
+        }
+      ]
+    }
+  }
+}

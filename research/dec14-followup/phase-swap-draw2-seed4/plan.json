@@ -1,0 +1,299 @@
+{
+  "scope": "Fixed EOS diagnostic subset. Ground truth agreement only; no quantized predictions used.",
+  "original_doc_ids": [
+    987,
+    1136,
+    1294,
+    1515,
+    1517,
+    1553,
+    1614,
+    1644,
+    1764,
+    1844,
+    2075,
+    2219,
+    2382,
+    2969,
+    3217,
+    3304,
+    3316,
+    3437,
+    3474,
+    3644,
+    4724,
+    4831,
+    4836,
+    4974
+  ],
+  "question_ids": [
+    35589,
+    35738,
+    35896,
+    36117,
+    36119,
+    36155,
+    36216,
+    36246,
+    36366,
+    36446,
+    36677,
+    36821,
+    36984,
+    37571,
+    37819,
+    37906,
+    37918,
+    38039,
+    38076,
+    38246,
+    39326,
+    39433,
+    39438,
+    39576
+  ],
+  "image_ids": [
+    "https://c6.staticflickr.com/5/4025/4361753652_7a6f60835a_o.jpg",
+    "https://c5.staticflickr.com/5/4080/4750426157_086bd17f6e_o.jpg",
+    "https://farm3.staticflickr.com/4112/5092765540_ed9678992e_o.jpg",
+    "https://farm1.staticflickr.com/8443/7823421052_457de1261c_o.jpg",
+    "https://c2.staticflickr.com/3/2901/14403777496_740843b84c_o.jpg",
+    "https://c8.staticflickr.com/1/270/18760118699_1efb618b65_o.jpg",
+    "https://farm8.staticflickr.com/5207/5314749413_9e80ae5134_o.jpg",
+    "https://farm7.staticflickr.com/8594/16477592787_2bd3fcfc91_o.jpg",
+    "https://farm3.staticflickr.com/361/19174859019_e9048efedf_o.jpg",
+    "https://farm4.staticflickr.com/1365/1265488870_35e86b9a4f_o.jpg",
+    "https://c4.staticflickr.com/9/8248/8514793359_a85cf835a7_o.jpg",
+    "https://c1.staticflickr.com/4/3054/2565892913_3dde5fee62_o.jpg",
+    "https://farm2.staticflickr.com/2873/9224052381_3079b07019_o.jpg",
+    "https://c4.staticflickr.com/6/5088/5323672967_144d054ef1_o.jpg",
+    "https://c3.staticflickr.com/6/5606/15064065724_c55459af78_o.jpg",
+    "https://c3.staticflickr.com/9/8761/16514122964_a19a2a213f_o.jpg",
+    "https://farm4.staticflickr.com/2624/4132622558_6600606e6b_o.jpg",
+    "https://c7.staticflickr.com/5/4079/4765509608_55b7ed4877_o.jpg",
+    "https://farm3.staticflickr.com/6009/5888750644_fe4d43dba8_o.jpg",
+    "https://c6.staticflickr.com/4/3913/14246671819_d8640294b0_o.jpg",
+    "https://c6.staticflickr.com/6/5244/5291836856_0bc304f326_o.jpg",
+    "https://c6.staticflickr.com/8/7183/6872368621_c3b45f455c_o.jpg",
+    "https://c8.staticflickr.com/2/1362/637907098_d019af1e39_o.jpg",
+    "https://farm5.staticflickr.com/7305/8721394659_aa89790645_o.jpg"
+  ],
+  "items": [
+    {
+      "original_doc_id": 987,
+      "question_id": 35589,
+      "image_id": "https://c6.staticflickr.com/5/4025/4361753652_7a6f60835a_o.jpg",
+      "reference": "yes",
+      "agreement": 1,
+      "words": 1,
+      "stratum": "one_word"
+    },
+    {
+      "original_doc_id": 1136,
+      "question_id": 35738,
+      "image_id": "https://c5.staticflickr.com/5/4080/4750426157_086bd17f6e_o.jpg",
+      "reference": "orioles",
+      "agreement": 1,
+      "words": 1,
+      "stratum": "one_word"
+    },
+    {
+      "original_doc_id": 1294,
+      "question_id": 35896,
+      "image_id": "https://farm3.staticflickr.com/4112/5092765540_ed9678992e_o.jpg",
+      "reference": "19",
+      "agreement": 1,
+      "words": 1,
+      "stratum": "one_word"
+    },
+    {
+      "original_doc_id": 1515,
+      "question_id": 36117,
+      "image_id": "https://farm1.staticflickr.com/8443/7823421052_457de1261c_o.jpg",
+      "reference": "daily nation",
+      "agreement": 1,
+      "words": 2,
+      "stratum": "two_or_three_words"
+    },
+    {
+      "original_doc_id": 1517,
+      "question_id": 36119,
+      "image_id": "https://c2.staticflickr.com/3/2901/14403777496_740843b84c_o.jpg",
+      "reference": "unanswerable",
+      "agreement": 0.9,
+      "words": 1,
+      "stratum": "one_word"
+    },
+    {
+      "original_doc_id": 1553,
+      "question_id": 36155,
+      "image_id": "https://c8.staticflickr.com/1/270/18760118699_1efb618b65_o.jpg",
+      "reference": "bayonetta",
+      "agreement": 1,
+      "words": 1,
+      "stratum": "one_word"
+    },
+    {
+      "original_doc_id": 1614,
+      "question_id": 36216,
+      "image_id": "https://farm8.staticflickr.com/5207/5314749413_9e80ae5134_o.jpg",
+      "reference": "american apparel",
+      "agreement": 1,
+      "words": 2,
+      "stratum": "two_or_three_words"
+    },
+    {
+      "original_doc_id": 1644,
+      "question_id": 36246,
+      "image_id": "https://farm7.staticflickr.com/8594/16477592787_2bd3fcfc91_o.jpg",
+      "reference": "world class recordings",
+      "agreement": 1,
+      "words": 3,
+      "stratum": "two_or_three_words"
+    },
+    {
+      "original_doc_id": 1764,
+      "question_id": 36366,
+      "image_id": "https://farm3.staticflickr.com/361/19174859019_e9048efedf_o.jpg",
+      "reference": "north carolina",
+      "agreement": 1,
+      "words": 2,
+      "stratum": "two_or_three_words"
+    },
+    {
+      "original_doc_id": 1844,
+      "question_id": 36446,
+      "image_id": "https://farm4.staticflickr.com/1365/1265488870_35e86b9a4f_o.jpg",
+      "reference": "mountain dew",
+      "agreement": 1,
+      "words": 2,
+      "stratum": "two_or_three_words"
+    },
+    {
+      "original_doc_id": 2075,
+      "question_id": 36677,
+      "image_id": "https://c4.staticflickr.com/9/8248/8514793359_a85cf835a7_o.jpg",
+      "reference": "11:10",
+      "agreement": 1,
+      "words": 2,
+      "stratum": "two_or_three_words"
+    },
+    {
+      "original_doc_id": 2219,
+      "question_id": 36821,
+      "image_id": "https://c1.staticflickr.com/4/3054/2565892913_3dde5fee62_o.jpg",
+      "reference": "orioles",
+      "agreement": 1,
+      "words": 1,
+      "stratum": "one_word"
+    },
+    {
+      "original_doc_id": 2382,
+      "question_id": 36984,
+      "image_id": "https://farm2.staticflickr.com/2873/9224052381_3079b07019_o.jpg",
+      "reference": "nypd",
+      "agreement": 1,
+      "words": 1,
+      "stratum": "one_word"
+    },
+    {
+      "original_doc_id": 2969,
+      "question_id": 37571,
+      "image_id": "https://c4.staticflickr.com/6/5088/5323672967_144d054ef1_o.jpg",
+      "reference": "sixth",
+      "agreement": 1,
+      "words": 1,
+      "stratum": "one_word"
+    },
+    {
+      "original_doc_id": 3217,
+      "question_id": 37819,
+      "image_id": "https://c3.staticflickr.com/6/5606/15064065724_c55459af78_o.jpg",
+      "reference": "sacramento",
+      "agreement": 1,
+      "words": 1,
+      "stratum": "one_word"
+    },
+    {
+      "original_doc_id": 3304,
+      "question_id": 37906,
+      "image_id": "https://c3.staticflickr.com/9/8761/16514122964_a19a2a213f_o.jpg",
+      "reference": "toronto star",
+      "agreement": 1,
+      "words": 2,
+      "stratum": "two_or_three_words"
+    },
+    {
+      "original_doc_id": 3316,
+      "question_id": 37918,
+      "image_id": "https://farm4.staticflickr.com/2624/4132622558_6600606e6b_o.jpg",
+      "reference": "dog house",
+      "agreement": 1,
+      "words": 2,
+      "stratum": "two_or_three_words"
+    },
+    {
+      "original_doc_id": 3437,
+      "question_id": 38039,
+      "image_id": "https://c7.staticflickr.com/5/4079/4765509608_55b7ed4877_o.jpg",
+      "reference": "25 cents",
+      "agreement": 1,
+      "words": 2,
+      "stratum": "two_or_three_words"
+    },
+    {
+      "original_doc_id": 3474,
+      "question_id": 38076,
+      "image_id": "https://farm3.staticflickr.com/6009/5888750644_fe4d43dba8_o.jpg",
+      "reference": "blobo",
+      "agreement": 1,
+      "words": 1,
+      "stratum": "one_word"
+    },
+    {
+      "original_doc_id": 3644,
+      "question_id": 38246,
+      "image_id": "https://c6.staticflickr.com/4/3913/14246671819_d8640294b0_o.jpg",
+      "reference": "awesome",
+      "agreement": 1,
+      "words": 1,
+      "stratum": "one_word"
+    },
+    {
+      "original_doc_id": 4724,
+      "question_id": 39326,
+      "image_id": "https://c6.staticflickr.com/6/5244/5291836856_0bc304f326_o.jpg",
+      "reference": "calvin klein",
+      "agreement": 1,
+      "words": 2,
+      "stratum": "two_or_three_words"
+    },
+    {
+      "original_doc_id": 4831,
+      "question_id": 39433,
+      "image_id": "https://c6.staticflickr.com/8/7183/6872368621_c3b45f455c_o.jpg",
+      "reference": "9",
+      "agreement": 1,
+      "words": 1,
+      "stratum": "one_word"
+    },
+    {
+      "original_doc_id": 4836,
+      "question_id": 39438,
+      "image_id": "https://c8.staticflickr.com/2/1362/637907098_d019af1e39_o.jpg",
+      "reference": "italian sausage",
+      "agreement": 1,
+      "words": 2,
+      "stratum": "two_or_three_words"
+    },
+    {
+      "original_doc_id": 4974,
+      "question_id": 39576,
+      "image_id": "https://farm5.staticflickr.com/7305/8721394659_aa89790645_o.jpg",
+      "reference": "tyler hanover",
+      "agreement": 1,
+      "words": 2,
+      "stratum": "two_or_three_words"
+    }
+  ]
+}

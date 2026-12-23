@@ -1,0 +1,167 @@
+﻿阶段,实验,目的,条件与样本,结果,判断,依据
+01 环境与浮点评测,论文与作者实现核对,确定能复现的范围及比较条件,Qwen2.5-VL-3B，视觉和文字,36 层的 252 个语言线性投影量化，视觉编码器与输出头保持浮点，216 条视觉补偿；权重按输出通道，激活按词元动态处理,主线为精度模拟，真实整数内核单列,docs/02-protocol.md
+01 环境与浮点评测,本机显存预算估算,确认 3B 能否在本机运行,RTX 4060 Laptop 8 GB，估算四种显存分配,FP16 权重 7509245952 字节，按 4800 MiB 上限估算 GPU 放 4515.1 MiB，CPU 放 2646.2 MiB,仅权重估算，另需激活显存,records/results/capacity.json
+01 环境与浮点评测,官方评分器占位测试,检查读题、评分和保存,OCRBench 前 3 题，固定占位输出,完成评分和保存，得 0 分,未调用模型，不计作模型分数,records/results/evaluator-fixture/summary.json | D:/MASQuant复现/02-FP16运行与评测.md
+01 环境与浮点评测,本机图像预处理和评分器自测,检查提示模板、图像网格和评分,糖果照片及 OCRBench 第一题,两个评分样例都通过，糖果图 1230 个视觉词元,未运行正式任务排行榜,D:/MASQuant复现/results/preflight.json
+01 环境与浮点评测,本机 FP16 单图问答,确认视觉输入真正生效,原始糖果照片和已知答案红圆,模型回答鱼和 Red，红圆符合预期,验证链路，不估准确率,D:/MASQuant复现/results/fp16-smoke.json | D:/MASQuant复现/results/official-subset-5/known-image.json
+01 环境与浮点评测,本机 FP16 OCRBench 试跑,检验图像问答接到正式评分器,RTX 4060 Laptop，前 5 题,答对 4/5，CENTRE 误读为 Centric,仅试跑,D:/MASQuant复现/02-FP16运行与评测.md
+01 环境与浮点评测,本机 FP16 OCRBench 全量,建立本地基线和逐题复核,1000 题，SDPA，18 层放 CPU，视觉词元上限 1280,答对 779/1000，77.9 分，约 21 小时 21 分；无空回答，逐题复评分一致,与服务器的加载与图像设置不同,D:/MASQuant复现/02-FP16运行与评测.md
+01 环境与浮点评测,服务器 FP16 OCRBench,按作者加载入口评测,1000 题，Flash Attention 2，最多生成 128 词元,77.6 分，11 题异常按空回答计入分母,异常受影响，不剔题提高成绩,records/results/server-author/author-fp16-continuation-full/summary.json | D:/MASQuant复现/04-3B复现实验与后续对照.md
+01 环境与浮点评测,FP16 溢出定位,查清出现非有限数值的原因,长视觉输入，视觉编码器中间层,第 31 个视觉块的 down_proj 观察到溢出,改用 BF16 做稳定参照，保留 FP16,D:/MASQuant复现/04-3B复现实验与后续对照.md
+01 环境与浮点评测,服务器 BF16 OCRBench,验证浮点稳定性,同 1000 题,78.9 分，0 题执行失败，较 FP16 高 1.3 分,后续保留浮点部分用 BF16,records/results/server-author/author-bf16-continuation-full/summary.json | D:/MASQuant复现/04-3B复现实验与后续对照.md
+01 环境与浮点评测,服务器 FP16 TextVQA,补齐作者精度的浮点对照,5000 题，3166 张图片,75.796 分，141 题出现非有限值，涉及 88 张图,失败样本保留在分母中,records/local-output/fp16-textvqa-20261201/paired-audit.json | records/local-output/fp16-textvqa-20261201/image-grid-audit.json
+01 环境与浮点评测,服务器 BF16 TextVQA,评估稳定浮点模型,5000 题,77.788 分，较 FP16 高 1.992 分，其中异常题贡献 2.174 分，其余题贡献 −0.182 分,差距主要来自数值异常,records/local-output/fp16-textvqa-20261201/paired-audit.json
+01 环境与浮点评测,FP16 图像网格核对,排除图像大小标注错误,3166 张图，88 张出现异常,图片尺寸元数据不符 0 题，已构建网格匹配对照,仅排除已查错配,records/local-output/fp16-textvqa-20261201/image-grid-audit.json | records/local-output/fp16-textvqa-20261201/image-grid-matched-controls.json
+02 公开代码及直接基线,原始 W4A8 校准与 CMC 构建,建立公开代码的参考参数,128 条，2 轮，批量 1，种子 2，学习率 0.05，视觉系数 0.5,完成平滑参数、白化及秩比例 0.20 的补偿构建,两任务共用参数，论文分数尚未对齐,records/results/server-author/w4a8-work/training/Qwen2.5-VL-3B-Instruct-2epochs-w4a8--1113-164215.661877-split_scales/log_rank0_1794559335.txt | D:/MASQuant复现/04-3B复现实验与后续对照.md
+02 公开代码及直接基线,W4A8 RTN,检查直接舍入下限,OCRBench 1000 题,0.3 分,该权重量化设置接近失效,records/results/server-author/author-rtn-w4a8-full/summary.json
+02 公开代码及直接基线,W4A8 SmoothQuant,比较统一平滑尺度,OCRBench 1000 题,72.7 分,略高于本轮完整 MASQuant 的 72.0，不能据此证明新方法占优,records/results/server-author/author-smoothquant-w4a8-full/summary.json
+02 公开代码及直接基线,W4A8 MAS 关闭 CMC,测补偿作用,OCRBench 1000 题,42.8 分,以此对照启用补偿,records/results/server-author/author-mas-w4a8-full/summary.json
+02 公开代码及直接基线,W4A8 MASQuant 公开损失 OCRBench,复现论文 OCRBench,视觉系数 0.5，1000 题,72.0 分，无执行失败，比关补偿高 29.2 分，论文表 1 为 67.2,识别有效，论文分数未完全复现,records/results/server-author/author-w4a8-continuation-full/summary.json | D:/MASQuant复现/04-3B复现实验与后续对照.md
+02 公开代码及直接基线,W4A8 MASQuant 公开损失 TextVQA,复现论文 TextVQA,视觉系数 0.5，5000 题,53.834 分，重新独立评分一致，论文表 1 为 69.2，差 −15.366 分,复现链路跑通，数值仍有明显差距,records/results/server-author/20261203阶段结果/w4a8-public-config-audit.txt
+02 公开代码及直接基线,W4A6 单独校准,降低激活位宽后重建平滑和补偿,128 条、2 轮，保留秩比例 0.20,参数和补偿独立生成，完成两任务,0.20 沿用公开 W4A8 示例,records/results/server-author/w4a6-work/training/Qwen2.5-VL-3B-Instruct-2epochs-w4a6--1115-015010.040996-split_scales/log_rank0_1794678610.txt | D:/MASQuant复现/04-3B复现实验与后续对照.md
+02 公开代码及直接基线,W4A6 MASQuant OCRBench,看激活降到 6 位的代价,1000 题,72.0→62.9 分，下降 9.1 分,相对 W4A8,records/results/server-author/author-w4a6-cmc-full/summary.json
+02 公开代码及直接基线,W4A6 MASQuant TextVQA,核实另一任务的损失,5000 题,53.834→47.672 分，下降 6.162 分,同公开视觉系数 0.5,records/results/server-author/20261203阶段结果/实验与结果清单_20261203_1807.txt
+02 公开代码及直接基线,默认 10% 评测量复算,排除作者默认题量导致分歧,取全量 TextVQA 预测前 500 题,BF16 为 79.22，W4A8 为 54.42，W4A6 为 46.8；A8 相对全量仅高 0.586 分,题量不足以解释论文差额,records/local-output/dec01-study/实验口径.txt
+02 公开代码及直接基线,W4A8 视觉系数改为 1，TextVQA,隔离视觉损失权重的影响,重训同 128 条，重建补偿，5000 题,53.834→66.382，提高 12.548 分，1022 题升分，333 题降分,只改联合损失中的视觉系数，与逐模态均值不同,records/results/server-author/20261202阶段结果/paired-text.json | records/local-output/dec01-study/实验口径.txt
+02 公开代码及直接基线,W4A8 视觉系数改为 1，OCRBench,检查跨任务收益,相同 1000 题,72.0→72.2，提高 0.2 分，62 题变好，60 题变差,未见与 TextVQA 等量的改善,records/results/server-author/20261202阶段结果/paired-ocr.json
+02 公开代码及直接基线,W4A4 原始全局量化校准,建立最直接的 A4 对照,全模型 252 个投影，单独训练并构建 CMC,校准和补偿运行完成，随后两任务均几乎失效,须区分后来的分组方案,records/archive-members/results/server-author/a4-preserved-20261116/w4a4-train.log | records/archive-members/results/server-author/a4-preserved-20261116/w4a4-cmc.log
+02 公开代码及直接基线,原始 W4A4 OCRBench,确定直接降位宽的效果,1000 题,0.1 分，仅 1/1000 有分,基本失去答题能力,records/archive-members/results/server-author/a4-preserved-20261116/results/author-w4a4-cmc-full/summary.json
+02 公开代码及直接基线,原始 W4A4 TextVQA 提前停止,确认极低分是否持续,只统计最先完成的 1200/5000 题,A4 为 0 分，运行失败 0；同题 W4A8 为 52.542，BF16 为 78.4,看见低分后停跑，不能当成全量 0 分,records/archive-members/results/server-author/a4-preserved-20261116/results/author-textvqa-w4a4-full/partial_summary_1200.json
+03 原始 A4 故障定位,五路逐层前向,比较位宽与注意力实现,TextVQA 16 题，5 路共 80 份，参照 BF16 Flash Attention,第 35 层视觉相对误差中位数，BF16 SDPA 0.095、W4A8 0.390、W4A6 0.510、W4A4 7.603,位宽降低带来的偏移很大，非任务评分,records/archive-members/results/server-author/a4-diagnostic16-final/results/w4a4-diagnosis16/summary.json
+03 原始 A4 故障定位,第二层输出投影全零检查,查异常是否源于激活归零,校准路径，16 条干净输入,视觉激活零率中位 99.56%，非零激活落在全零权重列，局部输出全零,实际推理复用文本权重及补偿，不能推断全模型该层输出全零,records/results/server-author/2026-11-17-W4A4诊断实验记录.txt
+03 原始 A4 故障定位,单个投影改激活位宽,隔离第二层输出投影,固定权重、平滑与补偿，16 条,视觉相对误差中位数 A4/A6/A8/关激活量化依次为 3.634/1.472/0.920/0.195,高精度降低局部误差,records/results/server-author/2026-11-17-W4A4诊断实验记录.txt
+03 原始 A4 故障定位,平滑尺度保存前再截断,验证末次更新后漏截断是否关键,补做作者 0.01 最小绝对值截断,局部视觉零率 99.56%→96.97%，相对误差仍约 0.9999,未恢复局部输出,records/results/server-author/2026-11-17-W4A4诊断实验记录.txt
+03 原始 A4 故障定位,校准尺度来源交叉,区分 A4 位宽与参数本身,同 16 条与同 W4A4 量化器，局部不加 CMC,用 A4、A8、A6 平滑参数的视觉相对误差分别为 1.000、0.132、0.135,当前 A4 参数使该模块恶化,records/results/server-author/2026-11-17-W4A4诊断实验记录.txt
+03 原始 A4 故障定位,单投影高精度与换平滑参数生成,检查局部修复能否救回答,TextVQA 前 16 题,BF16 86.25，原 A4 为 0，仅输出投影 A8、仅关闭此处激活量化、全 A4 换 A8 尺度及补偿均为 0,局部改善未转化为答题收益,records/results/server-author/2026-11-17-W4A4诊断实验记录.txt
+03 原始 A4 故障定位,首词位置检查,判断是否在逐字生成前就出错,A8 尺度和匹配补偿的全 W4A4，16 题,首词与浮点一致 0/16，浮点首选在量化模型的中位排名 2447,缓存差异不能解释全部失败,records/results/server-author/2026-11-17-W4A4诊断实验记录.txt
+03 原始 A4 故障定位,注意力算法桥接,量化模型与浮点实现有差异，先查影响,BF16 两套注意力实现，同 16 题,两套浮点首词一致 14/16，量化与对应浮点一致 0/16,实现差异小于本轮量化偏移,records/results/server-author/2026-11-17-解码层定位实验记录.txt
+03 原始 A4 故障定位,第 3 至 5 层分支分解,查误差从哪里累积,零起编号 2 至 4，16 题,第 4 个块输入相对误差 0.4296，注意力残差相加后 0.7754，块输出 0.8507,把注意力列为重点,records/results/server-author/2026-11-17-解码层定位实验记录.txt
+03 原始 A4 故障定位,第 4 个块重放浮点输入,区分外来和局部误差,相同位置编码及掩码，关缓存,整层误差 0.88476→0.75172，注意力误差 0.66531→0.67607,本层仍有明显自身误差,records/results/server-author/2026-11-17-解码层定位实验记录.txt
+03 原始 A4 故障定位,第 4 个块交换输出投影,判断偏移主要在投影前还是投影内,浮点和量化输入与算子交叉,全浮点、仅输入量化、仅投影量化、全量化误差为 0、2.61445、0.43487、2.74834,偏移主要出现在输出投影之前,records/results/server-author/2026-11-17-解码层定位实验记录.txt
+03 原始 A4 故障定位,归一化次序复查,避免两种浮点计算次序混杂,第 4 个块，16 题,首次逐元素一致检查失败，统一输入前差异 0.002797，影响注意力输出 0.05944,后续 QKV 改用同一参考归一化输出,records/results/server-author/2026-11-17-QKV与图像K定位记录.txt
+03 原始 A4 故障定位,QK 与 V 交叉,区分注意力路由和内容,第 4 个块，16 题,仅量化 QK、仅量化 V、三者全量化，相对误差为 2.67180、0.67488、2.61322,此处 QK 影响更大,records/results/server-author/2026-11-17-QKV与图像K定位记录.txt
+03 原始 A4 故障定位,单独量化 Q 或 K,查是查询还是键更敏感,同 16 题，参考 V,仅 Q 误差 0.67587，仅 K 误差 2.67406，16 题方向一致；图像注意力从 4.08% 升至 93.07%,定位到此层 K，不能推断其他层,records/results/server-author/2026-11-17-QKV与图像K定位记录.txt
+03 原始 A4 故障定位,图像 K 与非图像 K 分拆,分辨模态作用,同 16 题，参考 Q 与 V,只换图像 K 误差 2.55250，只换非图像 K 为 0.69063,该层视觉位置占主要影响,records/results/server-author/2026-11-17-QKV与图像K定位记录.txt
+03 原始 A4 故障定位,图像 K 的舍入误差分解,评估变成零的通道,同 16 题，按注意力分数衡量,全激活误差均方根 5.726，归零部分 6.233，其他舍入 1.145,误差方向有抵消，不能简单相加,records/archive-members/results/server-author/static-k-diagnostics-20261117/results/block3-logit-bias-retry/a8cal-a4/diagnostic_summary.json
+03 原始 A4 故障定位,图像 K 补偿输入与秩,辨别高秩或关闭激活量化是否更有效,第 4 块，16 题，固定其它分支,注意力误差无补偿 3.66061、原补偿 2.55250、完整补偿 2.47207、量化输入补偿 2.46682，关闭激活量化后原补偿 0.11401、完整补偿 0.00253,激活误差影响显著,records/results/server-author/results/block3-cmc-input-probe/a8cal-a4/summary.json
+03 原始 A4 故障定位,减去已知图像注意力偏移,估计完全修正均值的潜力,第 4 块，16 题，借助浮点结果,注意力输出误差 2.55335→0.18442,需要浮点答案，不能直接部署,records/results/server-author/results/block3-logit-bias-retry/a8cal-a4/summary.json
+03 原始 A4 故障定位,单层静态 K 修正,在旋转位置编码前减去校准误差均值,128 图拟合额外 1024 字节，16 题验证，生成上限 32,预测分布偏离中位数 9.826→8.083，首词匹配仍 0/16，生成两组均 0 分，均 16 题触顶,首次显存不足后重试，未见任务收益,records/results/server-author/2026-11-17-静态K校正对照记录.txt
+03 原始 A4 故障定位,平滑参数梯度与恢复训练检查,查局部归零是否造成无梯度,前 4 条校准样本，不更新参数,作者恢复路径 1933–1944/2048 通道有梯度，保留原尺度对照 1962–1987 个，极端通道贡献超过 99.999% 梯度平方和,独立复制失败后去掉钩子复核一致，排除完全无梯度,records/results/server-author/2026-11-18-W4A4梯度检查记录.txt
+03 原始 A4 故障定位,动态步长梯度开关,确认集中梯度来源,校准前 4 条再扩至 16 条，固定输入不更新,切断动态步长梯度后范数中位 1.5234→0.003899，最强通道占比从 99.99938% 降至 10.62%，前向相同,定位梯度来源，未验证答题改善,records/results/server-author/2026-11-18-动态量化步长梯度记录.txt
+03 原始 A4 故障定位,单层 32 步短校准,比较保留与切断动态步长梯度,第 2 个块，校准 16 条两遍，各重建补偿，TextVQA 16 题,两组训练损失下降，但两组问答均 0 分，全部生成达 32 词元上限,未扩大训练,records/results/server-author/2026-11-18-32步校准与生成对照记录.txt
+03 原始 A4 故障定位,全关激活量化,验证权重或激活哪一侧影响更大,原 A4 检查点，252 个主投影，16 题,首词匹配 0→8/16，分布偏离 9.4573→1.3324，正式等长生成仍 0 分,读出部分文字但仍重复,records/results/server-author/2026-11-18-原A4激活与分层扫描记录.txt
+03 原始 A4 故障定位,36 层单开激活量化,在其余层关闭的背景找敏感层,36 层×16 题共 576 次,索引 1、10、15、9 的偏离增量中位依次为 11.9685、1.9351、1.1628、0.8650,敏感性不等同保留该层可提升的分数,records/results/server-author/2026-11-18-原A4激活与分层扫描记录.txt
+03 原始 A4 故障定位,反向只关第二层激活量化,验证局部干预是否充分,其余 245 个主投影仍 A4，16 题,分布偏离中位 9.4573→12.4756，首词一致 0/16，生成仍 0 分,首次显存不足后调度重试，单层干预不足,records/results/server-author/2026-11-18-第二层关闭激活量化对照记录.txt
+04 重复生成与停止条件,固定答案前缀和缓存开关,查内容错误与不停笔是否同源,TextVQA 16 题，打开或关闭缓存,BF16 内容和停止各 16/16，A4 均 0/16，关闭激活量化后分别 5/16 和 0/16,开关缓存结论一致，能答对也可能停不下来,records/local-output/fixed-prefix-20261130/results/fixed-prefix-summary-20261130.json
+04 重复生成与停止条件,关闭激活量化后提高停止概率,检查强制提醒停止能否改善,TextVQA 16 题，停止标记加 2，上限 32,0→20.00 分，正常结束 3→12,仅诊断设置,records/local-output/eos-bias-20261130/results/eos-bias-audit-20261130.json
+04 重复生成与停止条件,停止标记留出复查,检查是否只对原题有效,TextVQA 32 题，关闭激活量化,3.125→21.875,换题仍可改善,records/local-output/eos-holdout-20261130/results/eos-holdout-audit-20261130.json
+04 重复生成与停止条件,停止标记随机题复查,扩充题数,TextVQA 随机 128 题，关闭激活量化,8.516→30.00,对照不能当 W4A4,records/local-output/eos-random128-20261130/results/eos-random128-audit-20261130.json
+04 重复生成与停止条件,原始 W4A4 提高停止概率,验证是否只要及时停止就够了,TextVQA 32 题，停止标记加 2,W4A4 仍 0 分，答案无变化，关闭激活量化后 9.375→34.063,正确内容也要先恢复,records/local-output/eos-a4-subset-20261130/results/eos-a4-subset-audit-20261130.json
+04 重复生成与停止条件,仅改推理激活位宽,区分平滑参数与位宽的影响,TextVQA 32 题，固定 A4 校准,BF16 70.625，推理 A4、A6、A8 都 0 分，关激活量化 9.375,仅放宽推理位宽不足,records/local-output/activation-bits-20261130/results/activation-bits-audit-20261130.json
+04 重复生成与停止条件,校准与推理位宽一致,判断重新校准的作用,TextVQA 同 32 题,A6 得 38.125，A8 得 47.188,位宽改变需同时核查平滑,records/local-output/matched-bits-20261130/results/matched-bits-audit-20261130.json
+04 重复生成与停止条件,A6 和 A8 参数换到 A4,查单换校准参数是否有效,TextVQA 同 32 题,两个方案均 0 分,全局 A4 仍失败,records/local-output/cross-a4-20261130/results/cross-a4-audit-20261130.json
+04 重复生成与停止条件,混合 A4 和 A6,测试可容忍几层 A4,TextVQA 32 题，A6 底座,9、18、27 层改 A4 后为 8.125、0、0,少数层也可能影响大,records/local-output/mixed-a4a6-20261130/results/mixed-a4a6-audit-20261130.json
+04 重复生成与停止条件,混合精度提高停止概率,查提醒停止能补回多少分,TextVQA 32 题,A6 从 38.125→56.25，9 层 A4 从 8.125→17.50,改善有限,records/local-output/mixed-eos-20261130/results/mixed-eos-audit-20261130.json
+04 重复生成与停止条件,重选混合精度层,按新次序选层,TextVQA 32 题，9 层 A4，停止标记加 2,17.50→15.313，达到生成上限从 20 题降到 7 题,更少长答未带来更高分,records/local-output/reranked-mixed-20261130/results/reranked-mixed-audit-20261130.json
+04 重复生成与停止条件,A6 和 BF16 停止概率验证,查增益是否只发生在量化后,TextVQA 96 题,A6 从 42.083→54.063，BF16 从 73.438→70.104,浮点反而下降,records/local-output/eos-validation96-20261130/results/eos-validation96-audit-20261130.json
+04 重复生成与停止条件,延长生成上限,排查短回答上限影响,TextVQA 同 96 题，32 改为 128 词元,原有前缀全部一致，A6 提高停止概率仍为 42.083→54.063，达到上限 18→2 题,对这批题延长不改分数,records/local-output/eos-length128-20261130/results/eos-length128-audit-20261130.json
+04 重复生成与停止条件,A6 停止修正全量,验证增益大小,TextVQA 5000 题，停止标记加 2,47.672→57.838，提高 10.166 分,解码策略有效,records/results/server-author/20261203阶段结果/实验与结果清单_20261203_1807.txt
+04 重复生成与停止条件,A8 停止修正全量,验证跨位宽表现,TextVQA 5000 题，停止标记加 2,53.834→65.722，提高 11.888 分,与损失调整是独立方案,records/results/server-author/20261203阶段结果/实验与结果清单_20261203_1807.txt
+04 重复生成与停止条件,A8 等权与停止修正对照,查两种方案的相对收益,TextVQA 5000 题,原损失加停止修正 65.722，等权损失 66.382，相差 0.660 分,两种增益不能相加,records/results/server-author/20261202阶段结果/equal-and-stopping.json
+04 重复生成与停止条件,A6 停止修正跨任务,查识字分是否也改善,OCRBench 1000 题,62.9→62.0，平均长度 57.527→35.932，0 题转对、9 题转错,不适合直接通用,records/local-output/ocr-a6-eos-20261201/results/ocr-a6-eos-audit-20261130.json
+05 旋转与分组量化,保存后尺度复查,核实极小平滑值是否普遍,A4 的 442368 个视觉尺度,小于 0.01 的 35 个，无零值，其中 25 个集中在索引 1 的注意力输出投影,过小值集中而非全面异常,records/local-output/dec01-study/saved-scales-audit.json
+05 旋转与分组量化,共享与按模态截断,降低极大值对量化的影响,另一组 TextVQA 32 题，7 个截断候选,BF16 65.313，原始 A4、共享和按模态截断均 0,截断不足,records/local-output/dec01-study/实验口径.txt | records/local-output/dec01-study/audit-bf16-native-shared-split-rotate-calA8-rtn-rtn-rotation.json
+05 旋转与分组量化,A8 参数旋转、朴素舍入与旋转,分辨旋转本身是否有效,同 32 题，推理 W4A4,A8 参数旋转 0，朴素舍入 0，朴素舍入加旋转 1.875,收益很小,records/local-output/dec01-study/audit-bf16-native-shared-split-rotate-calA8-rtn-rtn-rotation.json
+05 旋转与分组量化,分组排序首轮,比较一个词元共用尺度与分成 64 通道小组,同 32 题，A8 校准参数，W4A4 推理,每词元 0，连续分组 26.25，共享排序 45.938，图文分别排序 55.313,值得放大,records/local-output/dec01-study/audit-bf16-native-calA8-per-token-calA8-group64-calA8-shared-calA8-modal.json
+05 旋转与分组量化,多种参考基线重跑,给新方法提供同题参考,TextVQA 128 题,BF16 76.094，FP16 75.234，W4A8 57.109，原始 A4 与 A8 校准后逐词元 A4 均为 0，两者全部触及生成上限,这一批作为开发题,records/results/server-author/20261202阶段结果/paired-report.json
+05 旋转与分组量化,限制尺度的旋转,查旋转与平滑联用,同 128 题，W4A4,朴素舍入加旋转 5.156，A4 参数加限制与旋转 38.75,组合有效，需全量确认,records/results/server-author/20261202阶段结果/paired-report.json
+05 旋转与分组量化,分组排序扩到 128 题,检查小样本趋势,同 128 题，A8 校准，W4A4 推理，每组 64 通道,连续 51.953，共享 59.609，图文分别排序 64.375,排序继续有效,records/results/server-author/20261202阶段结果/paired-report.json
+05 旋转与分组量化,仅文字决定排序,查按图文分开是否必要,同 128 题,文字排序 60.859，按图文分别排序 64.375,需和较强的文字排序比较,records/results/server-author/20261202阶段结果/text-shared128-paired.json
+05 旋转与分组量化,3B 旋转 TextVQA,验证旋转法识字问答,5000 题，W4A4,47.030 分,低于后续按模态分组,records/results/server-author/20261202阶段结果/textvqa-paired-report.json
+05 旋转与分组量化,3B 旋转 OCRBench,验证旋转法识字,1000 题，W4A4,46.5 分,低于后续按模态分组,records/results/server-author/20261202阶段结果/ocr-paired-report.json
+05 旋转与分组量化,旋转方案分片重跑核验,排除全量运行与初筛设置差异,160 道相同题,提示、生成词元、答案、失败状态和分数全部一致,证明分片执行一致,records/results/server-author/20261202阶段结果/pilot-repeat-audit.json
+05 旋转与分组量化,OCRBench 多余文字复查,识别包含正确内容但有大量多余回答的情况,六类识字题共 300 道，比较官方判对数和整句完全相符数,BF16 为 259/194，W4A8 为 237/14，等系数 W4A8 为 246/161，原 A4 为 1/0，旋转 A4 为 196/32,官方分数不能单独反映回答质量,records/results/server-author/20261202阶段结果/ocr-form.json
+05 旋转与分组量化,3B 旋转 ScienceQA,检查一般科学问答,4241 题,BF16 82.646，旋转 W4A4 42.349,生成上限不同，仍有明显差距,records/results/server-author/20261202阶段结果/scienceqa-BF16-summary.json | records/results/server-author/20261202阶段结果/scienceqa-W4A4-summary.json
+05 旋转与分组量化,7B 旋转等价性检查,检查数据变换是否大幅改变浮点输出,首道题，BF16,相对误差 0.03116，低于预设 0.05,单题通过,records/results/server-author/20261202固定预算实验/7B-rotation/first-prompt-equivalence.json
+05 旋转与分组量化,7B 旋转 TextVQA,验证能否迁移到大模型,128 题,BF16 83.047，原始 W4A4 为 0，旋转 W4A4 为 72.266,跨规模小样本有效,records/results/server-author/20261202阶段结果/7b-paired-report.json
+05 旋转与分组量化,7B 旋转 OCRBench 及失败补跑,跨规模全量核对,1000 题，W4A4,首轮 25 题显存不足，补跑后 71.5→73.1,计入最终 73.1，重试不算方法增益,records/results/server-author/20261202固定预算实验/7B-rotation/ocr1000-initial-memory-audit.json | records/results/server-author/20261202固定预算实验/7B-rotation/full-repaired-retry-audit.json
+05 旋转与分组量化,连续分组 TextVQA,核实分组本身效果,5000 题，A8 参数，A4 推理，组宽 64，补偿 0.2,47.838 分，718 题达生成上限,控制组,records/results/server-author/20261202固定预算实验/four-group64-matched.json
+05 旋转与分组量化,连续分组 OCRBench,核实识字控制组,1000 题，同设置,63.2 分，309 题达上限,控制组,records/results/server-author/20261202固定预算实验/four-group64-matched.json
+05 旋转与分组量化,共享平均排序 TextVQA,检查图文共用排序,5000 题，同设置,56.634 分，173 题达上限,优于连续分组,records/results/server-author/20261202固定预算实验/four-group64-matched.json
+05 旋转与分组量化,共享平均排序 OCRBench,检查共享排序迁移,1000 题，同设置,61.0 分，102 题达上限,回答变短但得分下降,records/results/server-author/20261202固定预算实验/four-group64-matched.json
+05 旋转与分组量化,仅文字排序 TextVQA,构建更强单排序对照,5000 题，同设置,60.508 分，138 题达上限,接近按模态排序,records/results/server-author/20261202固定预算实验/four-group64-matched.json
+05 旋转与分组量化,仅文字排序 OCRBench,核实同一排序的识字分,1000 题，同设置,65.0 分，66 题达上限,优于共享平均,records/results/server-author/20261202固定预算实验/four-group64-matched.json
+05 旋转与分组量化,按模态分别排序 TextVQA,核实双排序相对强对照收益,5000 题，同设置,61.652 分，126 题达上限，较仅文字排序提高 1.144 分,后续高补偿基准，沿用 A8 校准参数,records/results/server-author/20261202固定预算实验/four-group64-matched.json
+05 旋转与分组量化,按模态分别排序 OCRBench,验证识字提升,1000 题，同设置,67.8 分，64 题达上限，较仅文字排序提高 2.8 分,后续高补偿基准,records/results/server-author/20261202固定预算实验/four-group64-matched.json
+05 旋转与分组量化,按参考答案挑最佳前缀,估算答对后继续输出带来的损失,TextVQA 5000 题,按连续、共享平均、文字、按模态排序的顺序，最佳可得 63.690、65.104、68.968、69.494,需看标准答案，只用于诊断,records/results/server-author/20261202固定预算实验/group64-textvqa-prefix-oracle.json
+05 旋转与分组量化,按模态排序 DocVQA,检验文档问答,256 题、229 份文档,文字排序 75.416→按模态 77.619，平均答案相似度提高 2.203 分,小样本有效,records/results/server-author/20261203阶段结果/DocVQA/docvqa-paired.json
+05 旋转与分组量化,标准答案概率对照,区分改善内容和停止两个因素,同一批 DocVQA 题,首词负对数似然下降 0.2002，平均下降 0.05868,标准答案也更容易生成,records/results/server-author/20261203阶段结果/DocVQA/docvqa-answer-likelihood-audit.json
+06 平滑参数及分组成本,分组误差小样本检查,判断组宽 64 能否降低激活误差,16 条、28 个投影，视觉相对均方误差中位,逐词元改组宽 64 后 A4 参数 0.10548→0.04073，A8 参数 0.07111→0.01558,值得扩大全层,records/results/server-author/20261202固定预算实验/pair-error.json
+06 平滑参数及分组成本,图文分别存权重对照,查单份共享权重是否是主要瓶颈,16 条、28 个投影，A4 参数,共享权重加补偿组宽 64 为 0.04073，分开权重为 0.04551,小样本未见双权重优势,records/results/server-author/20261202固定预算实验/pair-error-with-separate-weights.json
+06 平滑参数及分组成本,逐投影误差重放,定位分组和补偿各自的影响,32 条，252 个投影，A4 参数，视觉相对均方误差中位,仅权重量化 0.16861，加补偿 0.01903，再加逐词元 A4 为 0.08318，改组宽 64 为 0.03893,局部误差不等于任务得分,records/results/server-author/20261202固定预算实验/pair-error-all-layers.json
+06 平滑参数及分组成本,前 4 层和后 32 层分别换校准参数,查哪部分决定成败,TextVQA 32 题，推理全部 W4A4、连续组宽 64,前后分别用 A4/A4 为 0，A8/A4 为 0，A4/A8 为 38.75，A8/A8 为 26.25,后 32 层参数很关键,records/results/server-author/20261202固定预算实验/factorial-calibration-32.json
+06 平滑参数及分组成本,固定 6552 个尺度的分组宽度初筛,在更小预算下比较分配,TextVQA 32 题,统一组宽 128 得 45.313，打乱 43.125，汇总误差分配 48.125，图文等权分配 41.25,小题集排序不稳,records/results/server-author/20261202固定预算实验/pilot-32-paired.json
+06 平滑参数及分组成本,固定 6552 个尺度扩样,检查分配趋势,TextVQA 128 题,统一组宽 55.234，打乱 56.953，汇总误差 53.516，图文等权 61.875,与 32 题排序不同,records/results/server-author/20261202固定预算实验/pilot-128-paired.json
+06 平滑参数及分组成本,分组预算强对照,测试图文样本数量影响,TextVQA 128 题,普通汇总 53.516，按数量加权 57.422，图文等权 61.875，更多尺度的仅文字和双排序为 60.859、64.375,要区分分配和预算大小,records/results/server-author/20261202固定预算实验/pilot-128-strong-controls.json
+06 平滑参数及分组成本,分开组宽离线估计,检查额外自由度能否减小误差,每种模态 6552 个尺度，按文字排序,比图文等权共用宽度的图像和文字误差均降低约 1.26%,拟合误差下降未能保证后续问答得分,records/results/server-author/20261202固定预算实验/conditional-widths-prefill.json
+06 平滑参数及分组成本,图文分别选择组宽,查更灵活的分配是否有效,TextVQA 128 题，81 个投影组宽分开,57.578 分，低于图文等权 61.875,增加灵活性未提升得分,records/results/server-author/20261202固定预算实验/conditional-textvqa-128-paired.json | records/results/server-author/20261202固定预算实验/conditional-widths-disjoint.json
+06 平滑参数及分组成本,打乱分组宽度的误差复核,确认优化对未见样本的影响,偶数样本拟合，奇数验证,汇总误差 0.02015，打乱 0.02306,局部有改善,records/results/server-author/20261202固定预算实验/matched-shuffles-heldout.json
+06 平滑参数及分组成本,视觉权重调整,检查图文误差取舍,视觉权重 0.25，奇数样本验证,文字误差减少 4.73%，视觉误差增 2.93%,不能只报文字侧,records/results/server-author/20261202固定预算实验/image-text-error-tradeoff.json
+06 平滑参数及分组成本,更换拟合图片,检查宽度和顺序是否依赖抽样,三批各 32 条独立拟合，共用另 32 条验证,三轮汇总误差分配 0.01937、0.01914、0.01924，统一宽度 0.02156、0.02161、0.02164,这一步只测误差,records/results/server-author/20261202固定预算实验/refit-disjoint-calibration.json
+06 平滑参数及分组成本,首个答案词敏感性,尝试用答案首词影响选择组宽,CPU 浮点参考，拟合 24 条、验证 8 条,相比汇总误差方案，按梯度方向选宽改变 169 个投影，仅按范数改变 191 个,未生成正式答案，不能报提分,records/results/server-author/20261202固定预算实验/first-answer-sensitivity-fit.json
+06 平滑参数及分组成本,减半尺度 TextVQA 分片核对,检查初步结果,编号 2500 至 3749 共 1250 题,汇总误差分配 54.144→图文等权 54.480,已包含在全量中,records/results/server-author/20261202固定预算实验/textvqa-budget-part2-paired.json
+06 平滑参数及分组成本,减半尺度 TextVQA 全量,检查图文等权分配在固定预算下的收益,5000 题,汇总误差分配 54.184→图文等权 54.810，提高 0.626,未达到预设 1 分目标,records/results/server-author/20261202固定预算实验/textvqa-budget-full-paired.json | records/results/server-author/20261202固定预算实验/full-primary-decision.json
+06 平滑参数及分组成本,减半尺度输出分析,区分首词和生成长度变化,TextVQA 5000 题,首词相同 3505 题，触顶 226→203，参考答案挑最佳前缀 64.374→64.696,前缀结果用于诊断,records/results/server-author/20261202固定预算实验/fixed-budget-output-audit.json
+06 平滑参数及分组成本,减半尺度 OCRBench 全量,检查识字收益,1000 题,汇总误差分配 60.7→图文等权 62.4，提高 1.7,这一任务有提升,records/results/server-author/20261202固定预算实验/ocrbench-budget-full-paired.json
+06 平滑参数及分组成本,减半尺度 VizWiz,检查一般图像问答,512 题,汇总误差分配 48.535→图文等权 48.652，提高约 0.117,差异较小,records/results/server-author/20261202固定预算实验/vizwiz512-paired.json
+06 平滑参数及分组成本,减半与足额尺度 OCRBench,量化节省的精度代价,1000 题,减半 62.4，足额仅文字 65.0、按图文排序 67.8,相对双排序损失 5.4,records/results/server-author/20261202固定预算实验/half-scales-ocr1000-audit.json
+06 平滑参数及分组成本,减半与足额尺度 TextVQA,在同题上核对精度损失,其中 1250 题,减半 54.48，足额按图文排序 61.648,不能与 5000 题直接相减,records/results/server-author/20261202固定预算实验/half-scales-text-part2-audit.json
+07 视觉补偿成本和分配,补偿秩离线扫描,统计增加补偿的误差收益和成本,128 条、216 个视觉补偿投影，按模态排序,秩比例 0、0.05、0.10、0.20 的平均相对误差分别 0.20245、0.03937、0.03514、0.02593，补偿占 0、262545408、514473984、1027104768 字节,首次加少量补偿收益最大,records/results/server-author/20261202固定预算实验/cmc-rank-replay.json
+07 视觉补偿成本和分配,补偿秩问答扫描,查最低误差是否对应最高分,TextVQA 128 题,秩 0.20、0.10、0.05 依次 64.375、63.281、65.781,小样本名次需复验,records/results/server-author/20261202固定预算实验/cmc-rank-pilot.json
+07 视觉补偿成本和分配,按图像拟合分配补偿秩,同样存储下优先补偿难点,预算 262545408 字节，奇偶两折互换,两折误差下降 21.44%、21.63%，一折拟合 0.03125、同预算打乱 0.03206,须用打乱对照检查分配规则,records/results/server-author/20261202固定预算实验/adaptive-rank-replay.json | records/results/server-author/20261202固定预算实验/adaptive-rank-matched-shuffle.json
+07 视觉补偿成本和分配,分配前后各投影误差,解释补偿预算流向,同 0.05 预算，拟合数据,Q、K、V、输出投影误差各降 36.12%、29.71%、22.31%、30.45%，门和上投影反增 22.90%、13.58%,注意力和前馈层有取舍,records/results/server-author/20261202固定预算实验/adaptive-cmc-rank-by-projection-type.json
+07 视觉补偿成本和分配,低秩统一分配分片核对,检查是否能用低成本近似高秩,TextVQA 同题 1250 道,高秩 61.648→低秩 60.880,差距小于后续 5000 题,records/results/server-author/20261202固定预算实验/rank05-text-part2-paired.json
+07 视觉补偿成本和分配,拟合、打乱与按奇异值分配,查选择各层补偿维数是否重要,TextVQA 128 题，同 0.05 预算,统一 65.781，拟合 67.109，打乱 63.750，按奇异值 65.938,拟合初步领先,records/results/server-author/20261203阶段结果/谱秩对照/pilot-paired.json
+07 视觉补偿成本和分配,低秩统一分配 TextVQA,确定较低成本基准,5000 题，补偿占 262545408 字节,统一 0.05 得 59.852，较 0.20 的 61.652 低 1.8,补偿存储下降约 74.4%,records/results/server-author/20261203阶段结果/谱秩全量/cmc-four-methods-full-paired.json | records/results/server-author/20261202固定预算实验/four-group64-matched.json
+07 视觉补偿成本和分配,低秩统一分配 OCRBench,评估识字代价,1000 题，同 0.05 预算,统一 63.9，较 0.20 的 67.8 低 3.9,识字退化更大,records/results/server-author/20261203阶段结果/谱秩全量/cmc-four-methods-full-paired.json | records/results/server-author/20261202固定预算实验/four-group64-matched.json
+07 视觉补偿成本和分配,拟合分配 TextVQA,验证固定低预算增益,5000 题，同 0.05 预算,59.852→61.064，提高 1.212 分,仍低于高预算,records/results/server-author/20261203阶段结果/谱秩全量/cmc-four-methods-full-paired.json
+07 视觉补偿成本和分配,拟合分配 OCRBench,验证跨任务低预算表现,1000 题，同 0.05 预算,63.9→66.1，提高 2.2 分,未超过打乱分配,records/results/server-author/20261203阶段结果/谱秩全量/cmc-four-methods-full-paired.json
+07 视觉补偿成本和分配,打乱分配 TextVQA,排除任意不均匀分配的效果,5000 题，同 0.05 预算,60.150，比统一高 0.298,低于拟合,records/results/server-author/20261203阶段结果/谱秩全量/cmc-four-methods-full-paired.json
+07 视觉补偿成本和分配,打乱分配 OCRBench,排除任意不均匀分配的效果,1000 题，同 0.05 预算,66.6，比统一高 2.7，比拟合高 0.5,拟合规则的优势不稳定,records/results/server-author/20261203阶段结果/谱秩全量/cmc-four-methods-full-paired.json
+07 视觉补偿成本和分配,按奇异值分配 TextVQA,加入简单的结构对照,5000 题，同 0.05 预算,60.758，比统一高 0.906,与拟合接近,records/results/server-author/20261203阶段结果/谱秩全量/cmc-four-methods-full-paired.json
+07 视觉补偿成本和分配,按奇异值分配 OCRBench,加入简单的结构对照,1000 题，同 0.05 预算,66.7，比统一高 2.8,低预算四组中最高,records/results/server-author/20261203阶段结果/谱秩全量/cmc-four-methods-full-paired.json
+07 视觉补偿成本和分配,拟合分配 DocVQA 独立题,检查迁移到文档效果,独立 256 题、240 份文档,相似度 68.965→68.924,未见收益,records/results/server-author/20261203阶段结果/独立文档确认/cmc-docvqa-paired.json
+07 视觉补偿成本和分配,视觉激活单独提高位宽,区分分配和视觉精度,DocVQA 16 题,视觉 A4 统一和拟合 77.016、83.153，视觉 A8 71.218、90.778,仅小样本，混合精度单列,records/results/server-author/20261203阶段结果/视觉精度诊断/factorial-paired.json
+07 视觉补偿成本和分配,7B 按误差分配迁移,在较大模型检查趋势,TextVQA 128 题,统一 75.547，拟合 79.141，打乱 77.578,拟合初步有效，尚非全量,records/results/server-author/20261203阶段结果/7B迁移准备/transfer-pilot/paired.json
+07 视觉补偿成本和分配,改补偿拟合目标,查能否直接逼近量化后输出,连续组宽 64、A4 参数、补偿 0.05，两折离线评估,无补偿 0.3134/0.3159，作者 0.0630/0.0621，重拟合权重 0.0589/0.0565，重拟合量化残差 0.0644/0.0615,重拟合量化残差未稳定胜出,records/results/server-author/20261202固定预算实验/cmc-output-target-pilot.json
+07 视觉补偿成本和分配,实际输入残差重拟合,检查补偿是否记住校准图,6 个投影，前后各 64 图,仅换输入 3 个投影变好、3 个变差，重新拟合后在另一批图仅 1/384 改善，A8 对照仅 1/6 投影改善,在训练图上变好不能推出有效,records/results/server-author/20261203阶段结果/actual-residual-refit-audit.txt
+08 强对照与校准推理一致性,训练与推理误差拆分,判断校准时看到的误差是否贴近推理,128 条、6 个投影，A4 校准与逐词元 A4 推理,误差中位训练路径 0.06042、完整补偿 0.03132、截断补偿 0.03608,训练和推理路径确有差别,records/results/server-author/20261203阶段结果/训练推理差异/training-inference-gap.json
+08 强对照与校准推理一致性,补偿分支换量化输入,检查与训练更像是否更接近浮点结果,6 个投影、1024 行视觉输入，逐词元 A4,按训练路径看 6/6 更好，按浮点输出看仅 3/6，实际 BF16 中位收益为负,不统一切换,records/results/server-author/20261203阶段结果/训练推理差异/cmc-input-counterfactual.json
+08 强对照与校准推理一致性,用输入量化丢失部分单独补偿,查直接修正输入误差能否泛化,A4、A8 各 6 个投影、64 张留出图片,两种位宽均为 0/384 比原方案好,停止该分支,records/results/server-author/20261203阶段结果/actual-residual-refit-audit.txt
+08 强对照与校准推理一致性,仅舍入 W4A16,检查权重直接量化的影响,TextVQA 128 题，保留浮点激活,0 分，正常完成,无平滑补偿时仍失败,records/results/server-author/20261203阶段结果/RTN三组128/rtn-paired.json
+08 强对照与校准推理一致性,仅舍入 W4A4 连续分组,查分组能否单独奏效,TextVQA 128 题，组宽 64,0 分,分组本身不足,records/results/server-author/20261203阶段结果/RTN三组128/rtn-paired.json
+08 强对照与校准推理一致性,仅舍入 W4A4 按模态排序,查排序本身能否单独奏效,TextVQA 128 题，组宽 64,0 分,排序未救回朴素基线,records/results/server-author/20261203阶段结果/RTN三组128/rtn-paired.json
+08 强对照与校准推理一致性,SplitQ 隔离支路位宽初筛,拆分隔离支路各自作用,TextVQA 16 题，主路 W4A4,隔离支路 W8A8、W4A8、W8A4、W4A4 依次为 61.25、67.5、67.5、73.75,16 题不足以下结论,records/results/server-author/20261203阶段结果/SplitQ隔离位宽/isolation-paired.json
+08 强对照与校准推理一致性,SplitQ 隔离支路位宽换题,检验初筛排序,TextVQA 另取 128 题，主路 W4A4,隔离支路 W8A8、W4A8、W8A4、W4A4 依次为 78.125、76.406、78.828、73.75,换题后全 4 位支路从最高变最低,records/results/server-author/20261203阶段结果/SplitQ独立128/isolation-paired.json
+08 强对照与校准推理一致性,SplitQ 与 MAS 同题对照,检查与强方法的实际差距,同 128 题，MAS 为每组 64 通道,MAS 高预算 65.625、低预算拟合 64.063、统一 61.953，SplitQ 隔离支路 4/4 为 73.75,训练成本和结构不同,records/results/server-author/20261203阶段结果/SplitQ独立128/splitq128-mas-matched.json
+08 强对照与校准推理一致性,SplitQ 原生 TextVQA,记录参考方法表现,5000 题，主路 W4A4，隔离 W8A8，256 样本 15 轮,77.080 分,隔离支路高精度,records/results/server-author/20261203阶段结果/splitq-isolated-all4-full-paired.txt | records/results/server-author/20261203阶段结果/实验与结果清单_20261203_1807.txt
+08 强对照与校准推理一致性,SplitQ 原生 OCRBench,记录识字参考表现,1000 题，主路 W4A4，隔离 W8A8,78.5 分,隔离支路高精度,records/results/server-author/20261203阶段结果/splitq-isolated-all4-full-paired.txt
+08 强对照与校准推理一致性,SplitQ 与两种 MAS 重新统一评分,核对差距是否来自打分不同,3 套配置各 5000 道 TextVQA 与 1000 道 OCRBench,18000 份答案全部复算一致，原生 SplitQ 比高补偿高 15.428 和 10.7 分,可排除打分不一致，不能排除输入差异,records/local-output/w4a4-budget/native-splitq-group64-cpu-audit.txt
+08 强对照与校准推理一致性,SplitQ 和 MAS 的理论存储开销,识别额外成本,仅计 7 类投影紧密打包权重和浮点补偿,拟合低秩 1649811456 字节、高秩 2414370816、SplitQ 1975432176，MAS 两套排序另加 26836992,不是实测整模显存,records/local-output/w4a4-budget/native-splitq-group64-cpu-audit.txt
+08 强对照与校准推理一致性,SplitQ 隔离支路 4/4 TextVQA,减小高精度支路带来的差异,5000 题，同一校准参数，保留浮点因子,73.542 分，较原生低 3.538，较 MAS 分组高补偿高 11.890,并非全模型各部件全为 4 位,records/results/server-author/20261203阶段结果/splitq-isolated-all4-full-paired.txt | records/results/server-author/20261203阶段结果/实验与结果清单_20261203_1807.txt
+08 强对照与校准推理一致性,SplitQ 隔离支路 4/4 OCRBench,验证识字强对照,1000 题，同一校准参数，保留浮点因子,74.9 分，较原生低 3.6，较 MAS 分组高补偿高 7.1,后续需匹配校准成本,records/results/server-author/20261203阶段结果/splitq-isolated-all4-full-paired.txt
+08 强对照与校准推理一致性,W4A8 论文差距复算,排除评分和抽题偏差,5000 题，直接读取十人答案重算,53.834 分与第一次完全相同，2909 题有得分，论文表 1 为 69.2，视觉系数改 1 后 66.382，仍差 2.818,未复现论文表 1 的分数,records/results/server-author/20261203阶段结果/w4a8-public-config-audit.txt
+08 强对照与校准推理一致性,损失分母核查,区分系数相等和逐模态平均,校准 128 条，CPU 计算与有限差分,视觉 43658、文字 3873 个词元，相差 11.27 倍，公共分母下两者总影响仍不同,逐模态均值为另一方案,records/results/server-author/20261203阶段结果/loss-normalization-diagnostic.txt
+08 强对照与校准推理一致性,视觉等系数参数换到 A4,检验 A8 上的收益能否直接迁移,TextVQA 128 题，A8 校准后按模态分组 A4 推理,高预算 64.375→60.156，低预算 65.781→61.797,两组都下降,records/results/server-author/20261203阶段结果/等权损失A4/equal-a4-paired.json
+08 强对照与校准推理一致性,组宽 64 校准实现单元测试,排查训练代码错误,CPU，按 64 通道逐组参考和作者全宽对照,前向结果、输入及尺度梯度完全一致，初始参数不变,通过后再训练,records/local-output/w4a4-budget/train-contiguous64-cpu.json
+08 强对照与校准推理一致性,连续分组 A4 重新校准,让校准从第一步使用推理位宽和组宽,128 条两轮，种子 2，学习率 0.05，视觉系数 0.5,9216 次更新全部有限，重建白化和补偿成功,得到独立 A4 参数,records/results/server-author/20261203阶段结果/真正分组A4校准/full-done.json | records/results/server-author/20261203阶段结果/实验与结果清单_20261203_1807.txt
+08 强对照与校准推理一致性,连续分组 A4 同路径推理,测试重新校准是否有用,TextVQA 128 题,高预算从 A8 参数的 51.953→57.734，低预算新参数 50.703,高预算有小样本收益,records/results/server-author/20261203阶段结果/真正分组A4校准/calibration-matched128-paired.json | records/results/server-author/20261203阶段结果/真正分组A4校准/calibration-pilots.json
+08 强对照与校准推理一致性,连续分组 A4 校准后单换排序,查只在推理加按模态排序是否合适,TextVQA 同 128 题,高预算 57.734→51.484，低预算 50.703→44.922,两组均下降，不宜直接扩到全量,records/results/server-author/20261203阶段结果/真正A4校准模态排序/modal-matched128-paired.json
+08 强对照与校准推理一致性,输出反馈合成样本初试,检查输出方向修正的数学实现,CPU，拟合 24 行、验证 80 行,验证误差平方和 7697.198→5312.979,仅合成算例,records/local-output/w4a4-budget/toy_output_subspace_feedback.json
+08 强对照与校准推理一致性,输出反馈误差边界复核,查是否有违反理论条件的行,CPU，1024 行，A4、A8、A16,三种位宽均 0 行超出预定误差容限,仅限理想浮点计算,records/local-output/w4a4-budget/test_probe_cmc_output_feedback.json
+08 强对照与校准推理一致性,输出反馈原模型 K 投影单测,检查反馈是否破坏文字和解码路径,CPU，第 1 个块，混合、纯文字、解码,原方法和反馈均与各自参考逐值一致，补偿各 147456 字节,仅部件通过,records/local-output/w4a4-budget/feedback-kproj-cpu-result.json
+08 强对照与校准推理一致性,冻结原补偿输出方向并做反馈,检验能否低成本减少投影误差,6 个投影、64 张留出图，每图 8 个视觉词元,相同存储误差降 4.30% 至 52.67%，等乘加预算仅 2/6 更好，重算坐标 0/6、重拟合主成分 2/6 更好,等存储版本值得试答题,records/results/server-author/20261203阶段结果/输出反馈候选/cmc-output-feedback-six-audit.txt
+08 强对照与校准推理一致性,输出反馈问答,核实投影误差是否预测得分,TextVQA 128 题，补偿 0.05，初次配置检查失败后修正,65.781→62.266，7 题改善、13 题退步，每视觉词元乘加 131272704→227745792,成本增加且分数下降,records/results/server-author/20261203阶段结果/输出反馈128/feedback-paired.json | docs/05-timeline.md
+08 强对照与校准推理一致性,INT4 打包回读,检查实际四位存储,CPU，126 组样例,打包和解包逐值一致，相对均方根误差中位约 0.00224,仅演示组件,records/results/server-author/20261202固定预算实验/CUDA四位验证/packed-int4-model-fixture.json
+08 强对照与校准推理一致性,INT4 整数运算,验证显卡整数累加正确性,GPU，每组 131072 个整数结果,整数累加完全一致，缩放误差约 0.000000238,未测整模吞吐,records/results/server-author/20261202固定预算实验/CUDA四位验证/check-int4-model-fixture-gpu0.log
+08 强对照与校准推理一致性,INT4 单份权重验证,检查排序后能否共享权重,GPU，真实与合成输入,单份权重验证通过,未完成整模型整数部署,records/results/server-author/20261203阶段结果/单权重INT4/gpu2-check.log

@@ -1,0 +1,747 @@
+{
+  "scope": "64 exploratory pairs, 128 distinct TextVQA questions; custom strict matching, not official aggregate scoring",
+  "shape_note": "Extra words and punctuation are not necessarily equivalent in meaning. Scores are unchanged.",
+  "methods": {
+    "mas": {
+      "strict_pairs": {
+        "bf": 43,
+        "mas": 37
+      },
+      "strict_images": {
+        "bf": 102,
+        "mas": 92
+      },
+      "lost_pairs": [
+        "vqa-34983",
+        "vqa-34999",
+        "vqa-35100",
+        "vqa-35643",
+        "vqa-36259",
+        "vqa-36685",
+        "vqa-36699",
+        "vqa-36969",
+        "vqa-38440"
+      ],
+      "regained_pairs": [
+        "vqa-34657",
+        "vqa-34962",
+        "vqa-35004"
+      ],
+      "lost_images_within_lost_pairs": {
+        "n": 9,
+        "shapes": {
+          "other": 4,
+          "same_word_sequence": 1,
+          "reference_plus_extra_words": 4
+        },
+        "expected_preferred": 9,
+        "qids": [
+          36850,
+          38440,
+          36699,
+          35643,
+          34983,
+          39183,
+          35527,
+          38828,
+          36969
+        ]
+      },
+      "losses_all_images": {
+        "n": 13,
+        "shapes": {
+          "other": 8,
+          "same_word_sequence": 1,
+          "reference_plus_extra_words": 4
+        },
+        "expected_preferred": 13,
+        "qids": [
+          36075,
+          36850,
+          35539,
+          38440,
+          36699,
+          35643,
+          35113,
+          34983,
+          39183,
+          35527,
+          38828,
+          36969,
+          38915
+        ]
+      },
+      "recovered_images": {
+        "n": 3,
+        "shapes": {
+          "accepted": 3
+        },
+        "expected_preferred": 3,
+        "qids": [
+          35784,
+          39359,
+          37946
+        ]
+      },
+      "all_errors": {
+        "n": 36,
+        "shapes": {
+          "other": 28,
+          "same_word_sequence": 1,
+          "reference_plus_extra_words": 6,
+          "same_characters_after_spacing": 1
+        },
+        "expected_preferred": 31,
+        "qids": [
+          36820,
+          35125,
+          36075,
+          36850,
+          35180,
+          35539,
+          38440,
+          34632,
+          36699,
+          34608,
+          36113,
+          35643,
+          34819,
+          35113,
+          34983,
+          36770,
+          38480,
+          39183,
+          35527,
+          38878,
+          35440,
+          38828,
+          35894,
+          36761,
+          35967,
+          36862,
+          37674,
+          38791,
+          36584,
+          36969,
+          36902,
+          38915,
+          35065,
+          36946,
+          38581,
+          34671
+        ]
+      },
+      "loss_details": [
+        {
+          "pair": "vqa-35125",
+          "side": "b",
+          "qid": 36075,
+          "question": "what is in the can?",
+          "accepted": [
+            "orion"
+          ],
+          "before": "orion",
+          "after": "beer",
+          "shape": "other",
+          "preferred": true,
+          "pair_preferred": false
+        },
+        {
+          "pair": "vqa-34999",
+          "side": "b",
+          "qid": 36850,
+          "question": "what team does he play for?",
+          "accepted": [
+            "la"
+          ],
+          "before": "la",
+          "after": "Los Angeles Dodgers",
+          "shape": "other",
+          "preferred": true,
+          "pair_preferred": true
+        },
+        {
+          "pair": "vqa-35180",
+          "side": "b",
+          "qid": 35539,
+          "question": "what type of beer is this?",
+          "accepted": [
+            "la fin du monde"
+          ],
+          "before": "la fin du monde",
+          "after": "chocolate",
+          "shape": "other",
+          "preferred": true,
+          "pair_preferred": true
+        },
+        {
+          "pair": "vqa-38440",
+          "side": "a",
+          "qid": 38440,
+          "question": "what is the name of the website?",
+          "accepted": [
+            "the fiver"
+          ],
+          "before": "The Fiver",
+          "after": "theguardian.com",
+          "shape": "other",
+          "preferred": true,
+          "pair_preferred": true
+        },
+        {
+          "pair": "vqa-36699",
+          "side": "a",
+          "qid": 36699,
+          "question": "what team is this?",
+          "accepted": [
+            "explorers"
+          ],
+          "before": "explorers",
+          "after": "Explore",
+          "shape": "other",
+          "preferred": true,
+          "pair_preferred": true
+        },
+        {
+          "pair": "vqa-35643",
+          "side": "a",
+          "qid": 35643,
+          "question": "what airline is this plane from?",
+          "accepted": [
+            "thai"
+          ],
+          "before": "thai",
+          "after": "Thai.",
+          "shape": "same_word_sequence",
+          "preferred": true,
+          "pair_preferred": true
+        },
+        {
+          "pair": "vqa-34819",
+          "side": "b",
+          "qid": 35113,
+          "question": "what time does the clock say?",
+          "accepted": [
+            "10:10"
+          ],
+          "before": "10:10",
+          "after": "11:11",
+          "shape": "other",
+          "preferred": true,
+          "pair_preferred": false
+        },
+        {
+          "pair": "vqa-34983",
+          "side": "a",
+          "qid": 34983,
+          "question": "what month is it?",
+          "accepted": [
+            "march"
+          ],
+          "before": "March",
+          "after": "March 6, 1962.",
+          "shape": "reference_plus_extra_words",
+          "preferred": true,
+          "pair_preferred": true
+        },
+        {
+          "pair": "vqa-36259",
+          "side": "b",
+          "qid": 39183,
+          "question": "what is the magazine title?",
+          "accepted": [
+            "the christmas century"
+          ],
+          "before": "the christmas century",
+          "after": "The Christmas Century Magazine",
+          "shape": "reference_plus_extra_words",
+          "preferred": true,
+          "pair_preferred": true
+        },
+        {
+          "pair": "vqa-35100",
+          "side": "b",
+          "qid": 35527,
+          "question": "what airline is this?",
+          "accepted": [
+            "united"
+          ],
+          "before": "united",
+          "after": "United Airlines",
+          "shape": "reference_plus_extra_words",
+          "preferred": true,
+          "pair_preferred": true
+        },
+        {
+          "pair": "vqa-36685",
+          "side": "b",
+          "qid": 38828,
+          "question": "what brand is the computer?",
+          "accepted": [
+            "commodore"
+          ],
+          "before": "commodore",
+          "after": "Commodore 1541",
+          "shape": "reference_plus_extra_words",
+          "preferred": true,
+          "pair_preferred": true
+        },
+        {
+          "pair": "vqa-36969",
+          "side": "a",
+          "qid": 36969,
+          "question": "what kind of wine is this?",
+          "accepted": [
+            "strawberry hill"
+          ],
+          "before": "strawberry hill",
+          "after": "red",
+          "shape": "other",
+          "preferred": true,
+          "pair_preferred": true
+        },
+        {
+          "pair": "vqa-36902",
+          "side": "b",
+          "qid": 38915,
+          "question": "what is inside the trash can?",
+          "accepted": [
+            "general litter"
+          ],
+          "before": "general litter",
+          "after": "trash",
+          "shape": "other",
+          "preferred": true,
+          "pair_preferred": true
+        }
+      ],
+      "recovery_details": [
+        {
+          "pair": "vqa-34962",
+          "side": "b",
+          "qid": 35784,
+          "question": "what store is this?",
+          "accepted": [
+            "apple store"
+          ],
+          "before": "apple",
+          "after": "apple store",
+          "shape": "accepted",
+          "preferred": true,
+          "pair_preferred": true
+        },
+        {
+          "pair": "vqa-35004",
+          "side": "b",
+          "qid": 39359,
+          "question": "what brand is the drink?",
+          "accepted": [
+            "nestle"
+          ],
+          "before": "nesto",
+          "after": "Nestle",
+          "shape": "accepted",
+          "preferred": true,
+          "pair_preferred": false
+        },
+        {
+          "pair": "vqa-34657",
+          "side": "b",
+          "qid": 37946,
+          "question": "what is written on the man's shirt?",
+          "accepted": [
+            "laganside 10k"
+          ],
+          "before": "laganside",
+          "after": "laganside 10k",
+          "shape": "accepted",
+          "preferred": true,
+          "pair_preferred": true
+        }
+      ]
+    },
+    "split": {
+      "strict_pairs": {
+        "splitbf": 44,
+        "split": 43
+      },
+      "strict_images": {
+        "splitbf": 103,
+        "split": 101
+      },
+      "lost_pairs": [
+        "vqa-35214",
+        "vqa-35712",
+        "vqa-36229",
+        "vqa-36246",
+        "vqa-36357"
+      ],
+      "regained_pairs": [
+        "vqa-34632",
+        "vqa-34962",
+        "vqa-35004",
+        "vqa-35281"
+      ],
+      "lost_images_within_lost_pairs": {
+        "n": 5,
+        "shapes": {
+          "other": 4,
+          "reference_plus_extra_words": 1
+        },
+        "expected_preferred": 5,
+        "qids": [
+          37837,
+          36246,
+          35214,
+          36073,
+          36229
+        ]
+      },
+      "losses_all_images": {
+        "n": 7,
+        "shapes": {
+          "other": 6,
+          "reference_plus_extra_words": 1
+        },
+        "expected_preferred": 7,
+        "qids": [
+          36075,
+          37837,
+          36246,
+          35214,
+          39106,
+          36073,
+          36229
+        ]
+      },
+      "recovered_images": {
+        "n": 5,
+        "shapes": {
+          "accepted": 5
+        },
+        "expected_preferred": 5,
+        "qids": [
+          34632,
+          35784,
+          35894,
+          36761,
+          39359
+        ]
+      },
+      "all_errors": {
+        "n": 27,
+        "shapes": {
+          "other": 25,
+          "reference_plus_extra_words": 2
+        },
+        "expected_preferred": 19,
+        "qids": [
+          36820,
+          35125,
+          36075,
+          37837,
+          35180,
+          36246,
+          34608,
+          36113,
+          34819,
+          36770,
+          38480,
+          38878,
+          35440,
+          35214,
+          39106,
+          35967,
+          36862,
+          37674,
+          38791,
+          36584,
+          36902,
+          35065,
+          36946,
+          38581,
+          36073,
+          34671,
+          36229
+        ]
+      },
+      "loss_details": [
+        {
+          "pair": "vqa-35125",
+          "side": "b",
+          "qid": 36075,
+          "question": "what is in the can?",
+          "accepted": [
+            "orion"
+          ],
+          "before": "orion",
+          "after": "beer",
+          "shape": "other",
+          "preferred": true,
+          "pair_preferred": true
+        },
+        {
+          "pair": "vqa-36357",
+          "side": "b",
+          "qid": 37837,
+          "question": "what brand is this phone?",
+          "accepted": [
+            "t-mobile",
+            "t mobile"
+          ],
+          "before": "t mobile",
+          "after": "google",
+          "shape": "other",
+          "preferred": true,
+          "pair_preferred": true
+        },
+        {
+          "pair": "vqa-36246",
+          "side": "a",
+          "qid": 36246,
+          "question": "whats the name of this book?",
+          "accepted": [
+            "world-class recordings"
+          ],
+          "before": "world-class recordings",
+          "after": "Lazar Berman Chopin Liszt Kazhlaev",
+          "shape": "other",
+          "preferred": true,
+          "pair_preferred": true
+        },
+        {
+          "pair": "vqa-35214",
+          "side": "a",
+          "qid": 35214,
+          "question": "what is the brand of phone?",
+          "accepted": [
+            "microvision",
+            "picop"
+          ],
+          "before": "microvision",
+          "after": "iPhone",
+          "shape": "other",
+          "preferred": true,
+          "pair_preferred": true
+        },
+        {
+          "pair": "vqa-36761",
+          "side": "b",
+          "qid": 39106,
+          "question": "what is the title of the book on the right?",
+          "accepted": [
+            "notes on the lectures"
+          ],
+          "before": "Notes on the Lectures",
+          "after": "L Ron Hubbard",
+          "shape": "other",
+          "preferred": true,
+          "pair_preferred": true
+        },
+        {
+          "pair": "vqa-35712",
+          "side": "b",
+          "qid": 36073,
+          "question": "what is the name of the album?",
+          "accepted": [
+            "taste"
+          ],
+          "before": "Taste",
+          "after": "T Taste",
+          "shape": "reference_plus_extra_words",
+          "preferred": true,
+          "pair_preferred": true
+        },
+        {
+          "pair": "vqa-36229",
+          "side": "a",
+          "qid": 36229,
+          "question": "who edited this book?",
+          "accepted": [
+            "phillip lopate"
+          ],
+          "before": "phillip lopate",
+          "after": "Phill립 둑에",
+          "shape": "other",
+          "preferred": true,
+          "pair_preferred": true
+        }
+      ],
+      "recovery_details": [
+        {
+          "pair": "vqa-34632",
+          "side": "a",
+          "qid": 34632,
+          "question": "who is the author of the book?",
+          "accepted": [
+            "gioconda belli"
+          ],
+          "before": "giocunda belli",
+          "after": "GIOCONDA BELLI",
+          "shape": "accepted",
+          "preferred": true,
+          "pair_preferred": true
+        },
+        {
+          "pair": "vqa-34962",
+          "side": "b",
+          "qid": 35784,
+          "question": "what store is this?",
+          "accepted": [
+            "apple store"
+          ],
+          "before": "apple",
+          "after": "apple store",
+          "shape": "accepted",
+          "preferred": true,
+          "pair_preferred": true
+        },
+        {
+          "pair": "vqa-35281",
+          "side": "b",
+          "qid": 35894,
+          "question": "what is the bus route number?",
+          "accepted": [
+            "x38",
+            "38"
+          ],
+          "before": "138",
+          "after": "38",
+          "shape": "accepted",
+          "preferred": true,
+          "pair_preferred": true
+        },
+        {
+          "pair": "vqa-36761",
+          "side": "a",
+          "qid": 36761,
+          "question": "what is the title of the book on the right?",
+          "accepted": [
+            "bartender",
+            "the curious bartender"
+          ],
+          "before": "bitters",
+          "after": "Bartender",
+          "shape": "accepted",
+          "preferred": true,
+          "pair_preferred": true
+        },
+        {
+          "pair": "vqa-35004",
+          "side": "b",
+          "qid": 39359,
+          "question": "what brand is the drink?",
+          "accepted": [
+            "nestle"
+          ],
+          "before": "nesto",
+          "after": "Nestle",
+          "shape": "accepted",
+          "preferred": true,
+          "pair_preferred": true
+        }
+      ]
+    }
+  },
+  "common_pair_losses": [],
+  "common_image_losses": [
+    {
+      "mas": {
+        "pair": "vqa-35125",
+        "side": "b",
+        "qid": 36075,
+        "question": "what is in the can?",
+        "accepted": [
+          "orion"
+        ],
+        "before": "orion",
+        "after": "beer",
+        "shape": "other",
+        "preferred": true,
+        "pair_preferred": false
+      },
+      "split": {
+        "pair": "vqa-35125",
+        "side": "b",
+        "qid": 36075,
+        "question": "what is in the can?",
+        "accepted": [
+          "orion"
+        ],
+        "before": "orion",
+        "after": "beer",
+        "shape": "other",
+        "preferred": true,
+        "pair_preferred": true
+      }
+    }
+  ],
+  "shared_image_errors": [
+    34608,
+    34671,
+    34819,
+    35065,
+    35125,
+    35180,
+    35440,
+    35967,
+    36075,
+    36113,
+    36584,
+    36770,
+    36820,
+    36862,
+    36902,
+    36946,
+    37674,
+    38480,
+    38581,
+    38791,
+    38878
+  ],
+  "shared_errors_already_wrong_in_both_references": [
+    34608,
+    34671,
+    34819,
+    35065,
+    35125,
+    35180,
+    35440,
+    35967,
+    36113,
+    36584,
+    36770,
+    36820,
+    36862,
+    36902,
+    36946,
+    37674,
+    38480,
+    38581,
+    38791,
+    38878
+  ],
+  "pair_breakdown": {
+    "bf": {
+      "prefers_correct_True__generated_correct_True": 43,
+      "prefers_correct_True__generated_correct_False": 15,
+      "prefers_correct_False__generated_correct_False": 6
+    },
+    "mas": {
+      "prefers_correct_True__generated_correct_True": 35,
+      "prefers_correct_True__generated_correct_False": 22,
+      "prefers_correct_False__generated_correct_False": 5,
+      "prefers_correct_False__generated_correct_True": 2
+    },
+    "splitbf": {
+      "prefers_correct_True__generated_correct_True": 44,
+      "prefers_correct_True__generated_correct_False": 16,
+      "prefers_correct_False__generated_correct_False": 4
+    },
+    "split": {
+      "prefers_correct_True__generated_correct_True": 43,
+      "prefers_correct_True__generated_correct_False": 15,
+      "prefers_correct_False__generated_correct_False": 6
+    }
+  }
+}

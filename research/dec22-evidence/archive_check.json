@@ -1,0 +1,189 @@
+{
+  "note": "Both archival runs compared with the same historical BF16; different runtime settings. Prefix means a nonempty string prefix, not necessarily a complete word. For word_end, the next character is not a letter or digit. No training or independent test.",
+  "mas": {
+    "all": {
+      "n": 5000,
+      "images": 3166,
+      "bf": 77.788,
+      "quant": 62.032,
+      "down": {
+        "n": 1101,
+        "shapes": {
+          "extra_elsewhere": 75,
+          "other": 597,
+          "extra_tail": 411,
+          "cut_short": 18
+        },
+        "word_end_n": 364,
+        "word_end_points": -6.41,
+        "extra_tail_points": -7.232
+      },
+      "up": {
+        "n": 212,
+        "shapes": {
+          "cut_short": 29,
+          "other": 156,
+          "extra_tail": 17,
+          "extra_elsewhere": 10
+        },
+        "word_end_n": 13,
+        "word_end_points": 0.116,
+        "extra_tail_points": 0.154
+      },
+      "lost_full": {
+        "n": 870,
+        "shapes": {
+          "extra_elsewhere": 62,
+          "extra_tail": 355,
+          "other": 440,
+          "cut_short": 13
+        },
+        "word_end_n": 313,
+        "word_end_points": -5.726,
+        "extra_tail_points": -6.512
+      }
+    },
+    "other_images": {
+      "n": 4789,
+      "images": 3038,
+      "bf": 77.7908,
+      "quant": 61.825,
+      "down": {
+        "n": 1066,
+        "shapes": {
+          "extra_elsewhere": 72,
+          "other": 578,
+          "extra_tail": 399,
+          "cut_short": 17
+        },
+        "word_end_n": 355,
+        "word_end_points": -6.5191,
+        "extra_tail_points": -7.323
+      },
+      "up": {
+        "n": 200,
+        "shapes": {
+          "cut_short": 25,
+          "other": 149,
+          "extra_tail": 16,
+          "extra_elsewhere": 10
+        },
+        "word_end_n": 12,
+        "word_end_points": 0.119,
+        "extra_tail_points": 0.1587
+      },
+      "lost_full": {
+        "n": 842,
+        "shapes": {
+          "extra_elsewhere": 62,
+          "extra_tail": 345,
+          "other": 423,
+          "cut_short": 12
+        },
+        "word_end_n": 305,
+        "word_end_points": -5.8175,
+        "extra_tail_points": -6.5964
+      }
+    }
+  },
+  "split": {
+    "all": {
+      "n": 5000,
+      "images": 3166,
+      "bf": 77.788,
+      "quant": 73.542,
+      "down": {
+        "n": 451,
+        "shapes": {
+          "other": 283,
+          "extra_tail": 115,
+          "extra_elsewhere": 29,
+          "cut_short": 24
+        },
+        "word_end_n": 93,
+        "word_end_points": -1.346,
+        "extra_tail_points": -1.68
+      },
+      "up": {
+        "n": 198,
+        "shapes": {
+          "cut_short": 23,
+          "other": 149,
+          "extra_tail": 21,
+          "extra_elsewhere": 5
+        },
+        "word_end_n": 15,
+        "word_end_points": 0.14,
+        "extra_tail_points": 0.236
+      },
+      "lost_full": {
+        "n": 334,
+        "shapes": {
+          "other": 194,
+          "extra_tail": 99,
+          "extra_elsewhere": 20,
+          "cut_short": 21
+        },
+        "word_end_n": 82,
+        "word_end_points": -1.25,
+        "extra_tail_points": -1.548
+      }
+    },
+    "other_images": {
+      "n": 4789,
+      "images": 3038,
+      "bf": 77.7908,
+      "quant": 73.3723,
+      "down": {
+        "n": 440,
+        "shapes": {
+          "other": 273,
+          "extra_tail": 115,
+          "extra_elsewhere": 28,
+          "cut_short": 24
+        },
+        "word_end_n": 93,
+        "word_end_points": -1.4053,
+        "extra_tail_points": -1.754
+      },
+      "up": {
+        "n": 188,
+        "shapes": {
+          "cut_short": 22,
+          "other": 141,
+          "extra_tail": 20,
+          "extra_elsewhere": 5
+        },
+        "word_end_n": 14,
+        "word_end_points": 0.1441,
+        "extra_tail_points": 0.2443
+      },
+      "lost_full": {
+        "n": 327,
+        "shapes": {
+          "other": 187,
+          "extra_tail": 99,
+          "extra_elsewhere": 20,
+          "cut_short": 21
+        },
+        "word_end_n": 82,
+        "word_end_points": -1.3051,
+        "extra_tail_points": -1.6162
+      }
+    }
+  },
+  "joint": {
+    "all": {
+      "both_lost": 293,
+      "both_extended": 37,
+      "only_mas_extended_among_shared": 21,
+      "only_split_extended_among_shared": 15
+    },
+    "other_images": {
+      "both_lost": 288,
+      "both_extended": 37,
+      "only_mas_extended_among_shared": 21,
+      "only_split_extended_among_shared": 15
+    }
+  }
+}

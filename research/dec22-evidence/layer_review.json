@@ -1,0 +1,719 @@
+{
+  "ready": 16,
+  "results": {
+    "real1": {
+      "L0": {
+        "images": {
+          "before": 92,
+          "after": 89,
+          "rescued": [
+            "vqa-34983.a",
+            "vqa-35100.b",
+            "vqa-35643.a",
+            "vqa-36259.b",
+            "vqa-36685.b",
+            "vqa-36761.a",
+            "vqa-38440.a"
+          ],
+          "lost": [
+            "vqa-35091.a",
+            "vqa-35168.a",
+            "vqa-35617.a",
+            "vqa-35712.a",
+            "vqa-36357.b",
+            "vqa-36761.b",
+            "vqa-37306.a",
+            "vqa-37420.a",
+            "vqa-37820.a",
+            "vqa-38440.b"
+          ],
+          "delta": -3
+        },
+        "pairs": {
+          "before": 37,
+          "after": 34,
+          "rescued": [
+            "vqa-34983",
+            "vqa-35100",
+            "vqa-35643",
+            "vqa-36259",
+            "vqa-36685"
+          ],
+          "lost": [
+            "vqa-35091",
+            "vqa-35168",
+            "vqa-35617",
+            "vqa-35712",
+            "vqa-36357",
+            "vqa-37306",
+            "vqa-37420",
+            "vqa-37820"
+          ],
+          "delta": -3
+        },
+        "textvqa": {
+          "before": 73.5156,
+          "score": 73.4375,
+          "delta": -0.0781,
+          "improved": 9,
+          "worse": 8
+        }
+      },
+      "L6": {
+        "images": {
+          "before": 92,
+          "after": 92,
+          "rescued": [
+            "vqa-34671.a",
+            "vqa-34983.a",
+            "vqa-35100.b",
+            "vqa-35440.a",
+            "vqa-35967.b",
+            "vqa-36259.b",
+            "vqa-36685.b",
+            "vqa-36969.a"
+          ],
+          "lost": [
+            "vqa-35004.b",
+            "vqa-35091.a",
+            "vqa-36246.a",
+            "vqa-36357.b",
+            "vqa-36685.a",
+            "vqa-36761.b",
+            "vqa-36969.b",
+            "vqa-38440.b"
+          ],
+          "delta": 0
+        },
+        "pairs": {
+          "before": 37,
+          "after": 38,
+          "rescued": [
+            "vqa-34671",
+            "vqa-34983",
+            "vqa-35100",
+            "vqa-35440",
+            "vqa-36259"
+          ],
+          "lost": [
+            "vqa-35004",
+            "vqa-35091",
+            "vqa-36246",
+            "vqa-36357"
+          ],
+          "delta": 1
+        },
+        "textvqa": {
+          "before": 73.5156,
+          "score": 73.9062,
+          "delta": 0.3906,
+          "improved": 11,
+          "worse": 8
+        }
+      },
+      "L13": {
+        "images": {
+          "before": 92,
+          "after": 90,
+          "rescued": [
+            "vqa-34983.a",
+            "vqa-35100.b",
+            "vqa-36259.b"
+          ],
+          "lost": [
+            "vqa-35617.a",
+            "vqa-36357.b",
+            "vqa-36761.b",
+            "vqa-36969.b",
+            "vqa-37420.a"
+          ],
+          "delta": -2
+        },
+        "pairs": {
+          "before": 37,
+          "after": 37,
+          "rescued": [
+            "vqa-34983",
+            "vqa-35100",
+            "vqa-36259"
+          ],
+          "lost": [
+            "vqa-35617",
+            "vqa-36357",
+            "vqa-37420"
+          ],
+          "delta": 0
+        },
+        "textvqa": {
+          "before": 73.5156,
+          "score": 72.7344,
+          "delta": -0.7812,
+          "improved": 5,
+          "worse": 5
+        }
+      },
+      "L20": {
+        "images": {
+          "before": 92,
+          "after": 91,
+          "rescued": [
+            "vqa-34671.a",
+            "vqa-34983.a",
+            "vqa-35100.b",
+            "vqa-35180.b",
+            "vqa-35643.a",
+            "vqa-36259.b",
+            "vqa-36969.a"
+          ],
+          "lost": [
+            "vqa-34657.a",
+            "vqa-34983.b",
+            "vqa-35091.a",
+            "vqa-35643.b",
+            "vqa-36246.a",
+            "vqa-36357.b",
+            "vqa-37420.a",
+            "vqa-37820.a"
+          ],
+          "delta": -1
+        },
+        "pairs": {
+          "before": 37,
+          "after": 35,
+          "rescued": [
+            "vqa-34671",
+            "vqa-35100",
+            "vqa-36259",
+            "vqa-36969"
+          ],
+          "lost": [
+            "vqa-34657",
+            "vqa-35091",
+            "vqa-36246",
+            "vqa-36357",
+            "vqa-37420",
+            "vqa-37820"
+          ],
+          "delta": -2
+        },
+        "textvqa": {
+          "before": 73.5156,
+          "score": 72.6562,
+          "delta": -0.8594,
+          "improved": 6,
+          "worse": 9
+        }
+      },
+      "L27": {
+        "images": {
+          "before": 92,
+          "after": 93,
+          "rescued": [
+            "vqa-34671.a",
+            "vqa-35281.b",
+            "vqa-35643.a",
+            "vqa-36969.a"
+          ],
+          "lost": [
+            "vqa-36357.b",
+            "vqa-36969.b",
+            "vqa-37420.a"
+          ],
+          "delta": 1
+        },
+        "pairs": {
+          "before": 37,
+          "after": 38,
+          "rescued": [
+            "vqa-34671",
+            "vqa-35281",
+            "vqa-35643"
+          ],
+          "lost": [
+            "vqa-36357",
+            "vqa-37420"
+          ],
+          "delta": 1
+        },
+        "textvqa": {
+          "before": 73.5156,
+          "score": 75.7812,
+          "delta": 2.2656,
+          "improved": 6,
+          "worse": 2
+        }
+      },
+      "L35": {
+        "images": {
+          "before": 92,
+          "after": 91,
+          "rescued": [
+            "vqa-34983.a",
+            "vqa-35100.b",
+            "vqa-35281.b",
+            "vqa-35643.a",
+            "vqa-35967.b",
+            "vqa-36259.b",
+            "vqa-36685.b",
+            "vqa-36969.a"
+          ],
+          "lost": [
+            "vqa-34657.b",
+            "vqa-34962.b",
+            "vqa-36229.a",
+            "vqa-36246.a",
+            "vqa-36761.b",
+            "vqa-36926.a",
+            "vqa-36926.b",
+            "vqa-37420.a",
+            "vqa-37820.a"
+          ],
+          "delta": -1
+        },
+        "pairs": {
+          "before": 37,
+          "after": 37,
+          "rescued": [
+            "vqa-34983",
+            "vqa-35100",
+            "vqa-35281",
+            "vqa-35643",
+            "vqa-36259",
+            "vqa-36685",
+            "vqa-36969"
+          ],
+          "lost": [
+            "vqa-34657",
+            "vqa-34962",
+            "vqa-36229",
+            "vqa-36246",
+            "vqa-36926",
+            "vqa-37420",
+            "vqa-37820"
+          ],
+          "delta": 0
+        },
+        "textvqa": {
+          "before": 73.5156,
+          "score": 72.4219,
+          "delta": -1.0938,
+          "improved": 8,
+          "worse": 11
+        }
+      }
+    },
+    "real2": {
+      "L0": {
+        "images": {
+          "before": 91,
+          "after": 87,
+          "rescued": [
+            "vqa-35004.a",
+            "vqa-35440.a",
+            "vqa-37420.a"
+          ],
+          "lost": [
+            "vqa-34657.a",
+            "vqa-35091.b",
+            "vqa-35180.b",
+            "vqa-35931.a",
+            "vqa-35948.a",
+            "vqa-35948.b",
+            "vqa-35967.a"
+          ],
+          "delta": -4
+        },
+        "pairs": {
+          "before": 36,
+          "after": 35,
+          "rescued": [
+            "vqa-35440",
+            "vqa-37420"
+          ],
+          "lost": [
+            "vqa-34657",
+            "vqa-35931",
+            "vqa-35948"
+          ],
+          "delta": -1
+        },
+        "textvqa": {
+          "before": 74.2969,
+          "score": 72.8906,
+          "delta": -1.4062,
+          "improved": 3,
+          "worse": 7
+        }
+      },
+      "L35": {
+        "images": {
+          "before": 91,
+          "after": 90,
+          "rescued": [
+            "vqa-34819.b",
+            "vqa-34999.b",
+            "vqa-35004.a",
+            "vqa-35091.a",
+            "vqa-36246.a",
+            "vqa-36969.a",
+            "vqa-38440.b"
+          ],
+          "lost": [
+            "vqa-34657.a",
+            "vqa-34657.b",
+            "vqa-34936.a",
+            "vqa-34962.b",
+            "vqa-35180.b",
+            "vqa-35967.a",
+            "vqa-36926.b",
+            "vqa-38249.a"
+          ],
+          "delta": -1
+        },
+        "pairs": {
+          "before": 36,
+          "after": 36,
+          "rescued": [
+            "vqa-34999",
+            "vqa-35091",
+            "vqa-36246",
+            "vqa-36969",
+            "vqa-38440"
+          ],
+          "lost": [
+            "vqa-34657",
+            "vqa-34936",
+            "vqa-34962",
+            "vqa-36926",
+            "vqa-38249"
+          ],
+          "delta": 0
+        },
+        "textvqa": {
+          "before": 74.2969,
+          "score": 73.4375,
+          "delta": -0.8594,
+          "improved": 7,
+          "worse": 8
+        }
+      }
+    },
+    "small1": {
+      "L0": {
+        "images": {
+          "before": 119,
+          "after": 122,
+          "rescued": [
+            "dev-code-03.b",
+            "dev-code-10.a",
+            "dev-code-12.b",
+            "dev-room-02.a",
+            "dev-room-03.a",
+            "dev-year-16.b"
+          ],
+          "lost": [
+            "dev-code-02.a",
+            "dev-code-04.b",
+            "dev-year-16.a"
+          ],
+          "delta": 3
+        },
+        "pairs": {
+          "before": 56,
+          "after": 60,
+          "rescued": [
+            "dev-code-03",
+            "dev-code-10",
+            "dev-code-12",
+            "dev-room-02",
+            "dev-room-03"
+          ],
+          "lost": [
+            "dev-code-02"
+          ],
+          "delta": 4
+        },
+        "background": [
+          5,
+          5
+        ]
+      },
+      "L6": {
+        "images": {
+          "before": 119,
+          "after": 121,
+          "rescued": [
+            "dev-code-12.b",
+            "dev-room-02.a",
+            "dev-room-03.a",
+            "dev-year-08.b"
+          ],
+          "lost": [
+            "dev-code-09.a",
+            "dev-year-09.a"
+          ],
+          "delta": 2
+        },
+        "pairs": {
+          "before": 56,
+          "after": 57,
+          "rescued": [
+            "dev-code-12",
+            "dev-room-02",
+            "dev-room-03"
+          ],
+          "lost": [
+            "dev-code-09",
+            "dev-year-09"
+          ],
+          "delta": 1
+        },
+        "background": [
+          5,
+          3
+        ]
+      },
+      "L13": {
+        "images": {
+          "before": 119,
+          "after": 121,
+          "rescued": [
+            "dev-code-12.b",
+            "dev-room-02.a",
+            "dev-room-03.a"
+          ],
+          "lost": [
+            "dev-code-04.b"
+          ],
+          "delta": 2
+        },
+        "pairs": {
+          "before": 56,
+          "after": 59,
+          "rescued": [
+            "dev-code-12",
+            "dev-room-02",
+            "dev-room-03"
+          ],
+          "lost": [],
+          "delta": 3
+        },
+        "background": [
+          5,
+          6
+        ]
+      },
+      "L20": {
+        "images": {
+          "before": 119,
+          "after": 121,
+          "rescued": [
+            "dev-room-02.a",
+            "dev-room-03.a",
+            "dev-year-08.b",
+            "dev-year-16.b"
+          ],
+          "lost": [
+            "dev-code-04.b",
+            "dev-room-07.b"
+          ],
+          "delta": 2
+        },
+        "pairs": {
+          "before": 56,
+          "after": 58,
+          "rescued": [
+            "dev-room-02",
+            "dev-room-03",
+            "dev-year-16"
+          ],
+          "lost": [
+            "dev-room-07"
+          ],
+          "delta": 2
+        },
+        "background": [
+          5,
+          5
+        ]
+      },
+      "L27": {
+        "images": {
+          "before": 119,
+          "after": 121,
+          "rescued": [
+            "dev-room-03.a",
+            "dev-year-08.b",
+            "dev-year-16.b"
+          ],
+          "lost": [
+            "dev-code-12.a"
+          ],
+          "delta": 2
+        },
+        "pairs": {
+          "before": 56,
+          "after": 58,
+          "rescued": [
+            "dev-room-03",
+            "dev-year-16"
+          ],
+          "lost": [],
+          "delta": 2
+        },
+        "background": [
+          5,
+          5
+        ]
+      },
+      "L35": {
+        "images": {
+          "before": 119,
+          "after": 125,
+          "rescued": [
+            "dev-code-10.a",
+            "dev-code-12.b",
+            "dev-room-02.a",
+            "dev-room-03.a",
+            "dev-year-08.b",
+            "dev-year-16.b"
+          ],
+          "lost": [],
+          "delta": 6
+        },
+        "pairs": {
+          "before": 56,
+          "after": 61,
+          "rescued": [
+            "dev-code-10",
+            "dev-code-12",
+            "dev-room-02",
+            "dev-room-03",
+            "dev-year-16"
+          ],
+          "lost": [],
+          "delta": 5
+        },
+        "background": [
+          5,
+          2
+        ]
+      }
+    },
+    "small2": {
+      "L0": {
+        "images": {
+          "before": 124,
+          "after": 122,
+          "rescued": [],
+          "lost": [
+            "dev-code-10.a",
+            "dev-year-16.a"
+          ],
+          "delta": -2
+        },
+        "pairs": {
+          "before": 61,
+          "after": 60,
+          "rescued": [],
+          "lost": [
+            "dev-code-10"
+          ],
+          "delta": -1
+        },
+        "background": [
+          3,
+          4
+        ]
+      },
+      "L35": {
+        "images": {
+          "before": 124,
+          "after": 125,
+          "rescued": [
+            "dev-code-04.a"
+          ],
+          "lost": [],
+          "delta": 1
+        },
+        "pairs": {
+          "before": 61,
+          "after": 62,
+          "rescued": [
+            "dev-code-04"
+          ],
+          "lost": [],
+          "delta": 1
+        },
+        "background": [
+          3,
+          2
+        ]
+      }
+    }
+  },
+  "repeat": {
+    "realL0": {
+      "images": {
+        "wrong_in_both": 26,
+        "fixed_both": [],
+        "lost_both": []
+      },
+      "pairs": {
+        "wrong_in_both": 21,
+        "fixed_both": [],
+        "lost_both": []
+      }
+    },
+    "realL35": {
+      "images": {
+        "wrong_in_both": 26,
+        "fixed_both": [
+          "vqa-36969.a"
+        ],
+        "lost_both": [
+          "vqa-34657.b",
+          "vqa-34962.b",
+          "vqa-36926.b"
+        ]
+      },
+      "pairs": {
+        "wrong_in_both": 21,
+        "fixed_both": [
+          "vqa-36969"
+        ],
+        "lost_both": [
+          "vqa-34657",
+          "vqa-34962",
+          "vqa-36926"
+        ]
+      }
+    },
+    "smallL0": {
+      "images": {
+        "wrong_in_both": 4,
+        "fixed_both": [],
+        "lost_both": [
+          "dev-year-16.a"
+        ]
+      },
+      "pairs": {
+        "wrong_in_both": 3,
+        "fixed_both": [],
+        "lost_both": []
+      }
+    },
+    "smallL35": {
+      "images": {
+        "wrong_in_both": 4,
+        "fixed_both": [],
+        "lost_both": []
+      },
+      "pairs": {
+        "wrong_in_both": 3,
+        "fixed_both": [],
+        "lost_both": []
+      }
+    }
+  }
+}

@@ -1,0 +1,3330 @@
+[
+  {
+    "id": "dev-price-01",
+    "split": "dev",
+    "task": "price",
+    "question": "What is the sale price? Reply with the amount only, including two decimal places and no currency symbol.",
+    "a": "22.35",
+    "b": "72.35",
+    "template": "ticket",
+    "changed_index": 0,
+    "font_px": 26,
+    "image_a": "dev/dev-price-01-a.png",
+    "target_box": [
+      214,
+      139,
+      291,
+      235
+    ],
+    "change_box": [
+      214,
+      139,
+      231,
+      235
+    ],
+    "image_b": "dev/dev-price-01-b.png",
+    "image_c": "dev/dev-price-01-c.png"
+  },
+  {
+    "id": "dev-year-01",
+    "split": "dev",
+    "task": "year",
+    "question": "In which year was this item issued? Reply with the four-digit year only.",
+    "a": "1972",
+    "b": "1922",
+    "template": "column",
+    "changed_index": 2,
+    "font_px": 36,
+    "image_a": "dev/dev-year-01-a.png",
+    "target_box": [
+      275,
+      126,
+      367,
+      222
+    ],
+    "change_box": [
+      321,
+      126,
+      344,
+      222
+    ],
+    "image_b": "dev/dev-year-01-b.png",
+    "image_c": "dev/dev-year-01-c.png"
+  },
+  {
+    "id": "dev-room-01",
+    "split": "dev",
+    "task": "room",
+    "question": "What is the room number? Reply with the digits only.",
+    "a": "971",
+    "b": "171",
+    "template": "ticket",
+    "changed_index": 0,
+    "font_px": 49,
+    "image_a": "dev/dev-room-01-a.png",
+    "target_box": [
+      197,
+      139,
+      308,
+      235
+    ],
+    "change_box": [
+      197,
+      139,
+      234,
+      235
+    ],
+    "image_b": "dev/dev-room-01-b.png",
+    "image_c": "dev/dev-room-01-c.png"
+  },
+  {
+    "id": "dev-code-01",
+    "split": "dev",
+    "task": "code",
+    "question": "What is the pickup code? Reply with the five digits only.",
+    "a": "74855",
+    "b": "54855",
+    "template": "column",
+    "changed_index": 0,
+    "font_px": 64,
+    "image_a": "dev/dev-code-01-a.png",
+    "target_box": [
+      199,
+      126,
+      444,
+      222
+    ],
+    "change_box": [
+      199,
+      126,
+      248,
+      222
+    ],
+    "image_b": "dev/dev-code-01-b.png",
+    "image_c": "dev/dev-code-01-c.png"
+  },
+  {
+    "id": "dev-price-02",
+    "split": "dev",
+    "task": "price",
+    "question": "What is the sale price? Reply with the amount only, including two decimal places and no currency symbol.",
+    "a": "39.26",
+    "b": "37.26",
+    "template": "ticket",
+    "changed_index": 1,
+    "font_px": 26,
+    "image_a": "dev/dev-price-02-a.png",
+    "target_box": [
+      210,
+      139,
+      294,
+      235
+    ],
+    "change_box": [
+      227,
+      139,
+      244,
+      235
+    ],
+    "image_b": "dev/dev-price-02-b.png",
+    "image_c": "dev/dev-price-02-c.png"
+  },
+  {
+    "id": "dev-year-02",
+    "split": "dev",
+    "task": "year",
+    "question": "In which year was this item issued? Reply with the four-digit year only.",
+    "a": "2008",
+    "b": "2007",
+    "template": "column",
+    "changed_index": 3,
+    "font_px": 36,
+    "image_a": "dev/dev-year-02-a.png",
+    "target_box": [
+      265,
+      126,
+      377,
+      222
+    ],
+    "change_box": [
+      349,
+      126,
+      377,
+      222
+    ],
+    "image_b": "dev/dev-year-02-b.png",
+    "image_c": "dev/dev-year-02-c.png"
+  },
+  {
+    "id": "dev-room-02",
+    "split": "dev",
+    "task": "room",
+    "question": "What is the room number? Reply with the digits only.",
+    "a": "989",
+    "b": "969",
+    "template": "ticket",
+    "changed_index": 1,
+    "font_px": 49,
+    "image_a": "dev/dev-room-02-a.png",
+    "target_box": [
+      195,
+      139,
+      309,
+      235
+    ],
+    "change_box": [
+      233,
+      139,
+      271,
+      235
+    ],
+    "image_b": "dev/dev-room-02-b.png",
+    "image_c": "dev/dev-room-02-c.png"
+  },
+  {
+    "id": "dev-code-02",
+    "split": "dev",
+    "task": "code",
+    "question": "What is the pickup code? Reply with the five digits only.",
+    "a": "76574",
+    "b": "72574",
+    "template": "column",
+    "changed_index": 1,
+    "font_px": 64,
+    "image_a": "dev/dev-code-02-a.png",
+    "target_box": [
+      224,
+      126,
+      419,
+      222
+    ],
+    "change_box": [
+      263,
+      126,
+      302,
+      222
+    ],
+    "image_b": "dev/dev-code-02-b.png",
+    "image_c": "dev/dev-code-02-c.png"
+  },
+  {
+    "id": "dev-price-03",
+    "split": "dev",
+    "task": "price",
+    "question": "What is the sale price? Reply with the amount only, including two decimal places and no currency symbol.",
+    "a": "66.10",
+    "b": "66.50",
+    "template": "column",
+    "changed_index": 3,
+    "font_px": 26,
+    "image_a": "dev/dev-price-03-a.png",
+    "target_box": [
+      274,
+      126,
+      369,
+      222
+    ],
+    "change_box": [
+      327,
+      126,
+      348,
+      222
+    ],
+    "image_b": "dev/dev-price-03-b.png",
+    "image_c": "dev/dev-price-03-c.png"
+  },
+  {
+    "id": "dev-year-03",
+    "split": "dev",
+    "task": "year",
+    "question": "In which year was this item issued? Reply with the four-digit year only.",
+    "a": "2077",
+    "b": "2027",
+    "template": "ticket",
+    "changed_index": 2,
+    "font_px": 36,
+    "image_a": "dev/dev-year-03-a.png",
+    "target_box": [
+      194,
+      139,
+      310,
+      235
+    ],
+    "change_box": [
+      252,
+      139,
+      281,
+      235
+    ],
+    "image_b": "dev/dev-year-03-b.png",
+    "image_c": "dev/dev-year-03-c.png"
+  },
+  {
+    "id": "dev-room-03",
+    "split": "dev",
+    "task": "room",
+    "question": "What is the room number? Reply with the digits only.",
+    "a": "763",
+    "b": "765",
+    "template": "column",
+    "changed_index": 2,
+    "font_px": 49,
+    "image_a": "dev/dev-room-03-a.png",
+    "target_box": [
+      276,
+      126,
+      366,
+      222
+    ],
+    "change_box": [
+      336,
+      126,
+      366,
+      222
+    ],
+    "image_b": "dev/dev-room-03-b.png",
+    "image_c": "dev/dev-room-03-c.png"
+  },
+  {
+    "id": "dev-code-03",
+    "split": "dev",
+    "task": "code",
+    "question": "What is the pickup code? Reply with the five digits only.",
+    "a": "53254",
+    "b": "53954",
+    "template": "ticket",
+    "changed_index": 2,
+    "font_px": 64,
+    "image_a": "dev/dev-code-03-a.png",
+    "target_box": [
+      157,
+      139,
+      347,
+      235
+    ],
+    "change_box": [
+      233,
+      139,
+      271,
+      235
+    ],
+    "image_b": "dev/dev-code-03-b.png",
+    "image_c": "dev/dev-code-03-c.png"
+  },
+  {
+    "id": "dev-price-04",
+    "split": "dev",
+    "task": "price",
+    "question": "What is the sale price? Reply with the amount only, including two decimal places and no currency symbol.",
+    "a": "33.68",
+    "b": "33.67",
+    "template": "column",
+    "changed_index": 4,
+    "font_px": 26,
+    "image_a": "dev/dev-price-04-a.png",
+    "target_box": [
+      274,
+      126,
+      369,
+      222
+    ],
+    "change_box": [
+      348,
+      126,
+      369,
+      222
+    ],
+    "image_b": "dev/dev-price-04-b.png",
+    "image_c": "dev/dev-price-04-c.png"
+  },
+  {
+    "id": "dev-year-04",
+    "split": "dev",
+    "task": "year",
+    "question": "In which year was this item issued? Reply with the four-digit year only.",
+    "a": "1937",
+    "b": "1934",
+    "template": "ticket",
+    "changed_index": 3,
+    "font_px": 36,
+    "image_a": "dev/dev-year-04-a.png",
+    "target_box": [
+      206,
+      139,
+      298,
+      235
+    ],
+    "change_box": [
+      275,
+      139,
+      298,
+      235
+    ],
+    "image_b": "dev/dev-year-04-b.png",
+    "image_c": "dev/dev-year-04-c.png"
+  },
+  {
+    "id": "dev-room-04",
+    "split": "dev",
+    "task": "room",
+    "question": "What is the room number? Reply with the digits only.",
+    "a": "286",
+    "b": "886",
+    "template": "column",
+    "changed_index": 0,
+    "font_px": 49,
+    "image_a": "dev/dev-room-04-a.png",
+    "target_box": [
+      276,
+      126,
+      366,
+      222
+    ],
+    "change_box": [
+      276,
+      126,
+      306,
+      222
+    ],
+    "image_b": "dev/dev-room-04-b.png",
+    "image_c": "dev/dev-room-04-c.png"
+  },
+  {
+    "id": "dev-code-04",
+    "split": "dev",
+    "task": "code",
+    "question": "What is the pickup code? Reply with the five digits only.",
+    "a": "79571",
+    "b": "79521",
+    "template": "ticket",
+    "changed_index": 3,
+    "font_px": 64,
+    "image_a": "dev/dev-code-04-a.png",
+    "target_box": [
+      132,
+      139,
+      372,
+      235
+    ],
+    "change_box": [
+      276,
+      139,
+      324,
+      235
+    ],
+    "image_b": "dev/dev-code-04-b.png",
+    "image_c": "dev/dev-code-04-c.png"
+  },
+  {
+    "id": "dev-price-05",
+    "split": "dev",
+    "task": "price",
+    "question": "What is the sale price? Reply with the amount only, including two decimal places and no currency symbol.",
+    "a": "62.85",
+    "b": "32.85",
+    "template": "column",
+    "changed_index": 0,
+    "font_px": 36,
+    "image_a": "dev/dev-price-05-a.png",
+    "target_box": [
+      269,
+      126,
+      373,
+      222
+    ],
+    "change_box": [
+      269,
+      126,
+      292,
+      222
+    ],
+    "image_b": "dev/dev-price-05-b.png",
+    "image_c": "dev/dev-price-05-c.png"
+  },
+  {
+    "id": "dev-year-05",
+    "split": "dev",
+    "task": "year",
+    "question": "In which year was this item issued? Reply with the four-digit year only.",
+    "a": "2054",
+    "b": "2024",
+    "template": "ticket",
+    "changed_index": 2,
+    "font_px": 49,
+    "image_a": "dev/dev-year-05-a.png",
+    "target_box": [
+      192,
+      139,
+      312,
+      235
+    ],
+    "change_box": [
+      252,
+      139,
+      282,
+      235
+    ],
+    "image_b": "dev/dev-year-05-b.png",
+    "image_c": "dev/dev-year-05-c.png"
+  },
+  {
+    "id": "dev-room-05",
+    "split": "dev",
+    "task": "room",
+    "question": "What is the room number? Reply with the digits only.",
+    "a": "519",
+    "b": "569",
+    "template": "column",
+    "changed_index": 1,
+    "font_px": 64,
+    "image_a": "dev/dev-room-05-a.png",
+    "target_box": [
+      249,
+      126,
+      393,
+      222
+    ],
+    "change_box": [
+      297,
+      126,
+      345,
+      222
+    ],
+    "image_b": "dev/dev-room-05-b.png",
+    "image_c": "dev/dev-room-05-c.png"
+  },
+  {
+    "id": "dev-code-05",
+    "split": "dev",
+    "task": "code",
+    "question": "What is the pickup code? Reply with the five digits only.",
+    "a": "48214",
+    "b": "48217",
+    "template": "ticket",
+    "changed_index": 4,
+    "font_px": 26,
+    "image_a": "dev/dev-code-05-a.png",
+    "target_box": [
+      200,
+      139,
+      305,
+      235
+    ],
+    "change_box": [
+      284,
+      139,
+      305,
+      235
+    ],
+    "image_b": "dev/dev-code-05-b.png",
+    "image_c": "dev/dev-code-05-c.png"
+  },
+  {
+    "id": "dev-price-06",
+    "split": "dev",
+    "task": "price",
+    "question": "What is the sale price? Reply with the amount only, including two decimal places and no currency symbol.",
+    "a": "17.75",
+    "b": "19.75",
+    "template": "column",
+    "changed_index": 1,
+    "font_px": 36,
+    "image_a": "dev/dev-price-06-a.png",
+    "target_box": [
+      264,
+      126,
+      378,
+      222
+    ],
+    "change_box": [
+      287,
+      126,
+      310,
+      222
+    ],
+    "image_b": "dev/dev-price-06-b.png",
+    "image_c": "dev/dev-price-06-c.png"
+  },
+  {
+    "id": "dev-year-06",
+    "split": "dev",
+    "task": "year",
+    "question": "In which year was this item issued? Reply with the four-digit year only.",
+    "a": "1908",
+    "b": "1907",
+    "template": "ticket",
+    "changed_index": 3,
+    "font_px": 49,
+    "image_a": "dev/dev-year-06-a.png",
+    "target_box": [
+      178,
+      139,
+      326,
+      235
+    ],
+    "change_box": [
+      289,
+      139,
+      326,
+      235
+    ],
+    "image_b": "dev/dev-year-06-b.png",
+    "image_c": "dev/dev-year-06-c.png"
+  },
+  {
+    "id": "dev-room-06",
+    "split": "dev",
+    "task": "room",
+    "question": "What is the room number? Reply with the digits only.",
+    "a": "660",
+    "b": "661",
+    "template": "column",
+    "changed_index": 2,
+    "font_px": 64,
+    "image_a": "dev/dev-room-06-a.png",
+    "target_box": [
+      248,
+      126,
+      395,
+      222
+    ],
+    "change_box": [
+      346,
+      126,
+      395,
+      222
+    ],
+    "image_b": "dev/dev-room-06-b.png",
+    "image_c": "dev/dev-room-06-c.png"
+  },
+  {
+    "id": "dev-code-06",
+    "split": "dev",
+    "task": "code",
+    "question": "What is the pickup code? Reply with the five digits only.",
+    "a": "88709",
+    "b": "48709",
+    "template": "ticket",
+    "changed_index": 0,
+    "font_px": 26,
+    "image_a": "dev/dev-code-06-a.png",
+    "target_box": [
+      210,
+      139,
+      295,
+      235
+    ],
+    "change_box": [
+      210,
+      139,
+      227,
+      235
+    ],
+    "image_b": "dev/dev-code-06-b.png",
+    "image_c": "dev/dev-code-06-c.png"
+  },
+  {
+    "id": "dev-price-07",
+    "split": "dev",
+    "task": "price",
+    "question": "What is the sale price? Reply with the amount only, including two decimal places and no currency symbol.",
+    "a": "43.45",
+    "b": "43.55",
+    "template": "ticket",
+    "changed_index": 3,
+    "font_px": 36,
+    "image_a": "dev/dev-price-07-a.png",
+    "target_box": [
+      189,
+      139,
+      315,
+      235
+    ],
+    "change_box": [
+      259,
+      139,
+      287,
+      235
+    ],
+    "image_b": "dev/dev-price-07-b.png",
+    "image_c": "dev/dev-price-07-c.png"
+  },
+  {
+    "id": "dev-year-07",
+    "split": "dev",
+    "task": "year",
+    "question": "In which year was this item issued? Reply with the four-digit year only.",
+    "a": "1969",
+    "b": "1939",
+    "template": "column",
+    "changed_index": 2,
+    "font_px": 49,
+    "image_a": "dev/dev-year-07-a.png",
+    "target_box": [
+      245,
+      126,
+      397,
+      222
+    ],
+    "change_box": [
+      321,
+      126,
+      359,
+      222
+    ],
+    "image_b": "dev/dev-year-07-b.png",
+    "image_c": "dev/dev-year-07-c.png"
+  },
+  {
+    "id": "dev-room-07",
+    "split": "dev",
+    "task": "room",
+    "question": "What is the room number? Reply with the digits only.",
+    "a": "240",
+    "b": "640",
+    "template": "ticket",
+    "changed_index": 0,
+    "font_px": 64,
+    "image_a": "dev/dev-room-07-a.png",
+    "target_box": [
+      194,
+      139,
+      311,
+      235
+    ],
+    "change_box": [
+      194,
+      139,
+      233,
+      235
+    ],
+    "image_b": "dev/dev-room-07-b.png",
+    "image_c": "dev/dev-room-07-c.png"
+  },
+  {
+    "id": "dev-code-07",
+    "split": "dev",
+    "task": "code",
+    "question": "What is the pickup code? Reply with the five digits only.",
+    "a": "15584",
+    "b": "19584",
+    "template": "column",
+    "changed_index": 1,
+    "font_px": 26,
+    "image_a": "dev/dev-code-07-a.png",
+    "target_box": [
+      279,
+      126,
+      364,
+      222
+    ],
+    "change_box": [
+      296,
+      126,
+      313,
+      222
+    ],
+    "image_b": "dev/dev-code-07-b.png",
+    "image_c": "dev/dev-code-07-c.png"
+  },
+  {
+    "id": "dev-price-08",
+    "split": "dev",
+    "task": "price",
+    "question": "What is the sale price? Reply with the amount only, including two decimal places and no currency symbol.",
+    "a": "14.28",
+    "b": "14.26",
+    "template": "ticket",
+    "changed_index": 4,
+    "font_px": 36,
+    "image_a": "dev/dev-price-08-a.png",
+    "target_box": [
+      187,
+      139,
+      318,
+      235
+    ],
+    "change_box": [
+      289,
+      139,
+      318,
+      235
+    ],
+    "image_b": "dev/dev-price-08-b.png",
+    "image_c": "dev/dev-price-08-c.png"
+  },
+  {
+    "id": "dev-year-08",
+    "split": "dev",
+    "task": "year",
+    "question": "In which year was this item issued? Reply with the four-digit year only.",
+    "a": "2076",
+    "b": "2070",
+    "template": "column",
+    "changed_index": 3,
+    "font_px": 49,
+    "image_a": "dev/dev-year-08-a.png",
+    "target_box": [
+      261,
+      126,
+      381,
+      222
+    ],
+    "change_box": [
+      351,
+      126,
+      381,
+      222
+    ],
+    "image_b": "dev/dev-year-08-b.png",
+    "image_c": "dev/dev-year-08-c.png"
+  },
+  {
+    "id": "dev-room-08",
+    "split": "dev",
+    "task": "room",
+    "question": "What is the room number? Reply with the digits only.",
+    "a": "383",
+    "b": "313",
+    "template": "ticket",
+    "changed_index": 1,
+    "font_px": 64,
+    "image_a": "dev/dev-room-08-a.png",
+    "target_box": [
+      195,
+      139,
+      309,
+      235
+    ],
+    "change_box": [
+      233,
+      139,
+      271,
+      235
+    ],
+    "image_b": "dev/dev-room-08-b.png",
+    "image_c": "dev/dev-room-08-c.png"
+  },
+  {
+    "id": "dev-code-08",
+    "split": "dev",
+    "task": "code",
+    "question": "What is the pickup code? Reply with the five digits only.",
+    "a": "78906",
+    "b": "78206",
+    "template": "column",
+    "changed_index": 2,
+    "font_px": 26,
+    "image_a": "dev/dev-code-08-a.png",
+    "target_box": [
+      269,
+      126,
+      374,
+      222
+    ],
+    "change_box": [
+      311,
+      126,
+      332,
+      222
+    ],
+    "image_b": "dev/dev-code-08-b.png",
+    "image_c": "dev/dev-code-08-c.png"
+  },
+  {
+    "id": "dev-price-09",
+    "split": "dev",
+    "task": "price",
+    "question": "What is the sale price? Reply with the amount only, including two decimal places and no currency symbol.",
+    "a": "57.57",
+    "b": "47.57",
+    "template": "ticket",
+    "changed_index": 0,
+    "font_px": 49,
+    "image_a": "dev/dev-price-09-a.png",
+    "target_box": [
+      184,
+      139,
+      320,
+      235
+    ],
+    "change_box": [
+      184,
+      139,
+      214,
+      235
+    ],
+    "image_b": "dev/dev-price-09-b.png",
+    "image_c": "dev/dev-price-09-c.png"
+  },
+  {
+    "id": "dev-year-09",
+    "split": "dev",
+    "task": "year",
+    "question": "In which year was this item issued? Reply with the four-digit year only.",
+    "a": "2046",
+    "b": "2026",
+    "template": "column",
+    "changed_index": 2,
+    "font_px": 64,
+    "image_a": "dev/dev-year-09-a.png",
+    "target_box": [
+      245,
+      126,
+      397,
+      222
+    ],
+    "change_box": [
+      321,
+      126,
+      359,
+      222
+    ],
+    "image_b": "dev/dev-year-09-b.png",
+    "image_c": "dev/dev-year-09-c.png"
+  },
+  {
+    "id": "dev-room-09",
+    "split": "dev",
+    "task": "room",
+    "question": "What is the room number? Reply with the digits only.",
+    "a": "881",
+    "b": "889",
+    "template": "ticket",
+    "changed_index": 2,
+    "font_px": 26,
+    "image_a": "dev/dev-room-09-a.png",
+    "target_box": [
+      221,
+      139,
+      284,
+      235
+    ],
+    "change_box": [
+      263,
+      139,
+      284,
+      235
+    ],
+    "image_b": "dev/dev-room-09-b.png",
+    "image_c": "dev/dev-room-09-c.png"
+  },
+  {
+    "id": "dev-code-09",
+    "split": "dev",
+    "task": "code",
+    "question": "What is the pickup code? Reply with the five digits only.",
+    "a": "27717",
+    "b": "27767",
+    "template": "column",
+    "changed_index": 3,
+    "font_px": 36,
+    "image_a": "dev/dev-code-09-a.png",
+    "target_box": [
+      249,
+      126,
+      394,
+      222
+    ],
+    "change_box": [
+      336,
+      126,
+      365,
+      222
+    ],
+    "image_b": "dev/dev-code-09-b.png",
+    "image_c": "dev/dev-code-09-c.png"
+  },
+  {
+    "id": "dev-price-10",
+    "split": "dev",
+    "task": "price",
+    "question": "What is the sale price? Reply with the amount only, including two decimal places and no currency symbol.",
+    "a": "41.76",
+    "b": "40.76",
+    "template": "ticket",
+    "changed_index": 1,
+    "font_px": 49,
+    "image_a": "dev/dev-price-10-a.png",
+    "target_box": [
+      178,
+      139,
+      327,
+      235
+    ],
+    "change_box": [
+      208,
+      139,
+      238,
+      235
+    ],
+    "image_b": "dev/dev-price-10-b.png",
+    "image_c": "dev/dev-price-10-c.png"
+  },
+  {
+    "id": "dev-year-10",
+    "split": "dev",
+    "task": "year",
+    "question": "In which year was this item issued? Reply with the four-digit year only.",
+    "a": "1925",
+    "b": "1929",
+    "template": "column",
+    "changed_index": 3,
+    "font_px": 64,
+    "image_a": "dev/dev-year-10-a.png",
+    "target_box": [
+      225,
+      126,
+      417,
+      222
+    ],
+    "change_box": [
+      369,
+      126,
+      417,
+      222
+    ],
+    "image_b": "dev/dev-year-10-b.png",
+    "image_c": "dev/dev-year-10-c.png"
+  },
+  {
+    "id": "dev-room-10",
+    "split": "dev",
+    "task": "room",
+    "question": "What is the room number? Reply with the digits only.",
+    "a": "680",
+    "b": "880",
+    "template": "ticket",
+    "changed_index": 0,
+    "font_px": 26,
+    "image_a": "dev/dev-room-10-a.png",
+    "target_box": [
+      221,
+      139,
+      284,
+      235
+    ],
+    "change_box": [
+      221,
+      139,
+      242,
+      235
+    ],
+    "image_b": "dev/dev-room-10-b.png",
+    "image_c": "dev/dev-room-10-c.png"
+  },
+  {
+    "id": "dev-code-10",
+    "split": "dev",
+    "task": "code",
+    "question": "What is the pickup code? Reply with the five digits only.",
+    "a": "24333",
+    "b": "24334",
+    "template": "column",
+    "changed_index": 4,
+    "font_px": 36,
+    "image_a": "dev/dev-code-10-a.png",
+    "target_box": [
+      264,
+      126,
+      379,
+      222
+    ],
+    "change_box": [
+      356,
+      126,
+      379,
+      222
+    ],
+    "image_b": "dev/dev-code-10-b.png",
+    "image_c": "dev/dev-code-10-c.png"
+  },
+  {
+    "id": "dev-price-11",
+    "split": "dev",
+    "task": "price",
+    "question": "What is the sale price? Reply with the amount only, including two decimal places and no currency symbol.",
+    "a": "36.93",
+    "b": "36.73",
+    "template": "column",
+    "changed_index": 3,
+    "font_px": 49,
+    "image_a": "dev/dev-price-11-a.png",
+    "target_box": [
+      238,
+      126,
+      404,
+      222
+    ],
+    "change_box": [
+      330,
+      126,
+      367,
+      222
+    ],
+    "image_b": "dev/dev-price-11-b.png",
+    "image_c": "dev/dev-price-11-c.png"
+  },
+  {
+    "id": "dev-year-11",
+    "split": "dev",
+    "task": "year",
+    "question": "In which year was this item issued? Reply with the four-digit year only.",
+    "a": "2086",
+    "b": "2006",
+    "template": "ticket",
+    "changed_index": 2,
+    "font_px": 64,
+    "image_a": "dev/dev-year-11-a.png",
+    "target_box": [
+      154,
+      139,
+      350,
+      235
+    ],
+    "change_box": [
+      252,
+      139,
+      301,
+      235
+    ],
+    "image_b": "dev/dev-year-11-b.png",
+    "image_c": "dev/dev-year-11-c.png"
+  },
+  {
+    "id": "dev-room-11",
+    "split": "dev",
+    "task": "room",
+    "question": "What is the room number? Reply with the digits only.",
+    "a": "551",
+    "b": "561",
+    "template": "column",
+    "changed_index": 1,
+    "font_px": 26,
+    "image_a": "dev/dev-room-11-a.png",
+    "target_box": [
+      296,
+      126,
+      347,
+      222
+    ],
+    "change_box": [
+      313,
+      126,
+      330,
+      222
+    ],
+    "image_b": "dev/dev-room-11-b.png",
+    "image_c": "dev/dev-room-11-c.png"
+  },
+  {
+    "id": "dev-code-11",
+    "split": "dev",
+    "task": "code",
+    "question": "What is the pickup code? Reply with the five digits only.",
+    "a": "11985",
+    "b": "51985",
+    "template": "ticket",
+    "changed_index": 0,
+    "font_px": 36,
+    "image_a": "dev/dev-code-11-a.png",
+    "target_box": [
+      195,
+      139,
+      310,
+      235
+    ],
+    "change_box": [
+      195,
+      139,
+      218,
+      235
+    ],
+    "image_b": "dev/dev-code-11-b.png",
+    "image_c": "dev/dev-code-11-c.png"
+  },
+  {
+    "id": "dev-price-12",
+    "split": "dev",
+    "task": "price",
+    "question": "What is the sale price? Reply with the amount only, including two decimal places and no currency symbol.",
+    "a": "14.18",
+    "b": "14.10",
+    "template": "column",
+    "changed_index": 4,
+    "font_px": 49,
+    "image_a": "dev/dev-price-12-a.png",
+    "target_box": [
+      235,
+      126,
+      407,
+      222
+    ],
+    "change_box": [
+      369,
+      126,
+      407,
+      222
+    ],
+    "image_b": "dev/dev-price-12-b.png",
+    "image_c": "dev/dev-price-12-c.png"
+  },
+  {
+    "id": "dev-year-12",
+    "split": "dev",
+    "task": "year",
+    "question": "In which year was this item issued? Reply with the four-digit year only.",
+    "a": "1953",
+    "b": "1954",
+    "template": "ticket",
+    "changed_index": 3,
+    "font_px": 64,
+    "image_a": "dev/dev-year-12-a.png",
+    "target_box": [
+      174,
+      139,
+      330,
+      235
+    ],
+    "change_box": [
+      291,
+      139,
+      330,
+      235
+    ],
+    "image_b": "dev/dev-year-12-b.png",
+    "image_c": "dev/dev-year-12-c.png"
+  },
+  {
+    "id": "dev-room-12",
+    "split": "dev",
+    "task": "room",
+    "question": "What is the room number? Reply with the digits only.",
+    "a": "752",
+    "b": "750",
+    "template": "column",
+    "changed_index": 2,
+    "font_px": 26,
+    "image_a": "dev/dev-room-12-a.png",
+    "target_box": [
+      296,
+      126,
+      347,
+      222
+    ],
+    "change_box": [
+      330,
+      126,
+      347,
+      222
+    ],
+    "image_b": "dev/dev-room-12-b.png",
+    "image_c": "dev/dev-room-12-c.png"
+  },
+  {
+    "id": "dev-code-12",
+    "split": "dev",
+    "task": "code",
+    "question": "What is the pickup code? Reply with the five digits only.",
+    "a": "73441",
+    "b": "79441",
+    "template": "ticket",
+    "changed_index": 1,
+    "font_px": 36,
+    "image_a": "dev/dev-code-12-a.png",
+    "target_box": [
+      182,
+      139,
+      322,
+      235
+    ],
+    "change_box": [
+      210,
+      139,
+      238,
+      235
+    ],
+    "image_b": "dev/dev-code-12-b.png",
+    "image_c": "dev/dev-code-12-c.png"
+  },
+  {
+    "id": "dev-price-13",
+    "split": "dev",
+    "task": "price",
+    "question": "What is the sale price? Reply with the amount only, including two decimal places and no currency symbol.",
+    "a": "10.19",
+    "b": "20.19",
+    "template": "column",
+    "changed_index": 0,
+    "font_px": 64,
+    "image_a": "dev/dev-price-13-a.png",
+    "target_box": [
+      233,
+      126,
+      409,
+      222
+    ],
+    "change_box": [
+      233,
+      126,
+      272,
+      222
+    ],
+    "image_b": "dev/dev-price-13-b.png",
+    "image_c": "dev/dev-price-13-c.png"
+  },
+  {
+    "id": "dev-year-13",
+    "split": "dev",
+    "task": "year",
+    "question": "In which year was this item issued? Reply with the four-digit year only.",
+    "a": "1916",
+    "b": "1966",
+    "template": "ticket",
+    "changed_index": 2,
+    "font_px": 26,
+    "image_a": "dev/dev-year-13-a.png",
+    "target_box": [
+      218,
+      139,
+      286,
+      235
+    ],
+    "change_box": [
+      252,
+      139,
+      269,
+      235
+    ],
+    "image_b": "dev/dev-year-13-b.png",
+    "image_c": "dev/dev-year-13-c.png"
+  },
+  {
+    "id": "dev-room-13",
+    "split": "dev",
+    "task": "room",
+    "question": "What is the room number? Reply with the digits only.",
+    "a": "334",
+    "b": "434",
+    "template": "column",
+    "changed_index": 0,
+    "font_px": 36,
+    "image_a": "dev/dev-room-13-a.png",
+    "target_box": [
+      279,
+      126,
+      363,
+      222
+    ],
+    "change_box": [
+      279,
+      126,
+      307,
+      222
+    ],
+    "image_b": "dev/dev-room-13-b.png",
+    "image_c": "dev/dev-room-13-c.png"
+  },
+  {
+    "id": "dev-code-13",
+    "split": "dev",
+    "task": "code",
+    "question": "What is the pickup code? Reply with the five digits only.",
+    "a": "56995",
+    "b": "56695",
+    "template": "ticket",
+    "changed_index": 2,
+    "font_px": 49,
+    "image_a": "dev/dev-code-13-a.png",
+    "target_box": [
+      157,
+      139,
+      347,
+      235
+    ],
+    "change_box": [
+      233,
+      139,
+      271,
+      235
+    ],
+    "image_b": "dev/dev-code-13-b.png",
+    "image_c": "dev/dev-code-13-c.png"
+  },
+  {
+    "id": "dev-price-14",
+    "split": "dev",
+    "task": "price",
+    "question": "What is the sale price? Reply with the amount only, including two decimal places and no currency symbol.",
+    "a": "53.20",
+    "b": "52.20",
+    "template": "column",
+    "changed_index": 1,
+    "font_px": 64,
+    "image_a": "dev/dev-price-14-a.png",
+    "target_box": [
+      227,
+      126,
+      416,
+      222
+    ],
+    "change_box": [
+      265,
+      126,
+      303,
+      222
+    ],
+    "image_b": "dev/dev-price-14-b.png",
+    "image_c": "dev/dev-price-14-c.png"
+  },
+  {
+    "id": "dev-year-14",
+    "split": "dev",
+    "task": "year",
+    "question": "In which year was this item issued? Reply with the four-digit year only.",
+    "a": "2015",
+    "b": "2014",
+    "template": "ticket",
+    "changed_index": 3,
+    "font_px": 26,
+    "image_a": "dev/dev-year-14-a.png",
+    "target_box": [
+      210,
+      139,
+      294,
+      235
+    ],
+    "change_box": [
+      273,
+      139,
+      294,
+      235
+    ],
+    "image_b": "dev/dev-year-14-b.png",
+    "image_c": "dev/dev-year-14-c.png"
+  },
+  {
+    "id": "dev-room-14",
+    "split": "dev",
+    "task": "room",
+    "question": "What is the room number? Reply with the digits only.",
+    "a": "355",
+    "b": "395",
+    "template": "column",
+    "changed_index": 1,
+    "font_px": 36,
+    "image_a": "dev/dev-room-14-a.png",
+    "target_box": [
+      278,
+      126,
+      365,
+      222
+    ],
+    "change_box": [
+      307,
+      126,
+      336,
+      222
+    ],
+    "image_b": "dev/dev-room-14-b.png",
+    "image_c": "dev/dev-room-14-c.png"
+  },
+  {
+    "id": "dev-code-14",
+    "split": "dev",
+    "task": "code",
+    "question": "What is the pickup code? Reply with the five digits only.",
+    "a": "67230",
+    "b": "67290",
+    "template": "ticket",
+    "changed_index": 3,
+    "font_px": 49,
+    "image_a": "dev/dev-code-14-a.png",
+    "target_box": [
+      177,
+      139,
+      327,
+      235
+    ],
+    "change_box": [
+      267,
+      139,
+      297,
+      235
+    ],
+    "image_b": "dev/dev-code-14-b.png",
+    "image_c": "dev/dev-code-14-c.png"
+  },
+  {
+    "id": "dev-price-15",
+    "split": "dev",
+    "task": "price",
+    "question": "What is the sale price? Reply with the amount only, including two decimal places and no currency symbol.",
+    "a": "26.86",
+    "b": "26.56",
+    "template": "ticket",
+    "changed_index": 3,
+    "font_px": 64,
+    "image_a": "dev/dev-price-15-a.png",
+    "target_box": [
+      145,
+      139,
+      360,
+      235
+    ],
+    "change_box": [
+      264,
+      139,
+      312,
+      235
+    ],
+    "image_b": "dev/dev-price-15-b.png",
+    "image_c": "dev/dev-price-15-c.png"
+  },
+  {
+    "id": "dev-year-15",
+    "split": "dev",
+    "task": "year",
+    "question": "In which year was this item issued? Reply with the four-digit year only.",
+    "a": "1971",
+    "b": "1991",
+    "template": "column",
+    "changed_index": 2,
+    "font_px": 26,
+    "image_a": "dev/dev-year-15-a.png",
+    "target_box": [
+      279,
+      126,
+      363,
+      222
+    ],
+    "change_box": [
+      321,
+      126,
+      342,
+      222
+    ],
+    "image_b": "dev/dev-year-15-b.png",
+    "image_c": "dev/dev-year-15-c.png"
+  },
+  {
+    "id": "dev-room-15",
+    "split": "dev",
+    "task": "room",
+    "question": "What is the room number? Reply with the digits only.",
+    "a": "548",
+    "b": "541",
+    "template": "ticket",
+    "changed_index": 2,
+    "font_px": 36,
+    "image_a": "dev/dev-room-15-a.png",
+    "target_box": [
+      218,
+      139,
+      287,
+      235
+    ],
+    "change_box": [
+      264,
+      139,
+      287,
+      235
+    ],
+    "image_b": "dev/dev-room-15-b.png",
+    "image_c": "dev/dev-room-15-c.png"
+  },
+  {
+    "id": "dev-code-15",
+    "split": "dev",
+    "task": "code",
+    "question": "What is the pickup code? Reply with the five digits only.",
+    "a": "70102",
+    "b": "70101",
+    "template": "column",
+    "changed_index": 4,
+    "font_px": 49,
+    "image_a": "dev/dev-code-15-a.png",
+    "target_box": [
+      246,
+      126,
+      396,
+      222
+    ],
+    "change_box": [
+      366,
+      126,
+      396,
+      222
+    ],
+    "image_b": "dev/dev-code-15-b.png",
+    "image_c": "dev/dev-code-15-c.png"
+  },
+  {
+    "id": "dev-price-16",
+    "split": "dev",
+    "task": "price",
+    "question": "What is the sale price? Reply with the amount only, including two decimal places and no currency symbol.",
+    "a": "88.18",
+    "b": "88.17",
+    "template": "ticket",
+    "changed_index": 4,
+    "font_px": 64,
+    "image_a": "dev/dev-price-16-a.png",
+    "target_box": [
+      142,
+      139,
+      363,
+      235
+    ],
+    "change_box": [
+      314,
+      139,
+      363,
+      235
+    ],
+    "image_b": "dev/dev-price-16-b.png",
+    "image_c": "dev/dev-price-16-c.png"
+  },
+  {
+    "id": "dev-year-16",
+    "split": "dev",
+    "task": "year",
+    "question": "In which year was this item issued? Reply with the four-digit year only.",
+    "a": "2055",
+    "b": "2058",
+    "template": "column",
+    "changed_index": 3,
+    "font_px": 26,
+    "image_a": "dev/dev-year-16-a.png",
+    "target_box": [
+      287,
+      126,
+      355,
+      222
+    ],
+    "change_box": [
+      338,
+      126,
+      355,
+      222
+    ],
+    "image_b": "dev/dev-year-16-b.png",
+    "image_c": "dev/dev-year-16-c.png"
+  },
+  {
+    "id": "dev-room-16",
+    "split": "dev",
+    "task": "room",
+    "question": "What is the room number? Reply with the digits only.",
+    "a": "329",
+    "b": "129",
+    "template": "ticket",
+    "changed_index": 0,
+    "font_px": 36,
+    "image_a": "dev/dev-room-16-a.png",
+    "target_box": [
+      218,
+      139,
+      287,
+      235
+    ],
+    "change_box": [
+      218,
+      139,
+      241,
+      235
+    ],
+    "image_b": "dev/dev-room-16-b.png",
+    "image_c": "dev/dev-room-16-c.png"
+  },
+  {
+    "id": "dev-code-16",
+    "split": "dev",
+    "task": "code",
+    "question": "What is the pickup code? Reply with the five digits only.",
+    "a": "71180",
+    "b": "81180",
+    "template": "column",
+    "changed_index": 0,
+    "font_px": 49,
+    "image_a": "dev/dev-code-16-a.png",
+    "target_box": [
+      229,
+      126,
+      414,
+      222
+    ],
+    "change_box": [
+      229,
+      126,
+      266,
+      222
+    ],
+    "image_b": "dev/dev-code-16-b.png",
+    "image_c": "dev/dev-code-16-c.png"
+  },
+  {
+    "id": "test-price-01",
+    "split": "test",
+    "task": "price",
+    "question": "What is the sale price? Reply with the amount only, including two decimal places and no currency symbol.",
+    "a": "16.40",
+    "b": "66.40",
+    "template": "band",
+    "changed_index": 0,
+    "font_px": 26,
+    "image_a": "test/test-price-01-a.png",
+    "target_box": [
+      214,
+      112,
+      291,
+      208
+    ],
+    "change_box": [
+      214,
+      112,
+      231,
+      208
+    ],
+    "image_b": "test/test-price-01-b.png",
+    "image_c": "test/test-price-01-c.png"
+  },
+  {
+    "id": "test-year-01",
+    "split": "test",
+    "task": "year",
+    "question": "In which year was this item issued? Reply with the four-digit year only.",
+    "a": "2047",
+    "b": "2017",
+    "template": "slip",
+    "changed_index": 2,
+    "font_px": 36,
+    "image_a": "test/test-year-01-a.png",
+    "target_box": [
+      205,
+      143,
+      297,
+      239
+    ],
+    "change_box": [
+      251,
+      143,
+      274,
+      239
+    ],
+    "image_b": "test/test-year-01-b.png",
+    "image_c": "test/test-year-01-c.png"
+  },
+  {
+    "id": "test-room-01",
+    "split": "test",
+    "task": "room",
+    "question": "What is the room number? Reply with the digits only.",
+    "a": "769",
+    "b": "469",
+    "template": "band",
+    "changed_index": 0,
+    "font_px": 49,
+    "image_a": "test/test-room-01-a.png",
+    "target_box": [
+      197,
+      112,
+      308,
+      208
+    ],
+    "change_box": [
+      197,
+      112,
+      234,
+      208
+    ],
+    "image_b": "test/test-room-01-b.png",
+    "image_c": "test/test-room-01-c.png"
+  },
+  {
+    "id": "test-code-01",
+    "split": "test",
+    "task": "code",
+    "question": "What is the pickup code? Reply with the five digits only.",
+    "a": "21095",
+    "b": "51095",
+    "template": "slip",
+    "changed_index": 0,
+    "font_px": 64,
+    "image_a": "test/test-code-01-a.png",
+    "target_box": [
+      129,
+      143,
+      374,
+      239
+    ],
+    "change_box": [
+      129,
+      143,
+      178,
+      239
+    ],
+    "image_b": "test/test-code-01-b.png",
+    "image_c": "test/test-code-01-c.png"
+  },
+  {
+    "id": "test-price-02",
+    "split": "test",
+    "task": "price",
+    "question": "What is the sale price? Reply with the amount only, including two decimal places and no currency symbol.",
+    "a": "57.88",
+    "b": "51.88",
+    "template": "band",
+    "changed_index": 1,
+    "font_px": 26,
+    "image_a": "test/test-price-02-a.png",
+    "target_box": [
+      210,
+      112,
+      294,
+      208
+    ],
+    "change_box": [
+      227,
+      112,
+      244,
+      208
+    ],
+    "image_b": "test/test-price-02-b.png",
+    "image_c": "test/test-price-02-c.png"
+  },
+  {
+    "id": "test-year-02",
+    "split": "test",
+    "task": "year",
+    "question": "In which year was this item issued? Reply with the four-digit year only.",
+    "a": "1949",
+    "b": "1948",
+    "template": "slip",
+    "changed_index": 3,
+    "font_px": 36,
+    "image_a": "test/test-year-02-a.png",
+    "target_box": [
+      195,
+      143,
+      307,
+      239
+    ],
+    "change_box": [
+      279,
+      143,
+      307,
+      239
+    ],
+    "image_b": "test/test-year-02-b.png",
+    "image_c": "test/test-year-02-c.png"
+  },
+  {
+    "id": "test-room-02",
+    "split": "test",
+    "task": "room",
+    "question": "What is the room number? Reply with the digits only.",
+    "a": "435",
+    "b": "495",
+    "template": "band",
+    "changed_index": 1,
+    "font_px": 49,
+    "image_a": "test/test-room-02-a.png",
+    "target_box": [
+      195,
+      112,
+      309,
+      208
+    ],
+    "change_box": [
+      233,
+      112,
+      271,
+      208
+    ],
+    "image_b": "test/test-room-02-b.png",
+    "image_c": "test/test-room-02-c.png"
+  },
+  {
+    "id": "test-code-02",
+    "split": "test",
+    "task": "code",
+    "question": "What is the pickup code? Reply with the five digits only.",
+    "a": "40967",
+    "b": "45967",
+    "template": "slip",
+    "changed_index": 1,
+    "font_px": 64,
+    "image_a": "test/test-code-02-a.png",
+    "target_box": [
+      154,
+      143,
+      349,
+      239
+    ],
+    "change_box": [
+      193,
+      143,
+      232,
+      239
+    ],
+    "image_b": "test/test-code-02-b.png",
+    "image_c": "test/test-code-02-c.png"
+  },
+  {
+    "id": "test-price-03",
+    "split": "test",
+    "task": "price",
+    "question": "What is the sale price? Reply with the amount only, including two decimal places and no currency symbol.",
+    "a": "55.21",
+    "b": "55.51",
+    "template": "slip",
+    "changed_index": 3,
+    "font_px": 26,
+    "image_a": "test/test-price-03-a.png",
+    "target_box": [
+      204,
+      143,
+      299,
+      239
+    ],
+    "change_box": [
+      257,
+      143,
+      278,
+      239
+    ],
+    "image_b": "test/test-price-03-b.png",
+    "image_c": "test/test-price-03-c.png"
+  },
+  {
+    "id": "test-year-03",
+    "split": "test",
+    "task": "year",
+    "question": "In which year was this item issued? Reply with the four-digit year only.",
+    "a": "2044",
+    "b": "2074",
+    "template": "band",
+    "changed_index": 2,
+    "font_px": 36,
+    "image_a": "test/test-year-03-a.png",
+    "target_box": [
+      194,
+      112,
+      310,
+      208
+    ],
+    "change_box": [
+      252,
+      112,
+      281,
+      208
+    ],
+    "image_b": "test/test-year-03-b.png",
+    "image_c": "test/test-year-03-c.png"
+  },
+  {
+    "id": "test-room-03",
+    "split": "test",
+    "task": "room",
+    "question": "What is the room number? Reply with the digits only.",
+    "a": "484",
+    "b": "486",
+    "template": "slip",
+    "changed_index": 2,
+    "font_px": 49,
+    "image_a": "test/test-room-03-a.png",
+    "target_box": [
+      206,
+      143,
+      296,
+      239
+    ],
+    "change_box": [
+      266,
+      143,
+      296,
+      239
+    ],
+    "image_b": "test/test-room-03-b.png",
+    "image_c": "test/test-room-03-c.png"
+  },
+  {
+    "id": "test-code-03",
+    "split": "test",
+    "task": "code",
+    "question": "What is the pickup code? Reply with the five digits only.",
+    "a": "88826",
+    "b": "88626",
+    "template": "band",
+    "changed_index": 2,
+    "font_px": 64,
+    "image_a": "test/test-code-03-a.png",
+    "target_box": [
+      157,
+      112,
+      347,
+      208
+    ],
+    "change_box": [
+      233,
+      112,
+      271,
+      208
+    ],
+    "image_b": "test/test-code-03-b.png",
+    "image_c": "test/test-code-03-c.png"
+  },
+  {
+    "id": "test-price-04",
+    "split": "test",
+    "task": "price",
+    "question": "What is the sale price? Reply with the amount only, including two decimal places and no currency symbol.",
+    "a": "97.42",
+    "b": "97.47",
+    "template": "slip",
+    "changed_index": 4,
+    "font_px": 26,
+    "image_a": "test/test-price-04-a.png",
+    "target_box": [
+      204,
+      143,
+      299,
+      239
+    ],
+    "change_box": [
+      278,
+      143,
+      299,
+      239
+    ],
+    "image_b": "test/test-price-04-b.png",
+    "image_c": "test/test-price-04-c.png"
+  },
+  {
+    "id": "test-year-04",
+    "split": "test",
+    "task": "year",
+    "question": "In which year was this item issued? Reply with the four-digit year only.",
+    "a": "1988",
+    "b": "1987",
+    "template": "band",
+    "changed_index": 3,
+    "font_px": 36,
+    "image_a": "test/test-year-04-a.png",
+    "target_box": [
+      206,
+      112,
+      298,
+      208
+    ],
+    "change_box": [
+      275,
+      112,
+      298,
+      208
+    ],
+    "image_b": "test/test-year-04-b.png",
+    "image_c": "test/test-year-04-c.png"
+  },
+  {
+    "id": "test-room-04",
+    "split": "test",
+    "task": "room",
+    "question": "What is the room number? Reply with the digits only.",
+    "a": "424",
+    "b": "624",
+    "template": "slip",
+    "changed_index": 0,
+    "font_px": 49,
+    "image_a": "test/test-room-04-a.png",
+    "target_box": [
+      206,
+      143,
+      296,
+      239
+    ],
+    "change_box": [
+      206,
+      143,
+      236,
+      239
+    ],
+    "image_b": "test/test-room-04-b.png",
+    "image_c": "test/test-room-04-c.png"
+  },
+  {
+    "id": "test-code-04",
+    "split": "test",
+    "task": "code",
+    "question": "What is the pickup code? Reply with the five digits only.",
+    "a": "86161",
+    "b": "86191",
+    "template": "band",
+    "changed_index": 3,
+    "font_px": 64,
+    "image_a": "test/test-code-04-a.png",
+    "target_box": [
+      132,
+      112,
+      372,
+      208
+    ],
+    "change_box": [
+      276,
+      112,
+      324,
+      208
+    ],
+    "image_b": "test/test-code-04-b.png",
+    "image_c": "test/test-code-04-c.png"
+  },
+  {
+    "id": "test-price-05",
+    "split": "test",
+    "task": "price",
+    "question": "What is the sale price? Reply with the amount only, including two decimal places and no currency symbol.",
+    "a": "43.36",
+    "b": "93.36",
+    "template": "slip",
+    "changed_index": 0,
+    "font_px": 36,
+    "image_a": "test/test-price-05-a.png",
+    "target_box": [
+      199,
+      143,
+      303,
+      239
+    ],
+    "change_box": [
+      199,
+      143,
+      222,
+      239
+    ],
+    "image_b": "test/test-price-05-b.png",
+    "image_c": "test/test-price-05-c.png"
+  },
+  {
+    "id": "test-year-05",
+    "split": "test",
+    "task": "year",
+    "question": "In which year was this item issued? Reply with the four-digit year only.",
+    "a": "2033",
+    "b": "2063",
+    "template": "band",
+    "changed_index": 2,
+    "font_px": 49,
+    "image_a": "test/test-year-05-a.png",
+    "target_box": [
+      192,
+      112,
+      312,
+      208
+    ],
+    "change_box": [
+      252,
+      112,
+      282,
+      208
+    ],
+    "image_b": "test/test-year-05-b.png",
+    "image_c": "test/test-year-05-c.png"
+  },
+  {
+    "id": "test-room-05",
+    "split": "test",
+    "task": "room",
+    "question": "What is the room number? Reply with the digits only.",
+    "a": "758",
+    "b": "728",
+    "template": "slip",
+    "changed_index": 1,
+    "font_px": 64,
+    "image_a": "test/test-room-05-a.png",
+    "target_box": [
+      179,
+      143,
+      323,
+      239
+    ],
+    "change_box": [
+      227,
+      143,
+      275,
+      239
+    ],
+    "image_b": "test/test-room-05-b.png",
+    "image_c": "test/test-room-05-c.png"
+  },
+  {
+    "id": "test-code-05",
+    "split": "test",
+    "task": "code",
+    "question": "What is the pickup code? Reply with the five digits only.",
+    "a": "50631",
+    "b": "50637",
+    "template": "band",
+    "changed_index": 4,
+    "font_px": 26,
+    "image_a": "test/test-code-05-a.png",
+    "target_box": [
+      200,
+      112,
+      305,
+      208
+    ],
+    "change_box": [
+      284,
+      112,
+      305,
+      208
+    ],
+    "image_b": "test/test-code-05-b.png",
+    "image_c": "test/test-code-05-c.png"
+  },
+  {
+    "id": "test-price-06",
+    "split": "test",
+    "task": "price",
+    "question": "What is the sale price? Reply with the amount only, including two decimal places and no currency symbol.",
+    "a": "80.86",
+    "b": "84.86",
+    "template": "slip",
+    "changed_index": 1,
+    "font_px": 36,
+    "image_a": "test/test-price-06-a.png",
+    "target_box": [
+      194,
+      143,
+      308,
+      239
+    ],
+    "change_box": [
+      217,
+      143,
+      240,
+      239
+    ],
+    "image_b": "test/test-price-06-b.png",
+    "image_c": "test/test-price-06-c.png"
+  },
+  {
+    "id": "test-year-06",
+    "split": "test",
+    "task": "year",
+    "question": "In which year was this item issued? Reply with the four-digit year only.",
+    "a": "1955",
+    "b": "1959",
+    "template": "band",
+    "changed_index": 3,
+    "font_px": 49,
+    "image_a": "test/test-year-06-a.png",
+    "target_box": [
+      178,
+      112,
+      326,
+      208
+    ],
+    "change_box": [
+      289,
+      112,
+      326,
+      208
+    ],
+    "image_b": "test/test-year-06-b.png",
+    "image_c": "test/test-year-06-c.png"
+  },
+  {
+    "id": "test-room-06",
+    "split": "test",
+    "task": "room",
+    "question": "What is the room number? Reply with the digits only.",
+    "a": "508",
+    "b": "507",
+    "template": "slip",
+    "changed_index": 2,
+    "font_px": 64,
+    "image_a": "test/test-room-06-a.png",
+    "target_box": [
+      178,
+      143,
+      325,
+      239
+    ],
+    "change_box": [
+      276,
+      143,
+      325,
+      239
+    ],
+    "image_b": "test/test-room-06-b.png",
+    "image_c": "test/test-room-06-c.png"
+  },
+  {
+    "id": "test-code-06",
+    "split": "test",
+    "task": "code",
+    "question": "What is the pickup code? Reply with the five digits only.",
+    "a": "43691",
+    "b": "33691",
+    "template": "band",
+    "changed_index": 0,
+    "font_px": 26,
+    "image_a": "test/test-code-06-a.png",
+    "target_box": [
+      210,
+      112,
+      295,
+      208
+    ],
+    "change_box": [
+      210,
+      112,
+      227,
+      208
+    ],
+    "image_b": "test/test-code-06-b.png",
+    "image_c": "test/test-code-06-c.png"
+  },
+  {
+    "id": "test-price-07",
+    "split": "test",
+    "task": "price",
+    "question": "What is the sale price? Reply with the amount only, including two decimal places and no currency symbol.",
+    "a": "90.12",
+    "b": "90.32",
+    "template": "band",
+    "changed_index": 3,
+    "font_px": 36,
+    "image_a": "test/test-price-07-a.png",
+    "target_box": [
+      189,
+      112,
+      315,
+      208
+    ],
+    "change_box": [
+      259,
+      112,
+      287,
+      208
+    ],
+    "image_b": "test/test-price-07-b.png",
+    "image_c": "test/test-price-07-c.png"
+  },
+  {
+    "id": "test-year-07",
+    "split": "test",
+    "task": "year",
+    "question": "In which year was this item issued? Reply with the four-digit year only.",
+    "a": "2069",
+    "b": "2079",
+    "template": "slip",
+    "changed_index": 2,
+    "font_px": 49,
+    "image_a": "test/test-year-07-a.png",
+    "target_box": [
+      175,
+      143,
+      327,
+      239
+    ],
+    "change_box": [
+      251,
+      143,
+      289,
+      239
+    ],
+    "image_b": "test/test-year-07-b.png",
+    "image_c": "test/test-year-07-c.png"
+  },
+  {
+    "id": "test-room-07",
+    "split": "test",
+    "task": "room",
+    "question": "What is the room number? Reply with the digits only.",
+    "a": "951",
+    "b": "351",
+    "template": "band",
+    "changed_index": 0,
+    "font_px": 64,
+    "image_a": "test/test-room-07-a.png",
+    "target_box": [
+      194,
+      112,
+      311,
+      208
+    ],
+    "change_box": [
+      194,
+      112,
+      233,
+      208
+    ],
+    "image_b": "test/test-room-07-b.png",
+    "image_c": "test/test-room-07-c.png"
+  },
+  {
+    "id": "test-code-07",
+    "split": "test",
+    "task": "code",
+    "question": "What is the pickup code? Reply with the five digits only.",
+    "a": "37647",
+    "b": "33647",
+    "template": "slip",
+    "changed_index": 1,
+    "font_px": 26,
+    "image_a": "test/test-code-07-a.png",
+    "target_box": [
+      209,
+      143,
+      294,
+      239
+    ],
+    "change_box": [
+      226,
+      143,
+      243,
+      239
+    ],
+    "image_b": "test/test-code-07-b.png",
+    "image_c": "test/test-code-07-c.png"
+  },
+  {
+    "id": "test-price-08",
+    "split": "test",
+    "task": "price",
+    "question": "What is the sale price? Reply with the amount only, including two decimal places and no currency symbol.",
+    "a": "59.49",
+    "b": "59.48",
+    "template": "band",
+    "changed_index": 4,
+    "font_px": 36,
+    "image_a": "test/test-price-08-a.png",
+    "target_box": [
+      187,
+      112,
+      318,
+      208
+    ],
+    "change_box": [
+      289,
+      112,
+      318,
+      208
+    ],
+    "image_b": "test/test-price-08-b.png",
+    "image_c": "test/test-price-08-c.png"
+  },
+  {
+    "id": "test-year-08",
+    "split": "test",
+    "task": "year",
+    "question": "In which year was this item issued? Reply with the four-digit year only.",
+    "a": "2057",
+    "b": "2059",
+    "template": "slip",
+    "changed_index": 3,
+    "font_px": 49,
+    "image_a": "test/test-year-08-a.png",
+    "target_box": [
+      191,
+      143,
+      311,
+      239
+    ],
+    "change_box": [
+      281,
+      143,
+      311,
+      239
+    ],
+    "image_b": "test/test-year-08-b.png",
+    "image_c": "test/test-year-08-c.png"
+  },
+  {
+    "id": "test-room-08",
+    "split": "test",
+    "task": "room",
+    "question": "What is the room number? Reply with the digits only.",
+    "a": "128",
+    "b": "148",
+    "template": "band",
+    "changed_index": 1,
+    "font_px": 64,
+    "image_a": "test/test-room-08-a.png",
+    "target_box": [
+      195,
+      112,
+      309,
+      208
+    ],
+    "change_box": [
+      233,
+      112,
+      271,
+      208
+    ],
+    "image_b": "test/test-room-08-b.png",
+    "image_c": "test/test-room-08-c.png"
+  },
+  {
+    "id": "test-code-08",
+    "split": "test",
+    "task": "code",
+    "question": "What is the pickup code? Reply with the five digits only.",
+    "a": "67810",
+    "b": "67710",
+    "template": "slip",
+    "changed_index": 2,
+    "font_px": 26,
+    "image_a": "test/test-code-08-a.png",
+    "target_box": [
+      199,
+      143,
+      304,
+      239
+    ],
+    "change_box": [
+      241,
+      143,
+      262,
+      239
+    ],
+    "image_b": "test/test-code-08-b.png",
+    "image_c": "test/test-code-08-c.png"
+  },
+  {
+    "id": "test-price-09",
+    "split": "test",
+    "task": "price",
+    "question": "What is the sale price? Reply with the amount only, including two decimal places and no currency symbol.",
+    "a": "73.36",
+    "b": "23.36",
+    "template": "band",
+    "changed_index": 0,
+    "font_px": 49,
+    "image_a": "test/test-price-09-a.png",
+    "target_box": [
+      184,
+      112,
+      320,
+      208
+    ],
+    "change_box": [
+      184,
+      112,
+      214,
+      208
+    ],
+    "image_b": "test/test-price-09-b.png",
+    "image_c": "test/test-price-09-c.png"
+  },
+  {
+    "id": "test-year-09",
+    "split": "test",
+    "task": "year",
+    "question": "In which year was this item issued? Reply with the four-digit year only.",
+    "a": "1980",
+    "b": "1920",
+    "template": "slip",
+    "changed_index": 2,
+    "font_px": 64,
+    "image_a": "test/test-year-09-a.png",
+    "target_box": [
+      175,
+      143,
+      327,
+      239
+    ],
+    "change_box": [
+      251,
+      143,
+      289,
+      239
+    ],
+    "image_b": "test/test-year-09-b.png",
+    "image_c": "test/test-year-09-c.png"
+  },
+  {
+    "id": "test-room-09",
+    "split": "test",
+    "task": "room",
+    "question": "What is the room number? Reply with the digits only.",
+    "a": "711",
+    "b": "715",
+    "template": "band",
+    "changed_index": 2,
+    "font_px": 26,
+    "image_a": "test/test-room-09-a.png",
+    "target_box": [
+      221,
+      112,
+      284,
+      208
+    ],
+    "change_box": [
+      263,
+      112,
+      284,
+      208
+    ],
+    "image_b": "test/test-room-09-b.png",
+    "image_c": "test/test-room-09-c.png"
+  },
+  {
+    "id": "test-code-09",
+    "split": "test",
+    "task": "code",
+    "question": "What is the pickup code? Reply with the five digits only.",
+    "a": "18466",
+    "b": "18416",
+    "template": "slip",
+    "changed_index": 3,
+    "font_px": 36,
+    "image_a": "test/test-code-09-a.png",
+    "target_box": [
+      179,
+      143,
+      324,
+      239
+    ],
+    "change_box": [
+      266,
+      143,
+      295,
+      239
+    ],
+    "image_b": "test/test-code-09-b.png",
+    "image_c": "test/test-code-09-c.png"
+  },
+  {
+    "id": "test-price-10",
+    "split": "test",
+    "task": "price",
+    "question": "What is the sale price? Reply with the amount only, including two decimal places and no currency symbol.",
+    "a": "90.98",
+    "b": "97.98",
+    "template": "band",
+    "changed_index": 1,
+    "font_px": 49,
+    "image_a": "test/test-price-10-a.png",
+    "target_box": [
+      178,
+      112,
+      327,
+      208
+    ],
+    "change_box": [
+      208,
+      112,
+      238,
+      208
+    ],
+    "image_b": "test/test-price-10-b.png",
+    "image_c": "test/test-price-10-c.png"
+  },
+  {
+    "id": "test-year-10",
+    "split": "test",
+    "task": "year",
+    "question": "In which year was this item issued? Reply with the four-digit year only.",
+    "a": "2078",
+    "b": "2075",
+    "template": "slip",
+    "changed_index": 3,
+    "font_px": 64,
+    "image_a": "test/test-year-10-a.png",
+    "target_box": [
+      155,
+      143,
+      347,
+      239
+    ],
+    "change_box": [
+      299,
+      143,
+      347,
+      239
+    ],
+    "image_b": "test/test-year-10-b.png",
+    "image_c": "test/test-year-10-c.png"
+  },
+  {
+    "id": "test-room-10",
+    "split": "test",
+    "task": "room",
+    "question": "What is the room number? Reply with the digits only.",
+    "a": "391",
+    "b": "691",
+    "template": "band",
+    "changed_index": 0,
+    "font_px": 26,
+    "image_a": "test/test-room-10-a.png",
+    "target_box": [
+      221,
+      112,
+      284,
+      208
+    ],
+    "change_box": [
+      221,
+      112,
+      242,
+      208
+    ],
+    "image_b": "test/test-room-10-b.png",
+    "image_c": "test/test-room-10-c.png"
+  },
+  {
+    "id": "test-code-10",
+    "split": "test",
+    "task": "code",
+    "question": "What is the pickup code? Reply with the five digits only.",
+    "a": "75529",
+    "b": "75525",
+    "template": "slip",
+    "changed_index": 4,
+    "font_px": 36,
+    "image_a": "test/test-code-10-a.png",
+    "target_box": [
+      194,
+      143,
+      309,
+      239
+    ],
+    "change_box": [
+      286,
+      143,
+      309,
+      239
+    ],
+    "image_b": "test/test-code-10-b.png",
+    "image_c": "test/test-code-10-c.png"
+  },
+  {
+    "id": "test-price-11",
+    "split": "test",
+    "task": "price",
+    "question": "What is the sale price? Reply with the amount only, including two decimal places and no currency symbol.",
+    "a": "72.58",
+    "b": "72.18",
+    "template": "slip",
+    "changed_index": 3,
+    "font_px": 49,
+    "image_a": "test/test-price-11-a.png",
+    "target_box": [
+      168,
+      143,
+      334,
+      239
+    ],
+    "change_box": [
+      260,
+      143,
+      297,
+      239
+    ],
+    "image_b": "test/test-price-11-b.png",
+    "image_c": "test/test-price-11-c.png"
+  },
+  {
+    "id": "test-year-11",
+    "split": "test",
+    "task": "year",
+    "question": "In which year was this item issued? Reply with the four-digit year only.",
+    "a": "1995",
+    "b": "1945",
+    "template": "band",
+    "changed_index": 2,
+    "font_px": 64,
+    "image_a": "test/test-year-11-a.png",
+    "target_box": [
+      154,
+      112,
+      350,
+      208
+    ],
+    "change_box": [
+      252,
+      112,
+      301,
+      208
+    ],
+    "image_b": "test/test-year-11-b.png",
+    "image_c": "test/test-year-11-c.png"
+  },
+  {
+    "id": "test-room-11",
+    "split": "test",
+    "task": "room",
+    "question": "What is the room number? Reply with the digits only.",
+    "a": "724",
+    "b": "774",
+    "template": "slip",
+    "changed_index": 1,
+    "font_px": 26,
+    "image_a": "test/test-room-11-a.png",
+    "target_box": [
+      226,
+      143,
+      277,
+      239
+    ],
+    "change_box": [
+      243,
+      143,
+      260,
+      239
+    ],
+    "image_b": "test/test-room-11-b.png",
+    "image_c": "test/test-room-11-c.png"
+  },
+  {
+    "id": "test-code-11",
+    "split": "test",
+    "task": "code",
+    "question": "What is the pickup code? Reply with the five digits only.",
+    "a": "94412",
+    "b": "84412",
+    "template": "band",
+    "changed_index": 0,
+    "font_px": 36,
+    "image_a": "test/test-code-11-a.png",
+    "target_box": [
+      195,
+      112,
+      310,
+      208
+    ],
+    "change_box": [
+      195,
+      112,
+      218,
+      208
+    ],
+    "image_b": "test/test-code-11-b.png",
+    "image_c": "test/test-code-11-c.png"
+  },
+  {
+    "id": "test-price-12",
+    "split": "test",
+    "task": "price",
+    "question": "What is the sale price? Reply with the amount only, including two decimal places and no currency symbol.",
+    "a": "67.21",
+    "b": "67.20",
+    "template": "slip",
+    "changed_index": 4,
+    "font_px": 49,
+    "image_a": "test/test-price-12-a.png",
+    "target_box": [
+      165,
+      143,
+      337,
+      239
+    ],
+    "change_box": [
+      299,
+      143,
+      337,
+      239
+    ],
+    "image_b": "test/test-price-12-b.png",
+    "image_c": "test/test-price-12-c.png"
+  },
+  {
+    "id": "test-year-12",
+    "split": "test",
+    "task": "year",
+    "question": "In which year was this item issued? Reply with the four-digit year only.",
+    "a": "1927",
+    "b": "1923",
+    "template": "band",
+    "changed_index": 3,
+    "font_px": 64,
+    "image_a": "test/test-year-12-a.png",
+    "target_box": [
+      174,
+      112,
+      330,
+      208
+    ],
+    "change_box": [
+      291,
+      112,
+      330,
+      208
+    ],
+    "image_b": "test/test-year-12-b.png",
+    "image_c": "test/test-year-12-c.png"
+  },
+  {
+    "id": "test-room-12",
+    "split": "test",
+    "task": "room",
+    "question": "What is the room number? Reply with the digits only.",
+    "a": "635",
+    "b": "637",
+    "template": "slip",
+    "changed_index": 2,
+    "font_px": 26,
+    "image_a": "test/test-room-12-a.png",
+    "target_box": [
+      226,
+      143,
+      277,
+      239
+    ],
+    "change_box": [
+      260,
+      143,
+      277,
+      239
+    ],
+    "image_b": "test/test-room-12-b.png",
+    "image_c": "test/test-room-12-c.png"
+  },
+  {
+    "id": "test-code-12",
+    "split": "test",
+    "task": "code",
+    "question": "What is the pickup code? Reply with the five digits only.",
+    "a": "29660",
+    "b": "21660",
+    "template": "band",
+    "changed_index": 1,
+    "font_px": 36,
+    "image_a": "test/test-code-12-a.png",
+    "target_box": [
+      182,
+      112,
+      322,
+      208
+    ],
+    "change_box": [
+      210,
+      112,
+      238,
+      208
+    ],
+    "image_b": "test/test-code-12-b.png",
+    "image_c": "test/test-code-12-c.png"
+  },
+  {
+    "id": "test-price-13",
+    "split": "test",
+    "task": "price",
+    "question": "What is the sale price? Reply with the amount only, including two decimal places and no currency symbol.",
+    "a": "82.85",
+    "b": "72.85",
+    "template": "slip",
+    "changed_index": 0,
+    "font_px": 64,
+    "image_a": "test/test-price-13-a.png",
+    "target_box": [
+      163,
+      143,
+      339,
+      239
+    ],
+    "change_box": [
+      163,
+      143,
+      202,
+      239
+    ],
+    "image_b": "test/test-price-13-b.png",
+    "image_c": "test/test-price-13-c.png"
+  },
+  {
+    "id": "test-year-13",
+    "split": "test",
+    "task": "year",
+    "question": "In which year was this item issued? Reply with the four-digit year only.",
+    "a": "1903",
+    "b": "1913",
+    "template": "band",
+    "changed_index": 2,
+    "font_px": 26,
+    "image_a": "test/test-year-13-a.png",
+    "target_box": [
+      218,
+      112,
+      286,
+      208
+    ],
+    "change_box": [
+      252,
+      112,
+      269,
+      208
+    ],
+    "image_b": "test/test-year-13-b.png",
+    "image_c": "test/test-year-13-c.png"
+  },
+  {
+    "id": "test-room-13",
+    "split": "test",
+    "task": "room",
+    "question": "What is the room number? Reply with the digits only.",
+    "a": "531",
+    "b": "831",
+    "template": "slip",
+    "changed_index": 0,
+    "font_px": 36,
+    "image_a": "test/test-room-13-a.png",
+    "target_box": [
+      209,
+      143,
+      293,
+      239
+    ],
+    "change_box": [
+      209,
+      143,
+      237,
+      239
+    ],
+    "image_b": "test/test-room-13-b.png",
+    "image_c": "test/test-room-13-c.png"
+  },
+  {
+    "id": "test-code-13",
+    "split": "test",
+    "task": "code",
+    "question": "What is the pickup code? Reply with the five digits only.",
+    "a": "91206",
+    "b": "91506",
+    "template": "band",
+    "changed_index": 2,
+    "font_px": 49,
+    "image_a": "test/test-code-13-a.png",
+    "target_box": [
+      157,
+      112,
+      347,
+      208
+    ],
+    "change_box": [
+      233,
+      112,
+      271,
+      208
+    ],
+    "image_b": "test/test-code-13-b.png",
+    "image_c": "test/test-code-13-c.png"
+  },
+  {
+    "id": "test-price-14",
+    "split": "test",
+    "task": "price",
+    "question": "What is the sale price? Reply with the amount only, including two decimal places and no currency symbol.",
+    "a": "90.49",
+    "b": "96.49",
+    "template": "slip",
+    "changed_index": 1,
+    "font_px": 64,
+    "image_a": "test/test-price-14-a.png",
+    "target_box": [
+      157,
+      143,
+      346,
+      239
+    ],
+    "change_box": [
+      195,
+      143,
+      233,
+      239
+    ],
+    "image_b": "test/test-price-14-b.png",
+    "image_c": "test/test-price-14-c.png"
+  },
+  {
+    "id": "test-year-14",
+    "split": "test",
+    "task": "year",
+    "question": "In which year was this item issued? Reply with the four-digit year only.",
+    "a": "1962",
+    "b": "1965",
+    "template": "band",
+    "changed_index": 3,
+    "font_px": 26,
+    "image_a": "test/test-year-14-a.png",
+    "target_box": [
+      210,
+      112,
+      294,
+      208
+    ],
+    "change_box": [
+      273,
+      112,
+      294,
+      208
+    ],
+    "image_b": "test/test-year-14-b.png",
+    "image_c": "test/test-year-14-c.png"
+  },
+  {
+    "id": "test-room-14",
+    "split": "test",
+    "task": "room",
+    "question": "What is the room number? Reply with the digits only.",
+    "a": "411",
+    "b": "441",
+    "template": "slip",
+    "changed_index": 1,
+    "font_px": 36,
+    "image_a": "test/test-room-14-a.png",
+    "target_box": [
+      208,
+      143,
+      295,
+      239
+    ],
+    "change_box": [
+      237,
+      143,
+      266,
+      239
+    ],
+    "image_b": "test/test-room-14-b.png",
+    "image_c": "test/test-room-14-c.png"
+  },
+  {
+    "id": "test-code-14",
+    "split": "test",
+    "task": "code",
+    "question": "What is the pickup code? Reply with the five digits only.",
+    "a": "42563",
+    "b": "42593",
+    "template": "band",
+    "changed_index": 3,
+    "font_px": 49,
+    "image_a": "test/test-code-14-a.png",
+    "target_box": [
+      177,
+      112,
+      327,
+      208
+    ],
+    "change_box": [
+      267,
+      112,
+      297,
+      208
+    ],
+    "image_b": "test/test-code-14-b.png",
+    "image_c": "test/test-code-14-c.png"
+  },
+  {
+    "id": "test-price-15",
+    "split": "test",
+    "task": "price",
+    "question": "What is the sale price? Reply with the amount only, including two decimal places and no currency symbol.",
+    "a": "12.24",
+    "b": "12.94",
+    "template": "band",
+    "changed_index": 3,
+    "font_px": 64,
+    "image_a": "test/test-price-15-a.png",
+    "target_box": [
+      145,
+      112,
+      360,
+      208
+    ],
+    "change_box": [
+      264,
+      112,
+      312,
+      208
+    ],
+    "image_b": "test/test-price-15-b.png",
+    "image_c": "test/test-price-15-c.png"
+  },
+  {
+    "id": "test-year-15",
+    "split": "test",
+    "task": "year",
+    "question": "In which year was this item issued? Reply with the four-digit year only.",
+    "a": "2019",
+    "b": "2009",
+    "template": "slip",
+    "changed_index": 2,
+    "font_px": 26,
+    "image_a": "test/test-year-15-a.png",
+    "target_box": [
+      209,
+      143,
+      293,
+      239
+    ],
+    "change_box": [
+      251,
+      143,
+      272,
+      239
+    ],
+    "image_b": "test/test-year-15-b.png",
+    "image_c": "test/test-year-15-c.png"
+  },
+  {
+    "id": "test-room-15",
+    "split": "test",
+    "task": "room",
+    "question": "What is the room number? Reply with the digits only.",
+    "a": "920",
+    "b": "923",
+    "template": "band",
+    "changed_index": 2,
+    "font_px": 36,
+    "image_a": "test/test-room-15-a.png",
+    "target_box": [
+      218,
+      112,
+      287,
+      208
+    ],
+    "change_box": [
+      264,
+      112,
+      287,
+      208
+    ],
+    "image_b": "test/test-room-15-b.png",
+    "image_c": "test/test-room-15-c.png"
+  },
+  {
+    "id": "test-code-15",
+    "split": "test",
+    "task": "code",
+    "question": "What is the pickup code? Reply with the five digits only.",
+    "a": "74826",
+    "b": "74824",
+    "template": "slip",
+    "changed_index": 4,
+    "font_px": 49,
+    "image_a": "test/test-code-15-a.png",
+    "target_box": [
+      176,
+      143,
+      326,
+      239
+    ],
+    "change_box": [
+      296,
+      143,
+      326,
+      239
+    ],
+    "image_b": "test/test-code-15-b.png",
+    "image_c": "test/test-code-15-c.png"
+  },
+  {
+    "id": "test-price-16",
+    "split": "test",
+    "task": "price",
+    "question": "What is the sale price? Reply with the amount only, including two decimal places and no currency symbol.",
+    "a": "79.39",
+    "b": "79.32",
+    "template": "band",
+    "changed_index": 4,
+    "font_px": 64,
+    "image_a": "test/test-price-16-a.png",
+    "target_box": [
+      142,
+      112,
+      363,
+      208
+    ],
+    "change_box": [
+      314,
+      112,
+      363,
+      208
+    ],
+    "image_b": "test/test-price-16-b.png",
+    "image_c": "test/test-price-16-c.png"
+  },
+  {
+    "id": "test-year-16",
+    "split": "test",
+    "task": "year",
+    "question": "In which year was this item issued? Reply with the four-digit year only.",
+    "a": "2099",
+    "b": "2098",
+    "template": "slip",
+    "changed_index": 3,
+    "font_px": 26,
+    "image_a": "test/test-year-16-a.png",
+    "target_box": [
+      217,
+      143,
+      285,
+      239
+    ],
+    "change_box": [
+      268,
+      143,
+      285,
+      239
+    ],
+    "image_b": "test/test-year-16-b.png",
+    "image_c": "test/test-year-16-c.png"
+  },
+  {
+    "id": "test-room-16",
+    "split": "test",
+    "task": "room",
+    "question": "What is the room number? Reply with the digits only.",
+    "a": "877",
+    "b": "277",
+    "template": "band",
+    "changed_index": 0,
+    "font_px": 36,
+    "image_a": "test/test-room-16-a.png",
+    "target_box": [
+      218,
+      112,
+      287,
+      208
+    ],
+    "change_box": [
+      218,
+      112,
+      241,
+      208
+    ],
+    "image_b": "test/test-room-16-b.png",
+    "image_c": "test/test-room-16-c.png"
+  },
+  {
+    "id": "test-code-16",
+    "split": "test",
+    "task": "code",
+    "question": "What is the pickup code? Reply with the five digits only.",
+    "a": "40914",
+    "b": "30914",
+    "template": "slip",
+    "changed_index": 0,
+    "font_px": 49,
+    "image_a": "test/test-code-16-a.png",
+    "target_box": [
+      159,
+      143,
+      344,
+      239
+    ],
+    "change_box": [
+      159,
+      143,
+      196,
+      239
+    ],
+    "image_b": "test/test-code-16-b.png",
+    "image_c": "test/test-code-16-c.png"
+  }
+]

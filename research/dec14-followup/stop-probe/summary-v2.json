@@ -1,0 +1,83 @@
+{
+  "all": {
+    "questions": 24,
+    "arms": {
+      "author": {
+        "first_reference_token_top1": 5,
+        "median_first_reference_token_prob": 0.028601418249309063,
+        "median_max_premature_stop_prob": 5.6681421483517624e-05,
+        "mean_stop_prob_at_reference_end": 0.8581100894759098,
+        "stop_token_top1_at_reference_end": 22,
+        "textvqa": 69.16666666666667
+      },
+      "mean": {
+        "first_reference_token_top1": 5,
+        "median_first_reference_token_prob": 0.07567567750811577,
+        "median_max_premature_stop_prob": 2.3305827596686868e-06,
+        "mean_stop_prob_at_reference_end": 0.8240297896166643,
+        "stop_token_top1_at_reference_end": 21,
+        "textvqa": 70.41666666666666
+      },
+      "bt25": {
+        "first_reference_token_top1": 6,
+        "median_first_reference_token_prob": 0.032980503514409065,
+        "median_max_premature_stop_prob": 1.0482705903314127e-07,
+        "mean_stop_prob_at_reference_end": 0.9161707535386086,
+        "stop_token_top1_at_reference_end": 24,
+        "textvqa": 78.74999999999999
+      }
+    }
+  },
+  "one_word": {
+    "questions": 12,
+    "arms": {
+      "author": {
+        "first_reference_token_top1": 2,
+        "median_first_reference_token_prob": 0.017644042149186134,
+        "median_max_premature_stop_prob": 3.7600661073611263e-07,
+        "mean_stop_prob_at_reference_end": 0.8437610814968745,
+        "stop_token_top1_at_reference_end": 11
+      },
+      "mean": {
+        "first_reference_token_top1": 2,
+        "median_first_reference_token_prob": 0.06559506431221962,
+        "median_max_premature_stop_prob": 6.272081920499772e-08,
+        "mean_stop_prob_at_reference_end": 0.7737869042903185,
+        "stop_token_top1_at_reference_end": 10
+      },
+      "bt25": {
+        "first_reference_token_top1": 2,
+        "median_first_reference_token_prob": 0.009504875168204308,
+        "median_max_premature_stop_prob": 2.4149519717298062e-08,
+        "mean_stop_prob_at_reference_end": 0.8724271158377329,
+        "stop_token_top1_at_reference_end": 12
+      }
+    }
+  },
+  "two_or_three_words": {
+    "questions": 12,
+    "arms": {
+      "author": {
+        "first_reference_token_top1": 3,
+        "median_first_reference_token_prob": 0.07408351264894009,
+        "median_max_premature_stop_prob": 0.0018601288611534983,
+        "mean_stop_prob_at_reference_end": 0.8724590974549452,
+        "stop_token_top1_at_reference_end": 11
+      },
+      "mean": {
+        "first_reference_token_top1": 3,
+        "median_first_reference_token_prob": 0.08732247725129128,
+        "median_max_premature_stop_prob": 0.000289237134893483,
+        "mean_stop_prob_at_reference_end": 0.87427267494301,
+        "stop_token_top1_at_reference_end": 11
+      },
+      "bt25": {
+        "first_reference_token_top1": 4,
+        "median_first_reference_token_prob": 0.06142607890069485,
+        "median_max_premature_stop_prob": 3.809393319897936e-05,
+        "mean_stop_prob_at_reference_end": 0.9599143912394842,
+        "stop_token_top1_at_reference_end": 12
+      }
+    }
+  }
+}

@@ -1,0 +1,4450 @@
+{
+  "summary": {
+    "pairs": 210,
+    "bf": {
+      "score": 77.788,
+      "both": 118,
+      "min_score": 65.9047619047619
+    },
+    "mas": {
+      "score": 62.032,
+      "both": 81,
+      "min_score": 46.285714285714285
+    },
+    "split": {
+      "score": 73.542,
+      "both": 110,
+      "min_score": 61.238095238095234
+    },
+    "all": {
+      "bf_full": 3482,
+      "mas_loss": 870,
+      "split_loss": 334,
+      "common": 215
+    },
+    "paired": {
+      "bf_full": 236,
+      "mas_loss": 48,
+      "split_loss": 15,
+      "common": 11
+    },
+    "pair_loss": {
+      "00": 71,
+      "10": 32,
+      "11": 12,
+      "01": 3
+    }
+  },
+  "pairs": [
+    {
+      "ids": [
+        34957,
+        39370
+      ],
+      "question": "how many pence is this?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        36219,
+        38039
+      ],
+      "question": "how much does this book cost?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          0.0
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        34660,
+        36639
+      ],
+      "question": "how much is the coin worth?",
+      "scores": {
+        "bf": [
+          0.0,
+          0.3
+        ],
+        "mas": [
+          0.0,
+          0.0
+        ],
+        "split": [
+          0.0,
+          0.3
+        ]
+      }
+    },
+    {
+      "ids": [
+        35487,
+        35729
+      ],
+      "question": "how much is this coin worth?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        35643,
+        38009
+      ],
+      "question": "what airline is this plane from?",
+      "scores": {
+        "bf": [
+          1,
+          0.0
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          0.0
+        ]
+      }
+    },
+    {
+      "ids": [
+        35100,
+        35527
+      ],
+      "question": "what airline is this?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        35033,
+        38339
+      ],
+      "question": "what beer is that?",
+      "scores": {
+        "bf": [
+          0.0,
+          0.0
+        ],
+        "mas": [
+          0.3,
+          0.0
+        ],
+        "split": [
+          0.3,
+          0.0
+        ]
+      }
+    },
+    {
+      "ids": [
+        37167,
+        39309
+      ],
+      "question": "what book is this?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          0.0,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        37306,
+        38360
+      ],
+      "question": "what brand is it?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        36434,
+        37404
+      ],
+      "question": "what brand is on the box?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        36486,
+        37514
+      ],
+      "question": "what brand is the clock?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        36685,
+        38828
+      ],
+      "question": "what brand is the computer?",
+      "scores": {
+        "bf": [
+          0.9,
+          1
+        ],
+        "mas": [
+          0.9,
+          0.0
+        ],
+        "split": [
+          0.9,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        35004,
+        39359
+      ],
+      "question": "what brand is the drink?",
+      "scores": {
+        "bf": [
+          0.0,
+          1
+        ],
+        "mas": [
+          0.9,
+          0.0
+        ],
+        "split": [
+          0.9,
+          0.0
+        ]
+      }
+    },
+    {
+      "ids": [
+        37748,
+        37879
+      ],
+      "question": "what brand is the laptop?",
+      "scores": {
+        "bf": [
+          0.9,
+          1
+        ],
+        "mas": [
+          0.9,
+          1
+        ],
+        "split": [
+          0.9,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        36390,
+        38183
+      ],
+      "question": "what brand is the phone on the right?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        34868,
+        38202
+      ],
+      "question": "what brand is the remote control?",
+      "scores": {
+        "bf": [
+          1,
+          0.0
+        ],
+        "mas": [
+          1,
+          0.0
+        ],
+        "split": [
+          1,
+          0.0
+        ]
+      }
+    },
+    {
+      "ids": [
+        35562,
+        35907
+      ],
+      "question": "what brand is the watch?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        36277,
+        36348
+      ],
+      "question": "what brand is this beer?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          0.6,
+          0.0
+        ],
+        "split": [
+          0.6,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        36146,
+        36623
+      ],
+      "question": "what brand is this beverage?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        34774,
+        35995
+      ],
+      "question": "what brand is this drink?",
+      "scores": {
+        "bf": [
+          0.6,
+          1
+        ],
+        "mas": [
+          0.6,
+          0.6
+        ],
+        "split": [
+          0.6,
+          0.6
+        ]
+      }
+    },
+    {
+      "ids": [
+        36397,
+        39275
+      ],
+      "question": "what brand is this item?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        36357,
+        37837
+      ],
+      "question": "what brand is this phone?",
+      "scores": {
+        "bf": [
+          1,
+          0.0
+        ],
+        "mas": [
+          1,
+          0.0
+        ],
+        "split": [
+          1,
+          0.0
+        ]
+      }
+    },
+    {
+      "ids": [
+        35535,
+        35825
+      ],
+      "question": "what brand is this watch?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          0.0
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        34855,
+        35892
+      ],
+      "question": "what brand is this whisky?",
+      "scores": {
+        "bf": [
+          1,
+          0.6
+        ],
+        "mas": [
+          0.9,
+          0.6
+        ],
+        "split": [
+          1,
+          0.6
+        ]
+      }
+    },
+    {
+      "ids": [
+        34813,
+        35081
+      ],
+      "question": "what brand is this?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        35501,
+        36449
+      ],
+      "question": "what brand of beer is this?",
+      "scores": {
+        "bf": [
+          1,
+          0.0
+        ],
+        "mas": [
+          1,
+          0.0
+        ],
+        "split": [
+          1,
+          0.0
+        ]
+      }
+    },
+    {
+      "ids": [
+        35155,
+        35219
+      ],
+      "question": "what brand of beer?",
+      "scores": {
+        "bf": [
+          0.3,
+          1
+        ],
+        "mas": [
+          0.3,
+          0.0
+        ],
+        "split": [
+          0.3,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        36431,
+        39026
+      ],
+      "question": "what brand of clock is this?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        35184,
+        38604
+      ],
+      "question": "what brand of computer is that?",
+      "scores": {
+        "bf": [
+          1,
+          0.6
+        ],
+        "mas": [
+          0.0,
+          0.6
+        ],
+        "split": [
+          0.0,
+          0.6
+        ]
+      }
+    },
+    {
+      "ids": [
+        36538,
+        36691
+      ],
+      "question": "what brand of computer is this?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          0.3
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        35194,
+        37227
+      ],
+      "question": "what brand of laptop is that?",
+      "scores": {
+        "bf": [
+          0.6,
+          1
+        ],
+        "mas": [
+          0.3,
+          1
+        ],
+        "split": [
+          0.6,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        36666,
+        36741
+      ],
+      "question": "what brand of laptop is this?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        35182,
+        35380
+      ],
+      "question": "what brand of phone is that?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          0.0
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        34821,
+        35481
+      ],
+      "question": "what brand of phone is this?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          0.0,
+          1
+        ],
+        "split": [
+          1,
+          0.0
+        ]
+      }
+    },
+    {
+      "ids": [
+        35650,
+        38765
+      ],
+      "question": "what brand of soda is this?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          0.3
+        ],
+        "split": [
+          1,
+          0.3
+        ]
+      }
+    },
+    {
+      "ids": [
+        35324,
+        35341
+      ],
+      "question": "what brand of watch is this?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          0.0,
+          1
+        ],
+        "split": [
+          0.0,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        37533,
+        37869
+      ],
+      "question": "what brand of wine is this?",
+      "scores": {
+        "bf": [
+          1,
+          0.9
+        ],
+        "mas": [
+          1,
+          0.0
+        ],
+        "split": [
+          1,
+          0.0
+        ]
+      }
+    },
+    {
+      "ids": [
+        35748,
+        36848
+      ],
+      "question": "what company is this?",
+      "scores": {
+        "bf": [
+          0.0,
+          1
+        ],
+        "mas": [
+          0.0,
+          1
+        ],
+        "split": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "ids": [
+        35449,
+        36553
+      ],
+      "question": "what date is shown?",
+      "scores": {
+        "bf": [
+          0.6,
+          1
+        ],
+        "mas": [
+          0.6,
+          1
+        ],
+        "split": [
+          0.6,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        37231,
+        37569
+      ],
+      "question": "what day is it?",
+      "scores": {
+        "bf": [
+          0.0,
+          1
+        ],
+        "mas": [
+          0.0,
+          0.0
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        35164,
+        37242
+      ],
+      "question": "what does her sash say?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        35967,
+        36862
+      ],
+      "question": "what does his shirt say?",
+      "scores": {
+        "bf": [
+          0.0,
+          0.6
+        ],
+        "mas": [
+          0.0,
+          0.0
+        ],
+        "split": [
+          0.0,
+          0.6
+        ]
+      }
+    },
+    {
+      "ids": [
+        36465,
+        37849
+      ],
+      "question": "what does it say on the glass?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        34807,
+        36353
+      ],
+      "question": "what does the abbreviation say?",
+      "scores": {
+        "bf": [
+          1,
+          0.6
+        ],
+        "mas": [
+          0.6,
+          0.6
+        ],
+        "split": [
+          1,
+          0.6
+        ]
+      }
+    },
+    {
+      "ids": [
+        35876,
+        37785
+      ],
+      "question": "what does the bottle say?",
+      "scores": {
+        "bf": [
+          1,
+          0.6
+        ],
+        "mas": [
+          1,
+          0.3
+        ],
+        "split": [
+          1,
+          0.3
+        ]
+      }
+    },
+    {
+      "ids": [
+        37203,
+        38427
+      ],
+      "question": "what does the coin say?",
+      "scores": {
+        "bf": [
+          1,
+          0.3
+        ],
+        "mas": [
+          1,
+          0.3
+        ],
+        "split": [
+          0.0,
+          0.3
+        ]
+      }
+    },
+    {
+      "ids": [
+        35998,
+        36351
+      ],
+      "question": "what does the license plate say?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          0.0
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        36778,
+        38556
+      ],
+      "question": "what does the mug say?",
+      "scores": {
+        "bf": [
+          0.0,
+          0.0
+        ],
+        "mas": [
+          0.0,
+          0.0
+        ],
+        "split": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "ids": [
+        35765,
+        36035
+      ],
+      "question": "what does the shirt say?",
+      "scores": {
+        "bf": [
+          1,
+          0.0
+        ],
+        "mas": [
+          1,
+          0.0
+        ],
+        "split": [
+          1,
+          0.0
+        ]
+      }
+    },
+    {
+      "ids": [
+        36225,
+        36542
+      ],
+      "question": "what does the sign say to do?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        34893,
+        36119
+      ],
+      "question": "what does the sign say?",
+      "scores": {
+        "bf": [
+          1,
+          0.9
+        ],
+        "mas": [
+          1,
+          0.9
+        ],
+        "split": [
+          1,
+          0.9
+        ]
+      }
+    },
+    {
+      "ids": [
+        34800,
+        35252
+      ],
+      "question": "what drink is this?",
+      "scores": {
+        "bf": [
+          1,
+          0.9
+        ],
+        "mas": [
+          1,
+          0.9
+        ],
+        "split": [
+          1,
+          0.9
+        ]
+      }
+    },
+    {
+      "ids": [
+        34662,
+        36409
+      ],
+      "question": "what is in the bottles?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          0.0,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        36605,
+        37677
+      ],
+      "question": "what is in the box?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        35125,
+        36075
+      ],
+      "question": "what is in the can?",
+      "scores": {
+        "bf": [
+          0.6,
+          0.0
+        ],
+        "mas": [
+          0.6,
+          0.0
+        ],
+        "split": [
+          0.0,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        36902,
+        38915
+      ],
+      "question": "what is inside the trash can?",
+      "scores": {
+        "bf": [
+          0.0,
+          1
+        ],
+        "mas": [
+          0.3,
+          0.0
+        ],
+        "split": [
+          0.0,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        35971,
+        39558
+      ],
+      "question": "what is on his shirt?",
+      "scores": {
+        "bf": [
+          1,
+          0.0
+        ],
+        "mas": [
+          0.0,
+          0.0
+        ],
+        "split": [
+          1,
+          0.0
+        ]
+      }
+    },
+    {
+      "ids": [
+        38193,
+        39566
+      ],
+      "question": "what is on the red sign?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          0.0,
+          1
+        ],
+        "split": [
+          0.0,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        34720,
+        38947
+      ],
+      "question": "what is the book about?",
+      "scores": {
+        "bf": [
+          0.0,
+          0.0
+        ],
+        "mas": [
+          0.0,
+          0.0
+        ],
+        "split": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "ids": [
+        34873,
+        36559
+      ],
+      "question": "what is the book title?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          0.0,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        36429,
+        38865
+      ],
+      "question": "what is the brand name?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          0.0,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        35214,
+        38070
+      ],
+      "question": "what is the brand of phone?",
+      "scores": {
+        "bf": [
+          0.0,
+          1
+        ],
+        "mas": [
+          0.9,
+          1
+        ],
+        "split": [
+          0.9,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        34740,
+        38862
+      ],
+      "question": "what is the brand of the beer?",
+      "scores": {
+        "bf": [
+          0.3,
+          1
+        ],
+        "mas": [
+          0.3,
+          1
+        ],
+        "split": [
+          0.3,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        36250,
+        37969
+      ],
+      "question": "what is the brand of the device?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        34898,
+        38986
+      ],
+      "question": "what is the brand of the phone?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        35852,
+        36811
+      ],
+      "question": "what is the brand of the watch?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          0.0
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        36513,
+        36820
+      ],
+      "question": "what is the brand of the wine?",
+      "scores": {
+        "bf": [
+          1,
+          0.0
+        ],
+        "mas": [
+          1,
+          0.0
+        ],
+        "split": [
+          1,
+          0.0
+        ]
+      }
+    },
+    {
+      "ids": [
+        36231,
+        36919
+      ],
+      "question": "what is the brand of this beer?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        36295,
+        38435
+      ],
+      "question": "what is the brand of this watch?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        35617,
+        37224
+      ],
+      "question": "what is the brand?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        36942,
+        39563
+      ],
+      "question": "what is the building number?",
+      "scores": {
+        "bf": [
+          1,
+          0.0
+        ],
+        "mas": [
+          1,
+          0.0
+        ],
+        "split": [
+          1,
+          0.0
+        ]
+      }
+    },
+    {
+      "ids": [
+        36043,
+        37399
+      ],
+      "question": "what is the bus number?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          0.0,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        35281,
+        35894
+      ],
+      "question": "what is the bus route number?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          0.0
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        35957,
+        38369
+      ],
+      "question": "what is the first letter of the title?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          0.0
+        ]
+      }
+    },
+    {
+      "ids": [
+        35186,
+        37261
+      ],
+      "question": "what is the first word on the sign?",
+      "scores": {
+        "bf": [
+          0.0,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          0.0,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        37488,
+        37777
+      ],
+      "question": "what is the license plate number of this van?",
+      "scores": {
+        "bf": [
+          1,
+          0.0
+        ],
+        "mas": [
+          0.0,
+          0.0
+        ],
+        "split": [
+          1,
+          0.0
+        ]
+      }
+    },
+    {
+      "ids": [
+        34679,
+        35526
+      ],
+      "question": "what is the license plate number?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          0.0,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        36259,
+        39183
+      ],
+      "question": "what is the magazine title?",
+      "scores": {
+        "bf": [
+          1,
+          0.6
+        ],
+        "mas": [
+          1,
+          0.6
+        ],
+        "split": [
+          1,
+          0.6
+        ]
+      }
+    },
+    {
+      "ids": [
+        35804,
+        37337
+      ],
+      "question": "what is the name of the airline?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        35712,
+        36073
+      ],
+      "question": "what is the name of the album?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        34727,
+        36343
+      ],
+      "question": "what is the name of the band?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        35127,
+        35304
+      ],
+      "question": "what is the name of the beer?",
+      "scores": {
+        "bf": [
+          1,
+          0.6
+        ],
+        "mas": [
+          1,
+          0.6
+        ],
+        "split": [
+          0.3,
+          0.6
+        ]
+      }
+    },
+    {
+      "ids": [
+        36206,
+        36279
+      ],
+      "question": "what is the name of the book?",
+      "scores": {
+        "bf": [
+          0.6,
+          1
+        ],
+        "mas": [
+          0.0,
+          1
+        ],
+        "split": [
+          0.6,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        36763,
+        38733
+      ],
+      "question": "what is the name of the business?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          0.0,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        37420,
+        38076
+      ],
+      "question": "what is the name of the game?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          0.0,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        37113,
+        37800
+      ],
+      "question": "what is the name of the perfume?",
+      "scores": {
+        "bf": [
+          0.0,
+          1
+        ],
+        "mas": [
+          0.0,
+          1
+        ],
+        "split": [
+          0.0,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        35708,
+        37614
+      ],
+      "question": "what is the name of the restaurant?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        37496,
+        38824
+      ],
+      "question": "what is the name of the shop?",
+      "scores": {
+        "bf": [
+          1,
+          0.9
+        ],
+        "mas": [
+          1,
+          0.6
+        ],
+        "split": [
+          1,
+          0.9
+        ]
+      }
+    },
+    {
+      "ids": [
+        35683,
+        35815
+      ],
+      "question": "what is the name of the stadium?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          0.0,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        38249,
+        39067
+      ],
+      "question": "what is the name of the store?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        36422,
+        38721
+      ],
+      "question": "what is the name of the street?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        38440,
+        39126
+      ],
+      "question": "what is the name of the website?",
+      "scores": {
+        "bf": [
+          0.0,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        34681,
+        34930
+      ],
+      "question": "what is the name of this ale?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          0.0,
+          0.9
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        36593,
+        36854
+      ],
+      "question": "what is the name of this beer?",
+      "scores": {
+        "bf": [
+          0.0,
+          1
+        ],
+        "mas": [
+          0.0,
+          1
+        ],
+        "split": [
+          0.0,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        36983,
+        37536
+      ],
+      "question": "what is the name of this beverage?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          0.0
+        ],
+        "split": [
+          1,
+          0.0
+        ]
+      }
+    },
+    {
+      "ids": [
+        35686,
+        39013
+      ],
+      "question": "what is the name of this boat?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          0.0
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        35440,
+        35707
+      ],
+      "question": "what is the name of this book?",
+      "scores": {
+        "bf": [
+          0.3,
+          1
+        ],
+        "mas": [
+          0.3,
+          1
+        ],
+        "split": [
+          0.0,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        35174,
+        36693
+      ],
+      "question": "what is the name of this business?",
+      "scores": {
+        "bf": [
+          0.6,
+          1
+        ],
+        "mas": [
+          0.6,
+          0.0
+        ],
+        "split": [
+          0.6,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        36379,
+        37249
+      ],
+      "question": "what is the name of this drink?",
+      "scores": {
+        "bf": [
+          1,
+          0.3
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          0.3
+        ]
+      }
+    },
+    {
+      "ids": [
+        36155,
+        36369
+      ],
+      "question": "what is the name of this game?",
+      "scores": {
+        "bf": [
+          1,
+          0.9
+        ],
+        "mas": [
+          0.0,
+          0.9
+        ],
+        "split": [
+          1,
+          0.9
+        ]
+      }
+    },
+    {
+      "ids": [
+        37610,
+        38005
+      ],
+      "question": "what is the name of this magazine?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        35406,
+        36971
+      ],
+      "question": "what is the name of this perfume?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        36131,
+        36533
+      ],
+      "question": "what is the name of this place?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        34710,
+        37329
+      ],
+      "question": "what is the name of this product?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          0.0,
+          0.3
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        38217,
+        39577
+      ],
+      "question": "what is the name of this wine?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          0.0,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        35948,
+        36242
+      ],
+      "question": "what is the name on the bottle?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          0.3,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        36704,
+        37359
+      ],
+      "question": "what is the name on the box?",
+      "scores": {
+        "bf": [
+          1,
+          0.3
+        ],
+        "mas": [
+          0.0,
+          0.0
+        ],
+        "split": [
+          1,
+          0.0
+        ]
+      }
+    },
+    {
+      "ids": [
+        35297,
+        36681
+      ],
+      "question": "what is the name on the jersey?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          0.0,
+          0.0
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        35140,
+        35292
+      ],
+      "question": "what is the number?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          0.0,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        35793,
+        38515
+      ],
+      "question": "what is the percentage?",
+      "scores": {
+        "bf": [
+          0.0,
+          1
+        ],
+        "mas": [
+          0.0,
+          1
+        ],
+        "split": [
+          0.0,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        38406,
+        38473
+      ],
+      "question": "what is the player number?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        35570,
+        36775
+      ],
+      "question": "what is the player's number?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        36346,
+        38819
+      ],
+      "question": "what is the right bottle?",
+      "scores": {
+        "bf": [
+          0.0,
+          1
+        ],
+        "mas": [
+          0.6,
+          1
+        ],
+        "split": [
+          0.6,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        36584,
+        39486
+      ],
+      "question": "what is the score?",
+      "scores": {
+        "bf": [
+          0.0,
+          1
+        ],
+        "mas": [
+          0.0,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        36582,
+        39132
+      ],
+      "question": "what is the team name?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        34608,
+        36113
+      ],
+      "question": "what is the time?",
+      "scores": {
+        "bf": [
+          0.0,
+          0.0
+        ],
+        "mas": [
+          0.0,
+          0.0
+        ],
+        "split": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "ids": [
+        34949,
+        38425
+      ],
+      "question": "what is the title of the album?",
+      "scores": {
+        "bf": [
+          0.0,
+          1
+        ],
+        "mas": [
+          0.0,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        35211,
+        35770
+      ],
+      "question": "what is the title of the book in the middle?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          0.9
+        ],
+        "split": [
+          1,
+          0.9
+        ]
+      }
+    },
+    {
+      "ids": [
+        36761,
+        39106
+      ],
+      "question": "what is the title of the book on the right?",
+      "scores": {
+        "bf": [
+          0.0,
+          1
+        ],
+        "mas": [
+          1,
+          0.0
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        34640,
+        34717
+      ],
+      "question": "what is the title of the book?",
+      "scores": {
+        "bf": [
+          0.3,
+          1
+        ],
+        "mas": [
+          0.3,
+          1
+        ],
+        "split": [
+          0.3,
+          0.0
+        ]
+      }
+    },
+    {
+      "ids": [
+        36125,
+        38867
+      ],
+      "question": "what is the title of the books?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        36951,
+        37275
+      ],
+      "question": "what is the title of the top book?",
+      "scores": {
+        "bf": [
+          0.0,
+          1
+        ],
+        "mas": [
+          0.0,
+          0.0
+        ],
+        "split": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "ids": [
+        35064,
+        35889
+      ],
+      "question": "what is the title of this book?",
+      "scores": {
+        "bf": [
+          1,
+          0.0
+        ],
+        "mas": [
+          1,
+          0.0
+        ],
+        "split": [
+          1,
+          0.0
+        ]
+      }
+    },
+    {
+      "ids": [
+        34981,
+        36162
+      ],
+      "question": "what is the title?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        35680,
+        37202
+      ],
+      "question": "what is the train number?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          0.0,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        35168,
+        38875
+      ],
+      "question": "what is the website?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        35315,
+        37919
+      ],
+      "question": "what is the wine brand?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        38619,
+        39527
+      ],
+      "question": "what is their website?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        37188,
+        38593
+      ],
+      "question": "what is this book about?",
+      "scores": {
+        "bf": [
+          0.0,
+          0.6
+        ],
+        "mas": [
+          0.0,
+          0.0
+        ],
+        "split": [
+          0.9,
+          0.0
+        ]
+      }
+    },
+    {
+      "ids": [
+        39048,
+        39531
+      ],
+      "question": "what is this players number?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        38470,
+        38855
+      ],
+      "question": "what is this?",
+      "scores": {
+        "bf": [
+          0.0,
+          0.3
+        ],
+        "mas": [
+          0.0,
+          0.3
+        ],
+        "split": [
+          0.0,
+          0.3
+        ]
+      }
+    },
+    {
+      "ids": [
+        34657,
+        37946
+      ],
+      "question": "what is written on the man's shirt?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          0.0,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        37820,
+        38899
+      ],
+      "question": "what kind of ale is this?",
+      "scores": {
+        "bf": [
+          1,
+          0.9
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          0.9
+        ]
+      }
+    },
+    {
+      "ids": [
+        34604,
+        34852
+      ],
+      "question": "what kind of beer is this?",
+      "scores": {
+        "bf": [
+          1,
+          0.0
+        ],
+        "mas": [
+          1,
+          0.0
+        ],
+        "split": [
+          0.3,
+          0.9
+        ]
+      }
+    },
+    {
+      "ids": [
+        37771,
+        38878
+      ],
+      "question": "what kind of box is this?",
+      "scores": {
+        "bf": [
+          1,
+          0.0
+        ],
+        "mas": [
+          1,
+          0.0
+        ],
+        "split": [
+          1,
+          0.0
+        ]
+      }
+    },
+    {
+      "ids": [
+        38079,
+        38268
+      ],
+      "question": "what kind of bus is this?",
+      "scores": {
+        "bf": [
+          1,
+          0.6
+        ],
+        "mas": [
+          1,
+          0.6
+        ],
+        "split": [
+          1,
+          0.0
+        ]
+      }
+    },
+    {
+      "ids": [
+        34969,
+        36552
+      ],
+      "question": "what kind of drink is this?",
+      "scores": {
+        "bf": [
+          1,
+          0.0
+        ],
+        "mas": [
+          1,
+          0.0
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        35335,
+        39507
+      ],
+      "question": "what kind of soda is this?",
+      "scores": {
+        "bf": [
+          0.0,
+          1
+        ],
+        "mas": [
+          0.0,
+          1
+        ],
+        "split": [
+          0.0,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        36969,
+        37939
+      ],
+      "question": "what kind of wine is this?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          0.0,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        37084,
+        39411
+      ],
+      "question": "what letter is on his hat?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          0.0,
+          1
+        ],
+        "split": [
+          0.0,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        38058,
+        39555
+      ],
+      "question": "what letter is on the hat?",
+      "scores": {
+        "bf": [
+          1,
+          0.0
+        ],
+        "mas": [
+          1,
+          0.0
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        35091,
+        35830
+      ],
+      "question": "what model of phone is this?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          0.0,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        34983,
+        36881
+      ],
+      "question": "what month is it?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          0.0,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        36907,
+        38158
+      ],
+      "question": "what movie is this?",
+      "scores": {
+        "bf": [
+          1,
+          0.0
+        ],
+        "mas": [
+          1,
+          0.0
+        ],
+        "split": [
+          1,
+          0.0
+        ]
+      }
+    },
+    {
+      "ids": [
+        38580,
+        39460
+      ],
+      "question": "what number is on his jersey?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        34927,
+        39441
+      ],
+      "question": "what number is on the bottle?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        36502,
+        37631
+      ],
+      "question": "what number is on the jersey?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        35679,
+        38616
+      ],
+      "question": "what number is on the man's jersey?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        36006,
+        39113
+      ],
+      "question": "what number is on the man's shirt?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          0.0,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        35931,
+        37413
+      ],
+      "question": "what number is the bus?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        36926,
+        38488
+      ],
+      "question": "what number is the catcher?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        39055,
+        39139
+      ],
+      "question": "what number is the man in the front?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        34753,
+        37206
+      ],
+      "question": "what number is the pitcher wearing?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        37515,
+        38648
+      ],
+      "question": "what number is the pitcher?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        36678,
+        36925
+      ],
+      "question": "what number is the player?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        37693,
+        39300
+      ],
+      "question": "what number is this player?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        36235,
+        39504
+      ],
+      "question": "what state is the plate from?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        37508,
+        38908
+      ],
+      "question": "what state is this from?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        34773,
+        37196
+      ],
+      "question": "what state is this license plate from?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        34962,
+        35784
+      ],
+      "question": "what store is this?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        34999,
+        36850
+      ],
+      "question": "what team does he play for?",
+      "scores": {
+        "bf": [
+          1,
+          0.0
+        ],
+        "mas": [
+          1,
+          0.0
+        ],
+        "split": [
+          1,
+          0.0
+        ]
+      }
+    },
+    {
+      "ids": [
+        36917,
+        38817
+      ],
+      "question": "what team does this player play for?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        36637,
+        38196
+      ],
+      "question": "what team is playing?",
+      "scores": {
+        "bf": [
+          1,
+          0.0
+        ],
+        "mas": [
+          0.0,
+          0.0
+        ],
+        "split": [
+          0.3,
+          0.0
+        ]
+      }
+    },
+    {
+      "ids": [
+        36699,
+        37886
+      ],
+      "question": "what team is this?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          0.0,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        35305,
+        38343
+      ],
+      "question": "what time does the clock read?",
+      "scores": {
+        "bf": [
+          0.0,
+          0.0
+        ],
+        "mas": [
+          0.0,
+          0.0
+        ],
+        "split": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "ids": [
+        34819,
+        35113
+      ],
+      "question": "what time does the clock say?",
+      "scores": {
+        "bf": [
+          0.0,
+          1
+        ],
+        "mas": [
+          0.0,
+          0.0
+        ],
+        "split": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "ids": [
+        37881,
+        39247
+      ],
+      "question": "what time does the watch read?",
+      "scores": {
+        "bf": [
+          0.0,
+          0.0
+        ],
+        "mas": [
+          0.0,
+          1
+        ],
+        "split": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "ids": [
+        37674,
+        38791
+      ],
+      "question": "what time is displayed on the watch?",
+      "scores": {
+        "bf": [
+          0.0,
+          0.0
+        ],
+        "mas": [
+          0.0,
+          0.0
+        ],
+        "split": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "ids": [
+        35066,
+        38341
+      ],
+      "question": "what time is displayed?",
+      "scores": {
+        "bf": [
+          1,
+          0.0
+        ],
+        "mas": [
+          1,
+          0.0
+        ],
+        "split": [
+          0.6,
+          0.0
+        ]
+      }
+    },
+    {
+      "ids": [
+        36770,
+        38480
+      ],
+      "question": "what time is it on the clock?",
+      "scores": {
+        "bf": [
+          0.0,
+          0.0
+        ],
+        "mas": [
+          0.0,
+          0.0
+        ],
+        "split": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "ids": [
+        34635,
+        34692
+      ],
+      "question": "what time is it?",
+      "scores": {
+        "bf": [
+          0.0,
+          1
+        ],
+        "mas": [
+          0.0,
+          0.0
+        ],
+        "split": [
+          0.0,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        34706,
+        35065
+      ],
+      "question": "what time is on the clock?",
+      "scores": {
+        "bf": [
+          1,
+          0.0
+        ],
+        "mas": [
+          1,
+          0.0
+        ],
+        "split": [
+          1,
+          0.0
+        ]
+      }
+    },
+    {
+      "ids": [
+        35818,
+        38577
+      ],
+      "question": "what time is on the phone?",
+      "scores": {
+        "bf": [
+          0.9,
+          1
+        ],
+        "mas": [
+          0.9,
+          1
+        ],
+        "split": [
+          0.9,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        34900,
+        37178
+      ],
+      "question": "what time is on the watch?",
+      "scores": {
+        "bf": [
+          1,
+          0.0
+        ],
+        "mas": [
+          1,
+          0.0
+        ],
+        "split": [
+          1,
+          0.0
+        ]
+      }
+    },
+    {
+      "ids": [
+        36150,
+        36567
+      ],
+      "question": "what time is shown on the clock?",
+      "scores": {
+        "bf": [
+          0.0,
+          0.0
+        ],
+        "mas": [
+          0.0,
+          0.0
+        ],
+        "split": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "ids": [
+        36946,
+        38581
+      ],
+      "question": "what time is shown on the watch?",
+      "scores": {
+        "bf": [
+          0.0,
+          0.0
+        ],
+        "mas": [
+          0.0,
+          0.0
+        ],
+        "split": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "ids": [
+        36302,
+        38539
+      ],
+      "question": "what time is shown on this watch?",
+      "scores": {
+        "bf": [
+          0.0,
+          0.0
+        ],
+        "mas": [
+          0.0,
+          0.0
+        ],
+        "split": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "ids": [
+        36198,
+        37440
+      ],
+      "question": "what two letters are in the orange box?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          0.3
+        ],
+        "split": [
+          1,
+          0.3
+        ]
+      }
+    },
+    {
+      "ids": [
+        35586,
+        36837
+      ],
+      "question": "what type of ale is this?",
+      "scores": {
+        "bf": [
+          1,
+          0.9
+        ],
+        "mas": [
+          1,
+          0.6
+        ],
+        "split": [
+          1,
+          0.0
+        ]
+      }
+    },
+    {
+      "ids": [
+        35180,
+        35539
+      ],
+      "question": "what type of beer is this?",
+      "scores": {
+        "bf": [
+          0.0,
+          1
+        ],
+        "mas": [
+          0.0,
+          0.0
+        ],
+        "split": [
+          0.0,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        36289,
+        38145
+      ],
+      "question": "what type of phone is this?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          0.0,
+          1
+        ],
+        "split": [
+          0.0,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        35751,
+        38783
+      ],
+      "question": "what type of wine is this?",
+      "scores": {
+        "bf": [
+          0.0,
+          0.3
+        ],
+        "mas": [
+          0.0,
+          0.0
+        ],
+        "split": [
+          0.0,
+          0.3
+        ]
+      }
+    },
+    {
+      "ids": [
+        34857,
+        37407
+      ],
+      "question": "what website is this?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          0.0,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        34786,
+        36596
+      ],
+      "question": "what wine is that?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        35031,
+        37020
+      ],
+      "question": "what word is on the red sign?",
+      "scores": {
+        "bf": [
+          0.9,
+          1
+        ],
+        "mas": [
+          0.9,
+          1
+        ],
+        "split": [
+          0.9,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        35346,
+        37428
+      ],
+      "question": "what year is on the bottle?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        36320,
+        37619
+      ],
+      "question": "what year is this wine?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        35620,
+        37200
+      ],
+      "question": "what year was the wine bottled?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        38737,
+        38900
+      ],
+      "question": "what year was this bottle made?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        38627,
+        39146
+      ],
+      "question": "what year was this from?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          0.0,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        34677,
+        38622
+      ],
+      "question": "what year was this made?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        34623,
+        37182
+      ],
+      "question": "what year was this taken?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        36569,
+        38354
+      ],
+      "question": "what year was this wine bottled?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        35633,
+        36993
+      ],
+      "question": "what year was this wine made?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        35965,
+        37909
+      ],
+      "question": "whats the advert about?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          0.0,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        36246,
+        36782
+      ],
+      "question": "whats the name of this book?",
+      "scores": {
+        "bf": [
+          0.0,
+          1
+        ],
+        "mas": [
+          0.6,
+          1
+        ],
+        "split": [
+          0.0,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        34634,
+        37844
+      ],
+      "question": "who edited the book?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          0.0,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        36229,
+        36664
+      ],
+      "question": "who edited this book?",
+      "scores": {
+        "bf": [
+          1,
+          0.9
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          0.0,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        38444,
+        38485
+      ],
+      "question": "who is playing the game?",
+      "scores": {
+        "bf": [
+          0.3,
+          0.0
+        ],
+        "mas": [
+          0.0,
+          0.0
+        ],
+        "split": [
+          0.3,
+          0.0
+        ]
+      }
+    },
+    {
+      "ids": [
+        34632,
+        35476
+      ],
+      "question": "who is the author of the book?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          0.0,
+          1
+        ],
+        "split": [
+          0.0,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        34922,
+        35806
+      ],
+      "question": "who is the author of this book?",
+      "scores": {
+        "bf": [
+          0.0,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          0.0,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        34936,
+        35553
+      ],
+      "question": "who is the author?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        37948,
+        38130
+      ],
+      "question": "who is the photographer?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        35123,
+        36093
+      ],
+      "question": "who makes the tv?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        35552,
+        38377
+      ],
+      "question": "who makes this phone?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        35438,
+        37374
+      ],
+      "question": "who took this photo?",
+      "scores": {
+        "bf": [
+          0.0,
+          1
+        ],
+        "mas": [
+          0.0,
+          1
+        ],
+        "split": [
+          0.0,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        36657,
+        37248
+      ],
+      "question": "who wrote the book?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        34671,
+        35240
+      ],
+      "question": "who wrote this book?",
+      "scores": {
+        "bf": [
+          0.3,
+          1
+        ],
+        "mas": [
+          0.3,
+          1
+        ],
+        "split": [
+          0.3,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        35703,
+        39436
+      ],
+      "question": "who wrote this story?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          0.0,
+          1
+        ],
+        "split": [
+          0.0,
+          1
+        ]
+      }
+    },
+    {
+      "ids": [
+        36669,
+        37529
+      ],
+      "question": "who wrote this?",
+      "scores": {
+        "bf": [
+          1,
+          1
+        ],
+        "mas": [
+          1,
+          1
+        ],
+        "split": [
+          1,
+          1
+        ]
+      }
+    }
+  ]
+}

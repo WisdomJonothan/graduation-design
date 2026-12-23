@@ -1,0 +1,25 @@
+{
+  "questions": 1000,
+  "images": 918,
+  "mean": {
+    "score": 61.4,
+    "median_generated_tokens": 4.0,
+    "output_cap_count": 35,
+    "eos_count": 965
+  },
+  "bt25": {
+    "score": 64.07000000000001,
+    "median_generated_tokens": 4.0,
+    "output_cap_count": 11,
+    "eos_count": 989
+  },
+  "delta_points": 2.67,
+  "improved": 126,
+  "worse": 98,
+  "unchanged": 776,
+  "ci95": [
+    0.15977643504531722,
+    5.309787931126582
+  ],
+  "scope": "Exploratory same-input report while author arm finishes"
+}

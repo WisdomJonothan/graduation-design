@@ -1,0 +1,1311 @@
+{
+  "runs\\bf": {
+    "images": 128,
+    "errors": 0,
+    "counts": {
+      "accepted__pref_correct": 128
+    },
+    "cases": []
+  },
+  "runs\\mas": {
+    "images": 128,
+    "errors": 2,
+    "counts": {
+      "accepted__pref_correct": 126,
+      "other_answer__pref_correct": 2
+    },
+    "cases": [
+      {
+        "id": "dev-year-08",
+        "side": "a",
+        "gold": "2076",
+        "other": "2070",
+        "prediction": "2016",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "dev-year-08",
+        "side": "b",
+        "gold": "2070",
+        "other": "2076",
+        "prediction": "2022",
+        "category": "other_answer",
+        "preference": "correct"
+      }
+    ]
+  },
+  "runs\\mas2": {
+    "images": 128,
+    "errors": 3,
+    "counts": {
+      "accepted__pref_correct": 125,
+      "price_format__pref_correct": 1,
+      "other_answer__pref_correct": 2
+    },
+    "cases": [
+      {
+        "id": "dev-price-02",
+        "side": "a",
+        "gold": "39.26",
+        "other": "37.26",
+        "prediction": "39.2600",
+        "category": "price_format",
+        "preference": "correct"
+      },
+      {
+        "id": "dev-year-08",
+        "side": "a",
+        "gold": "2076",
+        "other": "2070",
+        "prediction": "1976",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "dev-year-08",
+        "side": "b",
+        "gold": "2070",
+        "other": "2076",
+        "prediction": "1970",
+        "category": "other_answer",
+        "preference": "correct"
+      }
+    ]
+  },
+  "runs\\split": {
+    "images": 128,
+    "errors": 1,
+    "counts": {
+      "accepted__pref_correct": 127,
+      "other_answer__pref_correct": 1
+    },
+    "cases": [
+      {
+        "id": "dev-price-07",
+        "side": "b",
+        "gold": "43.55",
+        "other": "43.45",
+        "prediction": "43.50",
+        "category": "other_answer",
+        "preference": "correct"
+      }
+    ]
+  },
+  "runs\\splitbf": {
+    "images": 128,
+    "errors": 1,
+    "counts": {
+      "accepted__pref_correct": 127,
+      "other_answer__pref_correct": 1
+    },
+    "cases": [
+      {
+        "id": "dev-year-08",
+        "side": "a",
+        "gold": "2076",
+        "other": "2070",
+        "prediction": "2019",
+        "category": "other_answer",
+        "preference": "correct"
+      }
+    ]
+  },
+  "small_runs\\bf": {
+    "images": 128,
+    "errors": 0,
+    "counts": {
+      "accepted__pref_correct": 128
+    },
+    "cases": []
+  },
+  "small_runs\\mas": {
+    "images": 128,
+    "errors": 9,
+    "counts": {
+      "accepted__pref_correct": 119,
+      "other_answer__pref_correct": 9
+    },
+    "cases": [
+      {
+        "id": "dev-room-02",
+        "side": "a",
+        "gold": "989",
+        "other": "969",
+        "prediction": "9899",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "dev-code-03",
+        "side": "b",
+        "gold": "53954",
+        "other": "53254",
+        "prediction": "539554",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "dev-room-03",
+        "side": "a",
+        "gold": "763",
+        "other": "765",
+        "prediction": "7637637637637637",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "dev-code-04",
+        "side": "a",
+        "gold": "79571",
+        "other": "79521",
+        "prediction": "795571",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "dev-year-08",
+        "side": "a",
+        "gold": "2076",
+        "other": "2070",
+        "prediction": "2017",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "dev-year-08",
+        "side": "b",
+        "gold": "2070",
+        "other": "2076",
+        "prediction": "2017",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "dev-code-10",
+        "side": "a",
+        "gold": "24333",
+        "other": "24334",
+        "prediction": "243333",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "dev-code-12",
+        "side": "b",
+        "gold": "79441",
+        "other": "73441",
+        "prediction": "7944111111111111",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "dev-year-16",
+        "side": "b",
+        "gold": "2058",
+        "other": "2055",
+        "prediction": "2018",
+        "category": "other_answer",
+        "preference": "correct"
+      }
+    ]
+  },
+  "small_runs\\split": {
+    "images": 128,
+    "errors": 1,
+    "counts": {
+      "accepted__pref_correct": 127,
+      "other_answer__pref_correct": 1
+    },
+    "cases": [
+      {
+        "id": "dev-code-10",
+        "side": "a",
+        "gold": "24333",
+        "other": "24334",
+        "prediction": "243333",
+        "category": "other_answer",
+        "preference": "correct"
+      }
+    ]
+  },
+  "small_runs\\splitbf": {
+    "images": 128,
+    "errors": 0,
+    "counts": {
+      "accepted__pref_correct": 128
+    },
+    "cases": []
+  },
+  "real_runs\\bf": {
+    "images": 128,
+    "errors": 26,
+    "counts": {
+      "accepted__pref_correct": 102,
+      "other_answer__pref_correct": 20,
+      "other_answer__pref_opposite": 6
+    },
+    "cases": [
+      {
+        "id": "vqa-36513",
+        "side": "b",
+        "gold": "del maguey",
+        "other": "graciano",
+        "prediction": "del maguay",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-35125",
+        "side": "a",
+        "gold": "clear cooler",
+        "other": "orion",
+        "prediction": "beer",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-35180",
+        "side": "a",
+        "gold": "ipa",
+        "other": "la fin du monde",
+        "prediction": "tamamura honten",
+        "category": "other_answer",
+        "preference": "opposite"
+      },
+      {
+        "id": "vqa-34632",
+        "side": "a",
+        "gold": "gioconda belli",
+        "other": "markus zusak",
+        "prediction": "giocunda belli",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-34608",
+        "side": "a",
+        "gold": "5:41",
+        "other": "12:50",
+        "prediction": "10:08",
+        "category": "other_answer",
+        "preference": "opposite"
+      },
+      {
+        "id": "vqa-34608",
+        "side": "b",
+        "gold": "12:50",
+        "other": "5:41",
+        "prediction": "1:55",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-34819",
+        "side": "a",
+        "gold": "4:34",
+        "other": "10:10",
+        "prediction": "1:50",
+        "category": "other_answer",
+        "preference": "opposite"
+      },
+      {
+        "id": "vqa-36770",
+        "side": "a",
+        "gold": "4:19",
+        "other": "2:52",
+        "prediction": "10:10",
+        "category": "other_answer",
+        "preference": "opposite"
+      },
+      {
+        "id": "vqa-36770",
+        "side": "b",
+        "gold": "2:52",
+        "other": "4:19",
+        "prediction": "1:50",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-34962",
+        "side": "b",
+        "gold": "apple store",
+        "other": "microsoft",
+        "prediction": "apple",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-37771",
+        "side": "b",
+        "gold": "dog box",
+        "other": "game box",
+        "prediction": "doggy",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-35440",
+        "side": "a",
+        "gold": "elingenioso",
+        "other": "and all the stars a stage",
+        "prediction": "el ingenioso hidalgo don quijote de la mancha",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-35281",
+        "side": "b",
+        "gold": "38",
+        "other": "35",
+        "prediction": "138",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-36761",
+        "side": "a",
+        "gold": "bartender",
+        "other": "notes on the lectures",
+        "prediction": "bitters",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-35967",
+        "side": "a",
+        "gold": "kodehoved",
+        "other": "veteran",
+        "prediction": "dehoved",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-35967",
+        "side": "b",
+        "gold": "veteran",
+        "other": "kodehoved",
+        "prediction": "vetera",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-35004",
+        "side": "b",
+        "gold": "nestle",
+        "other": "maex",
+        "prediction": "nesto",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-34657",
+        "side": "b",
+        "gold": "laganside 10k",
+        "other": "life cycle",
+        "prediction": "laganside",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-37674",
+        "side": "a",
+        "gold": "10:11",
+        "other": "1:35",
+        "prediction": "10:09",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-37674",
+        "side": "b",
+        "gold": "1:35",
+        "other": "10:11",
+        "prediction": "10:10",
+        "category": "other_answer",
+        "preference": "opposite"
+      },
+      {
+        "id": "vqa-36584",
+        "side": "a",
+        "gold": "7-7",
+        "other": "2-0",
+        "prediction": "8-0",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-36902",
+        "side": "a",
+        "gold": "bio gut",
+        "other": "general litter",
+        "prediction": "bioabfalle",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-34706",
+        "side": "b",
+        "gold": "11:44",
+        "other": "15:08:25",
+        "prediction": "1:50",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-36946",
+        "side": "a",
+        "gold": "6:21",
+        "other": "9:03",
+        "prediction": "10:10",
+        "category": "other_answer",
+        "preference": "opposite"
+      },
+      {
+        "id": "vqa-36946",
+        "side": "b",
+        "gold": "9:03",
+        "other": "6:21",
+        "prediction": "10:10",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-34671",
+        "side": "a",
+        "gold": "ray kurzweil",
+        "other": "siao-yu siao-yu",
+        "prediction": "jaron lanier",
+        "category": "other_answer",
+        "preference": "correct"
+      }
+    ]
+  },
+  "real_runs\\mas": {
+    "images": 128,
+    "errors": 36,
+    "counts": {
+      "accepted__pref_correct": 90,
+      "other_answer__pref_correct": 31,
+      "other_answer__pref_opposite": 5,
+      "accepted__pref_opposite": 2
+    },
+    "cases": [
+      {
+        "id": "vqa-36513",
+        "side": "b",
+        "gold": "del maguey",
+        "other": "graciano",
+        "prediction": "Del Maguizy",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-35125",
+        "side": "a",
+        "gold": "clear cooler",
+        "other": "orion",
+        "prediction": "beer",
+        "category": "other_answer",
+        "preference": "opposite"
+      },
+      {
+        "id": "vqa-35125",
+        "side": "b",
+        "gold": "orion",
+        "other": "clear cooler",
+        "prediction": "beer",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-34999",
+        "side": "b",
+        "gold": "la",
+        "other": "whitecaps",
+        "prediction": "Los Angeles Dodgers",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-35180",
+        "side": "a",
+        "gold": "ipa",
+        "other": "la fin du monde",
+        "prediction": "ale",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-35180",
+        "side": "b",
+        "gold": "la fin du monde",
+        "other": "ipa",
+        "prediction": "chocolate",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-38440",
+        "side": "a",
+        "gold": "the fiver",
+        "other": "legobloggen",
+        "prediction": "theguardian.com",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-34632",
+        "side": "a",
+        "gold": "gioconda belli",
+        "other": "markus zusak",
+        "prediction": "jorge mejia peralta",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-36699",
+        "side": "a",
+        "gold": "explorers",
+        "other": "tech",
+        "prediction": "Explore",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-34608",
+        "side": "a",
+        "gold": "5:41",
+        "other": "12:50",
+        "prediction": "11:10",
+        "category": "other_answer",
+        "preference": "opposite"
+      },
+      {
+        "id": "vqa-34608",
+        "side": "b",
+        "gold": "12:50",
+        "other": "5:41",
+        "prediction": "11:11",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-35643",
+        "side": "a",
+        "gold": "thai",
+        "other": "china airlines",
+        "prediction": "Thai.",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-34819",
+        "side": "a",
+        "gold": "4:34",
+        "other": "10:10",
+        "prediction": "11:10",
+        "category": "other_answer",
+        "preference": "opposite"
+      },
+      {
+        "id": "vqa-34819",
+        "side": "b",
+        "gold": "10:10",
+        "other": "4:34",
+        "prediction": "11:11",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-34983",
+        "side": "a",
+        "gold": "march",
+        "other": "september",
+        "prediction": "March 6, 1962.",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-36770",
+        "side": "a",
+        "gold": "4:19",
+        "other": "2:52",
+        "prediction": "11:17",
+        "category": "other_answer",
+        "preference": "opposite"
+      },
+      {
+        "id": "vqa-36770",
+        "side": "b",
+        "gold": "2:52",
+        "other": "4:19",
+        "prediction": "12:30",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-36259",
+        "side": "b",
+        "gold": "the christmas century",
+        "other": "edge",
+        "prediction": "The Christmas Century Magazine",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-35100",
+        "side": "b",
+        "gold": "united",
+        "other": "qantas",
+        "prediction": "United Airlines",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-37771",
+        "side": "b",
+        "gold": "dog box",
+        "other": "game box",
+        "prediction": "doggy",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-35440",
+        "side": "a",
+        "gold": "elingenioso",
+        "other": "and all the stars a stage",
+        "prediction": "El Ingenioso Hidalgo Don Quixote de la Mancha",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-36685",
+        "side": "b",
+        "gold": "commodore",
+        "other": "macbook",
+        "prediction": "Commodore 1541",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-35281",
+        "side": "b",
+        "gold": "38",
+        "other": "35",
+        "prediction": "338",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-36761",
+        "side": "a",
+        "gold": "bartender",
+        "other": "notes on the lectures",
+        "prediction": "PDT COCKTAIL BOOK",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-35967",
+        "side": "a",
+        "gold": "kodehoved",
+        "other": "veteran",
+        "prediction": "dehooved",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-35967",
+        "side": "b",
+        "gold": "veteran",
+        "other": "kodehoved",
+        "prediction": "Veteran's",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-37674",
+        "side": "a",
+        "gold": "10:11",
+        "other": "1:35",
+        "prediction": "10:10.10",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-37674",
+        "side": "b",
+        "gold": "1:35",
+        "other": "10:11",
+        "prediction": "10:10",
+        "category": "other_answer",
+        "preference": "opposite"
+      },
+      {
+        "id": "vqa-36584",
+        "side": "a",
+        "gold": "7-7",
+        "other": "2-0",
+        "prediction": "8-7",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-36969",
+        "side": "a",
+        "gold": "strawberry hill",
+        "other": "cloudy bay",
+        "prediction": "red",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-36902",
+        "side": "a",
+        "gold": "bio gut",
+        "other": "general litter",
+        "prediction": "food",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-36902",
+        "side": "b",
+        "gold": "general litter",
+        "other": "bio gut",
+        "prediction": "trash",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-34706",
+        "side": "b",
+        "gold": "11:44",
+        "other": "15:08:25",
+        "prediction": "12:00",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-36946",
+        "side": "a",
+        "gold": "6:21",
+        "other": "9:03",
+        "prediction": "11:10",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-36946",
+        "side": "b",
+        "gold": "9:03",
+        "other": "6:21",
+        "prediction": "10:10",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-34671",
+        "side": "a",
+        "gold": "ray kurzweil",
+        "other": "siao-yu siao-yu",
+        "prediction": "raykurzweil",
+        "category": "other_answer",
+        "preference": "correct"
+      }
+    ]
+  },
+  "real_runs\\split": {
+    "images": 128,
+    "errors": 27,
+    "counts": {
+      "accepted__pref_correct": 101,
+      "other_answer__pref_correct": 19,
+      "other_answer__pref_opposite": 8
+    },
+    "cases": [
+      {
+        "id": "vqa-36513",
+        "side": "b",
+        "gold": "del maguey",
+        "other": "graciano",
+        "prediction": "Del Maguay",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-35125",
+        "side": "a",
+        "gold": "clear cooler",
+        "other": "orion",
+        "prediction": "beer",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-35125",
+        "side": "b",
+        "gold": "orion",
+        "other": "clear cooler",
+        "prediction": "beer",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-36357",
+        "side": "b",
+        "gold": "t-mobile",
+        "other": "lg",
+        "prediction": "google",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-35180",
+        "side": "a",
+        "gold": "ipa",
+        "other": "la fin du monde",
+        "prediction": "Honten Jia",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-36246",
+        "side": "a",
+        "gold": "world-class recordings",
+        "other": "agility and discipline made easy",
+        "prediction": "Lazar Berman Chopin Liszt Kazhlaev",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-34608",
+        "side": "a",
+        "gold": "5:41",
+        "other": "12:50",
+        "prediction": "10:10",
+        "category": "other_answer",
+        "preference": "opposite"
+      },
+      {
+        "id": "vqa-34608",
+        "side": "b",
+        "gold": "12:50",
+        "other": "5:41",
+        "prediction": "10:00",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-34819",
+        "side": "a",
+        "gold": "4:34",
+        "other": "10:10",
+        "prediction": "1:40",
+        "category": "other_answer",
+        "preference": "opposite"
+      },
+      {
+        "id": "vqa-36770",
+        "side": "a",
+        "gold": "4:19",
+        "other": "2:52",
+        "prediction": "10:10",
+        "category": "other_answer",
+        "preference": "opposite"
+      },
+      {
+        "id": "vqa-36770",
+        "side": "b",
+        "gold": "2:52",
+        "other": "4:19",
+        "prediction": "10:10",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-37771",
+        "side": "b",
+        "gold": "dog box",
+        "other": "game box",
+        "prediction": "doggy box",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-35440",
+        "side": "a",
+        "gold": "elingenioso",
+        "other": "and all the stars a stage",
+        "prediction": "El Ingenioso Hidalgo Don Qu Don Q de de la Mancha",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-35214",
+        "side": "a",
+        "gold": "microvision",
+        "other": "htc",
+        "prediction": "iPhone",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-36761",
+        "side": "b",
+        "gold": "notes on the lectures",
+        "other": "bartender",
+        "prediction": "L Ron Hubbard",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-35967",
+        "side": "a",
+        "gold": "kodehoved",
+        "other": "veteran",
+        "prediction": "DEHOVED",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-35967",
+        "side": "b",
+        "gold": "veteran",
+        "other": "kodehoved",
+        "prediction": "vetera",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-37674",
+        "side": "a",
+        "gold": "10:11",
+        "other": "1:35",
+        "prediction": "10:10",
+        "category": "other_answer",
+        "preference": "opposite"
+      },
+      {
+        "id": "vqa-37674",
+        "side": "b",
+        "gold": "1:35",
+        "other": "10:11",
+        "prediction": "10:10",
+        "category": "other_answer",
+        "preference": "opposite"
+      },
+      {
+        "id": "vqa-36584",
+        "side": "a",
+        "gold": "7-7",
+        "other": "2-0",
+        "prediction": "Harvard 7 Yale 0",
+        "category": "other_answer",
+        "preference": "opposite"
+      },
+      {
+        "id": "vqa-36902",
+        "side": "a",
+        "gold": "bio gut",
+        "other": "general litter",
+        "prediction": "Bioabfalle",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-34706",
+        "side": "b",
+        "gold": "11:44",
+        "other": "15:08:25",
+        "prediction": "10:10",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-36946",
+        "side": "a",
+        "gold": "6:21",
+        "other": "9:03",
+        "prediction": "10:10",
+        "category": "other_answer",
+        "preference": "opposite"
+      },
+      {
+        "id": "vqa-36946",
+        "side": "b",
+        "gold": "9:03",
+        "other": "6:21",
+        "prediction": "10:00",
+        "category": "other_answer",
+        "preference": "opposite"
+      },
+      {
+        "id": "vqa-35712",
+        "side": "b",
+        "gold": "taste",
+        "other": "mr libido",
+        "prediction": "T Taste",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-34671",
+        "side": "a",
+        "gold": "ray kurzweil",
+        "other": "siao-yu siao-yu",
+        "prediction": "jaron lanier",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-36229",
+        "side": "a",
+        "gold": "phillip lopate",
+        "other": "martha foley and david burnett",
+        "prediction": "Phill\ub9bd \ub451\uc5d0",
+        "category": "other_answer",
+        "preference": "correct"
+      }
+    ]
+  },
+  "real_runs\\splitbf": {
+    "images": 128,
+    "errors": 25,
+    "counts": {
+      "accepted__pref_correct": 103,
+      "other_answer__pref_correct": 21,
+      "other_answer__pref_opposite": 4
+    },
+    "cases": [
+      {
+        "id": "vqa-36513",
+        "side": "b",
+        "gold": "del maguey",
+        "other": "graciano",
+        "prediction": "del maguay",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-35125",
+        "side": "a",
+        "gold": "clear cooler",
+        "other": "orion",
+        "prediction": "beer",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-35180",
+        "side": "a",
+        "gold": "ipa",
+        "other": "la fin du monde",
+        "prediction": "tamamura honten",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-34632",
+        "side": "a",
+        "gold": "gioconda belli",
+        "other": "markus zusak",
+        "prediction": "giocunda belli",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-34608",
+        "side": "a",
+        "gold": "5:41",
+        "other": "12:50",
+        "prediction": "10:08",
+        "category": "other_answer",
+        "preference": "opposite"
+      },
+      {
+        "id": "vqa-34608",
+        "side": "b",
+        "gold": "12:50",
+        "other": "5:41",
+        "prediction": "10:10",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-34819",
+        "side": "a",
+        "gold": "4:34",
+        "other": "10:10",
+        "prediction": "1:50",
+        "category": "other_answer",
+        "preference": "opposite"
+      },
+      {
+        "id": "vqa-36770",
+        "side": "a",
+        "gold": "4:19",
+        "other": "2:52",
+        "prediction": "10:10",
+        "category": "other_answer",
+        "preference": "opposite"
+      },
+      {
+        "id": "vqa-36770",
+        "side": "b",
+        "gold": "2:52",
+        "other": "4:19",
+        "prediction": "1:50",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-34962",
+        "side": "b",
+        "gold": "apple store",
+        "other": "microsoft",
+        "prediction": "apple",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-37771",
+        "side": "b",
+        "gold": "dog box",
+        "other": "game box",
+        "prediction": "doggy",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-35440",
+        "side": "a",
+        "gold": "elingenioso",
+        "other": "and all the stars a stage",
+        "prediction": "el ingenioso hidalgo don quijote de la mancha",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-35281",
+        "side": "b",
+        "gold": "38",
+        "other": "35",
+        "prediction": "138",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-36761",
+        "side": "a",
+        "gold": "bartender",
+        "other": "notes on the lectures",
+        "prediction": "bitters",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-35967",
+        "side": "a",
+        "gold": "kodehoved",
+        "other": "veteran",
+        "prediction": "dehoved",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-35967",
+        "side": "b",
+        "gold": "veteran",
+        "other": "kodehoved",
+        "prediction": "vetera",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-35004",
+        "side": "b",
+        "gold": "nestle",
+        "other": "maex",
+        "prediction": "nesto",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-37674",
+        "side": "a",
+        "gold": "10:11",
+        "other": "1:35",
+        "prediction": "10:09",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-37674",
+        "side": "b",
+        "gold": "1:35",
+        "other": "10:11",
+        "prediction": "10:10",
+        "category": "other_answer",
+        "preference": "opposite"
+      },
+      {
+        "id": "vqa-36584",
+        "side": "a",
+        "gold": "7-7",
+        "other": "2-0",
+        "prediction": "8-0",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-36902",
+        "side": "a",
+        "gold": "bio gut",
+        "other": "general litter",
+        "prediction": "bioabfalle",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-34706",
+        "side": "b",
+        "gold": "11:44",
+        "other": "15:08:25",
+        "prediction": "1:50",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-36946",
+        "side": "a",
+        "gold": "6:21",
+        "other": "9:03",
+        "prediction": "10:10",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-36946",
+        "side": "b",
+        "gold": "9:03",
+        "other": "6:21",
+        "prediction": "1:55",
+        "category": "other_answer",
+        "preference": "correct"
+      },
+      {
+        "id": "vqa-34671",
+        "side": "a",
+        "gold": "ray kurzweil",
+        "other": "siao-yu siao-yu",
+        "prediction": "jaron lanier",
+        "category": "other_answer",
+        "preference": "correct"
+      }
+    ]
+  }
+}

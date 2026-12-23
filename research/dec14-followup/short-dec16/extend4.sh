@@ -1,0 +1,43 @@
+#!/bin/bash
+set -eu
+cd "$(dirname "$0")"
+mode=$1
+group=$2
+arm=$3
+id=$mode-$group-$arm
+exec 8>>"$id.lock"
+flock -n 8 || exit 0
+test -s verified.json
+entry=extend4
+test "$mode" = extend4
+if [ "$mode" = free ];then
+ entry=free_probe
+ until test -s "probe-$group-$arm/diagnostic-summary.json";do sleep 30;done
+fi
+export HF_DATASETS_OFFLINE=1 HF_HUB_OFFLINE=1 OMP_NUM_THREADS=3 MKL_NUM_THREADS=3
+py=/homeC/wujiaheng/masquant-repro/.venv-fa312/bin/python
+for attempt in 1 2 3;do
+ test ! -s "$id/diagnostic-summary.json" || exit 0
+ test ! -s "$id/diagnostic.jsonl" || exit 2
+ while true;do
+ for gpu in 1 3 0; do
+ exec 9>>"/homeB/wujiaheng/masquant-full-groups-20261201/gpu-$gpu.lock"
+ if flock -n 9;then
+ enough(){ test "$(nvidia-smi -i "$gpu" --query-gpu=memory.free --format=csv,noheader,nounits)" -ge 14000; }
+ if enough && sleep 8 && enough;then
+ echo "$(date) $id GPU $gpu attempt $attempt"
+ if test -d "$id" && test "$(ls -A "$id")" = evaluation-plan.json;then mv -T "$id" "$id-loader-$(date +%s)";fi
+ log="$id-try$attempt.log"
+ if CUDA_VISIBLE_DEVICES="$gpu" "$py" -u "$PWD/$entry.py" --work "$PWD/../experiment-2-$group-full/$arm" --arm "$arm" --output "$PWD/$id" >"$log" 2>&1;then test -s "$id/diagnostic-summary.json";exit;fi
+ exec 9>&-
+ grep -q 'OutOfMemoryError' "$log" || exit 1
+ sleep 90
+ break 2
+ fi
+ fi
+ exec 9>&-
+ done
+ sleep 25
+ done
+done
+exit 1

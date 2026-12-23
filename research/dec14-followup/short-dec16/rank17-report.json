@@ -1,0 +1,51 @@
+{
+  "groups": {
+    "draw1-seed3": {
+      "method": "W4A4 dynamic with calibrated top2 rerank",
+      "n": 128,
+      "base": 70.546875,
+      "new": 70.703125,
+      "better": 2,
+      "worse": 2,
+      "swaps": 11,
+      "baseline_first_mismatches": 0,
+      "actual_first_mismatches": 0,
+      "changed_without_swap": 0,
+      "swap_gain": 0.15625000000000006,
+      "close": 54,
+      "valid": true
+    },
+    "draw1-seed4": {
+      "method": "W4A4 dynamic with calibrated top2 rerank",
+      "n": 128,
+      "base": 70.46875,
+      "new": 69.453125,
+      "better": 2,
+      "worse": 3,
+      "swaps": 7,
+      "baseline_first_mismatches": 0,
+      "actual_first_mismatches": 0,
+      "changed_without_swap": 0,
+      "swap_gain": -1.015625,
+      "close": 36,
+      "valid": true
+    },
+    "draw2-seed4": {
+      "method": "W4A4 dynamic with calibrated top2 rerank",
+      "n": 128,
+      "base": 67.03125000000001,
+      "new": 65.46875000000001,
+      "better": 1,
+      "worse": 4,
+      "swaps": 11,
+      "baseline_first_mismatches": 0,
+      "actual_first_mismatches": 1,
+      "changed_without_swap": 0,
+      "swap_gain": -1.5625,
+      "close": 50,
+      "valid": false
+    }
+  },
+  "mean_delta": -0.8072916666666666,
+  "all_valid": false
+}

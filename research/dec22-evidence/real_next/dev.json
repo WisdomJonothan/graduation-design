@@ -1,0 +1,5167 @@
+[
+  {
+    "id": "vqa-36465",
+    "split": "real",
+    "task": "natural",
+    "question": "what does it say on the glass?",
+    "qids": [
+      36465,
+      37849
+    ],
+    "a": "chimay",
+    "b": "jaz",
+    "ids": [
+      [
+        331,
+        318,
+        352
+      ],
+      [
+        73,
+        1370
+      ]
+    ],
+    "inputs": {
+      "a": "b32227443e02e518198af781dcc8d5ddae6cec15f90a39162ecf60e8c29540b3",
+      "b": "a04f706da719e45120d41f6e20902c49cc1f42312dc1c781423b00f826163688"
+    },
+    "accepted": [
+      [
+        "chimay"
+      ],
+      [
+        "jaz"
+      ]
+    ],
+    "pixels": {
+      "a": "9483d8c3dd210824b3960b994b479b78e121b8926a118d57566b5ecf0295caed",
+      "b": "7dec9d934d9ecd64285f3c508620418c19ca6e1b9f1456f9921b60750ef55890"
+    }
+  },
+  {
+    "id": "vqa-36778",
+    "split": "real",
+    "task": "natural",
+    "question": "what does the mug say?",
+    "qids": [
+      36778,
+      38556
+    ],
+    "a": "clas mild",
+    "b": "bah humbug",
+    "ids": [
+      [
+        86263,
+        23034
+      ],
+      [
+        68143,
+        2784,
+        2313
+      ]
+    ],
+    "inputs": {
+      "a": "0646bde108b74bf7a9448262476310b4fbe80751b2f78a1251bb8b65d9ae97d0",
+      "b": "f30f265323318a36ff82982e29f8feb7629f0e7d0f6a6d944a5badd760d43d26"
+    },
+    "accepted": [
+      [
+        "clas mild"
+      ],
+      [
+        "bah humbug"
+      ]
+    ],
+    "pixels": {
+      "a": "20d590cc5f5e6645de42f039ac05c531d8b5410ab39256c22b0b02a28ca661ae",
+      "b": "5536ca359507a397ae16c64430f09b009a01fa047b688fd235c2cf5e0ca0780a"
+    }
+  },
+  {
+    "id": "vqa-34900",
+    "split": "real",
+    "task": "natural",
+    "question": "what time is on the watch?",
+    "qids": [
+      34900,
+      37178
+    ],
+    "a": "10:10",
+    "b": "9:03",
+    "ids": [
+      [
+        16,
+        15,
+        25,
+        16,
+        15
+      ],
+      [
+        24,
+        25,
+        15,
+        18
+      ]
+    ],
+    "inputs": {
+      "a": "ea3bb7e690f31d7adac9b470cb8088ed1fbad5efe5f32b6fe4e244a1f0987b06",
+      "b": "260c6a2335aded3d835cff751c7557a2a652fb5873dd44f9bde2b6fe49b7827e"
+    },
+    "accepted": [
+      [
+        "10:10"
+      ],
+      [
+        "9:03"
+      ]
+    ],
+    "pixels": {
+      "a": "6832c36aa6b4f65ed7678e7d237d70ad3e2c1281ed3a48f18ab825bf7ffe967e",
+      "b": "9d02ab2f1308653152c578b74ee68e4e51d0ac204c463c48ae90324f0c4345d0"
+    }
+  },
+  {
+    "id": "vqa-36669",
+    "split": "real",
+    "task": "natural",
+    "question": "who wrote this?",
+    "qids": [
+      36669,
+      37529
+    ],
+    "a": "stephen r. covey",
+    "b": "samuelis pufendorfii",
+    "ids": [
+      [
+        9520,
+        12032,
+        435,
+        13,
+        272,
+        994,
+        88
+      ],
+      [
+        45996,
+        4000,
+        285,
+        281,
+        1704,
+        8029,
+        69,
+        3808
+      ]
+    ],
+    "inputs": {
+      "a": "94d97eb80e7fb406a3cc149baffe575ed440ff134f53764eea030109d6a6890a",
+      "b": "fa3ea4760ffcfad7d581401602e58618217900d6eda20d8a3a32f0c08bc1a265"
+    },
+    "accepted": [
+      [
+        "stephen r covey",
+        "stephen r. covey"
+      ],
+      [
+        "samuelis pufendorfii"
+      ]
+    ],
+    "pixels": {
+      "a": "23290e669e963e7fdeb1f4c148ce5b839f974a7b056cd160efbfb8d3d28dc07e",
+      "b": "ba701f7ca3ce87c9d743bc7797190028378570b9759382103b9cf165abe2d532"
+    }
+  },
+  {
+    "id": "vqa-34660",
+    "split": "real",
+    "task": "natural",
+    "question": "how much is the coin worth?",
+    "qids": [
+      34660,
+      36639
+    ],
+    "a": "25",
+    "b": "one penny",
+    "ids": [
+      [
+        17,
+        20
+      ],
+      [
+        603,
+        49069
+      ]
+    ],
+    "inputs": {
+      "a": "4de5c4cc64f650ba83717c60cfc90bffbc93ad19ef250e65e3331283eaaa9536",
+      "b": "05af6e0c9145e3080f34f014841ca90f6cbf00e0dd70f6dbdd8c4a703cd0be73"
+    },
+    "accepted": [
+      [
+        "25"
+      ],
+      [
+        "one penny"
+      ]
+    ],
+    "pixels": {
+      "a": "7161a941929a82f2cbd44b01ec9892d9f654a86fa868a8263a0dc6f9cd628fc3",
+      "b": "2f1ee444a3f82d05acb05fc6829b8daf702ad944ac87075c5aaeae3d809df893"
+    }
+  },
+  {
+    "id": "vqa-35406",
+    "split": "real",
+    "task": "natural",
+    "question": "what is the name of this perfume?",
+    "qids": [
+      35406,
+      36971
+    ],
+    "a": "flora",
+    "b": "allure",
+    "ids": [
+      [
+        1489,
+        6215
+      ],
+      [
+        541,
+        552
+      ]
+    ],
+    "inputs": {
+      "a": "a0bbd2c8d0f78173b1b4c6df1db352227b786d97685a6ac5a98d4cbd2fbdd7d9",
+      "b": "1135499b080b41b446f72263e8038ebd9838f9481dc50f93a9ba96dbefb26c0b"
+    },
+    "accepted": [
+      [
+        "flora",
+        "flora by gucci"
+      ],
+      [
+        "allure",
+        "allure homme"
+      ]
+    ],
+    "pixels": {
+      "a": "fff800f180c7c454dcc1b6abae372dabc0744f8fe58a828b7404cb7f0a4899bd",
+      "b": "f9bb9309dc3fdfce962f5d401ec773ad2938ac1ae88dc78532ad3356822ccefc"
+    }
+  },
+  {
+    "id": "vqa-36569",
+    "split": "real",
+    "task": "natural",
+    "question": "what year was this wine bottled?",
+    "qids": [
+      36569,
+      38354
+    ],
+    "a": "2004",
+    "b": "1997",
+    "ids": [
+      [
+        17,
+        15,
+        15,
+        19
+      ],
+      [
+        16,
+        24,
+        24,
+        22
+      ]
+    ],
+    "inputs": {
+      "a": "77b145ed543443e00f887a3796bd5b824481d88627517a3367175382695056c4",
+      "b": "4ee19f01eed5efccb402353d68cd642cfd8f24d03e56c2b6230c3fe7fed5102a"
+    },
+    "accepted": [
+      [
+        "2004"
+      ],
+      [
+        "1997"
+      ]
+    ],
+    "pixels": {
+      "a": "1d4132a3c38302fd67f6476746bd7567209552ed9f8c92d9670ccfbbbc2cb8ea",
+      "b": "b08acf7e9faea243b7966cb46ec5c4ffb359e4470ec83a7214ab785766e6ddf5"
+    }
+  },
+  {
+    "id": "vqa-38058",
+    "split": "real",
+    "task": "natural",
+    "question": "what letter is on the hat?",
+    "qids": [
+      38058,
+      39555
+    ],
+    "a": "p",
+    "b": "t",
+    "ids": [
+      [
+        79
+      ],
+      [
+        83
+      ]
+    ],
+    "inputs": {
+      "a": "5d004e2a7d536f0095c35ece1e14584fc2418c3b2dc5ab114d58174b5678d4c3",
+      "b": "6af488e860086671c564005e3909c4e742e200319476dda24add7dade994ab84"
+    },
+    "accepted": [
+      [
+        "p"
+      ],
+      [
+        "t"
+      ]
+    ],
+    "pixels": {
+      "a": "b867c8691d661d5a2b5a00825d40b76f0a68093e0de77e0f17f89d277183cdef",
+      "b": "c03099a25bdd9a80e7190d57f796364990a4a50142371fd725c262b14abc1e8c"
+    }
+  },
+  {
+    "id": "vqa-37488",
+    "split": "real",
+    "task": "natural",
+    "question": "what is the license plate number of this van?",
+    "qids": [
+      37488,
+      37777
+    ],
+    "a": "5179 gsz",
+    "b": "dap 2288",
+    "ids": [
+      [
+        20,
+        16,
+        22,
+        24,
+        342,
+        14357
+      ],
+      [
+        91294,
+        220,
+        17,
+        17,
+        23,
+        23
+      ]
+    ],
+    "inputs": {
+      "a": "06d1c902eb87cba62bf7d50b4a85d9d07db0262eab678b16dfedb6f10f05d094",
+      "b": "fe3914e9a26db46895c7fe060891c74a0c1803ac5e37b704fff32bc92c24ad95"
+    },
+    "accepted": [
+      [
+        "5179 gsz"
+      ],
+      [
+        "dap 2288"
+      ]
+    ],
+    "pixels": {
+      "a": "300b317d4ae3894523adc6db70b437fffb0f48e327cec84713a4bf02e4a4fbc5",
+      "b": "b1571a1f9f3f2bf43209c9b511818a42544d6d85025e9cd6d19fcded55e1f6c5"
+    }
+  },
+  {
+    "id": "vqa-36678",
+    "split": "real",
+    "task": "natural",
+    "question": "what number is the player?",
+    "qids": [
+      36678,
+      36925
+    ],
+    "a": "34",
+    "b": "35",
+    "ids": [
+      [
+        18,
+        19
+      ],
+      [
+        18,
+        20
+      ]
+    ],
+    "inputs": {
+      "a": "9d067816c86df0c62f1bde952cfa5c32a5d382a273d4e52849d25f509acde309",
+      "b": "1b754fa7210a90d9782cd9f107347f5dc5422037f65f1ca953e1f5c6fefe7632"
+    },
+    "accepted": [
+      [
+        "34"
+      ],
+      [
+        "35"
+      ]
+    ],
+    "pixels": {
+      "a": "41aba964cc0f524c5721b9012c67b3ebc71ef8a38f29534fa6ff3ff188a97ead",
+      "b": "ad969c5c162da594768dc83573077de576ce413546644a6d18ef1ba5be68f8b6"
+    }
+  },
+  {
+    "id": "vqa-35297",
+    "split": "real",
+    "task": "natural",
+    "question": "what is the name on the jersey?",
+    "qids": [
+      35297,
+      36681
+    ],
+    "a": "sluggerr",
+    "b": "king",
+    "ids": [
+      [
+        3226,
+        2596,
+        615
+      ],
+      [
+        10566
+      ]
+    ],
+    "inputs": {
+      "a": "eeadb5923360735cb738ad5a3172f20f159b3ce02438c8a8173c757758cfe96d",
+      "b": "da3400e67e1038a1e07974cc89fef68a0ebc4354b996d08ab7c188bc07b17b4d"
+    },
+    "accepted": [
+      [
+        "sluggerr",
+        "slugger"
+      ],
+      [
+        "king"
+      ]
+    ],
+    "pixels": {
+      "a": "d93f79fa5fa0458dbfdea6124868855f98b4e68b9490659f10a397e3236009a7",
+      "b": "54756a5cc5587669edefafe5417fada6ba144ea4d7577f3b334f9dbb74a4829c"
+    }
+  },
+  {
+    "id": "vqa-35174",
+    "split": "real",
+    "task": "natural",
+    "question": "what is the name of this business?",
+    "qids": [
+      35174,
+      36693
+    ],
+    "a": "midas",
+    "b": "ryuu",
+    "ids": [
+      [
+        16106,
+        300
+      ],
+      [
+        884,
+        30072
+      ]
+    ],
+    "inputs": {
+      "a": "5d9a14ad87ee3a5dafd70f53b2d3b4b8796c8b6ec7426315fa6204d206b1ea90",
+      "b": "1d0ed4626dda69fa07c443396a829682b37dc319c48cd67a772c8ecf7755a4b2"
+    },
+    "accepted": [
+      [
+        "midas"
+      ],
+      [
+        "ryuu sushi bar",
+        "ryuu"
+      ]
+    ],
+    "pixels": {
+      "a": "b5f8f6927ae9010531b7e65095fb1740897e7cee700a7bbdce85367e2d1005b5",
+      "b": "5ab47e4e9e9ba8f3d279b3e32f64c246fe032f4772379b1abedcdfd9616835fc"
+    }
+  },
+  {
+    "id": "vqa-34922",
+    "split": "real",
+    "task": "natural",
+    "question": "who is the author of this book?",
+    "qids": [
+      34922,
+      35806
+    ],
+    "a": "w.st.reymont",
+    "b": "melissa keil",
+    "ids": [
+      [
+        86,
+        1236,
+        1327,
+        1600,
+        544
+      ],
+      [
+        27127,
+        21429,
+        1962,
+        321
+      ]
+    ],
+    "inputs": {
+      "a": "f836690d8806d25bdfefba045f4655a2fbf20a6b7e0a8ee0f72b13fa2e03515e",
+      "b": "87284b9d1ce0c36c8c2d97ff4970a38942b12088b628e302df49fee33d291806"
+    },
+    "accepted": [
+      [
+        "w. st. reymont",
+        "w.st.reymont"
+      ],
+      [
+        "melissa keil"
+      ]
+    ],
+    "pixels": {
+      "a": "37be426a8ea8d59830b02e992cdcb5e579013ac9b3c9e43b0869cf27c0628ad1",
+      "b": "b11e8af22a357637ffe31a0d6f2d5987c10d76d04152812c7287dbb2aa48087f"
+    }
+  },
+  {
+    "id": "vqa-35155",
+    "split": "real",
+    "task": "natural",
+    "question": "what brand of beer?",
+    "qids": [
+      35155,
+      35219
+    ],
+    "a": "jamaican",
+    "b": "chino",
+    "ids": [
+      [
+        73,
+        3029,
+        7065
+      ],
+      [
+        331,
+        3313
+      ]
+    ],
+    "inputs": {
+      "a": "80c160aef6565fd283858b0f327995107712c285a1f15be8da052a1f46d5b275",
+      "b": "25ff6ed10d67234782c4a05c65cc7d4c0814b6c1fd5abdfcef40f2c6700d1452"
+    },
+    "accepted": [
+      [
+        "jamaican"
+      ],
+      [
+        "chino",
+        "sanpellegrino"
+      ]
+    ],
+    "pixels": {
+      "a": "a991f9021d5925b13af7ebd8138f99c8c0d2a4752cdeb0af63f6dc60027bc691",
+      "b": "dd5161059c48ffd26c3f3a8fcfee3ea62e5cf658b9e74493139d542ccfa96b62"
+    }
+  },
+  {
+    "id": "vqa-34681",
+    "split": "real",
+    "task": "natural",
+    "question": "what is the name of this ale?",
+    "qids": [
+      34681,
+      34930
+    ],
+    "a": "smashed pumpkin",
+    "b": "anniversary ale",
+    "ids": [
+      [
+        3563,
+        13571,
+        49525
+      ],
+      [
+        1020,
+        17577,
+        21463
+      ]
+    ],
+    "inputs": {
+      "a": "31040ccb7554424eab034a5ac34eefc6ebbc6844f867009706144240be124207",
+      "b": "64efba3fabed0dd18b2f22f36bf481efd94b50b33a0639b6db02c770bd0e255b"
+    },
+    "accepted": [
+      [
+        "smashed pumpkin"
+      ],
+      [
+        "anniversary ale",
+        "anniversary"
+      ]
+    ],
+    "pixels": {
+      "a": "e328e606151720191fb3a8000508b6d9ad1caada8741ae0a9106121fb6bc3ac2",
+      "b": "ca114bc0856b7422f7caf2ea8226990035a1262980885ca666893fc80524edd6"
+    }
+  },
+  {
+    "id": "vqa-36150",
+    "split": "real",
+    "task": "natural",
+    "question": "what time is shown on the clock?",
+    "qids": [
+      36150,
+      36567
+    ],
+    "a": "8:41",
+    "b": "8:05",
+    "ids": [
+      [
+        23,
+        25,
+        19,
+        16
+      ],
+      [
+        23,
+        25,
+        15,
+        20
+      ]
+    ],
+    "inputs": {
+      "a": "6b57feee04b8cc4780a43617f286569d54da1ca8a29a8613888da37cba1492c4",
+      "b": "4e8b237ad7e1d5fd698e81278e7bdc8f1f668f63ee6488c1a57a55f398fd1a8e"
+    },
+    "accepted": [
+      [
+        "8:42",
+        "8:41"
+      ],
+      [
+        "8:05"
+      ]
+    ],
+    "pixels": {
+      "a": "67e05282c36a3ce677897271d37b4847b50e774e71152d017456501a362c1697",
+      "b": "cde55fd0246c2da9459911c7afecb3f942aca80722135794f67e9f43dc607d18"
+    }
+  },
+  {
+    "id": "vqa-35066",
+    "split": "real",
+    "task": "natural",
+    "question": "what time is displayed?",
+    "qids": [
+      35066,
+      38341
+    ],
+    "a": "12:34 am",
+    "b": "1:02",
+    "ids": [
+      [
+        16,
+        17,
+        25,
+        18,
+        19,
+        1079
+      ],
+      [
+        16,
+        25,
+        15,
+        17
+      ]
+    ],
+    "inputs": {
+      "a": "cd23856d58a19fd5ac835a2063dd51579942b289c9b3fb4fa44de28d6eb1e15d",
+      "b": "20f69f693909ce9e873f708847a09881719ab5242c4c253ffc498e119b9cad62"
+    },
+    "accepted": [
+      [
+        "12:34 am"
+      ],
+      [
+        "1:02"
+      ]
+    ],
+    "pixels": {
+      "a": "65d9ff286b5476f320e5d17460f745e28295a880d79f9a03cc2fef4e907a3405",
+      "b": "3706e9b4c9e1a1e78e393246a6563505afd74b14b68305f7e7348ff1c0863023"
+    }
+  },
+  {
+    "id": "vqa-34677",
+    "split": "real",
+    "task": "natural",
+    "question": "what year was this made?",
+    "qids": [
+      34677,
+      38622
+    ],
+    "a": "2012",
+    "b": "1813",
+    "ids": [
+      [
+        17,
+        15,
+        16,
+        17
+      ],
+      [
+        16,
+        23,
+        16,
+        18
+      ]
+    ],
+    "inputs": {
+      "a": "a7e20160770922ac381d0f6c10a236ab1d89ab26b73e2848c67d42f35a0833a0",
+      "b": "9aeb0f1b8178b65ba5a0269583e86ed6fa55dee39dc0c15b702db0ba46c67b41"
+    },
+    "accepted": [
+      [
+        "2012"
+      ],
+      [
+        "1813"
+      ]
+    ],
+    "pixels": {
+      "a": "feab9a2e12eb0d8d8c98c8859ab6ed911540ac506d38fd5c3bb831ae6c1f2979",
+      "b": "f61a1294c02c7deb82234a78d96f3201f1d736c2de282efbc27f9a5ee25f5d53"
+    }
+  },
+  {
+    "id": "vqa-36006",
+    "split": "real",
+    "task": "natural",
+    "question": "what number is on the man's shirt?",
+    "qids": [
+      36006,
+      39113
+    ],
+    "a": "101",
+    "b": "55",
+    "ids": [
+      [
+        16,
+        15,
+        16
+      ],
+      [
+        20,
+        20
+      ]
+    ],
+    "inputs": {
+      "a": "3b41b7ed4ed9e9b7e9c4265893e591d1925de481788c5847ca125331934a2528",
+      "b": "e34eba4d90c119bd4e1823d3b9c8c7ea3b79c737775bc0315d57af005eb54350"
+    },
+    "accepted": [
+      [
+        "101"
+      ],
+      [
+        "55"
+      ]
+    ],
+    "pixels": {
+      "a": "66dee2adc3f329aac490ecbdff1d0acde9895f915a1a152ef9056e6b4929a030",
+      "b": "545da97c13c2b1c311b61680a16adb726a037b6bd80a12078953a516b22c55ef"
+    }
+  },
+  {
+    "id": "vqa-34800",
+    "split": "real",
+    "task": "natural",
+    "question": "what drink is this?",
+    "qids": [
+      34800,
+      35252
+    ],
+    "a": "la grande blanche",
+    "b": "blue girl",
+    "ids": [
+      [
+        4260,
+        24604,
+        1501,
+        27997
+      ],
+      [
+        12203,
+        3743
+      ]
+    ],
+    "inputs": {
+      "a": "bd9456c856c8eb7693e0470b6509c4b7a1846d7929d9837177d74417533503de",
+      "b": "ecadf759ab7ef1003f5215d7e873f203302f5227bf94ccd03265f7a33de37cd6"
+    },
+    "accepted": [
+      [
+        "la grande blanche"
+      ],
+      [
+        "blue girl",
+        "beer"
+      ]
+    ],
+    "pixels": {
+      "a": "96a01c34d5db9e6eaa3eccffad83f7ddd3cc73cd1564c1238ca72503ffbcdf77",
+      "b": "51454ac9837e848c72ac6120c08ec7816facae17d07fd561736d3d751d9503b4"
+    }
+  },
+  {
+    "id": "vqa-35324",
+    "split": "real",
+    "task": "natural",
+    "question": "what brand of watch is this?",
+    "qids": [
+      35324,
+      35341
+    ],
+    "a": "casio",
+    "b": "rolex",
+    "ids": [
+      [
+        24307,
+        815
+      ],
+      [
+        299,
+        2571
+      ]
+    ],
+    "inputs": {
+      "a": "e532619ac198cac33f7de157f1f1b9fe9346c609255038655b4943cc0543d8a5",
+      "b": "cdb2845292f95c3319287b9f2962b72120a6eb25135c170b355acc34d1f97f9d"
+    },
+    "accepted": [
+      [
+        "casio"
+      ],
+      [
+        "rolex"
+      ]
+    ],
+    "pixels": {
+      "a": "a111319510836f7509c599890d4acd14f81a92f721cbd5f5fb74ce0798c3a564",
+      "b": "68c6f040f2f1e67e6287491dae0c76bace72f40d274f7dbcfd98472e70bb6c89"
+    }
+  },
+  {
+    "id": "vqa-36155",
+    "split": "real",
+    "task": "natural",
+    "question": "what is the name of this game?",
+    "qids": [
+      36155,
+      36369
+    ],
+    "a": "bayonetta",
+    "b": "edge",
+    "ids": [
+      [
+        46264,
+        263,
+        26527
+      ],
+      [
+        7186
+      ]
+    ],
+    "inputs": {
+      "a": "af194ab71ba0a9995850a9f580a4f349bec25ef2da2fef1a06d907b2908dbcca",
+      "b": "d562f7159cb814bf6f40679293d86cf462e42bb78ccbae1a5970256aca6f054c"
+    },
+    "accepted": [
+      [
+        "bayonetta"
+      ],
+      [
+        "edge",
+        "dead or alive"
+      ]
+    ],
+    "pixels": {
+      "a": "c050798463b8195509b1a5579f5c4110edf2b8567fa8786aaac11d16a14e5f8b",
+      "b": "fa6f67c5a0eb3d6b495320c1fd76d185085fac66aeac684a77c9e56b16ccbf80"
+    }
+  },
+  {
+    "id": "vqa-34821",
+    "split": "real",
+    "task": "natural",
+    "question": "what brand of phone is this?",
+    "qids": [
+      34821,
+      35481
+    ],
+    "a": "lg",
+    "b": "sony ericsson",
+    "ids": [
+      [
+        11819
+      ],
+      [
+        930,
+        88,
+        2714,
+        292,
+        29931
+      ]
+    ],
+    "inputs": {
+      "a": "1fcd4f937efb0bf9e9f84f35f0d5331e7e729a7e313851196fe5008a71586c8d",
+      "b": "9829867ecd2389967c7d5b26430aa077da833880155de1bd46b4fc042b35deb3"
+    },
+    "accepted": [
+      [
+        "lg"
+      ],
+      [
+        "sony ericsson"
+      ]
+    ],
+    "pixels": {
+      "a": "88b2f7ba9499292ac0183cef8bfaf8df4063c42f0ae03aa6bebad5fa36a282d3",
+      "b": "04f29f510068df45cc80c12106e69cbe9c8b15271266d15aeb367ac3a5f69d46"
+    }
+  },
+  {
+    "id": "vqa-39048",
+    "split": "real",
+    "task": "natural",
+    "question": "what is this players number?",
+    "qids": [
+      39048,
+      39531
+    ],
+    "a": "9",
+    "b": "5",
+    "ids": [
+      [
+        24
+      ],
+      [
+        20
+      ]
+    ],
+    "inputs": {
+      "a": "287ac766552f3b38f68ffd20d7a156aa7cb7d96af9442725041926241972ffbe",
+      "b": "a6589ac5f70d7b615406945dd59d3ea414464fa346e8ba8ee8cd94092de761a2"
+    },
+    "accepted": [
+      [
+        "9"
+      ],
+      [
+        "5"
+      ]
+    ],
+    "pixels": {
+      "a": "997e991b6ca1720e0306bd11841be4ca2d7c73fab09d3862798151460e565301",
+      "b": "56ebd5c9757bdbff1d68befde41f9e60945bcf4240314e51e8b2206d35567765"
+    }
+  },
+  {
+    "id": "vqa-38193",
+    "split": "real",
+    "task": "natural",
+    "question": "what is on the red sign?",
+    "qids": [
+      38193,
+      39566
+    ],
+    "a": "alquilo oficina",
+    "b": "stop",
+    "ids": [
+      [
+        278,
+        446,
+        18045,
+        315,
+        72865
+      ],
+      [
+        9495
+      ]
+    ],
+    "inputs": {
+      "a": "730b1d51b9cff59f9d0517e3c9d0ffdb9c4915617662132c875aeeff13ca5ad2",
+      "b": "9164295dcda11b0a5f9944ba12e7595df3d718be9b1743935083c84c3c2cce8b"
+    },
+    "accepted": [
+      [
+        "alquilo oficina"
+      ],
+      [
+        "stop"
+      ]
+    ],
+    "pixels": {
+      "a": "236746a12f9665440411de0d0b11cc7cae659cbd07fcff98ad33c2096a0be255",
+      "b": "0ff7ddcb6a078afc5776dbf4c280d6287672022171f25a8eb40ea607f638c19d"
+    }
+  },
+  {
+    "id": "vqa-34640",
+    "split": "real",
+    "task": "natural",
+    "question": "what is the title of the book?",
+    "qids": [
+      34640,
+      34717
+    ],
+    "a": "the cloisters wetland",
+    "b": "revoltez-vous!",
+    "ids": [
+      [
+        1782,
+        5292,
+        9303,
+        14401,
+        1933
+      ],
+      [
+        7282,
+        337,
+        665,
+        89,
+        44225,
+        0
+      ]
+    ],
+    "inputs": {
+      "a": "483bc0accf2e0bc958c0637a2117f5bd6708cd3cdd17f1d62c4423e796f7ecdd",
+      "b": "5e24ea40d9494d32ee158b66f6f24a9a80730d49f48e5f6af96af406093326e3"
+    },
+    "accepted": [
+      [
+        "the cloisters wetland",
+        "unanswerable"
+      ],
+      [
+        "revoltez-vous!",
+        "revoltez-vous"
+      ]
+    ],
+    "pixels": {
+      "a": "c6c96d858d49b74a1676b9ff469c798f39f1a217e7d93ead71d6cde16d28ef67",
+      "b": "0acd3c82f0fefa70fc345528efd946d96341ab1b5edd73e3dc6e3507710ee7eb"
+    }
+  },
+  {
+    "id": "vqa-35748",
+    "split": "real",
+    "task": "natural",
+    "question": "what company is this?",
+    "qids": [
+      35748,
+      36848
+    ],
+    "a": "hamilton watch",
+    "b": "cts",
+    "ids": [
+      [
+        5604,
+        16296,
+        3736
+      ],
+      [
+        60903
+      ]
+    ],
+    "inputs": {
+      "a": "5f708d4671d8dcbdca9bd5819a8141d9fa9e01d1c458918d945b59e3f0f0b250",
+      "b": "ef400087272a47bad0e31035d1dcb60f4eeae83e1b39919fd5219891385f0181"
+    },
+    "accepted": [
+      [
+        "hamilton watch"
+      ],
+      [
+        "cts"
+      ]
+    ],
+    "pixels": {
+      "a": "d65dc54c28dff1e046f7ffb74577ef61d267ead5954662134938db095cb42ec1",
+      "b": "5f72952a74f270c51d50159e3b8c24ef242d1cb63167412107c088cf2779e0dc"
+    }
+  },
+  {
+    "id": "vqa-35182",
+    "split": "real",
+    "task": "natural",
+    "question": "what brand of phone is that?",
+    "qids": [
+      35182,
+      35380
+    ],
+    "a": "samsung",
+    "b": "imac",
+    "ids": [
+      [
+        82,
+        14441
+      ],
+      [
+        318,
+        580
+      ]
+    ],
+    "inputs": {
+      "a": "2a0aeaf2f3905564bc3567ca6799850d737afd556d3ce4d40a878539cb0d1404",
+      "b": "8349251087686d0a067bb3c1d5635606e4832bc48d8b3bcfbe48b938383bb801"
+    },
+    "accepted": [
+      [
+        "samsung"
+      ],
+      [
+        "imac"
+      ]
+    ],
+    "pixels": {
+      "a": "32603f5287bb7b43c96fcdc5f656379ce248708fcf187729a471d0931e61ed31",
+      "b": "86ff5648bd9b253400304009fc690ab2016b35069b9f058f60a2065aa8a28ddd"
+    }
+  },
+  {
+    "id": "vqa-37167",
+    "split": "real",
+    "task": "natural",
+    "question": "what book is this?",
+    "qids": [
+      37167,
+      39309
+    ],
+    "a": "papa told me",
+    "b": "the cuckoo's calling",
+    "ids": [
+      [
+        79,
+        18321,
+        3229,
+        752
+      ],
+      [
+        1782,
+        62179,
+        2624,
+        594,
+        8098
+      ]
+    ],
+    "inputs": {
+      "a": "17f5b0dc952a6a6d6bf66a8c890640bc2824a9a8d2696c7ac021416b716ed3b8",
+      "b": "fe4002bcaf1ac3e23a43cbba2a29f402a78107f753d98bf04993f1893d9138c3"
+    },
+    "accepted": [
+      [
+        "papa told me"
+      ],
+      [
+        "the cuckoo's calling"
+      ]
+    ],
+    "pixels": {
+      "a": "212ed5b52e47bcf54007343f2743d80d474f7c1f529ba0c985405f802f05307c",
+      "b": "9278bbb2234c740e56a21699b4ee018ba6d03ec294fc711fb27e01e2975e1370"
+    }
+  },
+  {
+    "id": "vqa-35804",
+    "split": "real",
+    "task": "natural",
+    "question": "what is the name of the airline?",
+    "qids": [
+      35804,
+      37337
+    ],
+    "a": "austrian arrows",
+    "b": "sunexpress",
+    "ids": [
+      [
+        64,
+        590,
+        7266,
+        36957
+      ],
+      [
+        39519,
+        13788
+      ]
+    ],
+    "inputs": {
+      "a": "87bd1d20ebc0c744ab6a3ef0c20bef61963b2ee08ca64c9dc9b776d49238c43b",
+      "b": "c877a192f747b3269c1eded9ee78f4ded06669026b87bd8cc8515325fbac3dfb"
+    },
+    "accepted": [
+      [
+        "austrian arrows"
+      ],
+      [
+        "sunexpress",
+        "sun express"
+      ]
+    ],
+    "pixels": {
+      "a": "333000aeac0a308db5520add1d857acb35e1eed8e4530c7d0d795ff8c4af3530",
+      "b": "27f0bbee3bb03ef9396e6ab178024c0be63fdc0ea94b7e1378fec0cbfef75299"
+    }
+  },
+  {
+    "id": "vqa-35501",
+    "split": "real",
+    "task": "natural",
+    "question": "what brand of beer is this?",
+    "qids": [
+      35501,
+      36449
+    ],
+    "a": "weihenstephaner",
+    "b": "skoj",
+    "ids": [
+      [
+        896,
+        6996,
+        268,
+        9520,
+        9917,
+        261
+      ],
+      [
+        4886,
+        21265
+      ]
+    ],
+    "inputs": {
+      "a": "c947b376f0d3dfd3228ff11d1bb738b39e363b7967e60454a5c6e093087ef654",
+      "b": "17a3a23c1c136eebdaabdd4d435abdeb1206e1408a95c28be6ab529165c6f263"
+    },
+    "accepted": [
+      [
+        "weihenstephaner"
+      ],
+      [
+        "skol",
+        "skoj"
+      ]
+    ],
+    "pixels": {
+      "a": "45f7cf09d685a887c87490c9f59385ea61044a675b2ced4887e3730453a6b38d",
+      "b": "084944ea7298e41a0d95fa120f7d12923021e0baa1b8241722ccfb041112c263"
+    }
+  },
+  {
+    "id": "vqa-35765",
+    "split": "real",
+    "task": "natural",
+    "question": "what does the shirt say?",
+    "qids": [
+      35765,
+      36035
+    ],
+    "a": "monday",
+    "b": "amar",
+    "ids": [
+      [
+        1645,
+        1292
+      ],
+      [
+        15554
+      ]
+    ],
+    "inputs": {
+      "a": "1114de774ac5873c4c7c12e26278cb0a116825880affdcf64e9688dea0d48276",
+      "b": "34037914c5938447b29a3bb1c2172a81e742037b8aa952d3354e73d5cfdda2bf"
+    },
+    "accepted": [
+      [
+        "monday"
+      ],
+      [
+        "amar"
+      ]
+    ],
+    "pixels": {
+      "a": "bfd38e8e41892bff75c9bfccf729accaad9da495036abd6d33316d12b0e9621c",
+      "b": "e466e20fdca0c27f23f8db27fcf7d164f6447395d08bce6401e2900b68406c50"
+    }
+  },
+  {
+    "id": "vqa-35570",
+    "split": "real",
+    "task": "natural",
+    "question": "what is the player's number?",
+    "qids": [
+      35570,
+      36775
+    ],
+    "a": "15",
+    "b": "3",
+    "ids": [
+      [
+        16,
+        20
+      ],
+      [
+        18
+      ]
+    ],
+    "inputs": {
+      "a": "3aa5d97f0727a9262aeb814808ffd645ad1c9a774b00ef9e3b8099e9f58806c1",
+      "b": "3e22d96495b3bc6c5ebf66d15d0178448139ae74700427dadfa762d8d4383fb1"
+    },
+    "accepted": [
+      [
+        "15"
+      ],
+      [
+        "3"
+      ]
+    ],
+    "pixels": {
+      "a": "49e1be6aa08d23491bf184f89c6aaf658d41323b85526395ac81261e02cd1158",
+      "b": "64c3b6bc85ec8031c292268ceb0a2e401289af5ed7f881bb05734cb946c0020b"
+    }
+  },
+  {
+    "id": "vqa-34710",
+    "split": "real",
+    "task": "natural",
+    "question": "what is the name of this product?",
+    "qids": [
+      34710,
+      37329
+    ],
+    "a": "gum plus",
+    "b": "airport extreme",
+    "ids": [
+      [
+        70,
+        372,
+        5519
+      ],
+      [
+        86615,
+        14226
+      ]
+    ],
+    "inputs": {
+      "a": "574651e861f9af80a0ec5556b49da62f5de61acfc4306abb538893c314cdc140",
+      "b": "6a1b580912dcdd9f973d021e3848216df798f8114d097732c2f310b9b18be10d"
+    },
+    "accepted": [
+      [
+        "gum plus"
+      ],
+      [
+        "airport extreme"
+      ]
+    ],
+    "pixels": {
+      "a": "8f5bcfc8a14f8d06b16cc7e70a4aad706ab66727e655b712d86ef69abd2c2fa7",
+      "b": "defdf1393fd810be551b7ef5a73f0620f003aec308eb40074fa8e5cafc8cafe0"
+    }
+  },
+  {
+    "id": "vqa-35487",
+    "split": "real",
+    "task": "natural",
+    "question": "how much is this coin worth?",
+    "qids": [
+      35487,
+      35729
+    ],
+    "a": "one pound",
+    "b": "2 dollars",
+    "ids": [
+      [
+        603,
+        30023
+      ],
+      [
+        17,
+        11192
+      ]
+    ],
+    "inputs": {
+      "a": "52e9ebb1c90e9a25bd5d8eed3101957392ccde82ee0c389755f644ff36f4406c",
+      "b": "3abbd37520570d3acab739a6f1cc4e2d83b4a0641bf243a009a753846bb7ea39"
+    },
+    "accepted": [
+      [
+        "one pound"
+      ],
+      [
+        "2 dollars"
+      ]
+    ],
+    "pixels": {
+      "a": "3c8164d1e1c2e9a3d65a33fdbcd5a48a369b9434b9fcf00099de73ae33d7caa8",
+      "b": "c199bccc4b6dfb5a79b6f4a895280100bd5ae57f67d37614a6de411ef489977f"
+    }
+  },
+  {
+    "id": "vqa-34868",
+    "split": "real",
+    "task": "natural",
+    "question": "what brand is the remote control?",
+    "qids": [
+      34868,
+      38202
+    ],
+    "a": "kicker",
+    "b": "regza",
+    "ids": [
+      [
+        74,
+        5215
+      ],
+      [
+        1580,
+        4360
+      ]
+    ],
+    "inputs": {
+      "a": "441fef2092302a93b4ec6b050a2ec8c3ed99950c22ddf668ed2c8eb1fab8c8f6",
+      "b": "349b707a6849e1544836eed9b38c9c07a0d1f870997bdfd4d51520140ca2636a"
+    },
+    "accepted": [
+      [
+        "kicker"
+      ],
+      [
+        "regza"
+      ]
+    ],
+    "pixels": {
+      "a": "14bc4ea7f58b756e6e8c5d738f219b2c925aa05d0d6c7a20e142e5b87bbbea85",
+      "b": "9d4116c6f9423fb1ba46406227e81e81b85fee42c55e40094090a1e6e2037e6d"
+    }
+  },
+  {
+    "id": "vqa-37231",
+    "split": "real",
+    "task": "natural",
+    "question": "what day is it?",
+    "qids": [
+      37231,
+      37569
+    ],
+    "a": "friday",
+    "b": "66",
+    "ids": [
+      [
+        1626,
+        48878
+      ],
+      [
+        21,
+        21
+      ]
+    ],
+    "inputs": {
+      "a": "2d5dd70ac2af2bae727d6dbf659205f478c85e9d8abe75dbf6cf424fd910c742",
+      "b": "71fe5f30cbd83cd8b00265aee096c21378a0da770601b15adc92cccbe9ad7d11"
+    },
+    "accepted": [
+      [
+        "friday"
+      ],
+      [
+        "66"
+      ]
+    ],
+    "pixels": {
+      "a": "53b044da3646bbaad8844bb17f56bf8f8a4d9addc484f6f1a26cf818159d0009",
+      "b": "6966593a66b06fdacf44dd64408cb1bfd9fcdcb9c64e4bf4f76edd3d388f1116"
+    }
+  },
+  {
+    "id": "vqa-36231",
+    "split": "real",
+    "task": "natural",
+    "question": "what is the brand of this beer?",
+    "qids": [
+      36231,
+      36919
+    ],
+    "a": "slumbrew",
+    "b": "cobra",
+    "ids": [
+      [
+        3226,
+        3551,
+        4266
+      ],
+      [
+        59410
+      ]
+    ],
+    "inputs": {
+      "a": "26216a8fb0ee98e71d6d81d42cf1cfea9469001fd191b9e207a3b534c3c1989d",
+      "b": "72ef309d883df81729bc48b7ca8e7792b0a7a2ea1dd1d9ef57782a19464958c4"
+    },
+    "accepted": [
+      [
+        "slumbrew"
+      ],
+      [
+        "cobra"
+      ]
+    ],
+    "pixels": {
+      "a": "2513bb18a5c06461f1c73649c7922898549164384cd32e42e39387990fb2e297",
+      "b": "5063b2b73f71de3df0f5fd78d2d68409e06954f4148d514d56a43ff17fbcd6fa"
+    }
+  },
+  {
+    "id": "vqa-36704",
+    "split": "real",
+    "task": "natural",
+    "question": "what is the name on the box?",
+    "qids": [
+      36704,
+      37359
+    ],
+    "a": "laneige",
+    "b": "cheese",
+    "ids": [
+      [
+        37847,
+        7256
+      ],
+      [
+        1528,
+        2367
+      ]
+    ],
+    "inputs": {
+      "a": "264a0d177adc872027bda569ae9ee6c4d17689a248156095bf9b6fc8b5836995",
+      "b": "0713a88d9213dfbdc6312956f36831304bae153f1ede53f2cc06c62e05a9f9a9"
+    },
+    "accepted": [
+      [
+        "laneige"
+      ],
+      [
+        "cheese"
+      ]
+    ],
+    "pixels": {
+      "a": "ba5a8f948fe91d2b360dbdbfd1b45eab5581e38c1d240934dd14c4d1e0993cc3",
+      "b": "d78ac376248e8b3a9dafe7dc0e3afb8d28329df5bc44e00dfad2cd6e656025f5"
+    }
+  },
+  {
+    "id": "vqa-35957",
+    "split": "real",
+    "task": "natural",
+    "question": "what is the first letter of the title?",
+    "qids": [
+      35957,
+      38369
+    ],
+    "a": "g",
+    "b": "i",
+    "ids": [
+      [
+        70
+      ],
+      [
+        72
+      ]
+    ],
+    "inputs": {
+      "a": "552c9d49e611e5c6a9b3e5068e6457a151440b1b2251420f87e3baaf7e360247",
+      "b": "19eb452cfe8a61870a1b749b516bf0b416e53695f15a0c137bf6567132ecaa50"
+    },
+    "accepted": [
+      [
+        "g"
+      ],
+      [
+        "i"
+      ]
+    ],
+    "pixels": {
+      "a": "84a661e7db05c3e00b969b68cf3dff90fc208cdfc1fb1f7e9ad2f6541080a0d1",
+      "b": "6867aa8dfa95385a45c6df0b20e63a8bbc2124ae099f8a3ef41ebe94c8a6f8cf"
+    }
+  },
+  {
+    "id": "vqa-36486",
+    "split": "real",
+    "task": "natural",
+    "question": "what brand is the clock?",
+    "qids": [
+      36486,
+      37514
+    ],
+    "a": "citizen",
+    "b": "breitling",
+    "ids": [
+      [
+        53861,
+        23678
+      ],
+      [
+        20512,
+        275,
+        2718
+      ]
+    ],
+    "inputs": {
+      "a": "a1fa3b2c0647d2b3a95afe033492222682694a4879e1c754c5ff8573f43f3b58",
+      "b": "21b6f83dd8e5ed001466b065fd81a0e4a4b9317236827b5d89bb0c1a6a17920d"
+    },
+    "accepted": [
+      [
+        "citizen"
+      ],
+      [
+        "breitling"
+      ]
+    ],
+    "pixels": {
+      "a": "f82c4267c1085ac7234241afe39b7b024f0a9b8ec174cb015ffb0914e644656a",
+      "b": "40076b81d3c0094e0535137b5b0800de5e2ef2639a6db5dadbc93b0eedb9160c"
+    }
+  },
+  {
+    "id": "vqa-35708",
+    "split": "real",
+    "task": "natural",
+    "question": "what is the name of the restaurant?",
+    "qids": [
+      35708,
+      37614
+    ],
+    "a": "donut world",
+    "b": "pizza palace",
+    "ids": [
+      [
+        15007,
+        332,
+        1879
+      ],
+      [
+        92438,
+        43339
+      ]
+    ],
+    "inputs": {
+      "a": "9c8273e9517acc5188329f22dca661b473adc4fa05d8bd77cd8fe2a2aa0cb3a1",
+      "b": "95240de106188f3819a44e6d221f560a7337a70fc25dfcae0bb856be683b8ea7"
+    },
+    "accepted": [
+      [
+        "donut world"
+      ],
+      [
+        "pizza palace"
+      ]
+    ],
+    "pixels": {
+      "a": "65bccd0590114a4871ca3874ad144d86dfb74efd2819bf85ec06d45b71625b1b",
+      "b": "90842ca9be3e06afb2ad4ea182b311cee46f9e580e56fb22ca0c249a82617721"
+    }
+  },
+  {
+    "id": "vqa-35064",
+    "split": "real",
+    "task": "natural",
+    "question": "what is the title of this book?",
+    "qids": [
+      35064,
+      35889
+    ],
+    "a": "the north shore watch and other poems",
+    "b": "a leaf of the gutenberg bible",
+    "ids": [
+      [
+        1782,
+        10200,
+        30184,
+        3736,
+        323,
+        1008,
+        44219
+      ],
+      [
+        64,
+        15933,
+        315,
+        279,
+        342,
+        44433,
+        60201
+      ]
+    ],
+    "inputs": {
+      "a": "acb980b575726a2f30bb09a9fe1b5c4fa18dbe4ec7b2fb642a25bc5894f3d17e",
+      "b": "e69c1c7ad7b2b9d9e8662bf292a9dab94f5a5120ffd62aa01afc2d01639e8ccc"
+    },
+    "accepted": [
+      [
+        "the north shore watch and other poems"
+      ],
+      [
+        "a leaf of the gutenberg bible"
+      ]
+    ],
+    "pixels": {
+      "a": "64dcab3fd17c8fa13ffe0f5bae15f38b161f9686c7191089074e6e469769a169",
+      "b": "44a673f06161c52f36642f634662d09c5d20df177bc61a66b639af4673598012"
+    }
+  },
+  {
+    "id": "vqa-38627",
+    "split": "real",
+    "task": "natural",
+    "question": "what year was this from?",
+    "qids": [
+      38627,
+      39146
+    ],
+    "a": "2013",
+    "b": "2010",
+    "ids": [
+      [
+        17,
+        15,
+        16,
+        18
+      ],
+      [
+        17,
+        15,
+        16,
+        15
+      ]
+    ],
+    "inputs": {
+      "a": "cb0596e57ceace8a4364d6c922e0db001763236647cc757ad86cac12107f7091",
+      "b": "e8034b25cc98f3911134854da9f5482fb1522a62e07288a2369f294177c3e1e1"
+    },
+    "accepted": [
+      [
+        "2013"
+      ],
+      [
+        "2010"
+      ]
+    ],
+    "pixels": {
+      "a": "b505c846e51fda966e9dc9bcc97a8e88b33f649cdc49475f80d245491d67bef6",
+      "b": "8f9b69c1cdef4cdad92698bc2d5d59aba79e29608033dfc24d0c997479ad109a"
+    }
+  },
+  {
+    "id": "vqa-36502",
+    "split": "real",
+    "task": "natural",
+    "question": "what number is on the jersey?",
+    "qids": [
+      36502,
+      37631
+    ],
+    "a": "7",
+    "b": "9",
+    "ids": [
+      [
+        22
+      ],
+      [
+        24
+      ]
+    ],
+    "inputs": {
+      "a": "7701c933d05f35b82ae2044e5e956f309607803de931b5fbeb6dda9495547029",
+      "b": "c599468adcc6aacb6382c2c1d6d5c6c6d4457c75159163ff0c9d58f58e193ba5"
+    },
+    "accepted": [
+      [
+        "7"
+      ],
+      [
+        "9"
+      ]
+    ],
+    "pixels": {
+      "a": "b972bd9d9009825055fa916cc8525a2b3527548894d67e74e93b4de0b6482356",
+      "b": "b3e280b5a96616cd13c6f533cda6fc39edcf2ffd2470adc956252bf96bd60c0c"
+    }
+  },
+  {
+    "id": "vqa-34604",
+    "split": "real",
+    "task": "natural",
+    "question": "what kind of beer is this?",
+    "qids": [
+      34604,
+      34852
+    ],
+    "a": "ale",
+    "b": "all malt",
+    "ids": [
+      [
+        1574
+      ],
+      [
+        541,
+        54656
+      ]
+    ],
+    "inputs": {
+      "a": "94bf572cb90c71d92184f1c57657e2f65c72cfacc60a89b85ab2d8bf5f396f20",
+      "b": "c2ac7804a9835311ee7b130d6f8f755410eb6fc5a68b9016367cfa91f8fcd233"
+    },
+    "accepted": [
+      [
+        "ale"
+      ],
+      [
+        "all malt"
+      ]
+    ],
+    "pixels": {
+      "a": "241970b5541d711c7ed3045a95cc87b09412d60ec25ce021667988dbd21cd084",
+      "b": "627cb547baefdcef13f53439258fc62ee9f384b1f7d930b12386d466ec1e2c28"
+    }
+  },
+  {
+    "id": "vqa-36434",
+    "split": "real",
+    "task": "natural",
+    "question": "what brand is on the box?",
+    "qids": [
+      36434,
+      37404
+    ],
+    "a": "fujifilm",
+    "b": "panasonic",
+    "ids": [
+      [
+        69,
+        9635,
+        333,
+        9484
+      ],
+      [
+        848,
+        42275
+      ]
+    ],
+    "inputs": {
+      "a": "5ff9e96ec75d06b422a2e93c2362c564c4fda8e7c57a54d2fc66a23e146b6ae8",
+      "b": "5ff672b3069a0f65249dd32587ab3c72c2043e1ba1ef6d04ed39f38ced06cadf"
+    },
+    "accepted": [
+      [
+        "fujifilm"
+      ],
+      [
+        "panasonic"
+      ]
+    ],
+    "pixels": {
+      "a": "2de02e629cf2683bab42bef6680d5d81ce186c659d85d864fb7d4cc93444058a",
+      "b": "66c911fe19ccf39e4e90ea1d7ca846a5069bb2f96648b76e8a3d4a9f9ad66c98"
+    }
+  },
+  {
+    "id": "vqa-36917",
+    "split": "real",
+    "task": "natural",
+    "question": "what team does this player play for?",
+    "qids": [
+      36917,
+      38817
+    ],
+    "a": "detroit",
+    "b": "cubs",
+    "ids": [
+      [
+        67,
+        18328
+      ],
+      [
+        66,
+        15738
+      ]
+    ],
+    "inputs": {
+      "a": "73551afeec7f718635870374c58705ab714d01fcd2873cd6c613e8c8fcaa8bab",
+      "b": "614271de87acbcbff20c6a57c218f12adcea39fd7d28587ab828a00b42be6280"
+    },
+    "accepted": [
+      [
+        "detroit"
+      ],
+      [
+        "cubs"
+      ]
+    ],
+    "pixels": {
+      "a": "ce8ba470bfe085c36d7ac4570a417c9a438c71b0705077f7c4bcc47b048c85c7",
+      "b": "7cd029ae1c36206c10a9f8b5036df5e353d4549eb760bfa7e99f2a39a30555a8"
+    }
+  },
+  {
+    "id": "vqa-38619",
+    "split": "real",
+    "task": "natural",
+    "question": "what is their website?",
+    "qids": [
+      38619,
+      39527
+    ],
+    "a": "losmocanos.com",
+    "b": "www.ofog.org",
+    "ids": [
+      [
+        2301,
+        76,
+        509,
+        43605,
+        905
+      ],
+      [
+        2136,
+        10229,
+        538,
+        2659
+      ]
+    ],
+    "inputs": {
+      "a": "60e6eb87471bb7318a64d96117d0708f4fe263f070e2e8bd6d7a8344c3ca1da4",
+      "b": "2c142a72e969166bc397eed8cd043affd2b10e907753786cc68049101b1dbdc2"
+    },
+    "accepted": [
+      [
+        "losmocanos.com"
+      ],
+      [
+        "www.ofog.org"
+      ]
+    ],
+    "pixels": {
+      "a": "9990aeee9b17e7dd12549f1abbb4df52cb17404983250c8abe6169a5222af98a",
+      "b": "16ef7f1e915e0ca79eb2829f40e929b7bd860b878d0c8e0deb00541ee4271a08"
+    }
+  },
+  {
+    "id": "vqa-35998",
+    "split": "real",
+    "task": "natural",
+    "question": "what does the license plate say?",
+    "qids": [
+      35998,
+      36351
+    ],
+    "a": "hf62 gvo",
+    "b": "my gto",
+    "ids": [
+      [
+        44754,
+        21,
+        17,
+        342,
+        3334
+      ],
+      [
+        2408,
+        342,
+        983
+      ]
+    ],
+    "inputs": {
+      "a": "8175b908930d5e6fb4bca6b534e7d5d66fb9aa6e03ea9a11c14feb35e7eb8798",
+      "b": "792b4d7680038b4c47daf2b5ea37973ddc312f3ce01625cf5296caaae773e243"
+    },
+    "accepted": [
+      [
+        "hf62 gvo",
+        "hf62gvo"
+      ],
+      [
+        "my gto"
+      ]
+    ],
+    "pixels": {
+      "a": "2f24292f1bdd9d58547c7803d86aa09f45df70eaad78fbc9c9992302da3ce372",
+      "b": "cee33e0a56fc0941f9bfa11e89376d23c7d1d0096380e6c6acbfa44b2b07c429"
+    }
+  },
+  {
+    "id": "vqa-34873",
+    "split": "real",
+    "task": "natural",
+    "question": "what is the book title?",
+    "qids": [
+      34873,
+      36559
+    ],
+    "a": "dealing in desire",
+    "b": "zorba the greek",
+    "ids": [
+      [
+        450,
+        6132,
+        304,
+        12591
+      ],
+      [
+        89,
+        269,
+        4645,
+        279,
+        342,
+        10726
+      ]
+    ],
+    "inputs": {
+      "a": "49aaaab874bfe35fcc934b2ac02f2d462b7ef91137772872240a8d9cb1da8b95",
+      "b": "c485dec7416821fb24b21623ad00f257a97a2e8d19b149c36c4372b2c7736a56"
+    },
+    "accepted": [
+      [
+        "dealing in desire"
+      ],
+      [
+        "zorba the greek"
+      ]
+    ],
+    "pixels": {
+      "a": "1eddf539a706b8af15576ab4efdb04a6f5777edc7f62050e53e0a5199841f343",
+      "b": "1279bd7f901733a9799126bb4bf7dfd3f15d75cf459e9975df449bcc6ab9806f"
+    }
+  },
+  {
+    "id": "vqa-37610",
+    "split": "real",
+    "task": "natural",
+    "question": "what is the name of this magazine?",
+    "qids": [
+      37610,
+      38005
+    ],
+    "a": "madkids",
+    "b": "edge",
+    "ids": [
+      [
+        20302,
+        73896
+      ],
+      [
+        7186
+      ]
+    ],
+    "inputs": {
+      "a": "64fade7e8731578eae987063956f79ee13bbf63b3ecf53ddbafce288fb37a5d5",
+      "b": "4227f802b476e74c97c567ce15b09b9a3f484bd479fdee5f0b1630c3656ed26b"
+    },
+    "accepted": [
+      [
+        "madkids",
+        "mad kids"
+      ],
+      [
+        "edge"
+      ]
+    ],
+    "pixels": {
+      "a": "c0099c224fffde4f3b76e6e868652db4842658cdc06d90161964bffbd5847993",
+      "b": "07d12241c10cb972062b342a82c507bd90036649e4d280ed2494e1f4b3b27408"
+    }
+  },
+  {
+    "id": "vqa-36763",
+    "split": "real",
+    "task": "natural",
+    "question": "what is the name of the business?",
+    "qids": [
+      36763,
+      38733
+    ],
+    "a": "stem",
+    "b": "paddy reillys",
+    "ids": [
+      [
+        64088
+      ],
+      [
+        79,
+        22478,
+        312,
+        14385,
+        82
+      ]
+    ],
+    "inputs": {
+      "a": "67b1bdaee82575a2dda6dbb474f8958593b372f8dbd88a81242173689e96e1f7",
+      "b": "2c99e0292451fd8ab92e86d062e2f6de1cb8721594369898a1eb78ef4f47b2ca"
+    },
+    "accepted": [
+      [
+        "stem",
+        "airport business centre"
+      ],
+      [
+        "paddy reillys"
+      ]
+    ],
+    "pixels": {
+      "a": "0318a590fa1c713fe041985f46f06aa84b2b6496b03c8e062cc95512bad2676b",
+      "b": "3b89106d582c7786f6aef69b731fe3bd997a8c00bed42872f3af92a4a1a576ca"
+    }
+  },
+  {
+    "id": "vqa-37881",
+    "split": "real",
+    "task": "natural",
+    "question": "what time does the watch read?",
+    "qids": [
+      37881,
+      39247
+    ],
+    "a": "7:26",
+    "b": "12:30",
+    "ids": [
+      [
+        22,
+        25,
+        17,
+        21
+      ],
+      [
+        16,
+        17,
+        25,
+        18,
+        15
+      ]
+    ],
+    "inputs": {
+      "a": "9e2ac7e191dfd247e3030655e46e306e624627e28cdfb95c704f21805b67886d",
+      "b": "b5aa385e08e13f169e9403b2c8822d101d388090439a3a5996ff8c3b6b042913"
+    },
+    "accepted": [
+      [
+        "7:26"
+      ],
+      [
+        "12:30"
+      ]
+    ],
+    "pixels": {
+      "a": "45f38a1d28e3855786b56ecd771d1db0bc3ff956e5799d45dd455afd67e9af06",
+      "b": "e34af512c6c8e08127fb86fcfab445bfcd6aeea23eabfa8db29210ef29cbbf6d"
+    }
+  },
+  {
+    "id": "vqa-36397",
+    "split": "real",
+    "task": "natural",
+    "question": "what brand is this item?",
+    "qids": [
+      36397,
+      39275
+    ],
+    "a": "chamberlain",
+    "b": "loka",
+    "ids": [
+      [
+        331,
+        15221,
+        51971
+      ],
+      [
+        385,
+        4554
+      ]
+    ],
+    "inputs": {
+      "a": "17d9af0ba38651165e8b823bd39702e68da75375c5c9156f84c7e8976283f18a",
+      "b": "67045399a9ce77debc389f8addc6c5e08cba51ebae7adb5452f58e8230916cc2"
+    },
+    "accepted": [
+      [
+        "chamberlain"
+      ],
+      [
+        "loka"
+      ]
+    ],
+    "pixels": {
+      "a": "b37888da615d4c32e69579cf1be2867c767a04966b0bf4e0760d3058d247fdc7",
+      "b": "9e578bb9eb3d713ceb13e1f8ce57ee727c545c74577eecda6c18d340580b386f"
+    }
+  },
+  {
+    "id": "vqa-37496",
+    "split": "real",
+    "task": "natural",
+    "question": "what is the name of the shop?",
+    "qids": [
+      37496,
+      38824
+    ],
+    "a": "shoegasm",
+    "b": "motor kars",
+    "ids": [
+      [
+        927,
+        78,
+        791,
+        10530
+      ],
+      [
+        57988,
+        595,
+        1561
+      ]
+    ],
+    "inputs": {
+      "a": "3c15aa70626e39797c418364f1545e317b24ed6c1e0323c8977ebba68b4bafea",
+      "b": "2809b3ea6df0b9736e607e556e4756cbc07bf0caa027fab9aab82e07a8628163"
+    },
+    "accepted": [
+      [
+        "shoegasm"
+      ],
+      [
+        "motor kars"
+      ]
+    ],
+    "pixels": {
+      "a": "8fb8708a785ea61594f247eed411328cf6388ce539cdb78fd262bc5ffde5e67f",
+      "b": "d10fbfb791a8d24c9360f27578c689de371613f260d76bcf3e260545f0e67196"
+    }
+  },
+  {
+    "id": "vqa-34635",
+    "split": "real",
+    "task": "natural",
+    "question": "what time is it?",
+    "qids": [
+      34635,
+      34692
+    ],
+    "a": "13:57",
+    "b": "7:28",
+    "ids": [
+      [
+        16,
+        18,
+        25,
+        20,
+        22
+      ],
+      [
+        22,
+        25,
+        17,
+        23
+      ]
+    ],
+    "inputs": {
+      "a": "815e97ea682150c30b8a1ddbd142194a9b3845a019fa817d5a007ef6081cfa01",
+      "b": "58fc58b606e2fa7906f5341e93be95d3701e24401f259432b9188072d2722773"
+    },
+    "accepted": [
+      [
+        "13:57"
+      ],
+      [
+        "7:28"
+      ]
+    ],
+    "pixels": {
+      "a": "e40a953a70f73083c09a471a6c4d62065d593d20f0c53c5c9dc7333f9de8fd52",
+      "b": "ece36693c9c9947f6641fd4d6c505e9b19ccc67f6349a1f0ecc618f60e54fbf6"
+    }
+  },
+  {
+    "id": "vqa-34969",
+    "split": "real",
+    "task": "natural",
+    "question": "what kind of drink is this?",
+    "qids": [
+      34969,
+      36552
+    ],
+    "a": "energy",
+    "b": "xibeca",
+    "ids": [
+      [
+        17489
+      ],
+      [
+        87,
+        579,
+        22794
+      ]
+    ],
+    "inputs": {
+      "a": "3b742d87134a2d7189a545f0699f8ede4f9d5f05d7df9ad19110d2d6b303ae77",
+      "b": "b7ff3e066987b0b6d5042575c31861406de588699cd43b6e97fe77b9e2033496"
+    },
+    "accepted": [
+      [
+        "energy",
+        "energy drink"
+      ],
+      [
+        "xibeca"
+      ]
+    ],
+    "pixels": {
+      "a": "66474b2d28f9d01acd0874fb6836f951f8116a68c6e6d33d7ce4f963a5ddc744",
+      "b": "aaa96cf2aa9fcb580a526e0ffdeba2ea2846fb4592f5646a55bd1b084b850bfd"
+    }
+  },
+  {
+    "id": "vqa-36637",
+    "split": "real",
+    "task": "natural",
+    "question": "what team is playing?",
+    "qids": [
+      36637,
+      38196
+    ],
+    "a": "lipscomb",
+    "b": "ashland",
+    "ids": [
+      [
+        75,
+        3077,
+        21873
+      ],
+      [
+        988,
+        1933
+      ]
+    ],
+    "inputs": {
+      "a": "b6f8178e4c036faf1028267500d564fda5b51b0cdfa84ff47888619eac429e1e",
+      "b": "5c0a0f631543dcdfd00bef41bcaed712eea933fe02af87d406c969d8be468271"
+    },
+    "accepted": [
+      [
+        "lipscomb"
+      ],
+      [
+        "ashland"
+      ]
+    ],
+    "pixels": {
+      "a": "9a5f1f21c067a26f99e297a1d0e9a911413d80805e5e80720b82441f4e338eb9",
+      "b": "ffe162df374cac5ac34abcaa68b1c3a46b9fab2233b19edc74b6ec1eb351cf71"
+    }
+  },
+  {
+    "id": "vqa-35164",
+    "split": "real",
+    "task": "natural",
+    "question": "what does her sash say?",
+    "qids": [
+      35164,
+      37242
+    ],
+    "a": "veedol",
+    "b": "angel",
+    "ids": [
+      [
+        586,
+        291,
+        337
+      ],
+      [
+        17281
+      ]
+    ],
+    "inputs": {
+      "a": "66c3b3dcf792b56944dd870ef2e133116884153290d6fa2bdb1e7564c039a66c",
+      "b": "8e98c2b5890c65f295b5bb3c519d10b287f77402f2d75c7d051211973f9e592b"
+    },
+    "accepted": [
+      [
+        "veedol"
+      ],
+      [
+        "angel"
+      ]
+    ],
+    "pixels": {
+      "a": "079be08e9d0d240fdddc93188ea6fdf8d16b23f0caa8ec98b96f3dbfde7d8776",
+      "b": "cbae4ada87520d32b7dec295b94cc57406320f052f9783bac355aaadbaa2c7a7"
+    }
+  },
+  {
+    "id": "vqa-38737",
+    "split": "real",
+    "task": "natural",
+    "question": "what year was this bottle made?",
+    "qids": [
+      38737,
+      38900
+    ],
+    "a": "1998",
+    "b": "2006",
+    "ids": [
+      [
+        16,
+        24,
+        24,
+        23
+      ],
+      [
+        17,
+        15,
+        15,
+        21
+      ]
+    ],
+    "inputs": {
+      "a": "8372f178346a8d7bf34e201666f12b43d62e04c6c0fe4293c693ba5b2d444f19",
+      "b": "2dacbf6a84285a65cc2e23e8ebcf296df6ba744f98167e7f33d319ff215fa276"
+    },
+    "accepted": [
+      [
+        "1998"
+      ],
+      [
+        "2006"
+      ]
+    ],
+    "pixels": {
+      "a": "1eddf1c4a3ed0be727aa170e72da8ffe7a50168fd7a4e6e4e4fb88ad22802a98",
+      "b": "eb8e787ad6c514f5247696a108dde588499c8d085739e89bf20199cf294815f2"
+    }
+  },
+  {
+    "id": "vqa-35123",
+    "split": "real",
+    "task": "natural",
+    "question": "who makes the tv?",
+    "qids": [
+      35123,
+      36093
+    ],
+    "a": "lg",
+    "b": "jvc",
+    "ids": [
+      [
+        11819
+      ],
+      [
+        73,
+        7362
+      ]
+    ],
+    "inputs": {
+      "a": "a8beff1641b95559f16e9e2e1dd0a87e1edd0c8f3b08c752929ed1a2c6666d06",
+      "b": "a8b70f57a0e6d83c7bae2003c16a510eeba9db2f2e1f3d7b25621e38fd8ca72f"
+    },
+    "accepted": [
+      [
+        "lg"
+      ],
+      [
+        "jvc"
+      ]
+    ],
+    "pixels": {
+      "a": "35f3e04603e9d8849e3d50d2a9a92a1bd15a2bade148a6afc3c1caeecda99c65",
+      "b": "31de0c645785d8e1d576d6be52bb202c68f31131ae3e8c29a9720ea384bc761b"
+    }
+  },
+  {
+    "id": "vqa-35686",
+    "split": "real",
+    "task": "natural",
+    "question": "what is the name of this boat?",
+    "qids": [
+      35686,
+      39013
+    ],
+    "a": "charisma",
+    "b": "filipina princess",
+    "ids": [
+      [
+        1762,
+        38152
+      ],
+      [
+        12441,
+        573,
+        2210,
+        39588
+      ]
+    ],
+    "inputs": {
+      "a": "622d261acb66d7ad1047cac22c1ffd81372edfb6cd57bc8cd8c4c3608856f42e",
+      "b": "ae9e41b8f367025a65317cf60dd1b0dfbabb368c135427bafec6be7c95b0bdc9"
+    },
+    "accepted": [
+      [
+        "charisma"
+      ],
+      [
+        "filipina princess"
+      ]
+    ],
+    "pixels": {
+      "a": "bb34809875879c70d98f12da00bfd25763fca67ce5db438df5732795f22b12d3",
+      "b": "08ef6ae868ba631ff5f54a266900630849ca6ab2a084bc4b0394e75409a045ad"
+    }
+  },
+  {
+    "id": "vqa-36951",
+    "split": "real",
+    "task": "natural",
+    "question": "what is the title of the top book?",
+    "qids": [
+      36951,
+      37275
+    ],
+    "a": "la dominacion masculina v otros",
+    "b": "alphabet wings",
+    "ids": [
+      [
+        4260,
+        11111,
+        5806,
+        36098,
+        2210,
+        348,
+        38405
+      ],
+      [
+        89453,
+        26204
+      ]
+    ],
+    "inputs": {
+      "a": "ee09482f03228fa9b5f5eaa67a1f414c4ea86ac2318201dc9d919d804b28b867",
+      "b": "151b7bc1a91966e708ae95d4f1b096a1205dec0405a679404261bb02012c5d54"
+    },
+    "accepted": [
+      [
+        "la dominacion masculina v otros"
+      ],
+      [
+        "alphabet wings"
+      ]
+    ],
+    "pixels": {
+      "a": "24e26475bb8279ef16cd5ccb39dec90c2487d83f71b3c4643ada51799cccb324",
+      "b": "ff72b362e0c812b1909b899205dd002c5a5d25b9aa21b71b52be9dcebca1249b"
+    }
+  },
+  {
+    "id": "vqa-38580",
+    "split": "real",
+    "task": "natural",
+    "question": "what number is on his jersey?",
+    "qids": [
+      38580,
+      39460
+    ],
+    "a": "5",
+    "b": "32",
+    "ids": [
+      [
+        20
+      ],
+      [
+        18,
+        17
+      ]
+    ],
+    "inputs": {
+      "a": "dae9d9d5932fbda53ea41e865e8a4e51a013af9cf2f26201b8b44c67eeb30fd2",
+      "b": "e5bfe7521386d8ac4f074e2fb63abeba7b14c509b8c40de6a193528a16e18ac8"
+    },
+    "accepted": [
+      [
+        "5"
+      ],
+      [
+        "32"
+      ]
+    ],
+    "pixels": {
+      "a": "5ef23afdbfd2317f05d8219cbfd5050e126b8ae8a0470853dfa32be26f15ce1b",
+      "b": "26b728372f4243ea98ea0619e1f630f42b5bb03d88efab02ecb29c24d9ce1020"
+    }
+  },
+  {
+    "id": "vqa-37948",
+    "split": "real",
+    "task": "natural",
+    "question": "who is the photographer?",
+    "qids": [
+      37948,
+      38130
+    ],
+    "a": "james wong howe",
+    "b": "dustin plunkett",
+    "ids": [
+      [
+        73,
+        971,
+        289,
+        644,
+        1246,
+        68
+      ],
+      [
+        67,
+        44235,
+        625,
+        3122,
+        7066
+      ]
+    ],
+    "inputs": {
+      "a": "01aba7df1c71e74679199440fb55f9e6349987fa692d210344532b55058cf354",
+      "b": "5e67ed601d096e5ad0ed004a98963fd72a7e2a26c6eb776e40537afd0bcb0940"
+    },
+    "accepted": [
+      [
+        "james wong howe"
+      ],
+      [
+        "dustin plunkett"
+      ]
+    ],
+    "pixels": {
+      "a": "328c82a1ba4ea563c7230716fe036cd439f91615c008aab30a05f986275b800c",
+      "b": "dac3ae227f1803d7c7df58ceeaec772e21e31dec7fe13ce9db364800c5754621"
+    }
+  },
+  {
+    "id": "vqa-36125",
+    "split": "real",
+    "task": "natural",
+    "question": "what is the title of the books?",
+    "qids": [
+      36125,
+      38867
+    ],
+    "a": "paul and the faithfulness of god",
+    "b": "mr. badger",
+    "ids": [
+      [
+        79,
+        4943,
+        323,
+        279,
+        9881,
+        30414,
+        315,
+        9886
+      ],
+      [
+        20946,
+        13,
+        3873,
+        1389
+      ]
+    ],
+    "inputs": {
+      "a": "10103d1116cb717b6e4a098fb49abf85c41da99cb0bb9b21a8b8ce1b55ecc75f",
+      "b": "0ad18ece1c688e5477451c5f745ab3936128f1675300fddd2f97de71cf5d8fa3"
+    },
+    "accepted": [
+      [
+        "paul and the faithfulness of god"
+      ],
+      [
+        "mr. badger"
+      ]
+    ],
+    "pixels": {
+      "a": "9e7637f4fb0c160d6b9f40a31efa1057c61d519d4b9f191b34cf2d4910c7594c",
+      "b": "604473c26469e6df85b32b81cf579c9fe947e1c567feabcdfe1698780d392cbd"
+    }
+  },
+  {
+    "id": "vqa-34662",
+    "split": "real",
+    "task": "natural",
+    "question": "what is in the bottles?",
+    "qids": [
+      34662,
+      36409
+    ],
+    "a": "corona",
+    "b": "5 hour energy",
+    "ids": [
+      [
+        6005,
+        6721
+      ],
+      [
+        20,
+        6460,
+        4802
+      ]
+    ],
+    "inputs": {
+      "a": "cbd4a110f6df39e56299d4db7cbbc7cac01a8c497a7331dd5dc7cb52651ba6df",
+      "b": "7fd81e85f85c74fe61ba2b507cdba8be0a65d782f4558b6bb11df2fc7c3d893f"
+    },
+    "accepted": [
+      [
+        "corona"
+      ],
+      [
+        "5 hour energy",
+        "5-hour energy"
+      ]
+    ],
+    "pixels": {
+      "a": "06d49423b64bbc70993819291dd1026a9228d2236bf0b99f96f1e27e4a2d0133",
+      "b": "0627e4caa04eedad6d853642a72d2b57bbc42b2ca6b08421b2e0dd11ed18345f"
+    }
+  },
+  {
+    "id": "vqa-36593",
+    "split": "real",
+    "task": "natural",
+    "question": "what is the name of this beer?",
+    "qids": [
+      36593,
+      36854
+    ],
+    "a": "beez neez",
+    "b": "aperol",
+    "ids": [
+      [
+        1371,
+        10125,
+        834,
+        10125
+      ],
+      [
+        3191,
+        337
+      ]
+    ],
+    "inputs": {
+      "a": "13b469c0d2ccecae5c6e85f5fda5b39e4364ef355390a7cc2e6e09d3b0176d5d",
+      "b": "7169d28aab430a932dd17db4c72fa60ee1d79fea8c0da4e59d574af3d2d6be4c"
+    },
+    "accepted": [
+      [
+        "beez neez"
+      ],
+      [
+        "aperol"
+      ]
+    ],
+    "pixels": {
+      "a": "aacd33e18b8bde4e2e9f9238bb391be6c85bc6cae85f380da07de491cd66ffda",
+      "b": "5c08ece204fa6957b8a4e3da73516b9afc03a53a8166a32b4d8f8485bc4405dd"
+    }
+  },
+  {
+    "id": "vqa-34623",
+    "split": "real",
+    "task": "natural",
+    "question": "what year was this taken?",
+    "qids": [
+      34623,
+      37182
+    ],
+    "a": "2012",
+    "b": "2014",
+    "ids": [
+      [
+        17,
+        15,
+        16,
+        17
+      ],
+      [
+        17,
+        15,
+        16,
+        19
+      ]
+    ],
+    "inputs": {
+      "a": "d6aeab8692afbdc79bba77160a7ef2260dc10aee916b4d5a226835cee290407e",
+      "b": "a0a92983b1f662ac940a9a0d3d58af27dbb47616232834c0047569c7f4329970"
+    },
+    "accepted": [
+      [
+        "2012"
+      ],
+      [
+        "2014"
+      ]
+    ],
+    "pixels": {
+      "a": "0714e5f8a5e4db50852af2ae5e657000361c08e87b773f8ee86d2403a9b50931",
+      "b": "bad70526a427bba0c4832637e09c0f2a0f33e777a7bc13b662b23ef5b68b610a"
+    }
+  },
+  {
+    "id": "vqa-35793",
+    "split": "real",
+    "task": "natural",
+    "question": "what is the percentage?",
+    "qids": [
+      35793,
+      38515
+    ],
+    "a": "72.7",
+    "b": "15%",
+    "ids": [
+      [
+        22,
+        17,
+        13,
+        22
+      ],
+      [
+        16,
+        20,
+        4
+      ]
+    ],
+    "inputs": {
+      "a": "e4c3dafd908e87b5ca36bf7cefcd1be841279af2ea15b99eb845cd41f99b195c",
+      "b": "27569ac1d93e6c592bc0736fe3e81101b28f97200645acb986c09e911db2e479"
+    },
+    "accepted": [
+      [
+        "72.7%",
+        "72.7"
+      ],
+      [
+        "15%",
+        "15"
+      ]
+    ],
+    "pixels": {
+      "a": "317daf3a017382d2e692747e8598f27f6fa82230c616293b60566d8db1215527",
+      "b": "5efaf024481916d3120ce783032a6c0ece451046e21690cf3bd1bb3236edd94a"
+    }
+  },
+  {
+    "id": "vqa-37533",
+    "split": "real",
+    "task": "natural",
+    "question": "what brand of wine is this?",
+    "qids": [
+      37533,
+      37869
+    ],
+    "a": "brolio",
+    "b": "zonnebloem",
+    "ids": [
+      [
+        14877,
+        25147
+      ],
+      [
+        89,
+        28952,
+        38145,
+        336
+      ]
+    ],
+    "inputs": {
+      "a": "9adba5157935e5d1b8422eec0ce0fb650acfd39c74c5a6cb93abb7387e9d339e",
+      "b": "0beb1a021588c38ba4353e004ecb14d7e5a40e614195700fdaa08878495e696c"
+    },
+    "accepted": [
+      [
+        "brolio"
+      ],
+      [
+        "zonnebloem"
+      ]
+    ],
+    "pixels": {
+      "a": "7f7f1f6e54e3bcaaaa12002c625d9fbf3a5c13587bcabeac853ce706e8203060",
+      "b": "a0cd54d707a7aeddab42dc9592666ce0fdbf802d36fe43383b7f5b1078810ffb"
+    }
+  },
+  {
+    "id": "vqa-36219",
+    "split": "real",
+    "task": "natural",
+    "question": "how much does this book cost?",
+    "qids": [
+      36219,
+      38039
+    ],
+    "a": "$2.99",
+    "b": "25 cents",
+    "ids": [
+      [
+        3,
+        17,
+        13,
+        24,
+        24
+      ],
+      [
+        17,
+        20,
+        30191
+      ]
+    ],
+    "inputs": {
+      "a": "afc611047a9ae98236adac54f6503e4dc34eaf4558bf25a9606e334141a0dffe",
+      "b": "0b30a23c6149b09d814ecabd72a09aa46736819ef7bff10bd24ca2ee74da4ccf"
+    },
+    "accepted": [
+      [
+        "2.99",
+        "$2.99"
+      ],
+      [
+        "25 cents"
+      ]
+    ],
+    "pixels": {
+      "a": "7e561ea2a2740ef1dc112a3879e4f95a71998f0c200aa6fbf53edb6443324f5d",
+      "b": "8f66603d1cef653698de196577c42c9615d21f22018f1093f9d3caa5f5ea9137"
+    }
+  },
+  {
+    "id": "vqa-36225",
+    "split": "real",
+    "task": "natural",
+    "question": "what does the sign say to do?",
+    "qids": [
+      36225,
+      36542
+    ],
+    "a": "please buckle up",
+    "b": "stop",
+    "ids": [
+      [
+        30021,
+        79995,
+        705
+      ],
+      [
+        9495
+      ]
+    ],
+    "inputs": {
+      "a": "bca149f9cbdef415b2cac219b64c5be446e1a54420502cffc99acf8c3c1a2e89",
+      "b": "29a7f2e1b6b732ddc4cde65703de3019861aced729c2fa0c38c7ac066148bc46"
+    },
+    "accepted": [
+      [
+        "please buckle up",
+        "buckle up"
+      ],
+      [
+        "stop"
+      ]
+    ],
+    "pixels": {
+      "a": "439e8b9de943fbf7dd759568cc4258c646a394ab1e13b9999f247c1164b27950",
+      "b": "07c48098046fbaad74b9c602a4d81ca15d4bdc281941ab79622a83d1f053a283"
+    }
+  },
+  {
+    "id": "vqa-35633",
+    "split": "real",
+    "task": "natural",
+    "question": "what year was this wine made?",
+    "qids": [
+      35633,
+      36993
+    ],
+    "a": "2006",
+    "b": "2010",
+    "ids": [
+      [
+        17,
+        15,
+        15,
+        21
+      ],
+      [
+        17,
+        15,
+        16,
+        15
+      ]
+    ],
+    "inputs": {
+      "a": "2cc46a9bad31e2092eaebf2370fc96ff8d11241421c86e2b3dac7f426595c573",
+      "b": "a2baca95aa79c193fab83e2a9a1029428694257ba503e4ac1d37693b64b8c814"
+    },
+    "accepted": [
+      [
+        "2006"
+      ],
+      [
+        "2010"
+      ]
+    ],
+    "pixels": {
+      "a": "57eded790849dff29b3085076e9fe0a62b3342777475a1eee244f1b7145376c2",
+      "b": "0b84b53c5bcb33ac1a57a71cb1b6bd58e7314ee29d4de3b1cdb35bc24d0299cd"
+    }
+  },
+  {
+    "id": "vqa-35751",
+    "split": "real",
+    "task": "natural",
+    "question": "what type of wine is this?",
+    "qids": [
+      35751,
+      38783
+    ],
+    "a": "beauregard",
+    "b": "puro",
+    "ids": [
+      [
+        1371,
+        64,
+        552,
+        53492
+      ],
+      [
+        79,
+        2798
+      ]
+    ],
+    "inputs": {
+      "a": "2d945805b7ea33e9d441151a181fc5ca6bc333c478f1c22b5362581e316e126b",
+      "b": "7ea9b235587f8f45fe604927054bb419853f29dbd02b90dd18ca916274c147d6"
+    },
+    "accepted": [
+      [
+        "beauregard"
+      ],
+      [
+        "puro"
+      ]
+    ],
+    "pixels": {
+      "a": "858b7e5fe65350aaa534ee368bd4877b8ee0212daa31e2b4a4ba244fafb1da46",
+      "b": "21af7af10fc35e93d2e0482b04f1bd45e3946916603a9c6f1b0f42e5781f1b4b"
+    }
+  },
+  {
+    "id": "vqa-36605",
+    "split": "real",
+    "task": "natural",
+    "question": "what is in the box?",
+    "qids": [
+      36605,
+      37677
+    ],
+    "a": "first aid kit",
+    "b": "ringdoll",
+    "ids": [
+      [
+        3896,
+        12296,
+        16138
+      ],
+      [
+        12640,
+        77189
+      ]
+    ],
+    "inputs": {
+      "a": "9ffa94165bd1701a24651dae1d2be891338a7baa2851422914aa542e4ae21711",
+      "b": "ea957192fa580a13994707a3f96889907100504542c282863f04f415d927f3e1"
+    },
+    "accepted": [
+      [
+        "first aid kit"
+      ],
+      [
+        "ringdoll"
+      ]
+    ],
+    "pixels": {
+      "a": "9fb02c209c59e5725c20d39be8a88afaa6b4948596e3c0df47acaa5205085e17",
+      "b": "c9a748935f1a825de29346e1a200d1919e62a4ddada8ea2f290e32c5276244ff"
+    }
+  },
+  {
+    "id": "vqa-36942",
+    "split": "real",
+    "task": "natural",
+    "question": "what is the building number?",
+    "qids": [
+      36942,
+      39563
+    ],
+    "a": "197",
+    "b": "1500",
+    "ids": [
+      [
+        16,
+        24,
+        22
+      ],
+      [
+        16,
+        20,
+        15,
+        15
+      ]
+    ],
+    "inputs": {
+      "a": "b97ad107ce64e3ad86c1cfec1d35c853f0a57f4dd6f7701b4126465d27a10020",
+      "b": "edf5bfc2db277ee0351fd0d658c1563de97c7fe982dda201bd41ff917cac164b"
+    },
+    "accepted": [
+      [
+        "197"
+      ],
+      [
+        "1500"
+      ]
+    ],
+    "pixels": {
+      "a": "19352a9ad021473fab37c4406f684ccf2c4d354ac82af1f875eb576285ef9fc6",
+      "b": "d7da11bc1a615d4cefad715efd45da2064bf5536229e201057e2c859c300ff37"
+    }
+  },
+  {
+    "id": "vqa-34753",
+    "split": "real",
+    "task": "natural",
+    "question": "what number is the pitcher wearing?",
+    "qids": [
+      34753,
+      37206
+    ],
+    "a": "39",
+    "b": "67",
+    "ids": [
+      [
+        18,
+        24
+      ],
+      [
+        21,
+        22
+      ]
+    ],
+    "inputs": {
+      "a": "1a16e74aa753cf906ba4b97aba83258682299edb63163108bdea5e0b8970bff3",
+      "b": "a75235cc288cd1c80206a25ba3cdeca4fb7a15530f8c34e21796004f0c7fa364"
+    },
+    "accepted": [
+      [
+        "39"
+      ],
+      [
+        "67"
+      ]
+    ],
+    "pixels": {
+      "a": "24cf528d721833281fe821e8725c89919f7e6455063a23bba19759d11795e391",
+      "b": "ad9ce2be19c22f1992d928566823bc721a9a9f2140fdd220df195e7c7dc40726"
+    }
+  },
+  {
+    "id": "vqa-36983",
+    "split": "real",
+    "task": "natural",
+    "question": "what is the name of this beverage?",
+    "qids": [
+      36983,
+      37536
+    ],
+    "a": "absinth",
+    "b": "cuvee des fleurs",
+    "ids": [
+      [
+        3435,
+        47021
+      ],
+      [
+        20199,
+        586,
+        68,
+        939,
+        12962,
+        1723
+      ]
+    ],
+    "inputs": {
+      "a": "d1d985d1971ea73fde4946d4ba9c2e1c9b62bf006d587b0ece8b99989f05fd6b",
+      "b": "d0aa89bb89c6e51712fc74f1a24b67bca119aea5dc965968eac621daad4ba80e"
+    },
+    "accepted": [
+      [
+        "absinth"
+      ],
+      [
+        "cuvee des fleurs"
+      ]
+    ],
+    "pixels": {
+      "a": "753cb2d2bef676e3924018a535957ef4ed6645cf1c585cd341e12e7e50d6c555",
+      "b": "3ad9defe83cae4eab91978cf5b28b2024bd8b33e35dfe47272b1acb85a36af17"
+    }
+  },
+  {
+    "id": "vqa-34949",
+    "split": "real",
+    "task": "natural",
+    "question": "what is the title of the album?",
+    "qids": [
+      34949,
+      38425
+    ],
+    "a": "slide:ology",
+    "b": "killers",
+    "ids": [
+      [
+        19341,
+        25,
+        2449
+      ],
+      [
+        10851,
+        388
+      ]
+    ],
+    "inputs": {
+      "a": "ff97ffb4aa2a38ff09d9336ea15ce1cfe11aec2c37dd52012450240492c1f26a",
+      "b": "12ecd44dfd12e1d262d152b6ac89cfd6c70a5dd21e96e40cb58bbcf8a07aaf2f"
+    },
+    "accepted": [
+      [
+        "slide:ology"
+      ],
+      [
+        "killers"
+      ]
+    ],
+    "pixels": {
+      "a": "509e854ecf3cf19faef8b428d47d2a1ec0b896a48dca32f6394786547165793c",
+      "b": "1020ab66bc4c08b2bad397ddd8865810232b9d4c1549dac6d209cb752544eeec"
+    }
+  },
+  {
+    "id": "vqa-34774",
+    "split": "real",
+    "task": "natural",
+    "question": "what brand is this drink?",
+    "qids": [
+      34774,
+      35995
+    ],
+    "a": "red hook",
+    "b": "lorina",
+    "ids": [
+      [
+        1151,
+        9704
+      ],
+      [
+        9566,
+        2210
+      ]
+    ],
+    "inputs": {
+      "a": "13e96999196f7b90355e1b682825b30f11524184c1f283d347a4455fcb2a4e69",
+      "b": "de68d78bae96ac37023dce9d7c5eb2a97a84f12ccd25dfdedd617576f654d1ca"
+    },
+    "accepted": [
+      [
+        "red hook"
+      ],
+      [
+        "lorina"
+      ]
+    ],
+    "pixels": {
+      "a": "0fc7e2a62c356e92eb8b6bbaf311a9856055d438c779661d1f951dee89bb850b",
+      "b": "32b43988f66d539cdc61b4e78a3ef248810367be0de42d01c346c9963d39f835"
+    }
+  },
+  {
+    "id": "vqa-34727",
+    "split": "real",
+    "task": "natural",
+    "question": "what is the name of the band?",
+    "qids": [
+      34727,
+      36343
+    ],
+    "a": "soul doubt",
+    "b": "the lisa debenedictis band",
+    "ids": [
+      [
+        82,
+        10965,
+        10492
+      ],
+      [
+        1782,
+        326,
+        10761,
+        4222,
+        6758,
+        849,
+        285,
+        7055
+      ]
+    ],
+    "inputs": {
+      "a": "ad58d48d7e5c411f6b42b1fac43a57af63097eb5970c8fcd627103f3a0beb4de",
+      "b": "faaa7f849b391dfceacace4f1fbe6b1b50470f5991b73d7a5b5e489efceb5d69"
+    },
+    "accepted": [
+      [
+        "soul doubt"
+      ],
+      [
+        "the lisa debenedictis band"
+      ]
+    ],
+    "pixels": {
+      "a": "1d0cd4eccdf2097d1f441d16859664986a9ea7f44b7d7b41f3e7d7d11cac3c83",
+      "b": "bef8a8276f4a9e0869fd73c6bc3774f89fc8271aa05c6b12213a5b30be68ba39"
+    }
+  },
+  {
+    "id": "vqa-36043",
+    "split": "real",
+    "task": "natural",
+    "question": "what is the bus number?",
+    "qids": [
+      36043,
+      37399
+    ],
+    "a": "60",
+    "b": "33",
+    "ids": [
+      [
+        21,
+        15
+      ],
+      [
+        18,
+        18
+      ]
+    ],
+    "inputs": {
+      "a": "9e4a4d0680a0f083a5e09c6420c9d9ac83ad1402b2e6a0ab58bb645c46ed94d9",
+      "b": "77cd19beafbfbbf7f7e7aa879f9ba698860b8d0c2fbc195ee7912d06d1def60c"
+    },
+    "accepted": [
+      [
+        "60"
+      ],
+      [
+        "33"
+      ]
+    ],
+    "pixels": {
+      "a": "c5520ee558b15b46db856d40a8e7bf4713bb7be29fede130bced13a9d5b4ef13",
+      "b": "ad5aea2a7ac09049e04a81c8a29f8f567d141f243b086a00dd7763f7e518ffd2"
+    }
+  },
+  {
+    "id": "vqa-34679",
+    "split": "real",
+    "task": "natural",
+    "question": "what is the license plate number?",
+    "qids": [
+      34679,
+      35526
+    ],
+    "a": "jiba",
+    "b": "8z62131",
+    "ids": [
+      [
+        73,
+        34938
+      ],
+      [
+        23,
+        89,
+        21,
+        17,
+        16,
+        18,
+        16
+      ]
+    ],
+    "inputs": {
+      "a": "e75b3e421851df5d1a0d52b014657cc143def71901f17af2ddd8ffc66d076315",
+      "b": "2241ab8401bf85330e20e3afec89e880dcd6b12659a29fc09c33534c43da0f22"
+    },
+    "accepted": [
+      [
+        "jiba"
+      ],
+      [
+        "8z62131"
+      ]
+    ],
+    "pixels": {
+      "a": "9f06c79ab455dc84f7d26bc8ef94f89e5e0d15fb9c60e199e096c3e53a0e9e08",
+      "b": "166804575606f66cf8a4bd679c2eca846190061d2f21107aac97203892d7dc4a"
+    }
+  },
+  {
+    "id": "vqa-35876",
+    "split": "real",
+    "task": "natural",
+    "question": "what does the bottle say?",
+    "qids": [
+      35876,
+      37785
+    ],
+    "a": "punk",
+    "b": "fau fraiche",
+    "ids": [
+      [
+        75509
+      ],
+      [
+        69,
+        2863,
+        6677,
+        12063
+      ]
+    ],
+    "inputs": {
+      "a": "1ec828dbb3ecf628d774795bdf49342abc97f4aef0c4fd013eb50d64d923730d",
+      "b": "a94da4b2f9c8a2f3e6b1613443fe0424bef03975a7e95efb0c166c9035c5e24a"
+    },
+    "accepted": [
+      [
+        "punk"
+      ],
+      [
+        "fau fraiche"
+      ]
+    ],
+    "pixels": {
+      "a": "8a8a18269d31f2728aa3c0a58395454a932e35bc43e64ef65d9a69ebb410af7e",
+      "b": "ead9ef523808e3b084c8a403213d8cd55cd31bdc8f027cf3e995d7aa72bee8d0"
+    }
+  },
+  {
+    "id": "vqa-35683",
+    "split": "real",
+    "task": "natural",
+    "question": "what is the name of the stadium?",
+    "qids": [
+      35683,
+      35815
+    ],
+    "a": "hudson memorial stadium",
+    "b": "jingu stadium",
+    "ids": [
+      [
+        71,
+        31678,
+        37917,
+        23889
+      ],
+      [
+        73,
+        12810,
+        23889
+      ]
+    ],
+    "inputs": {
+      "a": "3516d2b673b036bba7183040dedee35defc1c857412332a62586204fe3373eb2",
+      "b": "d23859de6fe0f29bbddf2edc96a48ff1d197dff93e92ba21d2977a5fac78831d"
+    },
+    "accepted": [
+      [
+        "hudson memorial stadium"
+      ],
+      [
+        "jingu stadium",
+        "jingu"
+      ]
+    ],
+    "pixels": {
+      "a": "f42c005cb2b6f4b0b54f7495baef79e2f384f34d55489a8ec9e3558f0531e9ea",
+      "b": "348d21002a20306d8c81c82f921661d7aad267412e15fe7d89ee77f7be137f1e"
+    }
+  },
+  {
+    "id": "vqa-35186",
+    "split": "real",
+    "task": "natural",
+    "question": "what is the first word on the sign?",
+    "qids": [
+      35186,
+      37261
+    ],
+    "a": "fahrrader",
+    "b": "red",
+    "ids": [
+      [
+        69,
+        1466,
+        634,
+        998
+      ],
+      [
+        1151
+      ]
+    ],
+    "inputs": {
+      "a": "9fd242fd755c0b32ad47644417f3dd0b8c28d9ae9e08bcb2f82731357f2b37ac",
+      "b": "5670c413f00ce5709b0309fc6b89c55a5c0be1fb7d994c7265954ac5f9ad57a4"
+    },
+    "accepted": [
+      [
+        "fahrrader"
+      ],
+      [
+        "red"
+      ]
+    ],
+    "pixels": {
+      "a": "10c7e4d27e9f650046a3227aa7c51766fcbfbc2de27b6ff91a49557b2aa7e4f8",
+      "b": "1b9c438e86c327955761c7570caa4a9dddbb35878790c52578c236c3f5080a51"
+    }
+  },
+  {
+    "id": "vqa-34957",
+    "split": "real",
+    "task": "natural",
+    "question": "how many pence is this?",
+    "qids": [
+      34957,
+      39370
+    ],
+    "a": "5",
+    "b": "six",
+    "ids": [
+      [
+        20
+      ],
+      [
+        50364
+      ]
+    ],
+    "inputs": {
+      "a": "926c30c1b674c38435dbb66abe01551a268bb9f30bb6a3460f3903bfe7720839",
+      "b": "b14821c819c6bb5d18aeead5625614a8dfa5e7f7282e69317ee2677a8ccecf87"
+    },
+    "accepted": [
+      [
+        "5"
+      ],
+      [
+        "six"
+      ]
+    ],
+    "pixels": {
+      "a": "6b5d46b94871d85cf7d3e84103aa0c1cb27a9d4ff948b1d946e5e325d781e438",
+      "b": "1684ac1c47f0d7b7e7db0f72c1bde21afb36e34b56f7bc299fbf460a9e9154b8"
+    }
+  },
+  {
+    "id": "vqa-35586",
+    "split": "real",
+    "task": "natural",
+    "question": "what type of ale is this?",
+    "qids": [
+      35586,
+      36837
+    ],
+    "a": "valhalla golden ale",
+    "b": "special london ale",
+    "ids": [
+      [
+        831,
+        71,
+        20905,
+        20748,
+        21463
+      ],
+      [
+        15144,
+        62046,
+        21463
+      ]
+    ],
+    "inputs": {
+      "a": "3178e4b744d3019eb4e2a4ae88398225dffe3afcb18ea8a7345a159d34a016fd",
+      "b": "4e2c5af4678b49a60d1f85f9fd6f350746f3b72a582afcebbd6cc265d1e2c2a1"
+    },
+    "accepted": [
+      [
+        "valhalla golden ale",
+        "golden ale"
+      ],
+      [
+        "special london ale"
+      ]
+    ],
+    "pixels": {
+      "a": "319449ad5760d04fa89a0519a8cf24062d4caca476b8cd33e8bd1c35629307a1",
+      "b": "e5da7543ec615af57833a1479eb185ce31526f976db7489db97dadfee8d634e7"
+    }
+  },
+  {
+    "id": "vqa-35305",
+    "split": "real",
+    "task": "natural",
+    "question": "what time does the clock read?",
+    "qids": [
+      35305,
+      38343
+    ],
+    "a": "10:10",
+    "b": "11:52",
+    "ids": [
+      [
+        16,
+        15,
+        25,
+        16,
+        15
+      ],
+      [
+        16,
+        16,
+        25,
+        20,
+        17
+      ]
+    ],
+    "inputs": {
+      "a": "a6d2dd3ebd053d096f6c4274154f7b9e2d25befb26719d04443ebee77f3880f3",
+      "b": "7981509573e7996ebb77a180a861fc35344ca26bede1bea5c7550304a0db0829"
+    },
+    "accepted": [
+      [
+        "10:10"
+      ],
+      [
+        "11:52"
+      ]
+    ],
+    "pixels": {
+      "a": "dcd331b7a5d4bb41ceddbca28af3aa65aade1408f2000cb04bb936c4c7715c91",
+      "b": "205b86882b6004935531f846e2902a4c0d3107b773f5dd8e597658ad2edd48b0"
+    }
+  },
+  {
+    "id": "vqa-35620",
+    "split": "real",
+    "task": "natural",
+    "question": "what year was the wine bottled?",
+    "qids": [
+      35620,
+      37200
+    ],
+    "a": "2007",
+    "b": "2010",
+    "ids": [
+      [
+        17,
+        15,
+        15,
+        22
+      ],
+      [
+        17,
+        15,
+        16,
+        15
+      ]
+    ],
+    "inputs": {
+      "a": "aafd29a370724b0061463102cf43646f2e81744f0d00a8e48051280b96010b91",
+      "b": "167f578406e8c5ab1653ff7f22b0f703a6b1db99e66e2ff931e0895942f49aff"
+    },
+    "accepted": [
+      [
+        "2007"
+      ],
+      [
+        "2010"
+      ]
+    ],
+    "pixels": {
+      "a": "6ed11617a28b93266e427652430827c9e9e5b360cbdfda66f2ff9b04b63af72c",
+      "b": "8cd5436c3702b466fda342eac844aae5c73aca796b38b7f64b41b660ec3d4657"
+    }
+  },
+  {
+    "id": "vqa-35031",
+    "split": "real",
+    "task": "natural",
+    "question": "what word is on the red sign?",
+    "qids": [
+      35031,
+      37020
+    ],
+    "a": "drama",
+    "b": "stop",
+    "ids": [
+      [
+        67,
+        30373
+      ],
+      [
+        9495
+      ]
+    ],
+    "inputs": {
+      "a": "16cce52a9e0333ad9629863477cba9da52472369e3c03091af2b7ead89b6fa3a",
+      "b": "eb80b24d1684a990c8a63c98d4d5a7834b9704858f80bbb1c4f81bae8b389b6f"
+    },
+    "accepted": [
+      [
+        "drama",
+        "drama and desire"
+      ],
+      [
+        "stop"
+      ]
+    ],
+    "pixels": {
+      "a": "48f60adc06431c8698fed9f57fb156990dcf9a221a992b874ff1d389ca511893",
+      "b": "ee7029863c58751627b0d2e35c0be2de725c2b7b37f97c335d70f6f6f358b9c7"
+    }
+  },
+  {
+    "id": "vqa-34786",
+    "split": "real",
+    "task": "natural",
+    "question": "what wine is that?",
+    "qids": [
+      34786,
+      36596
+    ],
+    "a": "tapiz",
+    "b": "bernadotte",
+    "ids": [
+      [
+        30047,
+        449
+      ],
+      [
+        76712,
+        329,
+        50011
+      ]
+    ],
+    "inputs": {
+      "a": "88f84e6bda76993512019970ee7cd11c0e2d9b11b1ee6865e0ac259143d12f2c",
+      "b": "bd39f2afda0c4462268e814fa70f3f5405a8442d362dde85d8735df6ad47f2c8"
+    },
+    "accepted": [
+      [
+        "tapiz"
+      ],
+      [
+        "bernadotte"
+      ]
+    ],
+    "pixels": {
+      "a": "e1d2112cb56c1096b534a56f2d22521583ea0a2ae20884f7805b21318dbe06c1",
+      "b": "e437feb52429abe72758e4618fda57354ed72f7fbfce06bdfa607a04cf0fa45f"
+    }
+  },
+  {
+    "id": "vqa-36277",
+    "split": "real",
+    "task": "natural",
+    "question": "what brand is this beer?",
+    "qids": [
+      36277,
+      36348
+    ],
+    "a": "corona",
+    "b": "villa diamante",
+    "ids": [
+      [
+        6005,
+        6721
+      ],
+      [
+        63338,
+        12757,
+        4942
+      ]
+    ],
+    "inputs": {
+      "a": "dd4e684b454390c472a7f2494a7e8dc58027f28485d645e04d47c1a815f1683d",
+      "b": "7b70b14ee3405c78b07de3942286c6b85793baaf78810e60eeff5635edc1f31d"
+    },
+    "accepted": [
+      [
+        "corona"
+      ],
+      [
+        "villa diamante"
+      ]
+    ],
+    "pixels": {
+      "a": "0bca9b33532f1ab3b1bc4994be514859c60b0b84df1db0acf955cf177297d917",
+      "b": "9a6670c61125ac43024b11ee46073bcef04eb0727d6204c7d0b30ddc618d16b2"
+    }
+  },
+  {
+    "id": "vqa-36379",
+    "split": "real",
+    "task": "natural",
+    "question": "what is the name of this drink?",
+    "qids": [
+      36379,
+      37249
+    ],
+    "a": "chambord",
+    "b": "maker's mark",
+    "ids": [
+      [
+        331,
+        2969,
+        539
+      ],
+      [
+        25766,
+        594,
+        1868
+      ]
+    ],
+    "inputs": {
+      "a": "ea59aee917fb6faffb5d620d0b9c37b6aa6c61d609d069c9a601e1f832dc75f2",
+      "b": "15f83508f7c41c00d56447430e1bd97d7cf8a827736d016d1c62f6dcf7cadf2a"
+    },
+    "accepted": [
+      [
+        "chambord"
+      ],
+      [
+        "maker's mark"
+      ]
+    ],
+    "pixels": {
+      "a": "811bcdefd635768beb6ae1b53333814ed6f562c85eca6792cd4dabf449e95bc4",
+      "b": "f0bf3b5c732595aeb959bfb362df70815c517f14c67b04a4fc9380d7ea2227ce"
+    }
+  },
+  {
+    "id": "vqa-36289",
+    "split": "real",
+    "task": "natural",
+    "question": "what type of phone is this?",
+    "qids": [
+      36289,
+      38145
+    ],
+    "a": "iphone",
+    "b": "htc",
+    "ids": [
+      [
+        53359
+      ],
+      [
+        426,
+        66
+      ]
+    ],
+    "inputs": {
+      "a": "f82d3c994802d5ab918a842fe0646245b68614285a05b3fa9e70738617f37296",
+      "b": "bd2fda1ed419ec894d99f50879f569d7bdb728bf5bb964ea09725b43449f66c0"
+    },
+    "accepted": [
+      [
+        "iphone"
+      ],
+      [
+        "htc"
+      ]
+    ],
+    "pixels": {
+      "a": "4b3d004ca2507f37dd5c82bcce6ebd226e23693c6a94592184b3d27edfaf2cc2",
+      "b": "21c5da80e427bc766b6c7060bd9d654b7ead26b9fa90dd2924b6d0998887a5c1"
+    }
+  },
+  {
+    "id": "vqa-36131",
+    "split": "real",
+    "task": "natural",
+    "question": "what is the name of this place?",
+    "qids": [
+      36131,
+      36533
+    ],
+    "a": "kumamoto",
+    "b": "banca transilvania",
+    "ids": [
+      [
+        74,
+        372,
+        56860
+      ],
+      [
+        6850,
+        924,
+        1356,
+        321,
+        85,
+        9166
+      ]
+    ],
+    "inputs": {
+      "a": "5b96ab88398061eb6cd75e9c825b7b95065523c2bb94d94e5ae39bf95e3b6233",
+      "b": "43d6449213f212f0594777a978ca4b811dd1ad7b81fa37065423b88234d8d53c"
+    },
+    "accepted": [
+      [
+        "kumamoto"
+      ],
+      [
+        "banca transilvania"
+      ]
+    ],
+    "pixels": {
+      "a": "d10b035f9aa2f98d5365115ad85d6a25816815c87cb54dd2cd65d8093aec7875",
+      "b": "12576b8babda4fe27464384c0d4642085f37810b009f3046c0d11a6a0d2b2e6f"
+    }
+  },
+  {
+    "id": "vqa-34857",
+    "split": "real",
+    "task": "natural",
+    "question": "what website is this?",
+    "qids": [
+      34857,
+      37407
+    ],
+    "a": "ted",
+    "b": "ellington",
+    "ids": [
+      [
+        6565
+      ],
+      [
+        613,
+        4805
+      ]
+    ],
+    "inputs": {
+      "a": "814a481cb28c0e5de7f56cc0c326ceaa6cf23740b2641453e245eb86415855ba",
+      "b": "e532675f36069370c431e3f3a83bf4cba99766caf0fdeaf4f73112d5663580b6"
+    },
+    "accepted": [
+      [
+        "ted"
+      ],
+      [
+        "ellington"
+      ]
+    ],
+    "pixels": {
+      "a": "81041493f5fe95c9db8064008ca25d6536db4dc7128b0ff5cfa8d09dfa248c9d",
+      "b": "a502eff0846dfbb26f5cce872fc7a8ffb3f6eeec14c7164d6c0626c8f6be1bbc"
+    }
+  },
+  {
+    "id": "vqa-34981",
+    "split": "real",
+    "task": "natural",
+    "question": "what is the title?",
+    "qids": [
+      34981,
+      36162
+    ],
+    "a": "cave of a thousand tales",
+    "b": "product design for the web",
+    "ids": [
+      [
+        66,
+        523,
+        315,
+        264,
+        16183,
+        36465
+      ],
+      [
+        3031,
+        2884,
+        369,
+        279,
+        3482
+      ]
+    ],
+    "inputs": {
+      "a": "5853f15af78293319d030401af072d1edf627f8952b2561eefa9a7b3913f5e27",
+      "b": "a80782f56c385fd12bf6d4c0053fed7b079b1e7d8fc358a401aa5e4713245e5c"
+    },
+    "accepted": [
+      [
+        "cave of a thousand tales"
+      ],
+      [
+        "product design for the web"
+      ]
+    ],
+    "pixels": {
+      "a": "d2b3bccadb70daa95d52959de5221e2470ea693271357d5390d0c19522c9cbf4",
+      "b": "2214522397ab165f3a8384eed6ea5f65ca414c5d50743934b64802baddf2844d"
+    }
+  },
+  {
+    "id": "vqa-35211",
+    "split": "real",
+    "task": "natural",
+    "question": "what is the title of the book in the middle?",
+    "qids": [
+      35211,
+      35770
+    ],
+    "a": "the nightmare thief",
+    "b": "the dark tower vii",
+    "ids": [
+      [
+        1782,
+        37811,
+        57735
+      ],
+      [
+        1782,
+        6319,
+        21271,
+        3275,
+        72
+      ]
+    ],
+    "inputs": {
+      "a": "b5678a893d18ec1ee1f9c315a896a58a0066f5e78c56433e89af5a324f29e6d2",
+      "b": "8e2e93d40805935571bace140293c5ccd695076afc4a1c0d48cd189023a7f6dd"
+    },
+    "accepted": [
+      [
+        "the nightmare thief"
+      ],
+      [
+        "the dark tower vii",
+        "the dark tower"
+      ]
+    ],
+    "pixels": {
+      "a": "e9e04520ad2bbe17fea4ecd112c6e76ca972137f1b67f7af50ee0490b38fcf71",
+      "b": "3f3fc3ad9da094c5797bc3981d713cfd79db859af2b2034b1907bc911a95ffdb"
+    }
+  },
+  {
+    "id": "vqa-36582",
+    "split": "real",
+    "task": "natural",
+    "question": "what is the team name?",
+    "qids": [
+      36582,
+      39132
+    ],
+    "a": "mariners",
+    "b": "hudson",
+    "ids": [
+      [
+        5612,
+        39699
+      ],
+      [
+        71,
+        31678
+      ]
+    ],
+    "inputs": {
+      "a": "c44cd69dc12b26e1eaa737112d602dff62e773e82a68157ed10a58b7c17eaaf0",
+      "b": "7dbc8342270888a2719865d4cb70e92cc9b81d58ff67d0b245cf3a903f94481f"
+    },
+    "accepted": [
+      [
+        "mariners"
+      ],
+      [
+        "hudson"
+      ]
+    ],
+    "pixels": {
+      "a": "23fec11e77ce1a65a9cfad0ef3bc1887dfaa4909405a704ccf1df1c6f702615a",
+      "b": "28774dec7eeadfb07e1971425f9afeb57f7524c7e5965eba72b9029e664a2b73"
+    }
+  },
+  {
+    "id": "vqa-36657",
+    "split": "real",
+    "task": "natural",
+    "question": "who wrote the book?",
+    "qids": [
+      36657,
+      37248
+    ],
+    "a": "joyce carol oates",
+    "b": "william sarabande",
+    "ids": [
+      [
+        4123,
+        346,
+        1803,
+        337,
+        297,
+        973
+      ],
+      [
+        14387,
+        4932,
+        28047,
+        370,
+        22925
+      ]
+    ],
+    "inputs": {
+      "a": "a4112deeb31e55f2b88c6a7b61709e384f6a32c8302993496a7a6ea2b0220a49",
+      "b": "b0014a48827d2ec0f7e9bb4704aae30720be59b2f5af38ffd3dd78a9bb79c827"
+    },
+    "accepted": [
+      [
+        "joyce carol oates"
+      ],
+      [
+        "william sarabande"
+      ]
+    ],
+    "pixels": {
+      "a": "0160e211e701d91cec553f1abdc0f451de2b30732484d06e51fad795a72e7cb9",
+      "b": "f66d42dbc393061ee9dc7cd57689be03b3bcadd7bf3de7a8b7fa4287e905e238"
+    }
+  },
+  {
+    "id": "vqa-36666",
+    "split": "real",
+    "task": "natural",
+    "question": "what brand of laptop is this?",
+    "qids": [
+      36666,
+      36741
+    ],
+    "a": "thinkpad",
+    "b": "hp",
+    "ids": [
+      [
+        26865,
+        13242
+      ],
+      [
+        21197
+      ]
+    ],
+    "inputs": {
+      "a": "f52a9d8b069e7934cbaa2678de8b81710461ced09f9c62d766f4450f8241cf40",
+      "b": "515b135baa68d03cdba0dbfa780df3853431513270627d98eea22fd23801a6d2"
+    },
+    "accepted": [
+      [
+        "thinkpad"
+      ],
+      [
+        "hp"
+      ]
+    ],
+    "pixels": {
+      "a": "61a0d2e781d994de69b5d679ff47a3384f9bc5d6704626682b73e63ef80ae1aa",
+      "b": "1f5bc044004de87b58a45b2cbc52521dccb188237ebadb34678d81f44be6376d"
+    }
+  },
+  {
+    "id": "vqa-36907",
+    "split": "real",
+    "task": "natural",
+    "question": "what movie is this?",
+    "qids": [
+      36907,
+      38158
+    ],
+    "a": "old yeller",
+    "b": "khot ay sikay",
+    "ids": [
+      [
+        813,
+        379,
+        7073
+      ],
+      [
+        74,
+        10622,
+        18898,
+        75461,
+        352
+      ]
+    ],
+    "inputs": {
+      "a": "f37ddd875d16a768fea67589b21fe2f9ff1e8ab8061eebf55967e5523672f0d3",
+      "b": "512dd68879262f557238bbc9ba13ade10502b1ace663e5b8d8d3492da229e8c4"
+    },
+    "accepted": [
+      [
+        "old yeller"
+      ],
+      [
+        "khot ay sikay"
+      ]
+    ],
+    "pixels": {
+      "a": "9e382cb12c50842bfce07d215e5e732cf7a149c88819b5f35f37df31db7a5fd9",
+      "b": "a93ef1edad027b4f1931f3ad0480d26d3214672d7d00bd4afb7f1836de9052d7"
+    }
+  },
+  {
+    "id": "vqa-35650",
+    "split": "real",
+    "task": "natural",
+    "question": "what brand of soda is this?",
+    "qids": [
+      35650,
+      38765
+    ],
+    "a": "dr pepper",
+    "b": "coca cola",
+    "ids": [
+      [
+        3612,
+        24353
+      ],
+      [
+        66,
+        16846,
+        83667
+      ]
+    ],
+    "inputs": {
+      "a": "739476c559f7bcb5da8fba146eb40c186c1329cb5de59f15dbf1dbed249ec61e",
+      "b": "2706b384b161daab592a449290cbaf1998506a2e30d8eca2ed38bea556927a69"
+    },
+    "accepted": [
+      [
+        "dr pepper",
+        "dr. pepper"
+      ],
+      [
+        "coca cola",
+        "coca-cola"
+      ]
+    ],
+    "pixels": {
+      "a": "666619d8c3eeb08f426af12d1a7f80cd528746abf1cf8f0209c065f3ef967e66",
+      "b": "24d15fa3726bd59a522752c63b05a6bb923bdd90c5389bff8c72ef4b1cc042bd"
+    }
+  },
+  {
+    "id": "vqa-34740",
+    "split": "real",
+    "task": "natural",
+    "question": "what is the brand of the beer?",
+    "qids": [
+      34740,
+      38862
+    ],
+    "a": "st. george beer",
+    "b": "bangla",
+    "ids": [
+      [
+        267,
+        13,
+        3893,
+        6670,
+        12883
+      ],
+      [
+        27174,
+        4260
+      ]
+    ],
+    "inputs": {
+      "a": "7b527a9338ba6c4ec73fc254a0bc6c0159c47e804d068af35aa957b76de70f11",
+      "b": "a8e7b38604980ab58f575f4175f13842704726194fa3e74e722cd7637836397b"
+    },
+    "accepted": [
+      [
+        "st. george beer"
+      ],
+      [
+        "bangla"
+      ]
+    ],
+    "pixels": {
+      "a": "473d517a60667a695d011fe3d99d18b8e7db6ed9b2c277fe5554b752bd850ac7",
+      "b": "fe847dd724b94f45b8431268a87f32a2c8295ffc89ebc1c9269d3ede9a784156"
+    }
+  },
+  {
+    "id": "vqa-36538",
+    "split": "real",
+    "task": "natural",
+    "question": "what brand of computer is this?",
+    "qids": [
+      36538,
+      36691
+    ],
+    "a": "samsung",
+    "b": "hp",
+    "ids": [
+      [
+        82,
+        14441
+      ],
+      [
+        21197
+      ]
+    ],
+    "inputs": {
+      "a": "5db342c00fc49dded7b25e1490f8ba372655bd487674be8611a72978329d22b5",
+      "b": "03f5f7c1677215980569ce1733008a0f718b89160d56e08e1ba62de1e342e46f"
+    },
+    "accepted": [
+      [
+        "samsung"
+      ],
+      [
+        "hp"
+      ]
+    ],
+    "pixels": {
+      "a": "75c8ef830bb1f44c57851cea302afcf4397dfa2c35d03eb7ddc1c6ecc8e15db7",
+      "b": "0985755454941a47592536823d2f812269a76f85d3f11b19e8d6d9d50ec49a80"
+    }
+  },
+  {
+    "id": "vqa-36320",
+    "split": "real",
+    "task": "natural",
+    "question": "what year is this wine?",
+    "qids": [
+      36320,
+      37619
+    ],
+    "a": "2001",
+    "b": "2002",
+    "ids": [
+      [
+        17,
+        15,
+        15,
+        16
+      ],
+      [
+        17,
+        15,
+        15,
+        17
+      ]
+    ],
+    "inputs": {
+      "a": "51d153451087607b0fc3c8e9094b8777136afc1ab8c72caa43a1db855c75e7cf",
+      "b": "22b7fa5cdff62c3cd04003c7ed11c917637b0b2e03e26ed5943d0d08cd0a3faa"
+    },
+    "accepted": [
+      [
+        "2001"
+      ],
+      [
+        "2002"
+      ]
+    ],
+    "pixels": {
+      "a": "8e45e952953d531ee51c9cee0b1debcd1e8018a68d0fe594679a012efd002b9a",
+      "b": "52ad9ba41994651916e1372f6b0bfa560e8d009595a5ceecfc8c42bae9d43d58"
+    }
+  },
+  {
+    "id": "vqa-37113",
+    "split": "real",
+    "task": "natural",
+    "question": "what is the name of the perfume?",
+    "qids": [
+      37113,
+      37800
+    ],
+    "a": "lancome",
+    "b": "platinum egoiste",
+    "ids": [
+      [
+        75,
+        1129,
+        635
+      ],
+      [
+        500,
+        29090,
+        36274,
+        16776
+      ]
+    ],
+    "inputs": {
+      "a": "eb9e771db697710044b2c54cd68f0c44b62fc3d434444fab07524d2bbb3f6eb1",
+      "b": "5d3871667ba725664cc8fb28997e016bfc7b774ab82b360ec526c636a68aaed7"
+    },
+    "accepted": [
+      [
+        "lancome"
+      ],
+      [
+        "platinum",
+        "platinum egoiste"
+      ]
+    ],
+    "pixels": {
+      "a": "7ad4c917a03ebb7dd5739f18e87849dca9b5c99bb9f546bda5adce3b6383302e",
+      "b": "0dad165e85f84929fe3e7b9e91e039be9698f9a4df996e4349bccbcb8456bd2f"
+    }
+  },
+  {
+    "id": "vqa-37084",
+    "split": "real",
+    "task": "natural",
+    "question": "what letter is on his hat?",
+    "qids": [
+      37084,
+      39411
+    ],
+    "a": "m",
+    "b": "h",
+    "ids": [
+      [
+        76
+      ],
+      [
+        71
+      ]
+    ],
+    "inputs": {
+      "a": "d4a77525a07bfb77c6b32dfec187f1ae2be6d12faed6cd98b11b7c5584f6edfc",
+      "b": "c8e2c4844d724f3dbca617b3f8dd0c3d117d9bde38a360951082e59e1b2627f6"
+    },
+    "accepted": [
+      [
+        "m"
+      ],
+      [
+        "h"
+      ]
+    ],
+    "pixels": {
+      "a": "feaf7fff1d556dbeef827b5ffc29fe6c9b23486b5921e13e97d36a6f9fc4a72f",
+      "b": "8bf398df0b565223165bdff0a397425a762a2600e5ae06b5a9e9812b41500ac5"
+    }
+  },
+  {
+    "id": "vqa-35535",
+    "split": "real",
+    "task": "natural",
+    "question": "what brand is this watch?",
+    "qids": [
+      35535,
+      35825
+    ],
+    "a": "rolex",
+    "b": "tissot",
+    "ids": [
+      [
+        299,
+        2571
+      ],
+      [
+        83,
+        1038,
+        354
+      ]
+    ],
+    "inputs": {
+      "a": "49e58c7802dc7cd97d15a6cd83b6f3e529218aef8f6d26cc73130a08e8dfa9e9",
+      "b": "c1c867b2f5b8b2561d9d5242a269a521e862b5631340f8a7364ca8655bd3b6fa"
+    },
+    "accepted": [
+      [
+        "rolex"
+      ],
+      [
+        "tissot"
+      ]
+    ],
+    "pixels": {
+      "a": "91f1faa8be34fcfb1864ce60d6c6753f0765eec96b9875de3ed1e320dd79fa9b",
+      "b": "f27308b56f0a3449e3c31b76b9ec25bb08ca7de9356d0966a0f67258653e1276"
+    }
+  },
+  {
+    "id": "vqa-36429",
+    "split": "real",
+    "task": "natural",
+    "question": "what is the brand name?",
+    "qids": [
+      36429,
+      38865
+    ],
+    "a": "lego",
+    "b": "fuller's",
+    "ids": [
+      [
+        1937,
+        78
+      ],
+      [
+        8878,
+        261,
+        594
+      ]
+    ],
+    "inputs": {
+      "a": "1ef0cf298bd337539d7c0718bd163151ec7ff16c74f2a62e6e4304ef6f2fa660",
+      "b": "081ab5dff9e549f4543340de24ee3c7f03749c95437bce69a4b3df17c4ff6e92"
+    },
+    "accepted": [
+      [
+        "lego"
+      ],
+      [
+        "fuller's"
+      ]
+    ],
+    "pixels": {
+      "a": "d6b17ef6400a7604adcae0a50efb40207dae8417615c2b9b197e60ec97720f4b",
+      "b": "c5b2de67c19b79ad84259e05af7d850687aee173bb313e2c67bb3f3c5c945800"
+    }
+  },
+  {
+    "id": "vqa-35562",
+    "split": "real",
+    "task": "natural",
+    "question": "what brand is the watch?",
+    "qids": [
+      35562,
+      35907
+    ],
+    "a": "ice",
+    "b": "tudor",
+    "ids": [
+      [
+        558
+      ],
+      [
+        83,
+        661,
+        269
+      ]
+    ],
+    "inputs": {
+      "a": "08de60186dddd29a2cc53272a0bc6af83098d84f818ccd0120dc5f3e00bffd7b",
+      "b": "70e513320077a3fb4ac1434deb6509a6f92ce41cec6bf2b46261299ec994393a"
+    },
+    "accepted": [
+      [
+        "ice"
+      ],
+      [
+        "tudor"
+      ]
+    ],
+    "pixels": {
+      "a": "5899738bf9410140d6e92ad58e024508a6faae3bbe49c4f84ae40db5b74e7080",
+      "b": "473b9432d6d5af693723acb3615c511d7f02d7c000b18cb9d637c8d43fd62b14"
+    }
+  },
+  {
+    "id": "vqa-38470",
+    "split": "real",
+    "task": "natural",
+    "question": "what is this?",
+    "qids": [
+      38470,
+      38855
+    ],
+    "a": "cranbourn mansions",
+    "b": "children's books",
+    "ids": [
+      [
+        71985,
+        65,
+        3431,
+        49234,
+        908
+      ],
+      [
+        5864,
+        594,
+        6467
+      ]
+    ],
+    "inputs": {
+      "a": "03f1fa9b030db66707666593f0c83b4aea19e822e13ebd69e58c9c3ff207ecbb",
+      "b": "529a338041a4bd8f39ca8dc1656b4bab1a59cb08a865264e88d594bdfc5a11b9"
+    },
+    "accepted": [
+      [
+        "cranbourn mansions"
+      ],
+      [
+        "children's books"
+      ]
+    ],
+    "pixels": {
+      "a": "ead56e64b84a626b483842355dd50d6d6a9a43d22b94bc3af88b9eed90a99149",
+      "b": "b06eb21b5dd9b7e0e03e4d6241ab7d19333a2b0c596969564041f876f52f8bab"
+    }
+  },
+  {
+    "id": "vqa-35679",
+    "split": "real",
+    "task": "natural",
+    "question": "what number is on the man's jersey?",
+    "qids": [
+      35679,
+      38616
+    ],
+    "a": "14",
+    "b": "35",
+    "ids": [
+      [
+        16,
+        19
+      ],
+      [
+        18,
+        20
+      ]
+    ],
+    "inputs": {
+      "a": "1ebce5124adb17a375d11414714134f549021481239b152e88e95ee4d3305e00",
+      "b": "30c926272439e4400668994e585d3c8111ef337ac5667edb7caa1e96082c55d4"
+    },
+    "accepted": [
+      [
+        "14"
+      ],
+      [
+        "35"
+      ]
+    ],
+    "pixels": {
+      "a": "691158a2f67f921148bfc6854767919b1521bcbff194159495c41eb49ea23a64",
+      "b": "a2e8110f727c236dce63dc2c21e1fc6be1c315dbafe8393351382ff19287016f"
+    }
+  },
+  {
+    "id": "vqa-36146",
+    "split": "real",
+    "task": "natural",
+    "question": "what brand is this beverage?",
+    "qids": [
+      36146,
+      36623
+    ],
+    "a": "borjomi",
+    "b": "fayrouz",
+    "ids": [
+      [
+        9368,
+        73,
+        21441
+      ],
+      [
+        69,
+        352,
+        581,
+        89
+      ]
+    ],
+    "inputs": {
+      "a": "f6d2baf07b5321fe0fe4a7b796776a580b3199a9c3dd32657d7e8bef122caef0",
+      "b": "226b84381bfa94f017e78697142a9890ab09eff1f40a039f637aee34ff17cf6c"
+    },
+    "accepted": [
+      [
+        "borjomi"
+      ],
+      [
+        "fayrouz"
+      ]
+    ],
+    "pixels": {
+      "a": "1b8b345df7ceb7fd1f148fdd652d0462b8718e707504499ce0dc4c755d0bd2c6",
+      "b": "e35f4238f5de2c41e6e4ea2d29c37d50a3cd08aa73d8c363b2d72dd7f3ee9629"
+    }
+  },
+  {
+    "id": "vqa-37748",
+    "split": "real",
+    "task": "natural",
+    "question": "what brand is the laptop?",
+    "qids": [
+      37748,
+      37879
+    ],
+    "a": "akasa",
+    "b": "dell",
+    "ids": [
+      [
+        585,
+        15428
+      ],
+      [
+        67,
+        613
+      ]
+    ],
+    "inputs": {
+      "a": "f1be6195feef65e6e503a48682cfade7b8ef429ab39da5072a59a5ca87ac39d2",
+      "b": "c9618b618ae244c5f9a08451724c638c88b84d9c96775bfa3c1a56b9793000b9"
+    },
+    "accepted": [
+      [
+        "averatec",
+        "akasa"
+      ],
+      [
+        "dell"
+      ]
+    ],
+    "pixels": {
+      "a": "a4cc865737bc9b6c43f2a2f6a0080ff5215f62b0fca651894694ac41907dde95",
+      "b": "97fbefe49d042dfa084aa3c87cf7d56e401f83e4412f79356b161dc0ea124353"
+    }
+  },
+  {
+    "id": "vqa-36346",
+    "split": "real",
+    "task": "natural",
+    "question": "what is the right bottle?",
+    "qids": [
+      36346,
+      38819
+    ],
+    "a": "liniment",
+    "b": "anchor small beer",
+    "ids": [
+      [
+        3732,
+        3819
+      ],
+      [
+        17109,
+        2613,
+        12883
+      ]
+    ],
+    "inputs": {
+      "a": "4664537ba25774921d337768fb6606cc2f2b59bc14970e68da33db6fe0580e92",
+      "b": "87891de68a7ce4879b05d55c317b1e07acfa33300028cc77f1cf01568de9d9bc"
+    },
+    "accepted": [
+      [
+        "liniment"
+      ],
+      [
+        "anchor small beer"
+      ]
+    ],
+    "pixels": {
+      "a": "d0c1be2285d54cd16f34de25e4db8a6995503b8f7e56242bae4a007db469abe5",
+      "b": "a38d09eb39c80ceabf4d569dc8af6da695c1b086a086f6245596e59bf247b3b3"
+    }
+  },
+  {
+    "id": "vqa-35703",
+    "split": "real",
+    "task": "natural",
+    "question": "who wrote this story?",
+    "qids": [
+      35703,
+      39436
+    ],
+    "a": "jeff fontana",
+    "b": "a.e. van vogt",
+    "ids": [
+      [
+        3756,
+        542,
+        3301,
+        3362
+      ],
+      [
+        64,
+        1734,
+        13,
+        5242,
+        62939,
+        83
+      ]
+    ],
+    "inputs": {
+      "a": "0ab4253d02f52582e6007ae522c3885307a1d997344d4d5cdfaabf274f677e53",
+      "b": "97ab005f9202a90e81a5ded6a480baf3175a31c47c138f0d534aef0cbd30fa76"
+    },
+    "accepted": [
+      [
+        "jeff fontana"
+      ],
+      [
+        "a.e. van vogt"
+      ]
+    ],
+    "pixels": {
+      "a": "e519c58508d244acfcf010624a62e47c899d5f4ed7ee052626add8a2052c0220",
+      "b": "1faa3149b9382ffe44f99a10602652d7a506f0515f4253757e240d2c789c0706"
+    }
+  },
+  {
+    "id": "vqa-35140",
+    "split": "real",
+    "task": "natural",
+    "question": "what is the number?",
+    "qids": [
+      35140,
+      35292
+    ],
+    "a": "10",
+    "b": "18",
+    "ids": [
+      [
+        16,
+        15
+      ],
+      [
+        16,
+        23
+      ]
+    ],
+    "inputs": {
+      "a": "985e603882016c1f6f0098be1aa98d5a854fe10d490db0a054978b90ab2c8940",
+      "b": "9d419e53eb2e8818ac90994ce29c527ffe04117d8a530f52ccb9fcb4a6cbe347"
+    },
+    "accepted": [
+      [
+        "10"
+      ],
+      [
+        "18"
+      ]
+    ],
+    "pixels": {
+      "a": "890cbdb67ec35317483171dc7f10e01048ff55e9d0eda3babf0b19a1eb97ebf6",
+      "b": "dec8fd0140ab22058b60fdb63140bb3f118b83d5fd6261bb69065747a8fe4b9d"
+    }
+  },
+  {
+    "id": "vqa-35965",
+    "split": "real",
+    "task": "natural",
+    "question": "whats the advert about?",
+    "qids": [
+      35965,
+      37909
+    ],
+    "a": "alter electra",
+    "b": "heinz 57 sauce",
+    "ids": [
+      [
+        37277,
+        4045,
+        956
+      ],
+      [
+        383,
+        40522,
+        220,
+        20,
+        22,
+        19187
+      ]
+    ],
+    "inputs": {
+      "a": "f872e5251f32e53d31cc7dcfc1a95087fe636053e335eee51ca498c38de65158",
+      "b": "ef863dab06c1079889f6effece83a1886f7d9c76e5255870274afe7f82959c1f"
+    },
+    "accepted": [
+      [
+        "alter electra"
+      ],
+      [
+        "heinz 57 sauce"
+      ]
+    ],
+    "pixels": {
+      "a": "b067309d0651785e69d6c22a492328cd4e8a3e8e5be956983d38f6e34c75fd00",
+      "b": "4bfc4f943521a43ca4fc59bd4508814fb52732a0eeea384f3d090d304c66b559"
+    }
+  },
+  {
+    "id": "vqa-34855",
+    "split": "real",
+    "task": "natural",
+    "question": "what brand is this whisky?",
+    "qids": [
+      34855,
+      35892
+    ],
+    "a": "suntory",
+    "b": "sir edwards",
+    "ids": [
+      [
+        82,
+        3850,
+        679
+      ],
+      [
+        82,
+        404,
+        1578,
+        4014
+      ]
+    ],
+    "inputs": {
+      "a": "76d14f1a5e7f072e4d48b8444e1c562227393cb8cc6f338269c8137df4e54c01",
+      "b": "0df7f99a4c5fa4ced3b0a35ee94fbdb4a39462bc5554771c82d805a2ff4f70c0"
+    },
+    "accepted": [
+      [
+        "suntory",
+        "suntory whisky"
+      ],
+      [
+        "sir edwards"
+      ]
+    ],
+    "pixels": {
+      "a": "c735f99ab2eb8b7a6bdddb04ff9d721ee24018c2f016942a07c2028eaf2b07d4",
+      "b": "724b5ac5e9b7f59ffbf41d65b5798522c284a21986a49b30c2477c0eaced5110"
+    }
+  },
+  {
+    "id": "vqa-35818",
+    "split": "real",
+    "task": "natural",
+    "question": "what time is on the phone?",
+    "qids": [
+      35818,
+      38577
+    ],
+    "a": "2:23pm",
+    "b": "13:05",
+    "ids": [
+      [
+        17,
+        25,
+        17,
+        18,
+        5187
+      ],
+      [
+        16,
+        18,
+        25,
+        15,
+        20
+      ]
+    ],
+    "inputs": {
+      "a": "9a95b343fcf2eaf45deae7dda0fa5f0e5556271b9365f6198e0399dd76505fa5",
+      "b": "8ccca9ed1368e4629d0dc91e0fdd20926107658f5053acb0d9a009aede763cb1"
+    },
+    "accepted": [
+      [
+        "2:23pm",
+        "2:23 pm"
+      ],
+      [
+        "13:05"
+      ]
+    ],
+    "pixels": {
+      "a": "7126d74456104877fac23e8821f841b7f33bf46db34c45a3e23db1f185ecf6fe",
+      "b": "af8e8744268aa0225765ecf8a16c4367e18321df4604d1487e49eb5431493396"
+    }
+  },
+  {
+    "id": "vqa-35315",
+    "split": "real",
+    "task": "natural",
+    "question": "what is the wine brand?",
+    "qids": [
+      35315,
+      37919
+    ],
+    "a": "hawk's shadow",
+    "b": "dog house",
+    "ids": [
+      [
+        81154,
+        594,
+        12455
+      ],
+      [
+        18457,
+        3753
+      ]
+    ],
+    "inputs": {
+      "a": "4f0ac42a9df4d5e2f2265674df1161715cc9edff7439720f0a126384da531256",
+      "b": "26e59232bcf4b353439704a190abae9003818576c7181a3bd54bf397483e4a11"
+    },
+    "accepted": [
+      [
+        "hawk's shadow"
+      ],
+      [
+        "dog house"
+      ]
+    ],
+    "pixels": {
+      "a": "63e4bbd9c296499a078cdc4aba7ffd45b1c8eed4014211d675c0c4c4bf4458ed",
+      "b": "9bdd8068e5f35556e7bc41b886c6c6a151ba4552f471ae828a21218f0b503714"
+    }
+  },
+  {
+    "id": "vqa-35184",
+    "split": "real",
+    "task": "natural",
+    "question": "what brand of computer is that?",
+    "qids": [
+      35184,
+      38604
+    ],
+    "a": "senseye",
+    "b": "hp",
+    "ids": [
+      [
+        97835,
+        9011
+      ],
+      [
+        21197
+      ]
+    ],
+    "inputs": {
+      "a": "56dff8bbed46dbd65cbb667bd1b0632c76225fd15447722d2d3bc12c48ca777a",
+      "b": "cd3398047c22bcb49d5bd8521d3058efa40dd34f343bed15e94acb680cfa37bf"
+    },
+    "accepted": [
+      [
+        "senseye",
+        "senseye+photo"
+      ],
+      [
+        "hp"
+      ]
+    ],
+    "pixels": {
+      "a": "97f424e8b08842fcc7d85fef3f3caa3293ab3ada4237348ddc9c0131a8551992",
+      "b": "b5b02cb31ee11f89b35e18eb7b11dad45c78ca60c73dc0575c36de73831aba46"
+    }
+  },
+  {
+    "id": "vqa-35971",
+    "split": "real",
+    "task": "natural",
+    "question": "what is on his shirt?",
+    "qids": [
+      35971,
+      39558
+    ],
+    "a": "sex",
+    "b": "w",
+    "ids": [
+      [
+        11553
+      ],
+      [
+        86
+      ]
+    ],
+    "inputs": {
+      "a": "a49638da137e963260b0210850df295ef3c11540b17da9168b64a99cd91eaca9",
+      "b": "e70e37903ee7b3dd8cd7840936785db52062a64ad532a8a77272d1730f5c6abb"
+    },
+    "accepted": [
+      [
+        "sex"
+      ],
+      [
+        "w"
+      ]
+    ],
+    "pixels": {
+      "a": "78a4023c727b910f2a61a48326cfb5b11138381c25ad45cb5d2052485d34708e",
+      "b": "caf1ae7c305e45dd1206aec23cd3aed282174daf439504318328159c0ee80fec"
+    }
+  },
+  {
+    "id": "vqa-35335",
+    "split": "real",
+    "task": "natural",
+    "question": "what kind of soda is this?",
+    "qids": [
+      35335,
+      39507
+    ],
+    "a": "pepsi twist",
+    "b": "coca cola",
+    "ids": [
+      [
+        375,
+        30765,
+        26646
+      ],
+      [
+        66,
+        16846,
+        83667
+      ]
+    ],
+    "inputs": {
+      "a": "ac6d6617e09c5cafde931bb67771b5e55a2c38d8a6ae2038d754dd5cb2938f11",
+      "b": "8946eeeb062aac927d3182d3e6af1a423b858a141464a12d8c98ba36e48bf0cb"
+    },
+    "accepted": [
+      [
+        "pepsi twist"
+      ],
+      [
+        "coca cola",
+        "coca-cola"
+      ]
+    ],
+    "pixels": {
+      "a": "bb7d01938768f11630f5734077a60c90feaae208a10be25f5d2a45907dc42ca6",
+      "b": "e898e9f92626086457170024c7906fe90b8a9ff6d1431e98b36a3df9c78741a3"
+    }
+  }
+]

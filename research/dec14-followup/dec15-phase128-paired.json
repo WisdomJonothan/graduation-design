@@ -1,0 +1,68 @@
+{
+  "BM": {
+    "per_group": {
+      "draw1-seed3": {
+        "change": -7.890625,
+        "wins": 11,
+        "losses": 21
+      },
+      "draw2-seed4": {
+        "change": -5.625,
+        "wins": 7,
+        "losses": 16
+      }
+    },
+    "average": -6.7578125,
+    "both_positive": false,
+    "paired_ci95": [
+      -11.953125,
+      -1.6015624999999998
+    ],
+    "improved_both": 2,
+    "declined_both": 7
+  },
+  "MB": {
+    "per_group": {
+      "draw1-seed3": {
+        "change": 2.8124999999999996,
+        "wins": 8,
+        "losses": 3
+      },
+      "draw2-seed4": {
+        "change": -2.578125,
+        "wins": 3,
+        "losses": 8
+      }
+    },
+    "average": 0.11718749999999993,
+    "both_positive": false,
+    "paired_ci95": [
+      -3.2421875000000004,
+      3.7890624999999996
+    ],
+    "improved_both": 2,
+    "declined_both": 0
+  },
+  "BB": {
+    "per_group": {
+      "draw1-seed3": {
+        "change": -7.656250000000001,
+        "wins": 10,
+        "losses": 21
+      },
+      "draw2-seed4": {
+        "change": -6.640625,
+        "wins": 10,
+        "losses": 20
+      }
+    },
+    "average": -7.1484375,
+    "both_positive": false,
+    "paired_ci95": [
+      -12.65625,
+      -1.7187500000000002
+    ],
+    "improved_both": 2,
+    "declined_both": 8
+  }
+}

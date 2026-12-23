@@ -1,0 +1,67 @@
+ started=time.time()
+ assert opt.layer==-1 and opt.arm in ('bf','splitbf','mas','mas2','split')
+ ref='splitbf' if opt.arm.startswith('split') else 'bf'
+ eos=tuple(json.loads((MODEL/'generation_config.json').read_text())['eos_token_id'])
+ assert set(eos)=={151643,151645}
+ def records(p):return [json.loads(z) for z in p.read_text().splitlines()]
+ if opt.arm!=ref:
+  assert (out.parent/ref/'done.json').is_file()
+  teacher={(r['case'],r['id'],r['side']):r for r in records(out.parent/ref/'positions.jsonl')}
+  assert len(teacher)==288
+ def text(ids):return tok.decode(ids,skip_special_tokens=True).strip()
+ def prefix_evidence(b,ids):
+  # Compare both models with an identical entire token prefix. No kv cache on either scorer.
+  t=b['input_ids'].new_tensor(ids)
+  inp=dict(b,input_ids=torch.cat([b['input_ids'],t[None,:-1]],1),
+           attention_mask=torch.cat([b['attention_mask'],b['attention_mask'].new_ones(1,len(ids)-1)],1))
+  logits=model(**inp,use_cache=False).logits[0,-len(ids):].float()
+  assert logits.shape[0]==len(ids) and bool(torch.isfinite(logits).all())
+  stop=logits[:,list(eos)].amax(dim=1)
+  pred=logits.argmax(-1)
+  target=logits.gather(1,t[:,None]).flatten()
+  target_lp=target-torch.logsumexp(logits,dim=-1)
+  logits[:,list(eos)]=-torch.inf
+  choices,ix=logits.topk(2,dim=-1)
+  gap=stop-choices[:,0]
+  rival=torch.where(ix[:,0]==t,choices[:,1],choices[:,0])
+  wordgap=target-rival
+  ans=[]
+  for j,(chosen,word,a,c,lp) in enumerate(zip(pred.tolist(),ix[:,0].tolist(),gap.tolist(),wordgap.tolist(),target_lp.tolist())):
+   goal=ids[j]
+   eq=(goal not in eos and bool(text([goal])) and '�' not in text([goal]) and text([goal]).casefold()==text([word]).casefold())
+   pos='end' if goal in eos else 'start' if j==0 else 'middle'
+   ans.append(dict(part=pos,picked=chosen,best_word=word,stop_gap=a,word_gap=c if goal not in eos else None,
+                   logp=lp,word_same_visible=eq))
+  return ans
+ n=0
+ for case in ('pilot32','small','real'):
+  plan=json.loads((HOME/case/'dev.json').read_text())
+  assert len(plan)==(32 if case=='pilot32' else 64)
+  for entry in plan:
+   key=entry['id']
+   pack=torch.load(HOME/case/(key+'.pt'),map_location='cpu',weights_only=True)
+   for k in ('x' if case=='pilot32' else 'ab'):
+    batch=pack if k=='x' else pack[k]
+    check=digest(batch)
+    assert check==(entry['digest'] if k=='x' else entry['inputs'][k])
+    b={name:value.cuda() for name,value in batch.items()}
+    length=b['input_ids'].shape[-1]
+    limit=16 if case=='small' else 32
+    if opt.arm==ref:
+     gen=model.generate(**b,do_sample=False,num_beams=1,max_new_tokens=limit,use_cache=True,repetition_penalty=1.,
+                       temperature=None,top_k=None,top_p=None)
+     ids=gen[0,length:].tolist()
+    else:
+     src=teacher[case,key,k]
+     assert (src['digest'],src['ref'])==(check,ref)
+     ids=src['ids']
+    assert 0<len(ids)<=limit and not set(ids[:-1]).intersection(eos)
+    assert ids[-1] in eos or len(ids)==limit
+    metrics=prefix_evidence(b,ids)
+    item=dict(case=case,id=key,side=k,digest=check,ref=ref,ids=ids,text=text(ids),natural_end=ids[-1] in eos,steps=metrics)
+    with (out/'positions.jsonl').open('a') as f:f.write(json.dumps(item,allow_nan=False)+chr(10))
+    n+=1
+    if n%32==0:print('checked',case,n,flush=True)
+ assert n==288
+ atom('done.json',dict(arm=opt.arm,ref=ref,n=n,seconds=time.time()-started,peak_GiB=torch.cuda.max_memory_allocated()/2**30))
+

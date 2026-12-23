@@ -1,0 +1,212 @@
+{
+  "scope": "Exploratory, fixed groups independent of generated answers; no multiple-comparison adjustment",
+  "reference_rule": "most frequent annotated answer after lowercasing and word splitting",
+  "image_rule": "patch rows divided by squared spatial merge size 2",
+  "results": {
+    "draw1-seed3": {
+      "vision_token_cuts": [
+        888,
+        999
+      ],
+      "groups": {
+        "all": {
+          "questions": 1000,
+          "scores": {
+            "author": 64.36999999999999,
+            "mean": 61.4,
+            "bt25": 64.07000000000001
+          },
+          "bt25_minus_mean": 2.67,
+          "images": 918,
+          "paired_ci95": [
+            0.15977643504531722,
+            5.309787931126582
+          ]
+        },
+        "reference_one_word": {
+          "questions": 655,
+          "scores": {
+            "author": 67.55725190839695,
+            "mean": 62.51908396946565,
+            "bt25": 66.15267175572518
+          },
+          "bt25_minus_mean": 3.6335877862595414,
+          "images": 618,
+          "paired_ci95": [
+            0.31982306268555766,
+            6.977143054818845
+          ]
+        },
+        "reference_two_words": {
+          "questions": 210,
+          "scores": {
+            "author": 59.38095238095239,
+            "mean": 60.857142857142854,
+            "bt25": 59.33333333333333
+          },
+          "bt25_minus_mean": -1.5238095238095237,
+          "images": 205,
+          "paired_ci95": [
+            -6.066350710900473,
+            2.918660287081339
+          ]
+        },
+        "reference_three_or_more_words": {
+          "questions": 135,
+          "scores": {
+            "author": 56.666666666666664,
+            "mean": 56.81481481481481,
+            "bt25": 61.33333333333333
+          },
+          "bt25_minus_mean": 4.518518518518518,
+          "images": 133,
+          "paired_ci95": [
+            -3.059701492537313,
+            12.08955223880597
+          ]
+        },
+        "vision_tokens_low": {
+          "questions": 390,
+          "scores": {
+            "author": 65.41025641025642,
+            "mean": 60.948717948717956,
+            "bt25": 62.05128205128205
+          },
+          "bt25_minus_mean": 1.1025641025641024,
+          "images": 364,
+          "paired_ci95": [
+            -2.6600170502983795,
+            4.961636828644501
+          ]
+        },
+        "vision_tokens_middle": {
+          "questions": 440,
+          "scores": {
+            "author": 63.13636363636363,
+            "mean": 61.18181818181818,
+            "bt25": 67.02272727272728
+          },
+          "bt25_minus_mean": 5.84090909090909,
+          "images": 395,
+          "paired_ci95": [
+            1.708400466692594,
+            10.09243895231111
+          ]
+        },
+        "vision_tokens_high": {
+          "questions": 170,
+          "scores": {
+            "author": 65.1764705882353,
+            "mean": 63.0,
+            "bt25": 61.05882352941177
+          },
+          "bt25_minus_mean": -1.941176470588235,
+          "images": 159,
+          "paired_ci95": [
+            -7.891645529486365,
+            3.795471659364728
+          ]
+        }
+      }
+    },
+    "draw2-seed4": {
+      "vision_token_cuts": [
+        888,
+        999
+      ],
+      "groups": {
+        "all": {
+          "questions": 1000,
+          "scores": {
+            "mean": 65.45,
+            "bt25": 62.67
+          },
+          "bt25_minus_mean": -2.7800000000000002,
+          "images": 918,
+          "paired_ci95": [
+            -5.378560894201661,
+            -0.2392348178017879
+          ]
+        },
+        "reference_one_word": {
+          "questions": 655,
+          "scores": {
+            "mean": 67.96946564885496,
+            "bt25": 65.64885496183206
+          },
+          "bt25_minus_mean": -2.3206106870229006,
+          "images": 618,
+          "paired_ci95": [
+            -5.519404398610964,
+            0.9380082978040615
+          ]
+        },
+        "reference_two_words": {
+          "questions": 210,
+          "scores": {
+            "mean": 60.8095238095238,
+            "bt25": 58.38095238095238
+          },
+          "bt25_minus_mean": -2.4285714285714284,
+          "images": 205,
+          "paired_ci95": [
+            -7.512257917521076,
+            2.7538302277432676
+          ]
+        },
+        "reference_three_or_more_words": {
+          "questions": 135,
+          "scores": {
+            "mean": 60.44444444444444,
+            "bt25": 54.888888888888886
+          },
+          "bt25_minus_mean": -5.555555555555556,
+          "images": 133,
+          "paired_ci95": [
+            -13.623188405797102,
+            2.296296296296296
+          ]
+        },
+        "vision_tokens_low": {
+          "questions": 390,
+          "scores": {
+            "mean": 65.7948717948718,
+            "bt25": 61.07692307692307
+          },
+          "bt25_minus_mean": -4.717948717948717,
+          "images": 364,
+          "paired_ci95": [
+            -8.811413554146112,
+            -0.721603106034506
+          ]
+        },
+        "vision_tokens_middle": {
+          "questions": 440,
+          "scores": {
+            "mean": 65.88636363636363,
+            "bt25": 62.59090909090909
+          },
+          "bt25_minus_mean": -3.295454545454545,
+          "images": 395,
+          "paired_ci95": [
+            -7.250056306306306,
+            0.6018725198412694
+          ]
+        },
+        "vision_tokens_high": {
+          "questions": 170,
+          "scores": {
+            "mean": 63.52941176470588,
+            "bt25": 66.52941176470588
+          },
+          "bt25_minus_mean": 3.0000000000000004,
+          "images": 159,
+          "paired_ci95": [
+            -3.1548402255639103,
+            9.128236909687539
+          ]
+        }
+      }
+    }
+  }
+}

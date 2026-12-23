@@ -1,0 +1,27 @@
+{
+  "questions": 1000,
+  "reused": 824,
+  "new": 176,
+  "identical_inputs": true,
+  "scores": {
+    "author-high": 63.379999999999995,
+    "mean-high": 62.339999999999996,
+    "bt25-high": 62.839999999999996
+  },
+  "effects": {
+    "mean-high minus author-high": {
+      "delta": -1.0399999999999991,
+      "ci95": [
+        -3.6873889623218066,
+        1.489399464848301
+      ]
+    },
+    "bt25-high minus mean-high": {
+      "delta": 0.5,
+      "ci95": [
+        -1.956735496558505,
+        2.9552799799223464
+      ]
+    }
+  }
+}

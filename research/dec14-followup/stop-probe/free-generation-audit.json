@@ -1,0 +1,24 @@
+{
+  "arms": {
+    "author": {
+      "median_generated_tokens": 3.5,
+      "output_capped": 0,
+      "ended_with_eos": 24
+    },
+    "mean": {
+      "median_generated_tokens": 4.0,
+      "output_capped": 0,
+      "ended_with_eos": 24
+    },
+    "bt25": {
+      "median_generated_tokens": 3.5,
+      "output_capped": 1,
+      "ended_with_eos": 23
+    }
+  },
+  "bt25_vs_mean": {
+    "improved": 2,
+    "same": 22,
+    "worse": 0
+  }
+}

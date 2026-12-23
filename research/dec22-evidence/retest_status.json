@@ -1,0 +1,71 @@
+{
+  "finished": [
+    "small-base",
+    "small-L0",
+    "small-L35",
+    "real-base",
+    "real-L0",
+    "real-L35"
+  ],
+  "pending": [],
+  "failed": [],
+  "scores": {
+    "small": {
+      "base": {
+        "correct_pairs": 61
+      },
+      "L0": {
+        "correct_pairs": 60,
+        "net": -1,
+        "recovered": [],
+        "new_losses": [
+          "dev-code-10"
+        ]
+      },
+      "L35": {
+        "correct_pairs": 62,
+        "net": 1,
+        "recovered": [
+          "dev-code-04"
+        ],
+        "new_losses": []
+      }
+    },
+    "real": {
+      "base": {
+        "correct_pairs": 36
+      },
+      "L0": {
+        "correct_pairs": 35,
+        "net": -1,
+        "recovered": [
+          "vqa-35440",
+          "vqa-37420"
+        ],
+        "new_losses": [
+          "vqa-34657",
+          "vqa-35931",
+          "vqa-35948"
+        ]
+      },
+      "L35": {
+        "correct_pairs": 36,
+        "net": 0,
+        "recovered": [
+          "vqa-34999",
+          "vqa-35091",
+          "vqa-36246",
+          "vqa-36969",
+          "vqa-38440"
+        ],
+        "new_losses": [
+          "vqa-34657",
+          "vqa-34936",
+          "vqa-34962",
+          "vqa-36926",
+          "vqa-38249"
+        ]
+      }
+    }
+  }
+}

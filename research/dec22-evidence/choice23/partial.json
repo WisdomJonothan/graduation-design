@@ -1,0 +1,1262 @@
+{
+  "small-mas": {
+    "aligned": 128,
+    "excluded": 0,
+    "errors": 9,
+    "second": 6,
+    "content_errors": 5,
+    "content_second": 4,
+    "stop_errors": 4,
+    "stop_second": 2,
+    "examples": [
+      {
+        "id": "dev-code-03",
+        "side": "b",
+        "target": "53954",
+        "answer": "539554",
+        "position": 5,
+        "end": false,
+        "second": true
+      },
+      {
+        "id": "dev-code-04",
+        "side": "a",
+        "target": "79571",
+        "answer": "795571",
+        "position": 4,
+        "end": false,
+        "second": true
+      },
+      {
+        "id": "dev-code-10",
+        "side": "a",
+        "target": "24333",
+        "answer": "243333",
+        "position": 6,
+        "end": true,
+        "second": true
+      },
+      {
+        "id": "dev-code-12",
+        "side": "b",
+        "target": "79441",
+        "answer": "7944111111111111",
+        "position": 6,
+        "end": true,
+        "second": false
+      },
+      {
+        "id": "dev-room-02",
+        "side": "a",
+        "target": "989",
+        "answer": "9899",
+        "position": 4,
+        "end": true,
+        "second": true
+      },
+      {
+        "id": "dev-room-03",
+        "side": "a",
+        "target": "763",
+        "answer": "7637637637637637",
+        "position": 4,
+        "end": true,
+        "second": false
+      },
+      {
+        "id": "dev-year-08",
+        "side": "a",
+        "target": "2076",
+        "answer": "2017",
+        "position": 3,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "dev-year-08",
+        "side": "b",
+        "target": "2070",
+        "answer": "2017",
+        "position": 3,
+        "end": false,
+        "second": true
+      },
+      {
+        "id": "dev-year-16",
+        "side": "b",
+        "target": "2058",
+        "answer": "2018",
+        "position": 3,
+        "end": false,
+        "second": true
+      }
+    ]
+  },
+  "small-mas2": {
+    "aligned": 128,
+    "excluded": 0,
+    "errors": 4,
+    "second": 4,
+    "content_errors": 3,
+    "content_second": 3,
+    "stop_errors": 1,
+    "stop_second": 1,
+    "examples": [
+      {
+        "id": "dev-code-04",
+        "side": "a",
+        "target": "79571",
+        "answer": "795711",
+        "position": 6,
+        "end": true,
+        "second": true
+      },
+      {
+        "id": "dev-year-08",
+        "side": "a",
+        "target": "2076",
+        "answer": "1976",
+        "position": 1,
+        "end": false,
+        "second": true
+      },
+      {
+        "id": "dev-year-08",
+        "side": "b",
+        "target": "2070",
+        "answer": "1970",
+        "position": 1,
+        "end": false,
+        "second": true
+      },
+      {
+        "id": "dev-year-16",
+        "side": "b",
+        "target": "2058",
+        "answer": "2022",
+        "position": 3,
+        "end": false,
+        "second": true
+      }
+    ]
+  },
+  "small-split": {
+    "aligned": 128,
+    "excluded": 0,
+    "errors": 1,
+    "second": 0,
+    "content_errors": 0,
+    "content_second": 0,
+    "stop_errors": 1,
+    "stop_second": 0,
+    "examples": [
+      {
+        "id": "dev-code-10",
+        "side": "a",
+        "target": "24333",
+        "answer": "243333",
+        "position": 6,
+        "end": true,
+        "second": false
+      }
+    ]
+  },
+  "real-mas": {
+    "aligned": 128,
+    "excluded": 2,
+    "errors": 11,
+    "second": 4,
+    "content_errors": 11,
+    "content_second": 4,
+    "stop_errors": 0,
+    "stop_second": 0,
+    "examples": [
+      {
+        "id": "vqa-34819",
+        "side": "b",
+        "target": "10:10",
+        "answer": "11:11",
+        "position": 2,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-34999",
+        "side": "b",
+        "target": "la",
+        "answer": "Los Angeles Dodgers",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-35100",
+        "side": "b",
+        "target": "united",
+        "answer": "United Airlines",
+        "position": 1,
+        "end": false,
+        "second": true
+      },
+      {
+        "id": "vqa-35125",
+        "side": "b",
+        "target": "orion",
+        "answer": "beer",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-35180",
+        "side": "b",
+        "target": "la fin du monde",
+        "answer": "chocolate",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-35643",
+        "side": "a",
+        "target": "thai",
+        "answer": "Thai.",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-36259",
+        "side": "b",
+        "target": "the christmas century",
+        "answer": "The Christmas Century Magazine",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-36685",
+        "side": "b",
+        "target": "commodore",
+        "answer": "Commodore 1541",
+        "position": 1,
+        "end": false,
+        "second": true
+      },
+      {
+        "id": "vqa-36699",
+        "side": "a",
+        "target": "explorers",
+        "answer": "Explore",
+        "position": 1,
+        "end": false,
+        "second": true
+      },
+      {
+        "id": "vqa-36902",
+        "side": "b",
+        "target": "general litter",
+        "answer": "trash",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-36969",
+        "side": "a",
+        "target": "strawberry hill",
+        "answer": "red",
+        "position": 1,
+        "end": false,
+        "second": true
+      }
+    ]
+  },
+  "real-mas2": {
+    "aligned": 128,
+    "excluded": 3,
+    "errors": 11,
+    "second": 4,
+    "content_errors": 11,
+    "content_second": 4,
+    "stop_errors": 0,
+    "stop_second": 0,
+    "examples": [
+      {
+        "id": "vqa-34671",
+        "side": "b",
+        "target": "siao-yu siao-yu",
+        "answer": "mao tse-tung and i were beggars",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-34819",
+        "side": "b",
+        "target": "10:10",
+        "answer": "12:30",
+        "position": 2,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-34999",
+        "side": "b",
+        "target": "la",
+        "answer": "Los Angeles Dodgers",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-35091",
+        "side": "a",
+        "target": "htc",
+        "answer": "HTC 10",
+        "position": 1,
+        "end": false,
+        "second": true
+      },
+      {
+        "id": "vqa-35125",
+        "side": "b",
+        "target": "orion",
+        "answer": "Beer",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-35214",
+        "side": "a",
+        "target": "microvision",
+        "answer": "Motorola",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-35712",
+        "side": "a",
+        "target": "mr libido",
+        "answer": "Mr. Libido",
+        "position": 1,
+        "end": false,
+        "second": true
+      },
+      {
+        "id": "vqa-36246",
+        "side": "a",
+        "target": "world-class recordings",
+        "answer": "Lazar Berman",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-36969",
+        "side": "a",
+        "target": "strawberry hill",
+        "answer": "wine",
+        "position": 1,
+        "end": false,
+        "second": true
+      },
+      {
+        "id": "vqa-37820",
+        "side": "a",
+        "target": "india pale ale",
+        "answer": "india pale",
+        "position": 4,
+        "end": false,
+        "second": true
+      },
+      {
+        "id": "vqa-38440",
+        "side": "b",
+        "target": "legobloggen",
+        "answer": "Bakhallet vid Mirror Falls",
+        "position": 1,
+        "end": false,
+        "second": false
+      }
+    ]
+  },
+  "real-split": {
+    "aligned": 128,
+    "excluded": 3,
+    "errors": 4,
+    "second": 0,
+    "content_errors": 4,
+    "content_second": 0,
+    "stop_errors": 0,
+    "stop_second": 0,
+    "examples": [
+      {
+        "id": "vqa-35125",
+        "side": "b",
+        "target": "orion",
+        "answer": "beer",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-35214",
+        "side": "a",
+        "target": "microvision",
+        "answer": "iPhone",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-36229",
+        "side": "a",
+        "target": "phillip lopate",
+        "answer": "Phill\ub9bd \ub451\uc5d0",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-36246",
+        "side": "a",
+        "target": "world-class recordings",
+        "answer": "Lazar Berman Chopin Liszt Kazhlaev",
+        "position": 1,
+        "end": false,
+        "second": false
+      }
+    ]
+  },
+  "real_next-mas": {
+    "aligned": 256,
+    "excluded": 3,
+    "errors": 39,
+    "second": 22,
+    "content_errors": 36,
+    "content_second": 19,
+    "stop_errors": 3,
+    "stop_second": 3,
+    "examples": [
+      {
+        "id": "vqa-34604",
+        "side": "a",
+        "target": "ale",
+        "answer": "self-righteous",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-34635",
+        "side": "b",
+        "target": "7:28",
+        "answer": "\uc624\uc804 7:28 (\uc624\uc804 7:28)",
+        "position": 1,
+        "end": false,
+        "second": true
+      },
+      {
+        "id": "vqa-34660",
+        "side": "b",
+        "target": "one penny",
+        "answer": "worth 10p",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-34681",
+        "side": "a",
+        "target": "smashed pumpkin",
+        "answer": "Pugsleys",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-34774",
+        "side": "b",
+        "target": "lorina",
+        "answer": "Lorina Violette",
+        "position": 1,
+        "end": false,
+        "second": true
+      },
+      {
+        "id": "vqa-34786",
+        "side": "b",
+        "target": "bernadotte",
+        "answer": "chateau bernadotte",
+        "position": 1,
+        "end": false,
+        "second": true
+      },
+      {
+        "id": "vqa-34857",
+        "side": "a",
+        "target": "ted",
+        "answer": "ted.com",
+        "position": 2,
+        "end": true,
+        "second": true
+      },
+      {
+        "id": "vqa-34868",
+        "side": "b",
+        "target": "regza",
+        "answer": "Toshiba",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-34873",
+        "side": "a",
+        "target": "dealing in desire",
+        "answer": "Dealing in Desire: Asian Ascendancy, Western Decline, and the Hidden Currencies of Global Sex Work by Kimberly Kay Hoang.",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-34873",
+        "side": "b",
+        "target": "zorba the greek",
+        "answer": "Zorba: The Greek",
+        "position": 1,
+        "end": false,
+        "second": true
+      },
+      {
+        "id": "vqa-34900",
+        "side": "a",
+        "target": "10:10",
+        "answer": "12:30",
+        "position": 2,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-34949",
+        "side": "a",
+        "target": "slide:ology",
+        "answer": "Slideology",
+        "position": 1,
+        "end": false,
+        "second": true
+      },
+      {
+        "id": "vqa-35140",
+        "side": "a",
+        "target": "10",
+        "answer": "168728",
+        "position": 2,
+        "end": false,
+        "second": true
+      },
+      {
+        "id": "vqa-35140",
+        "side": "b",
+        "target": "18",
+        "answer": "118",
+        "position": 2,
+        "end": false,
+        "second": true
+      },
+      {
+        "id": "vqa-35211",
+        "side": "a",
+        "target": "the nightmare thief",
+        "answer": "The Nightmare",
+        "position": 1,
+        "end": false,
+        "second": true
+      },
+      {
+        "id": "vqa-35297",
+        "side": "b",
+        "target": "king",
+        "answer": "King 12",
+        "position": 1,
+        "end": false,
+        "second": true
+      },
+      {
+        "id": "vqa-35305",
+        "side": "a",
+        "target": "10:10",
+        "answer": "10:30",
+        "position": 4,
+        "end": false,
+        "second": true
+      },
+      {
+        "id": "vqa-35324",
+        "side": "a",
+        "target": "casio",
+        "answer": "G-Shock",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-35335",
+        "side": "b",
+        "target": "coca cola",
+        "answer": "coke",
+        "position": 1,
+        "end": false,
+        "second": true
+      },
+      {
+        "id": "vqa-35487",
+        "side": "b",
+        "target": "2 dollars",
+        "answer": "worth 2 dollars",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-35686",
+        "side": "b",
+        "target": "filipina princess",
+        "answer": "philippine princess",
+        "position": 1,
+        "end": false,
+        "second": true
+      },
+      {
+        "id": "vqa-35703",
+        "side": "a",
+        "target": "jeff fontana",
+        "answer": "Jeff Fontana, BLM California",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-35965",
+        "side": "a",
+        "target": "alter electra",
+        "answer": "zone-installations",
+        "position": 1,
+        "end": false,
+        "second": true
+      },
+      {
+        "id": "vqa-36043",
+        "side": "a",
+        "target": "60",
+        "answer": "60 35-ALLEGHEN",
+        "position": 3,
+        "end": true,
+        "second": true
+      },
+      {
+        "id": "vqa-36155",
+        "side": "a",
+        "target": "bayonetta",
+        "answer": "Bayonia",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-36155",
+        "side": "b",
+        "target": "edge",
+        "answer": "Dead or Alive?",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-36277",
+        "side": "b",
+        "target": "villa diamante",
+        "answer": "Villa Diamante Cerveza",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-36289",
+        "side": "a",
+        "target": "iphone",
+        "answer": "iphone 5c",
+        "position": 2,
+        "end": true,
+        "second": true
+      },
+      {
+        "id": "vqa-36429",
+        "side": "a",
+        "target": "lego",
+        "answer": "toy story",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-36605",
+        "side": "b",
+        "target": "ringdoll",
+        "answer": "toy",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-36637",
+        "side": "a",
+        "target": "lipscomb",
+        "answer": "LPSCOMB",
+        "position": 1,
+        "end": false,
+        "second": true
+      },
+      {
+        "id": "vqa-36917",
+        "side": "a",
+        "target": "detroit",
+        "answer": "DTECH",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-36942",
+        "side": "a",
+        "target": "197",
+        "answer": "1917",
+        "position": 3,
+        "end": false,
+        "second": true
+      },
+      {
+        "id": "vqa-36951",
+        "side": "b",
+        "target": "alphabet wings",
+        "answer": "alphabet",
+        "position": 2,
+        "end": false,
+        "second": true
+      },
+      {
+        "id": "vqa-37084",
+        "side": "a",
+        "target": "m",
+        "answer": "w",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-37231",
+        "side": "b",
+        "target": "66",
+        "answer": "Day 66",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-37533",
+        "side": "b",
+        "target": "zonnebloem",
+        "answer": "ZONNEBLOOM",
+        "position": 1,
+        "end": false,
+        "second": true
+      },
+      {
+        "id": "vqa-38470",
+        "side": "a",
+        "target": "cranbourn mansions",
+        "answer": "cranbourne mansions",
+        "position": 2,
+        "end": false,
+        "second": true
+      },
+      {
+        "id": "vqa-38619",
+        "side": "b",
+        "target": "www.ofog.org",
+        "answer": "www.ofg.org",
+        "position": 3,
+        "end": false,
+        "second": true
+      }
+    ]
+  },
+  "real_next-mas2": {
+    "aligned": 256,
+    "excluded": 7,
+    "errors": 35,
+    "second": 13,
+    "content_errors": 32,
+    "content_second": 11,
+    "stop_errors": 3,
+    "stop_second": 2,
+    "examples": [
+      {
+        "id": "vqa-34604",
+        "side": "a",
+        "target": "ale",
+        "answer": "self-righteous",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-34660",
+        "side": "b",
+        "target": "one penny",
+        "answer": "worth less than a cent",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-34774",
+        "side": "b",
+        "target": "lorina",
+        "answer": "LORINA VIOLETTE",
+        "position": 1,
+        "end": false,
+        "second": true
+      },
+      {
+        "id": "vqa-34786",
+        "side": "b",
+        "target": "bernadotte",
+        "answer": "chateau bernadotte",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-34857",
+        "side": "a",
+        "target": "ted",
+        "answer": "ted1000",
+        "position": 2,
+        "end": true,
+        "second": false
+      },
+      {
+        "id": "vqa-34873",
+        "side": "b",
+        "target": "zorba the greek",
+        "answer": "Zorba",
+        "position": 1,
+        "end": false,
+        "second": true
+      },
+      {
+        "id": "vqa-34900",
+        "side": "a",
+        "target": "10:10",
+        "answer": "12:30",
+        "position": 2,
+        "end": false,
+        "second": true
+      },
+      {
+        "id": "vqa-34949",
+        "side": "a",
+        "target": "slide:ology",
+        "answer": "slideology",
+        "position": 2,
+        "end": false,
+        "second": true
+      },
+      {
+        "id": "vqa-34969",
+        "side": "a",
+        "target": "energy",
+        "answer": "Energy drink.",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-35066",
+        "side": "a",
+        "target": "12:34 am",
+        "answer": "12:34",
+        "position": 6,
+        "end": false,
+        "second": true
+      },
+      {
+        "id": "vqa-35297",
+        "side": "b",
+        "target": "king",
+        "answer": "King 12",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-35305",
+        "side": "a",
+        "target": "10:10",
+        "answer": "11:37",
+        "position": 2,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-35487",
+        "side": "b",
+        "target": "2 dollars",
+        "answer": "worth 2 dollars",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-35501",
+        "side": "a",
+        "target": "weihenstephaner",
+        "answer": "Weihentasten",
+        "position": 1,
+        "end": false,
+        "second": true
+      },
+      {
+        "id": "vqa-35650",
+        "side": "b",
+        "target": "coca cola",
+        "answer": "Coca-Cola Life",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-35686",
+        "side": "b",
+        "target": "filipina princess",
+        "answer": "Alphina Princess",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-35703",
+        "side": "a",
+        "target": "jeff fontana",
+        "answer": "Jeff Fontana, BLM California",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-35804",
+        "side": "a",
+        "target": "austrian arrows",
+        "answer": "Austrian",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-36043",
+        "side": "a",
+        "target": "60",
+        "answer": "60 35 ALLEGHE",
+        "position": 3,
+        "end": true,
+        "second": true
+      },
+      {
+        "id": "vqa-36131",
+        "side": "b",
+        "target": "banca transilvania",
+        "answer": "transilvania",
+        "position": 1,
+        "end": false,
+        "second": true
+      },
+      {
+        "id": "vqa-36225",
+        "side": "a",
+        "target": "please buckle up",
+        "answer": "Please buckle Up.",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-36289",
+        "side": "a",
+        "target": "iphone",
+        "answer": "iphone 5c",
+        "position": 2,
+        "end": true,
+        "second": true
+      },
+      {
+        "id": "vqa-36379",
+        "side": "a",
+        "target": "chambord",
+        "answer": "Chambord 1677",
+        "position": 1,
+        "end": false,
+        "second": true
+      },
+      {
+        "id": "vqa-36465",
+        "side": "a",
+        "target": "chimay",
+        "answer": "CHIMAY.",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-36605",
+        "side": "b",
+        "target": "ringdoll",
+        "answer": "doll",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-36637",
+        "side": "a",
+        "target": "lipscomb",
+        "answer": "LPSCOMB",
+        "position": 1,
+        "end": false,
+        "second": true
+      },
+      {
+        "id": "vqa-36657",
+        "side": "b",
+        "target": "william sarabande",
+        "answer": "SARABANDE, WILLIAM",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-36917",
+        "side": "a",
+        "target": "detroit",
+        "answer": "DTECH",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-36951",
+        "side": "b",
+        "target": "alphabet wings",
+        "answer": "alphabet",
+        "position": 2,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-36983",
+        "side": "a",
+        "target": "absinth",
+        "answer": "absinthe",
+        "position": 2,
+        "end": false,
+        "second": true
+      },
+      {
+        "id": "vqa-37084",
+        "side": "a",
+        "target": "m",
+        "answer": "W",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-37113",
+        "side": "b",
+        "target": "platinum egoiste",
+        "answer": "egoiste",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-37231",
+        "side": "b",
+        "target": "66",
+        "answer": "Day 66",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-38058",
+        "side": "b",
+        "target": "t",
+        "answer": "h",
+        "position": 1,
+        "end": false,
+        "second": true
+      },
+      {
+        "id": "vqa-38470",
+        "side": "a",
+        "target": "cranbourn mansions",
+        "answer": "Cranbourne Mansions",
+        "position": 1,
+        "end": false,
+        "second": false
+      }
+    ]
+  },
+  "real_next-split": {
+    "aligned": 256,
+    "excluded": 3,
+    "errors": 14,
+    "second": 5,
+    "content_errors": 14,
+    "content_second": 5,
+    "stop_errors": 0,
+    "stop_second": 0,
+    "examples": [
+      {
+        "id": "vqa-34604",
+        "side": "a",
+        "target": "ale",
+        "answer": "self-righteous",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-34660",
+        "side": "b",
+        "target": "one penny",
+        "answer": "1 cent",
+        "position": 1,
+        "end": false,
+        "second": true
+      },
+      {
+        "id": "vqa-34821",
+        "side": "b",
+        "target": "sony ericsson",
+        "answer": "Sony Eric Eric",
+        "position": 1,
+        "end": false,
+        "second": true
+      },
+      {
+        "id": "vqa-35305",
+        "side": "a",
+        "target": "10:10",
+        "answer": "10:20",
+        "position": 4,
+        "end": false,
+        "second": true
+      },
+      {
+        "id": "vqa-35324",
+        "side": "a",
+        "target": "casio",
+        "answer": "G-SHOCK",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-35748",
+        "side": "b",
+        "target": "cts",
+        "answer": "CIT",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-35876",
+        "side": "a",
+        "target": "punk",
+        "answer": "Punkk",
+        "position": 1,
+        "end": false,
+        "second": true
+      },
+      {
+        "id": "vqa-36125",
+        "side": "b",
+        "target": "mr. badger",
+        "answer": "badger",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-36155",
+        "side": "b",
+        "target": "edge",
+        "answer": "Dead or Alive?",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-36582",
+        "side": "a",
+        "target": "mariners",
+        "answer": "maine rainiers",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-36657",
+        "side": "a",
+        "target": "joyce carol oates",
+        "answer": "Joyce Carol O Oates",
+        "position": 1,
+        "end": false,
+        "second": true
+      },
+      {
+        "id": "vqa-37084",
+        "side": "a",
+        "target": "m",
+        "answer": "W",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-38058",
+        "side": "b",
+        "target": "t",
+        "answer": "H",
+        "position": 1,
+        "end": false,
+        "second": false
+      },
+      {
+        "id": "vqa-38470",
+        "side": "a",
+        "target": "cranbourn mansions",
+        "answer": "Cranbourne Mansions",
+        "position": 1,
+        "end": false,
+        "second": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,3267 @@
+{
+  "finished": [
+    "small-L0",
+    "small-L20",
+    "small-L35",
+    "small-L6",
+    "small-L13",
+    "small-L27",
+    "real-L0",
+    "real-L20",
+    "real-L35",
+    "real-L6",
+    "real-L13",
+    "real-L27",
+    "bf",
+    "mas",
+    "splitbf",
+    "split"
+  ],
+  "failed": [],
+  "pending": [],
+  "scan": {
+    "small-L0": {
+      "before": 56,
+      "after": 60,
+      "recovered": [
+        "dev-code-03",
+        "dev-code-10",
+        "dev-code-12",
+        "dev-room-02",
+        "dev-room-03"
+      ],
+      "new_losses": [
+        "dev-code-02"
+      ],
+      "recovered_BF_correct": 5,
+      "net": 4,
+      "sign": 64,
+      "D_error_before": 1.01823,
+      "D_error_after": 1.04089,
+      "seconds": 345.34,
+      "flips_before": 5,
+      "flips_after": 5
+    },
+    "small-L20": {
+      "before": 56,
+      "after": 58,
+      "recovered": [
+        "dev-room-02",
+        "dev-room-03",
+        "dev-year-16"
+      ],
+      "new_losses": [
+        "dev-room-07"
+      ],
+      "recovered_BF_correct": 3,
+      "net": 2,
+      "sign": 64,
+      "D_error_before": 1.01823,
+      "D_error_after": 0.87353,
+      "seconds": 271.51,
+      "flips_before": 5,
+      "flips_after": 5
+    },
+    "small-L35": {
+      "before": 56,
+      "after": 61,
+      "recovered": [
+        "dev-code-10",
+        "dev-code-12",
+        "dev-room-02",
+        "dev-room-03",
+        "dev-year-16"
+      ],
+      "new_losses": [],
+      "recovered_BF_correct": 5,
+      "net": 5,
+      "sign": 64,
+      "D_error_before": 1.01823,
+      "D_error_after": 0.92823,
+      "seconds": 273.94,
+      "flips_before": 5,
+      "flips_after": 2
+    },
+    "small-L6": {
+      "before": 56,
+      "after": 57,
+      "recovered": [
+        "dev-code-12",
+        "dev-room-02",
+        "dev-room-03"
+      ],
+      "new_losses": [
+        "dev-code-09",
+        "dev-year-09"
+      ],
+      "recovered_BF_correct": 3,
+      "net": 1,
+      "sign": 64,
+      "D_error_before": 1.01823,
+      "D_error_after": 0.96352,
+      "seconds": 340.08,
+      "flips_before": 5,
+      "flips_after": 3
+    },
+    "small-L13": {
+      "before": 56,
+      "after": 59,
+      "recovered": [
+        "dev-code-12",
+        "dev-room-02",
+        "dev-room-03"
+      ],
+      "new_losses": [],
+      "recovered_BF_correct": 3,
+      "net": 3,
+      "sign": 64,
+      "D_error_before": 1.01823,
+      "D_error_after": 1.06613,
+      "seconds": 276.18,
+      "flips_before": 5,
+      "flips_after": 6
+    },
+    "small-L27": {
+      "before": 56,
+      "after": 58,
+      "recovered": [
+        "dev-room-03",
+        "dev-year-16"
+      ],
+      "new_losses": [],
+      "recovered_BF_correct": 2,
+      "net": 2,
+      "sign": 64,
+      "D_error_before": 1.01823,
+      "D_error_after": 0.88236,
+      "seconds": 277.45,
+      "flips_before": 5,
+      "flips_after": 5
+    },
+    "real-L0": {
+      "before": 37,
+      "after": 34,
+      "recovered": [
+        "vqa-34983",
+        "vqa-35100",
+        "vqa-35643",
+        "vqa-36259",
+        "vqa-36685"
+      ],
+      "new_losses": [
+        "vqa-35091",
+        "vqa-35168",
+        "vqa-35617",
+        "vqa-35712",
+        "vqa-36357",
+        "vqa-37306",
+        "vqa-37420",
+        "vqa-37820"
+      ],
+      "recovered_BF_correct": 5,
+      "net": -3,
+      "sign": 59,
+      "D_error_before": 2.86572,
+      "D_error_after": 2.44235,
+      "seconds": 414.95
+    },
+    "real-L20": {
+      "before": 37,
+      "after": 35,
+      "recovered": [
+        "vqa-34671",
+        "vqa-35100",
+        "vqa-36259",
+        "vqa-36969"
+      ],
+      "new_losses": [
+        "vqa-34657",
+        "vqa-35091",
+        "vqa-36246",
+        "vqa-36357",
+        "vqa-37420",
+        "vqa-37820"
+      ],
+      "recovered_BF_correct": 3,
+      "net": -2,
+      "sign": 56,
+      "D_error_before": 2.86572,
+      "D_error_after": 2.67084,
+      "seconds": 420.89
+    },
+    "real-L35": {
+      "before": 37,
+      "after": 37,
+      "recovered": [
+        "vqa-34983",
+        "vqa-35100",
+        "vqa-35281",
+        "vqa-35643",
+        "vqa-36259",
+        "vqa-36685",
+        "vqa-36969"
+      ],
+      "new_losses": [
+        "vqa-34657",
+        "vqa-34962",
+        "vqa-36229",
+        "vqa-36246",
+        "vqa-36926",
+        "vqa-37420",
+        "vqa-37820"
+      ],
+      "recovered_BF_correct": 6,
+      "net": 0,
+      "sign": 57,
+      "D_error_before": 2.86572,
+      "D_error_after": 2.77094,
+      "seconds": 414.85
+    },
+    "real-L6": {
+      "before": 37,
+      "after": 38,
+      "recovered": [
+        "vqa-34671",
+        "vqa-34983",
+        "vqa-35100",
+        "vqa-35440",
+        "vqa-36259"
+      ],
+      "new_losses": [
+        "vqa-35004",
+        "vqa-35091",
+        "vqa-36246",
+        "vqa-36357"
+      ],
+      "recovered_BF_correct": 3,
+      "net": 1,
+      "sign": 58,
+      "D_error_before": 2.86572,
+      "D_error_after": 2.3948,
+      "seconds": 418.71
+    },
+    "real-L13": {
+      "before": 37,
+      "after": 37,
+      "recovered": [
+        "vqa-34983",
+        "vqa-35100",
+        "vqa-36259"
+      ],
+      "new_losses": [
+        "vqa-35617",
+        "vqa-36357",
+        "vqa-37420"
+      ],
+      "recovered_BF_correct": 3,
+      "net": 0,
+      "sign": 57,
+      "D_error_before": 2.86572,
+      "D_error_after": 2.61485,
+      "seconds": 419.21
+    },
+    "real-L27": {
+      "before": 37,
+      "after": 38,
+      "recovered": [
+        "vqa-34671",
+        "vqa-35281",
+        "vqa-35643"
+      ],
+      "new_losses": [
+        "vqa-36357",
+        "vqa-37420"
+      ],
+      "recovered_BF_correct": 1,
+      "net": 1,
+      "sign": 56,
+      "D_error_before": 2.86572,
+      "D_error_after": 2.4463,
+      "seconds": 420.08
+    }
+  },
+  "replay": {
+    "mas": {
+      "small": {
+        "counts": {
+          "lost": {
+            "continued_after_bf_stop": 4,
+            "later_same_as_previous": 2,
+            "later_other": 3
+          }
+        },
+        "details": [
+          {
+            "id": "dev-room-02",
+            "side": "a",
+            "category": "lost",
+            "before": "989",
+            "after": "9899",
+            "type": "continued_after_bf_stop",
+            "index0": 3,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.125
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 4,
+              "below_chosen": 9.75
+            },
+            "bf_id": 151645,
+            "quant_id": 24
+          },
+          {
+            "id": "dev-code-03",
+            "side": "b",
+            "category": "lost",
+            "before": "53954",
+            "after": "539554",
+            "type": "later_same_as_previous",
+            "index0": 4,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 1.75
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 7.75
+            },
+            "bf_id": 19,
+            "quant_id": 20
+          },
+          {
+            "id": "dev-room-03",
+            "side": "a",
+            "category": "lost",
+            "before": "763",
+            "after": "7637637637637637",
+            "type": "continued_after_bf_stop",
+            "index0": 3,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 1,
+              "below_chosen": -0.0
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 6.5
+            },
+            "bf_id": 151645,
+            "quant_id": 22
+          },
+          {
+            "id": "dev-code-04",
+            "side": "a",
+            "category": "lost",
+            "before": "79571",
+            "after": "795571",
+            "type": "later_same_as_previous",
+            "index0": 3,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 2.5
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 4.125
+            },
+            "bf_id": 22,
+            "quant_id": 20
+          },
+          {
+            "id": "dev-year-08",
+            "side": "a",
+            "category": "lost",
+            "before": "2076",
+            "after": "2017",
+            "type": "later_other",
+            "index0": 2,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 4,
+              "below_chosen": 3.25
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 2.125
+            },
+            "bf_id": 22,
+            "quant_id": 16
+          },
+          {
+            "id": "dev-year-08",
+            "side": "b",
+            "category": "lost",
+            "before": "2070",
+            "after": "2017",
+            "type": "later_other",
+            "index0": 2,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.25
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 4.25
+            },
+            "bf_id": 22,
+            "quant_id": 16
+          },
+          {
+            "id": "dev-code-10",
+            "side": "a",
+            "category": "lost",
+            "before": "24333",
+            "after": "243333",
+            "type": "continued_after_bf_stop",
+            "index0": 5,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 2.25
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 3.625
+            },
+            "bf_id": 151645,
+            "quant_id": 18
+          },
+          {
+            "id": "dev-code-12",
+            "side": "b",
+            "category": "lost",
+            "before": "79441",
+            "after": "7944111111111111",
+            "type": "continued_after_bf_stop",
+            "index0": 5,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 3,
+              "below_chosen": 1.75
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 4,
+              "below_chosen": 9.5
+            },
+            "bf_id": 151645,
+            "quant_id": 16
+          },
+          {
+            "id": "dev-year-16",
+            "side": "b",
+            "category": "lost",
+            "before": "2058",
+            "after": "2018",
+            "type": "later_other",
+            "index0": 2,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.25
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 1.625
+            },
+            "bf_id": 20,
+            "quant_id": 16
+          }
+        ]
+      },
+      "real": {
+        "counts": {
+          "same_score": {
+            "first_token": 41,
+            "later_same_as_previous": 5,
+            "later_other": 6,
+            "continued_after_bf_stop": 1
+          },
+          "lost": {
+            "first_token": 11,
+            "later_same_as_previous": 1,
+            "continued_after_bf_stop": 1
+          },
+          "gained": {
+            "continued_after_bf_stop": 2,
+            "first_token": 1
+          }
+        },
+        "details": [
+          {
+            "id": "vqa-36250",
+            "side": "b",
+            "category": "same_score",
+            "before": "palm",
+            "after": "Palm",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 1.375
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 3.875
+            },
+            "bf_id": 79,
+            "quant_id": 47
+          },
+          {
+            "id": "vqa-36513",
+            "side": "a",
+            "category": "same_score",
+            "before": "graciano",
+            "after": "Graciano",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 3,
+              "below_chosen": 1.25
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 1.25
+            },
+            "bf_id": 901,
+            "quant_id": 6464
+          },
+          {
+            "id": "vqa-36513",
+            "side": "b",
+            "category": "same_score",
+            "before": "del maguay",
+            "after": "Del Maguizy",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 4,
+              "below_chosen": 2.125
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.125
+            },
+            "bf_id": 9588,
+            "quant_id": 16532
+          },
+          {
+            "id": "vqa-35125",
+            "side": "b",
+            "category": "lost",
+            "before": "orion",
+            "after": "beer",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 3,
+              "below_chosen": 2.4375
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 3.0
+            },
+            "bf_id": 269,
+            "quant_id": 47795
+          },
+          {
+            "id": "vqa-36357",
+            "side": "a",
+            "category": "same_score",
+            "before": "lg",
+            "after": "LG",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 1.375
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.875
+            },
+            "bf_id": 11819,
+            "quant_id": 47130
+          },
+          {
+            "id": "vqa-36357",
+            "side": "b",
+            "category": "same_score",
+            "before": "t mobile",
+            "after": "T-MOBILE",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 6,
+              "below_chosen": 1.8125
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 20,
+              "below_chosen": 5.25
+            },
+            "bf_id": 83,
+            "quant_id": 51
+          },
+          {
+            "id": "vqa-35091",
+            "side": "b",
+            "category": "same_score",
+            "before": "lg",
+            "after": "LG",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 3,
+              "below_chosen": 2.5625
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 3,
+              "below_chosen": 3.875
+            },
+            "bf_id": 11819,
+            "quant_id": 47130
+          },
+          {
+            "id": "vqa-34999",
+            "side": "a",
+            "category": "same_score",
+            "before": "whitecaps",
+            "after": "Whitecaps",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.25
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 4,
+              "below_chosen": 5.375
+            },
+            "bf_id": 5782,
+            "quant_id": 14075
+          },
+          {
+            "id": "vqa-34999",
+            "side": "b",
+            "category": "lost",
+            "before": "la",
+            "after": "Los Angeles Dodgers",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 3,
+              "below_chosen": 1.5
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 6,
+              "below_chosen": 4.6875
+            },
+            "bf_id": 4260,
+            "quant_id": 29596
+          },
+          {
+            "id": "vqa-35948",
+            "side": "a",
+            "category": "same_score",
+            "before": "network",
+            "after": "Network",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 2.875
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.625
+            },
+            "bf_id": 17511,
+            "quant_id": 12320
+          },
+          {
+            "id": "vqa-35948",
+            "side": "b",
+            "category": "same_score",
+            "before": "frenchman's creek",
+            "after": "Frenchman's Creek",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 2.0
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 4,
+              "below_chosen": 5.5
+            },
+            "bf_id": 69,
+            "quant_id": 43197
+          },
+          {
+            "id": "vqa-35180",
+            "side": "a",
+            "category": "same_score",
+            "before": "tamamura honten",
+            "after": "ale",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": null,
+            "quant_choice_in_bf": null,
+            "bf_id": 72707,
+            "quant_id": 1574
+          },
+          {
+            "id": "vqa-35180",
+            "side": "b",
+            "category": "lost",
+            "before": "la fin du monde",
+            "after": "chocolate",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 13,
+              "below_chosen": 1.875
+            },
+            "quant_choice_in_bf": null,
+            "bf_id": 4260,
+            "quant_id": 331
+          },
+          {
+            "id": "vqa-35552",
+            "side": "a",
+            "category": "same_score",
+            "before": "samsung",
+            "after": "Samsung",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.625
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 3,
+              "below_chosen": 7.25
+            },
+            "bf_id": 82,
+            "quant_id": 50890
+          },
+          {
+            "id": "vqa-38440",
+            "side": "a",
+            "category": "lost",
+            "before": "The Fiver",
+            "after": "theguardian.com",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 3,
+              "below_chosen": 1.625
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 3,
+              "below_chosen": 1.375
+            },
+            "bf_id": 785,
+            "quant_id": 339
+          },
+          {
+            "id": "vqa-38440",
+            "side": "b",
+            "category": "same_score",
+            "before": "legobloggen",
+            "after": "Legobloggen",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 3,
+              "below_chosen": 0.5
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 3,
+              "below_chosen": 2.125
+            },
+            "bf_id": 1937,
+            "quant_id": 18910
+          },
+          {
+            "id": "vqa-36246",
+            "side": "a",
+            "category": "same_score",
+            "before": "world-class recordings",
+            "after": "World-Class Recordings",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 4,
+              "below_chosen": 2.25
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 8,
+              "below_chosen": 3.6875
+            },
+            "bf_id": 14615,
+            "quant_id": 10134
+          },
+          {
+            "id": "vqa-36246",
+            "side": "b",
+            "category": "same_score",
+            "before": "agility and discipline made easy",
+            "after": "Agility and Discipline Made Easy",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 3,
+              "below_chosen": 2.875
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 4,
+              "below_chosen": 6.0625
+            },
+            "bf_id": 351,
+            "quant_id": 9042
+          },
+          {
+            "id": "vqa-34936",
+            "side": "a",
+            "category": "same_score",
+            "before": "francescantonio pescatore",
+            "after": "Francescantonio Pescatore",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.3125
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 1.875
+            },
+            "bf_id": 1626,
+            "quant_id": 22560
+          },
+          {
+            "id": "vqa-34936",
+            "side": "b",
+            "category": "same_score",
+            "before": "elizabeth moon",
+            "after": "Elizabeth Moon",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 4,
+              "below_chosen": 2.0
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 6.375
+            },
+            "bf_id": 301,
+            "quant_id": 75537
+          },
+          {
+            "id": "vqa-38249",
+            "side": "a",
+            "category": "same_score",
+            "before": "tipheret",
+            "after": "TIPHERET",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 4,
+              "below_chosen": 4.125
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 3,
+              "below_chosen": 4.375
+            },
+            "bf_id": 13145,
+            "quant_id": 51
+          },
+          {
+            "id": "vqa-38249",
+            "side": "b",
+            "category": "same_score",
+            "before": "pink lady complex",
+            "after": "Pink Lady Complex",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 2.125
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 4.625
+            },
+            "bf_id": 63249,
+            "quant_id": 71352
+          },
+          {
+            "id": "vqa-34773",
+            "side": "b",
+            "category": "same_score",
+            "before": "washington",
+            "after": "Washington",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 3.875
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 1.5
+            },
+            "bf_id": 86,
+            "quant_id": 38131
+          },
+          {
+            "id": "vqa-35852",
+            "side": "a",
+            "category": "same_score",
+            "before": "raymond weil",
+            "after": "Raymond weil",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 1.125
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 5.375
+            },
+            "bf_id": 11611,
+            "quant_id": 29187
+          },
+          {
+            "id": "vqa-37306",
+            "side": "a",
+            "category": "same_score",
+            "before": "alphasmart",
+            "after": "Alphasmart 3000",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 5,
+              "below_chosen": 2.125
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 5,
+              "below_chosen": 6.25
+            },
+            "bf_id": 30223,
+            "quant_id": 2101
+          },
+          {
+            "id": "vqa-35617",
+            "side": "b",
+            "category": "same_score",
+            "before": "emobile",
+            "after": "Emobile",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 3,
+              "below_chosen": 0.625
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 5,
+              "below_chosen": 4.125
+            },
+            "bf_id": 336,
+            "quant_id": 2269
+          },
+          {
+            "id": "vqa-34632",
+            "side": "a",
+            "category": "same_score",
+            "before": "giocunda belli",
+            "after": "jorge mejia peralta",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 23,
+              "below_chosen": 5.25
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 3,
+              "below_chosen": 2.6875
+            },
+            "bf_id": 8212,
+            "quant_id": 73
+          },
+          {
+            "id": "vqa-34632",
+            "side": "b",
+            "category": "same_score",
+            "before": "markus zusak",
+            "after": "Markus Zusak",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 4,
+              "below_chosen": 2.875
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 7,
+              "below_chosen": 8.5
+            },
+            "bf_id": 3987,
+            "quant_id": 8949
+          },
+          {
+            "id": "vqa-36699",
+            "side": "a",
+            "category": "lost",
+            "before": "explorers",
+            "after": "Explore",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 1.3125
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 5,
+              "below_chosen": 3.875
+            },
+            "bf_id": 29892,
+            "quant_id": 51261
+          },
+          {
+            "id": "vqa-36699",
+            "side": "b",
+            "category": "same_score",
+            "before": "tech",
+            "after": "TECH",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 3,
+              "below_chosen": 2.875
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 7,
+              "below_chosen": 8.5
+            },
+            "bf_id": 17785,
+            "quant_id": 2446
+          },
+          {
+            "id": "vqa-34608",
+            "side": "a",
+            "category": "same_score",
+            "before": "10:08",
+            "after": "11:10",
+            "type": "later_same_as_previous",
+            "index0": 1,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.5
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 3,
+              "below_chosen": 1.875
+            },
+            "bf_id": 15,
+            "quant_id": 16
+          },
+          {
+            "id": "vqa-34608",
+            "side": "b",
+            "category": "same_score",
+            "before": "1:55",
+            "after": "11:11",
+            "type": "later_same_as_previous",
+            "index0": 1,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 3,
+              "below_chosen": 0.875
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.125
+            },
+            "bf_id": 25,
+            "quant_id": 16
+          },
+          {
+            "id": "vqa-35643",
+            "side": "a",
+            "category": "lost",
+            "before": "thai",
+            "after": "Thai.",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 4,
+              "below_chosen": 0.375
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 3,
+              "below_chosen": 6.5
+            },
+            "bf_id": 339,
+            "quant_id": 69185
+          },
+          {
+            "id": "vqa-34819",
+            "side": "a",
+            "category": "same_score",
+            "before": "1:50",
+            "after": "11:10",
+            "type": "later_same_as_previous",
+            "index0": 1,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 4,
+              "below_chosen": 1.5
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 4,
+              "below_chosen": 0.5
+            },
+            "bf_id": 25,
+            "quant_id": 16
+          },
+          {
+            "id": "vqa-34819",
+            "side": "b",
+            "category": "lost",
+            "before": "10:10",
+            "after": "11:11",
+            "type": "later_same_as_previous",
+            "index0": 1,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 4,
+              "below_chosen": 0.75
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.625
+            },
+            "bf_id": 15,
+            "quant_id": 16
+          },
+          {
+            "id": "vqa-34983",
+            "side": "a",
+            "category": "lost",
+            "before": "March",
+            "after": "March 6, 1962.",
+            "type": "continued_after_bf_stop",
+            "index0": 1,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 1.0
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 3,
+              "below_chosen": 7.375
+            },
+            "bf_id": 151645,
+            "quant_id": 220
+          },
+          {
+            "id": "vqa-36770",
+            "side": "a",
+            "category": "same_score",
+            "before": "10:10",
+            "after": "11:17",
+            "type": "later_same_as_previous",
+            "index0": 1,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.25
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 3,
+              "below_chosen": 0.375
+            },
+            "bf_id": 15,
+            "quant_id": 16
+          },
+          {
+            "id": "vqa-36770",
+            "side": "b",
+            "category": "same_score",
+            "before": "1:50",
+            "after": "12:30",
+            "type": "later_other",
+            "index0": 1,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 4,
+              "below_chosen": 1.375
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 4,
+              "below_chosen": 0.625
+            },
+            "bf_id": 25,
+            "quant_id": 17
+          },
+          {
+            "id": "vqa-36259",
+            "side": "a",
+            "category": "same_score",
+            "before": "edge",
+            "after": "Edge",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.375
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 4,
+              "below_chosen": 7.625
+            },
+            "bf_id": 7186,
+            "quant_id": 11656
+          },
+          {
+            "id": "vqa-36259",
+            "side": "b",
+            "category": "lost",
+            "before": "the christmas century",
+            "after": "The Christmas Century Magazine",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 4,
+              "below_chosen": 1.375
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 4,
+              "below_chosen": 8.0
+            },
+            "bf_id": 1782,
+            "quant_id": 785
+          },
+          {
+            "id": "vqa-35100",
+            "side": "a",
+            "category": "same_score",
+            "before": "qantas",
+            "after": "Qantas",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 3.875
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 7.75
+            },
+            "bf_id": 80,
+            "quant_id": 48
+          },
+          {
+            "id": "vqa-35100",
+            "side": "b",
+            "category": "lost",
+            "before": "united",
+            "after": "United Airlines",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.75
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 7,
+              "below_chosen": 6.5
+            },
+            "bf_id": 359,
+            "quant_id": 22372
+          },
+          {
+            "id": "vqa-34962",
+            "side": "b",
+            "category": "gained",
+            "before": "apple",
+            "after": "apple store",
+            "type": "continued_after_bf_stop",
+            "index0": 1,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.875
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 1.0
+            },
+            "bf_id": 151645,
+            "quant_id": 3553
+          },
+          {
+            "id": "vqa-37771",
+            "side": "a",
+            "category": "same_score",
+            "before": "game",
+            "after": "game box",
+            "type": "continued_after_bf_stop",
+            "index0": 1,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.875
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.875
+            },
+            "bf_id": 151645,
+            "quant_id": 3745
+          },
+          {
+            "id": "vqa-35440",
+            "side": "a",
+            "category": "same_score",
+            "before": "el ingenioso hidalgo don quijote de la mancha",
+            "after": "El Ingenioso Hidalgo Don Quixote de la Mancha",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 1.75
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 7,
+              "below_chosen": 9.25
+            },
+            "bf_id": 301,
+            "quant_id": 6582
+          },
+          {
+            "id": "vqa-35440",
+            "side": "b",
+            "category": "same_score",
+            "before": "and all the stars a stage",
+            "after": "And All the Stars a Stage",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.25
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 10,
+              "below_chosen": 10.0
+            },
+            "bf_id": 437,
+            "quant_id": 3036
+          },
+          {
+            "id": "vqa-36685",
+            "side": "b",
+            "category": "lost",
+            "before": "commodore",
+            "after": "Commodore 1541",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 3.5
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 8,
+              "below_chosen": 6.8125
+            },
+            "bf_id": 874,
+            "quant_id": 1092
+          },
+          {
+            "id": "vqa-37420",
+            "side": "a",
+            "category": "same_score",
+            "before": "Dynasty Warriors Gundam Reborn",
+            "after": "Dynasty Warriors GUNDAM REBORN",
+            "type": "later_other",
+            "index0": 3,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 3,
+              "below_chosen": 2.25
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 4,
+              "below_chosen": 1.8125
+            },
+            "bf_id": 87376,
+            "quant_id": 479
+          },
+          {
+            "id": "vqa-35281",
+            "side": "b",
+            "category": "same_score",
+            "before": "138",
+            "after": "338",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.375
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": -0.0
+            },
+            "bf_id": 16,
+            "quant_id": 18
+          },
+          {
+            "id": "vqa-36761",
+            "side": "a",
+            "category": "same_score",
+            "before": "bitters",
+            "after": "PDT COCKTAIL BOOK",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 9,
+              "below_chosen": 3.75
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 27,
+              "below_chosen": 5.875
+            },
+            "bf_id": 65,
+            "quant_id": 47
+          },
+          {
+            "id": "vqa-35967",
+            "side": "a",
+            "category": "same_score",
+            "before": "dehoved",
+            "after": "dehooved",
+            "type": "later_other",
+            "index0": 2,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 1.125
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 2.125
+            },
+            "bf_id": 2066,
+            "quant_id": 4941
+          },
+          {
+            "id": "vqa-35967",
+            "side": "b",
+            "category": "same_score",
+            "before": "vetera",
+            "after": "Veteran's",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 2.25
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 4,
+              "below_chosen": 5.125
+            },
+            "bf_id": 85,
+            "quant_id": 90077
+          },
+          {
+            "id": "vqa-35004",
+            "side": "a",
+            "category": "same_score",
+            "before": "max",
+            "after": "Max",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 1.5
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 9,
+              "below_chosen": 6.4375
+            },
+            "bf_id": 2810,
+            "quant_id": 5974
+          },
+          {
+            "id": "vqa-35004",
+            "side": "b",
+            "category": "gained",
+            "before": "nesto",
+            "after": "Nestle",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 11,
+              "below_chosen": 2.0625
+            },
+            "quant_choice_in_bf": null,
+            "bf_id": 77,
+            "quant_id": 45
+          },
+          {
+            "id": "vqa-38217",
+            "side": "a",
+            "category": "same_score",
+            "before": "il bruciato",
+            "after": "Il Bruciato",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.625
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 5.5
+            },
+            "bf_id": 321,
+            "quant_id": 12050
+          },
+          {
+            "id": "vqa-36295",
+            "side": "a",
+            "category": "same_score",
+            "before": "seiko",
+            "after": "Seiko",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 5,
+              "below_chosen": 6.5
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 3.25
+            },
+            "bf_id": 325,
+            "quant_id": 1514
+          },
+          {
+            "id": "vqa-34657",
+            "side": "b",
+            "category": "gained",
+            "before": "laganside",
+            "after": "laganside 10k",
+            "type": "continued_after_bf_stop",
+            "index0": 3,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 2.75
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.125
+            },
+            "bf_id": 151645,
+            "quant_id": 220
+          },
+          {
+            "id": "vqa-37674",
+            "side": "a",
+            "category": "same_score",
+            "before": "10:09",
+            "after": "10:10.10",
+            "type": "later_other",
+            "index0": 3,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.75
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.875
+            },
+            "bf_id": 15,
+            "quant_id": 16
+          },
+          {
+            "id": "vqa-36584",
+            "side": "a",
+            "category": "same_score",
+            "before": "8-0",
+            "after": "8-7",
+            "type": "later_other",
+            "index0": 2,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 4,
+              "below_chosen": 3.625
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 3,
+              "below_chosen": 2.125
+            },
+            "bf_id": 15,
+            "quant_id": 22
+          },
+          {
+            "id": "vqa-36969",
+            "side": "a",
+            "category": "lost",
+            "before": "strawberry hill",
+            "after": "red",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.0625
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 4,
+              "below_chosen": 4.75
+            },
+            "bf_id": 495,
+            "quant_id": 1151
+          },
+          {
+            "id": "vqa-36902",
+            "side": "a",
+            "category": "same_score",
+            "before": "bioabfalle",
+            "after": "food",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 3,
+              "below_chosen": 1.125
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 3,
+              "below_chosen": 3.0
+            },
+            "bf_id": 37323,
+            "quant_id": 13915
+          },
+          {
+            "id": "vqa-36902",
+            "side": "b",
+            "category": "lost",
+            "before": "general litter",
+            "after": "trash",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 7,
+              "below_chosen": 3.25
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 4,
+              "below_chosen": 4.75
+            },
+            "bf_id": 24595,
+            "quant_id": 68826
+          },
+          {
+            "id": "vqa-34706",
+            "side": "b",
+            "category": "same_score",
+            "before": "1:50",
+            "after": "12:00",
+            "type": "later_other",
+            "index0": 1,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 4,
+              "below_chosen": 1.75
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 4,
+              "below_chosen": 0.625
+            },
+            "bf_id": 25,
+            "quant_id": 17
+          },
+          {
+            "id": "vqa-36946",
+            "side": "a",
+            "category": "same_score",
+            "before": "10:10",
+            "after": "11:10",
+            "type": "later_same_as_previous",
+            "index0": 1,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 3,
+              "below_chosen": 0.375
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 3,
+              "below_chosen": 1.125
+            },
+            "bf_id": 15,
+            "quant_id": 16
+          },
+          {
+            "id": "vqa-37820",
+            "side": "b",
+            "category": "same_score",
+            "before": "wedding ale",
+            "after": "Wedding",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 2.75
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 2.625
+            },
+            "bf_id": 67367,
+            "quant_id": 26503
+          },
+          {
+            "id": "vqa-35712",
+            "side": "b",
+            "category": "same_score",
+            "before": "taste",
+            "after": "Taste",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 5.0
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.125
+            },
+            "bf_id": 83,
+            "quant_id": 51
+          },
+          {
+            "id": "vqa-34671",
+            "side": "a",
+            "category": "same_score",
+            "before": "jaron lanier",
+            "after": "raykurzweil",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 1.375
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.25
+            },
+            "bf_id": 73,
+            "quant_id": 11611
+          },
+          {
+            "id": "vqa-36229",
+            "side": "a",
+            "category": "same_score",
+            "before": "phillip lopate",
+            "after": "Phillip Lopate",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 8,
+              "below_chosen": 4.75
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 3,
+              "below_chosen": 5.25
+            },
+            "bf_id": 759,
+            "quant_id": 91677
+          },
+          {
+            "id": "vqa-36229",
+            "side": "b",
+            "category": "same_score",
+            "before": "martha foley",
+            "after": "Martha Foley",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 2.875
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 2.5
+            },
+            "bf_id": 5612,
+            "quant_id": 12061
+          }
+        ]
+      }
+    },
+    "split": {
+      "small": {
+        "counts": {
+          "lost": {
+            "continued_after_bf_stop": 1
+          }
+        },
+        "details": [
+          {
+            "id": "dev-code-10",
+            "side": "a",
+            "category": "lost",
+            "before": "24333",
+            "after": "243333",
+            "type": "continued_after_bf_stop",
+            "index0": 5,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 1,
+              "below_chosen": -0.0
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 4.625
+            },
+            "bf_id": 151645,
+            "quant_id": 18
+          }
+        ]
+      },
+      "real": {
+        "counts": {
+          "same_score": {
+            "first_token": 56,
+            "later_other": 7,
+            "continued_after_bf_stop": 1
+          },
+          "lost": {
+            "first_token": 6,
+            "later_other": 1
+          },
+          "gained": {
+            "first_token": 4,
+            "continued_after_bf_stop": 1
+          }
+        },
+        "details": [
+          {
+            "id": "vqa-36250",
+            "side": "a",
+            "category": "same_score",
+            "before": "iriver",
+            "after": "iRiver",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 3,
+              "below_chosen": 1.5
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 1.75
+            },
+            "bf_id": 404,
+            "quant_id": 72
+          },
+          {
+            "id": "vqa-36250",
+            "side": "b",
+            "category": "same_score",
+            "before": "palm",
+            "after": "Palm",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 1.0
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 3.25
+            },
+            "bf_id": 79,
+            "quant_id": 47
+          },
+          {
+            "id": "vqa-36513",
+            "side": "a",
+            "category": "same_score",
+            "before": "graciano",
+            "after": "Graciano",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 4,
+              "below_chosen": 3.125
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.875
+            },
+            "bf_id": 901,
+            "quant_id": 6464
+          },
+          {
+            "id": "vqa-36513",
+            "side": "b",
+            "category": "same_score",
+            "before": "del maguay",
+            "after": "Del Maguay",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 3,
+              "below_chosen": 3.625
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 1,
+              "below_chosen": -0.0
+            },
+            "bf_id": 9588,
+            "quant_id": 16532
+          },
+          {
+            "id": "vqa-35125",
+            "side": "b",
+            "category": "lost",
+            "before": "orion",
+            "after": "beer",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 3,
+              "below_chosen": 1.0625
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 3.0625
+            },
+            "bf_id": 269,
+            "quant_id": 47795
+          },
+          {
+            "id": "vqa-36431",
+            "side": "a",
+            "category": "same_score",
+            "before": "seiko",
+            "after": "Seiko",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 3,
+              "below_chosen": 2.625
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 7.75
+            },
+            "bf_id": 325,
+            "quant_id": 1514
+          },
+          {
+            "id": "vqa-36357",
+            "side": "a",
+            "category": "same_score",
+            "before": "lg",
+            "after": "LG",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 1.625
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.125
+            },
+            "bf_id": 11819,
+            "quant_id": 47130
+          },
+          {
+            "id": "vqa-36357",
+            "side": "b",
+            "category": "lost",
+            "before": "t mobile",
+            "after": "google",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 4,
+              "below_chosen": 2.375
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 5,
+              "below_chosen": 2.0625
+            },
+            "bf_id": 83,
+            "quant_id": 17485
+          },
+          {
+            "id": "vqa-35091",
+            "side": "b",
+            "category": "same_score",
+            "before": "lg",
+            "after": "LG",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 4,
+              "below_chosen": 3.125
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 3,
+              "below_chosen": 3.5
+            },
+            "bf_id": 11819,
+            "quant_id": 47130
+          },
+          {
+            "id": "vqa-34999",
+            "side": "b",
+            "category": "same_score",
+            "before": "la",
+            "after": "LA",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 8,
+              "below_chosen": 5.25
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 7,
+              "below_chosen": 4.4375
+            },
+            "bf_id": 4260,
+            "quant_id": 17845
+          },
+          {
+            "id": "vqa-35948",
+            "side": "b",
+            "category": "same_score",
+            "before": "frenchman's creek",
+            "after": "Frenchman's Creek",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 1.5
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 4,
+              "below_chosen": 5.5
+            },
+            "bf_id": 69,
+            "quant_id": 43197
+          },
+          {
+            "id": "vqa-35180",
+            "side": "a",
+            "category": "same_score",
+            "before": "tamamura honten",
+            "after": "Honten Jia",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": null,
+            "quant_choice_in_bf": null,
+            "bf_id": 72707,
+            "quant_id": 39
+          },
+          {
+            "id": "vqa-35180",
+            "side": "b",
+            "category": "same_score",
+            "before": "la fin du monde",
+            "after": "La Fin Du Monde",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 1.5
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 8,
+              "below_chosen": 5.875
+            },
+            "bf_id": 4260,
+            "quant_id": 8747
+          },
+          {
+            "id": "vqa-35552",
+            "side": "a",
+            "category": "same_score",
+            "before": "samsung",
+            "after": "Samsung",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 3,
+              "below_chosen": 3.0
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 3,
+              "below_chosen": 6.75
+            },
+            "bf_id": 82,
+            "quant_id": 50890
+          },
+          {
+            "id": "vqa-35552",
+            "side": "b",
+            "category": "same_score",
+            "before": "apple",
+            "after": "Apple",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.625
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 6,
+              "below_chosen": 10.5
+            },
+            "bf_id": 22377,
+            "quant_id": 26567
+          },
+          {
+            "id": "vqa-38440",
+            "side": "b",
+            "category": "same_score",
+            "before": "legobloggen",
+            "after": "LEGOBLOGGEN",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 3,
+              "below_chosen": 1.125
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.125
+            },
+            "bf_id": 1937,
+            "quant_id": 867
+          },
+          {
+            "id": "vqa-36246",
+            "side": "a",
+            "category": "lost",
+            "before": "world-class recordings",
+            "after": "Lazar Berman Chopin Liszt Kazhlaev",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 8,
+              "below_chosen": 4.0
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 6,
+              "below_chosen": 2.75
+            },
+            "bf_id": 14615,
+            "quant_id": 43
+          },
+          {
+            "id": "vqa-36246",
+            "side": "b",
+            "category": "same_score",
+            "before": "agility and discipline made easy",
+            "after": "Agility and Discipline Made Easy",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 3,
+              "below_chosen": 3.875
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 4.75
+            },
+            "bf_id": 351,
+            "quant_id": 9042
+          },
+          {
+            "id": "vqa-34936",
+            "side": "a",
+            "category": "same_score",
+            "before": "francescantonio pescatore",
+            "after": "Francescantonio Pescatore",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 3,
+              "below_chosen": 2.0
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 2.25
+            },
+            "bf_id": 1626,
+            "quant_id": 22560
+          },
+          {
+            "id": "vqa-34936",
+            "side": "b",
+            "category": "same_score",
+            "before": "elizabeth moon",
+            "after": "ELIZABETH MOON",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 4,
+              "below_chosen": 1.625
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 8,
+              "below_chosen": 10.0
+            },
+            "bf_id": 301,
+            "quant_id": 2749
+          },
+          {
+            "id": "vqa-38249",
+            "side": "a",
+            "category": "same_score",
+            "before": "tipheret",
+            "after": "TIPHERET",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 3,
+              "below_chosen": 4.625
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 3,
+              "below_chosen": 2.875
+            },
+            "bf_id": 13145,
+            "quant_id": 51
+          },
+          {
+            "id": "vqa-38249",
+            "side": "b",
+            "category": "same_score",
+            "before": "pink lady complex",
+            "after": "Pink lady complex",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 3,
+              "below_chosen": 1.625
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 4.25
+            },
+            "bf_id": 63249,
+            "quant_id": 71352
+          },
+          {
+            "id": "vqa-37508",
+            "side": "b",
+            "category": "same_score",
+            "before": "virginia",
+            "after": "Virginia",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.125
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 4,
+              "below_chosen": 5.625
+            },
+            "bf_id": 45857,
+            "quant_id": 80596
+          },
+          {
+            "id": "vqa-34773",
+            "side": "b",
+            "category": "same_score",
+            "before": "washington",
+            "after": "Washington",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 3,
+              "below_chosen": 2.875
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 1.125
+            },
+            "bf_id": 86,
+            "quant_id": 38131
+          },
+          {
+            "id": "vqa-35852",
+            "side": "a",
+            "category": "same_score",
+            "before": "raymond weil",
+            "after": "Raymond Weil",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 4,
+              "below_chosen": 4.5
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 5.25
+            },
+            "bf_id": 11611,
+            "quant_id": 29187
+          },
+          {
+            "id": "vqa-37306",
+            "side": "a",
+            "category": "same_score",
+            "before": "alphasmart",
+            "after": "AlphaSmart 3000",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 4,
+              "below_chosen": 1.75
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 5,
+              "below_chosen": 6.0
+            },
+            "bf_id": 30223,
+            "quant_id": 19384
+          },
+          {
+            "id": "vqa-37306",
+            "side": "b",
+            "category": "same_score",
+            "before": "kenmore",
+            "after": "Kenmore",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 4,
+              "below_chosen": 2.625
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 1.375
+            },
+            "bf_id": 2712,
+            "quant_id": 47241
+          },
+          {
+            "id": "vqa-35617",
+            "side": "b",
+            "category": "same_score",
+            "before": "emobile",
+            "after": "Emobile",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 3,
+              "below_chosen": 0.625
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 4,
+              "below_chosen": 3.625
+            },
+            "bf_id": 336,
+            "quant_id": 2269
+          },
+          {
+            "id": "vqa-34632",
+            "side": "a",
+            "category": "gained",
+            "before": "giocunda belli",
+            "after": "GIOCONDA BELLI",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 4,
+              "below_chosen": 1.125
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 30,
+              "below_chosen": 7.5625
+            },
+            "bf_id": 8212,
+            "quant_id": 38
+          },
+          {
+            "id": "vqa-34632",
+            "side": "b",
+            "category": "same_score",
+            "before": "markus zusak",
+            "after": "Markus Zusak",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 1.75
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 6,
+              "below_chosen": 7.875
+            },
+            "bf_id": 3987,
+            "quant_id": 8949
+          },
+          {
+            "id": "vqa-36699",
+            "side": "a",
+            "category": "same_score",
+            "before": "explorers",
+            "after": "Explorers",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.75
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 2.875
+            },
+            "bf_id": 29892,
+            "quant_id": 43953
+          },
+          {
+            "id": "vqa-36699",
+            "side": "b",
+            "category": "same_score",
+            "before": "tech",
+            "after": "Tech",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 3,
+              "below_chosen": 2.25
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 6,
+              "below_chosen": 8.3125
+            },
+            "bf_id": 17785,
+            "quant_id": 34097
+          },
+          {
+            "id": "vqa-34608",
+            "side": "a",
+            "category": "same_score",
+            "before": "10:08",
+            "after": "10:10",
+            "type": "later_other",
+            "index0": 3,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.625
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 1.5
+            },
+            "bf_id": 15,
+            "quant_id": 16
+          },
+          {
+            "id": "vqa-34608",
+            "side": "b",
+            "category": "same_score",
+            "before": "10:10",
+            "after": "10:00",
+            "type": "later_other",
+            "index0": 3,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.125
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.25
+            },
+            "bf_id": 16,
+            "quant_id": 15
+          },
+          {
+            "id": "vqa-35643",
+            "side": "a",
+            "category": "same_score",
+            "before": "thai",
+            "after": "Thai",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 3,
+              "below_chosen": 2.625
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 3,
+              "below_chosen": 6.25
+            },
+            "bf_id": 339,
+            "quant_id": 69185
+          },
+          {
+            "id": "vqa-35643",
+            "side": "b",
+            "category": "same_score",
+            "before": "china airlines",
+            "after": "China Airlines",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 1.875
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 3,
+              "below_chosen": 6.125
+            },
+            "bf_id": 80136,
+            "quant_id": 22282
+          },
+          {
+            "id": "vqa-34819",
+            "side": "a",
+            "category": "same_score",
+            "before": "1:50",
+            "after": "1:40",
+            "type": "later_other",
+            "index0": 2,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": -0.0
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.125
+            },
+            "bf_id": 20,
+            "quant_id": 19
+          },
+          {
+            "id": "vqa-36770",
+            "side": "b",
+            "category": "same_score",
+            "before": "1:50",
+            "after": "10:10",
+            "type": "later_other",
+            "index0": 1,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.375
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.125
+            },
+            "bf_id": 25,
+            "quant_id": 15
+          },
+          {
+            "id": "vqa-36259",
+            "side": "a",
+            "category": "same_score",
+            "before": "edge",
+            "after": "Edge",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.5
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 3,
+              "below_chosen": 7.25
+            },
+            "bf_id": 7186,
+            "quant_id": 11656
+          },
+          {
+            "id": "vqa-36259",
+            "side": "b",
+            "category": "same_score",
+            "before": "the christmas century",
+            "after": "The Christmas Century",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 3,
+              "below_chosen": 2.875
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 4,
+              "below_chosen": 7.875
+            },
+            "bf_id": 1782,
+            "quant_id": 785
+          },
+          {
+            "id": "vqa-35100",
+            "side": "a",
+            "category": "same_score",
+            "before": "qantas",
+            "after": "Qantas",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 1.125
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 7.625
+            },
+            "bf_id": 80,
+            "quant_id": 48
+          },
+          {
+            "id": "vqa-34962",
+            "side": "b",
+            "category": "gained",
+            "before": "apple",
+            "after": "apple store",
+            "type": "continued_after_bf_stop",
+            "index0": 1,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.25
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.75
+            },
+            "bf_id": 151645,
+            "quant_id": 3553
+          },
+          {
+            "id": "vqa-37771",
+            "side": "a",
+            "category": "same_score",
+            "before": "game",
+            "after": "Game Box",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 1.25
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 5.625
+            },
+            "bf_id": 5804,
+            "quant_id": 4868
+          },
+          {
+            "id": "vqa-37771",
+            "side": "b",
+            "category": "same_score",
+            "before": "doggy",
+            "after": "doggy box",
+            "type": "continued_after_bf_stop",
+            "index0": 2,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 1,
+              "below_chosen": -0.0
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 3,
+              "below_chosen": 2.0
+            },
+            "bf_id": 151645,
+            "quant_id": 3745
+          },
+          {
+            "id": "vqa-35440",
+            "side": "a",
+            "category": "same_score",
+            "before": "el ingenioso hidalgo don quijote de la mancha",
+            "after": "El Ingenioso Hidalgo Don Qu Don Q de de la Mancha",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 1.0
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 6,
+              "below_chosen": 9.3125
+            },
+            "bf_id": 301,
+            "quant_id": 6582
+          },
+          {
+            "id": "vqa-35440",
+            "side": "b",
+            "category": "same_score",
+            "before": "and all the stars a stage",
+            "after": "And All the Stars a Stage",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 3.75
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 9,
+              "below_chosen": 9.875
+            },
+            "bf_id": 437,
+            "quant_id": 3036
+          },
+          {
+            "id": "vqa-36685",
+            "side": "b",
+            "category": "same_score",
+            "before": "commodore",
+            "after": "Commodore",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 3.125
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 8,
+              "below_chosen": 6.8125
+            },
+            "bf_id": 874,
+            "quant_id": 1092
+          },
+          {
+            "id": "vqa-35281",
+            "side": "b",
+            "category": "gained",
+            "before": "138",
+            "after": "38",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.125
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.125
+            },
+            "bf_id": 16,
+            "quant_id": 18
+          },
+          {
+            "id": "vqa-35214",
+            "side": "a",
+            "category": "lost",
+            "before": "microvision",
+            "after": "iPhone",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 5,
+              "below_chosen": 1.125
+            },
+            "quant_choice_in_bf": null,
+            "bf_id": 40443,
+            "quant_id": 44740
+          },
+          {
+            "id": "vqa-36761",
+            "side": "a",
+            "category": "gained",
+            "before": "bitters",
+            "after": "Bartender",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 7,
+              "below_chosen": 4.3125
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 12,
+              "below_chosen": 4.3125
+            },
+            "bf_id": 65,
+            "quant_id": 33
+          },
+          {
+            "id": "vqa-36761",
+            "side": "b",
+            "category": "lost",
+            "before": "Notes on the Lectures",
+            "after": "L Ron Hubbard",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 1,
+              "below_chosen": -0.0
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 9,
+              "below_chosen": 2.875
+            },
+            "bf_id": 21667,
+            "quant_id": 43
+          },
+          {
+            "id": "vqa-35967",
+            "side": "a",
+            "category": "same_score",
+            "before": "dehoved",
+            "after": "DEHOVED",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 3,
+              "below_chosen": 2.125
+            },
+            "quant_choice_in_bf": null,
+            "bf_id": 450,
+            "quant_id": 1150
+          },
+          {
+            "id": "vqa-35004",
+            "side": "b",
+            "category": "gained",
+            "before": "nesto",
+            "after": "Nestle",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.125
+            },
+            "quant_choice_in_bf": null,
+            "bf_id": 77,
+            "quant_id": 45
+          },
+          {
+            "id": "vqa-36235",
+            "side": "b",
+            "category": "same_score",
+            "before": "alaska",
+            "after": "Alaska",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.375
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 4.375
+            },
+            "bf_id": 278,
+            "quant_id": 2101
+          },
+          {
+            "id": "vqa-38217",
+            "side": "a",
+            "category": "same_score",
+            "before": "il bruciato",
+            "after": "Il Bruciato",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.5
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 4.75
+            },
+            "bf_id": 321,
+            "quant_id": 12050
+          },
+          {
+            "id": "vqa-38217",
+            "side": "b",
+            "category": "same_score",
+            "before": "rubino del casale",
+            "after": "Rubino del Casale",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 3,
+              "below_chosen": 1.125
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 3,
+              "below_chosen": 6.8125
+            },
+            "bf_id": 59430,
+            "quant_id": 65714
+          },
+          {
+            "id": "vqa-35168",
+            "side": "a",
+            "category": "same_score",
+            "before": "justiceforlevi.org",
+            "after": "JUSTICEFORLEVI.ORG",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 5,
+              "below_chosen": 1.75
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 1.75
+            },
+            "bf_id": 38768,
+            "quant_id": 48002
+          },
+          {
+            "id": "vqa-36422",
+            "side": "a",
+            "category": "same_score",
+            "before": "van ness",
+            "after": "Van Ness",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 2.0
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 5.375
+            },
+            "bf_id": 15649,
+            "quant_id": 45224
+          },
+          {
+            "id": "vqa-36422",
+            "side": "b",
+            "category": "same_score",
+            "before": "hoff",
+            "after": "Hoff",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 4,
+              "below_chosen": 4.375
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 5,
+              "below_chosen": 8.375
+            },
+            "bf_id": 93304,
+            "quant_id": 39
+          },
+          {
+            "id": "vqa-36390",
+            "side": "a",
+            "category": "same_score",
+            "before": "nokia",
+            "after": "Nokia",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 1.75
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 7.0
+            },
+            "bf_id": 77,
+            "quant_id": 45
+          },
+          {
+            "id": "vqa-36295",
+            "side": "a",
+            "category": "same_score",
+            "before": "seiko",
+            "after": "Seiko",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 3,
+              "below_chosen": 5.125
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 2.625
+            },
+            "bf_id": 325,
+            "quant_id": 1514
+          },
+          {
+            "id": "vqa-34657",
+            "side": "a",
+            "category": "same_score",
+            "before": "life cycle",
+            "after": "LIFE CYCLE",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 5,
+              "below_chosen": 2.875
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 6,
+              "below_chosen": 6.0
+            },
+            "bf_id": 14450,
+            "quant_id": 43
+          },
+          {
+            "id": "vqa-34657",
+            "side": "b",
+            "category": "same_score",
+            "before": "laganside 10k",
+            "after": "Laganside 10k",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.75
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 11,
+              "below_chosen": 8.75
+            },
+            "bf_id": 13363,
+            "quant_id": 43
+          },
+          {
+            "id": "vqa-37674",
+            "side": "a",
+            "category": "same_score",
+            "before": "10:09",
+            "after": "10:10",
+            "type": "later_other",
+            "index0": 3,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 3,
+              "below_chosen": 1.5
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 1.0
+            },
+            "bf_id": 15,
+            "quant_id": 16
+          },
+          {
+            "id": "vqa-34813",
+            "side": "b",
+            "category": "same_score",
+            "before": "toto",
+            "after": "TOTO",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 3,
+              "below_chosen": 4.125
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 5,
+              "below_chosen": 10.0
+            },
+            "bf_id": 83,
+            "quant_id": 51
+          },
+          {
+            "id": "vqa-36584",
+            "side": "a",
+            "category": "same_score",
+            "before": "8-0",
+            "after": "Harvard 7 Yale 0",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 3,
+              "below_chosen": 0.75
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 11,
+              "below_chosen": 5.25
+            },
+            "bf_id": 23,
+            "quant_id": 26490
+          },
+          {
+            "id": "vqa-36902",
+            "side": "a",
+            "category": "same_score",
+            "before": "bioabfalle",
+            "after": "Bioabfalle",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 3,
+              "below_chosen": 0.875
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 9,
+              "below_chosen": 5.3125
+            },
+            "bf_id": 37323,
+            "quant_id": 59260
+          },
+          {
+            "id": "vqa-34706",
+            "side": "b",
+            "category": "same_score",
+            "before": "1:50",
+            "after": "10:10",
+            "type": "later_other",
+            "index0": 1,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 4,
+              "below_chosen": 1.0
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.375
+            },
+            "bf_id": 25,
+            "quant_id": 15
+          },
+          {
+            "id": "vqa-36946",
+            "side": "b",
+            "category": "same_score",
+            "before": "1:55",
+            "after": "10:00",
+            "type": "later_other",
+            "index0": 1,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.625
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.125
+            },
+            "bf_id": 25,
+            "quant_id": 15
+          },
+          {
+            "id": "vqa-37820",
+            "side": "a",
+            "category": "same_score",
+            "before": "india pale ale",
+            "after": "India Pale ale",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.875
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 3,
+              "below_chosen": 4.875
+            },
+            "bf_id": 484,
+            "quant_id": 33548
+          },
+          {
+            "id": "vqa-37820",
+            "side": "b",
+            "category": "same_score",
+            "before": "wedding",
+            "after": "Wedding Ale",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 0.75
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 2.375
+            },
+            "bf_id": 67367,
+            "quant_id": 26503
+          },
+          {
+            "id": "vqa-35712",
+            "side": "a",
+            "category": "same_score",
+            "before": "mr libido",
+            "after": "Mr Libido",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 3,
+              "below_chosen": 3.0
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 4,
+              "below_chosen": 3.25
+            },
+            "bf_id": 20946,
+            "quant_id": 12275
+          },
+          {
+            "id": "vqa-35712",
+            "side": "b",
+            "category": "lost",
+            "before": "Taste",
+            "after": "T Taste",
+            "type": "later_other",
+            "index0": 1,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 1.25
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 11,
+              "below_chosen": 10.1875
+            },
+            "bf_id": 5525,
+            "quant_id": 57981
+          },
+          {
+            "id": "vqa-34671",
+            "side": "b",
+            "category": "same_score",
+            "before": "siao-yu siao-yu",
+            "after": "SIAO-YU SIAO-YU",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 2,
+              "below_chosen": 1.375
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 6,
+              "below_chosen": 8.3125
+            },
+            "bf_id": 82,
+            "quant_id": 50
+          },
+          {
+            "id": "vqa-36229",
+            "side": "a",
+            "category": "lost",
+            "before": "phillip lopate",
+            "after": "Phill\ub9bd \ub451\uc5d0",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 3,
+              "below_chosen": 2.0
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 3,
+              "below_chosen": 5.625
+            },
+            "bf_id": 759,
+            "quant_id": 91677
+          },
+          {
+            "id": "vqa-36229",
+            "side": "b",
+            "category": "same_score",
+            "before": "martha foley",
+            "after": "Martha Foley",
+            "type": "first_token",
+            "index0": 0,
+            "bf_choice_in_quant": {
+              "top32_index_1based": 3,
+              "below_chosen": 5.0625
+            },
+            "quant_choice_in_bf": {
+              "top32_index_1based": 2,
+              "below_chosen": 2.875
+            },
+            "bf_id": 5612,
+            "quant_id": 12061
+          }
+        ]
+      }
+    }
+  }
+}

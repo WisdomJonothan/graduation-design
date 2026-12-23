@@ -1,0 +1,86 @@
+{
+  "questions_per_pair": 1000,
+  "images": 918,
+  "pairs": {
+    "draw1-seed2": {
+      "scores": {
+        "author": 64.77999999999999,
+        "mean": 65.59,
+        "bt25": 68.85999999999999
+      },
+      "mean_minus_author": 0.8099999999999998,
+      "blend_minus_mean": 3.2699999999999987,
+      "question_inputs_different_from_first_pair": 0
+    },
+    "draw1-seed3": {
+      "scores": {
+        "author": 64.36999999999999,
+        "mean": 61.4,
+        "bt25": 64.07000000000001
+      },
+      "mean_minus_author": -2.9700000000000006,
+      "blend_minus_mean": 2.67,
+      "question_inputs_different_from_first_pair": 0
+    },
+    "draw1-seed4": {
+      "scores": {
+        "author": 65.07000000000001,
+        "mean": 66.98,
+        "bt25": 67.34
+      },
+      "mean_minus_author": 1.9100000000000001,
+      "blend_minus_mean": 0.36,
+      "question_inputs_different_from_first_pair": 0
+    },
+    "draw2-seed2": {
+      "scores": {
+        "author": 61.63999999999999,
+        "mean": 64.29000000000002,
+        "bt25": 62.14000000000001
+      },
+      "mean_minus_author": 2.65,
+      "blend_minus_mean": -2.1500000000000004,
+      "question_inputs_different_from_first_pair": 0
+    },
+    "draw2-seed3": {
+      "scores": {
+        "author": 63.379999999999995,
+        "mean": 62.34,
+        "bt25": 62.839999999999996
+      },
+      "mean_minus_author": -1.0400000000000003,
+      "blend_minus_mean": 0.5,
+      "question_inputs_different_from_first_pair": 0
+    },
+    "draw2-seed4": {
+      "scores": {
+        "author": 64.03999999999999,
+        "mean": 65.45,
+        "bt25": 62.67
+      },
+      "mean_minus_author": 1.41,
+      "blend_minus_mean": -2.7800000000000002,
+      "question_inputs_different_from_first_pair": 0
+    }
+  },
+  "pending_arms": [],
+  "six_pair_average": {
+    "mean_minus_author": {
+      "points": 0.46166666666666667,
+      "ci95": [
+        -0.5861229161534044,
+        1.5117044961628296
+      ],
+      "positive_pairs": 4
+    },
+    "blend_minus_mean": {
+      "points": 0.3116666666666669,
+      "ci95": [
+        -0.7072546302054645,
+        1.3622827429817788
+      ],
+      "positive_pairs": 4
+    }
+  },
+  "passes_blend_gate": false
+}

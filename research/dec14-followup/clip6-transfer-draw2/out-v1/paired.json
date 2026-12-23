@@ -1,0 +1,13 @@
+{
+  "questions": 128,
+  "baseline": 69.296875,
+  "candidate": 65.546875,
+  "changed_projections": {
+    "model.language_model.layers.4.self_attn.q_proj": 1593974,
+    "model.language_model.layers.4.mlp.gate_proj": 3186822,
+    "model.language_model.layers.16.self_attn.q_proj": 2085911,
+    "model.language_model.layers.16.mlp.gate_proj": 10228741,
+    "model.language_model.layers.30.self_attn.q_proj": 1722911,
+    "model.language_model.layers.30.mlp.gate_proj": 9875450
+  }
+}

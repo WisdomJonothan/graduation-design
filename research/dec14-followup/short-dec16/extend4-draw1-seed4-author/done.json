@@ -1,0 +1,86 @@
+{
+  "method": "group64-modal",
+  "fit": "fit",
+  "dataset": "textvqa",
+  "mode": "W4A4 simulated",
+  "scales_per_token": 13104,
+  "width_map_sha256": "33c3be414a5444176990854e441ff45e0fc2900dfae00ada2c51bd68f1a1d09a",
+  "smoothing_sha256": "6aaedb88e6c45de996c5ff6b1181c4bd1bae88b6e26ce0ffa3beea533644b4d4",
+  "mapping_sha256": "d2f7555a1cf3257446cd73912c0e2d53d1416e319bec923b2177758f45e0f26c",
+  "cmc": "/homeC/wujiaheng/masquant-repro/results/experiment2-compensation-20261213/draw1-seed4/author/attempts/20261213T121031/cmc.pt",
+  "rank_ratio": 0.2,
+  "cmc_bf16_bytes": 1027104768,
+  "dtype": "torch.bfloat16",
+  "eos_bias": 0,
+  "max_new_tokens": 128,
+  "weight_loader": "validated streaming conversion",
+  "smoke": {
+    "image_text": {
+      "prefix_tokens": 375,
+      "decode_steps": 3,
+      "projections": 252,
+      "generated_ids": [
+        32,
+        4158,
+        20638,
+        374
+      ]
+    },
+    "text_only": {
+      "prefix_tokens": 7,
+      "decode_steps": 3,
+      "projections": 252,
+      "generated_ids": [
+        576,
+        3409,
+        330,
+        22377
+      ]
+    }
+  },
+  "fast_decode": {
+    "group": null,
+    "samples": [
+      {
+        "index": 0,
+        "exact": true,
+        "decode_positions": 4,
+        "generated_tokens": 5
+      },
+      {
+        "index": 1,
+        "exact": true,
+        "decode_positions": 4,
+        "generated_tokens": 5
+      },
+      {
+        "index": 2,
+        "exact": true,
+        "decode_positions": 4,
+        "generated_tokens": 5
+      },
+      {
+        "index": 3,
+        "exact": true,
+        "decode_positions": 4,
+        "generated_tokens": 5
+      }
+    ],
+    "gate": "exact projections and full last-position logits",
+    "timings_scope": "paired generate incl prefill; CUDA synchronization, no hooks during timed repeats",
+    "passed": true,
+    "projection_shadow_checks": 4032,
+    "mismatches": [],
+    "seconds_per_generate": {
+      "False": 1.7950252306958039,
+      "True": 0.9087273520029461
+    }
+  },
+  "seconds": 1665.2428740549367,
+  "peak_allocated_mib": 8919.43017578125,
+  "peak_reserved_mib": 10352.0,
+  "failures": 0,
+  "verified": true,
+  "questions": 872,
+  "official_score_percent": 65.51605504587155
+}
