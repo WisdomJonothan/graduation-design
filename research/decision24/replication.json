@@ -1,0 +1,74 @@
+{
+  "author-dec23-w4a6-v10-full": {
+    "results": {
+      "ocrbench": {
+        "alias": "ocrbench",
+        "ocrbench_accuracy,none": 0.663,
+        "ocrbench_accuracy_stderr,none": "N/A"
+      }
+    },
+    "predictions": 1000,
+    "failures": 0
+  },
+  "author-dec23-w8a8-v05-full": {
+    "results": {
+      "ocrbench": {
+        "alias": "ocrbench",
+        "ocrbench_accuracy,none": 0.79,
+        "ocrbench_accuracy_stderr,none": "N/A"
+      }
+    },
+    "predictions": 1000,
+    "failures": 0
+  },
+  "author-dec23-w8a8-v10-full": {
+    "results": {
+      "ocrbench": {
+        "alias": "ocrbench",
+        "ocrbench_accuracy,none": 0.779,
+        "ocrbench_accuracy_stderr,none": "N/A"
+      }
+    },
+    "predictions": 1000,
+    "failures": 0
+  },
+  "author-textvqa-dec23-w4a6-v10-full": {
+    "results": {
+      "textvqa_val": {
+        "alias": "textvqa_val",
+        "exact_match,none": 0.44974000000000003,
+        "exact_match_stderr,none": 0.006814548708081773,
+        "submission,none": null,
+        "submission_stderr,none": "N/A"
+      }
+    },
+    "predictions": 5000,
+    "failures": 0
+  },
+  "author-textvqa-dec23-w8a8-v05-full": {
+    "results": {
+      "textvqa_val": {
+        "alias": "textvqa_val",
+        "exact_match,none": 0.77366,
+        "exact_match_stderr,none": 0.005515117785218822,
+        "submission,none": null,
+        "submission_stderr,none": "N/A"
+      }
+    },
+    "predictions": 5000,
+    "failures": 0
+  },
+  "author-textvqa-dec23-w8a8-v10-full": {
+    "results": {
+      "textvqa_val": {
+        "alias": "textvqa_val",
+        "exact_match,none": 0.77236,
+        "exact_match_stderr,none": 0.005538279569335375,
+        "submission,none": null,
+        "submission_stderr,none": "N/A"
+      }
+    },
+    "predictions": 5000,
+    "failures": 0
+  }
+}
