@@ -65,4 +65,4 @@ argv=['eval_budget.py','--root',str(ROOT),'--work',arm['runtime_work'],'--method
 try:
     with patch.object(formal,'evaluate_model',traced),patch.object(sys,'argv',argv):budget.main()
 except Complete:pass
-assert Path('q0.2.pt').is_file()
+assert (Path(__file__).resolve().parent/'q0.2.pt').is_file()

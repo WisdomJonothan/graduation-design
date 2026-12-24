@@ -3,7 +3,7 @@ import json,sys,random,torch
 from PIL import Image,ImageFilter
 ROOT=Path('/homeC/wujiaheng/masquant-repro')
 MODEL=ROOT/'models/Qwen2.5-VL-3B-Instruct'
-D=Path.cwd()
+D=Path(__file__).resolve().parent
 sys.path.insert(0,str(ROOT/'author/masquant'))
 torch.manual_seed(2)
 def prep():
@@ -29,7 +29,7 @@ def prep():
 @torch.inference_mode()
 def collect(model,mode,threshold=None,counts=None):
  model.eval()
- data=torch.load('pairs.pt',map_location='cpu',weights_only=True)
+ data=torch.load(D/'pairs.pt',map_location='cpu',weights_only=True)
  for t in ([None] if mode=='bf' else [1.,0.,.05,.10,.20]):
   if threshold is not None:threshold[0]=t
   rows=[]
@@ -39,7 +39,7 @@ def collect(model,mode,threshold=None,counts=None):
     assert torch.isfinite(y).all()
     rows.append(y)
   if counts is not None:assert counts==[len(rows)]*252;counts[:]=[0]*252
-  torch.save(torch.stack(rows).reshape(len(data),2,-1),mode+str(t)+'.pt')
+  torch.save(torch.stack(rows).reshape(len(data),2,-1),D/(mode+str(t)+'.pt'))
   print('completed',mode,t)
 def score():
  def load(k):return torch.load(k+'.pt',weights_only=True,map_location='cpu')

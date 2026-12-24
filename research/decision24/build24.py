@@ -11,7 +11,7 @@ h+=next(l for l in s.splitlines() if l.startswith('argv='))+'\n'
 h+="""try:
     with patch.object(formal,'evaluate_model',traced),patch.object(sys,'argv',argv):budget.main()
 except Complete:pass
-assert Path('q0.2.pt').is_file()
+assert (Path(__file__).resolve().parent/'q0.2.pt').is_file()
 """
 compile(h,'pilot_quant.py','exec')
 Path('pilot_quant.py').write_text(h)
