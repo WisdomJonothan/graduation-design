@@ -57,6 +57,25 @@ OnsetGuard 全量：113 题更好、68 题更差（符号检验 p≈5e-4，假�
 - lvk3-0 / lvk4-0（OnsetGuard 候选集大小 k=3/4，input-0 分片）已完成：均为 63.76（-1.04），203/207 次交换，15 更好 / 25 更差，已作为探索性两行补入论文表 3。
 - 论文 PDF 已编译为 `paper/main.pdf`（9 页）；gateon-1 与 top-k 结果已补入论文 6.3 与表 3（top-k 两行标注探索性）。
 
+## 12 月 25 日晚：转向机制层面的两个新方向（回应“要机制、不要工程拼凑”）
+
+- 用户定调（m01288）：论文要的是真正能提升、有泛化性的机制，不是工程性办法，也不是凭空设定的比例和数字。
+- 方向 A（AOP，答案起点精度）：假设 W4A4 的伤害集中在 answer-onset token 的决策上，只对该位置的 token 用更高激活精度（权重仍 W4）应能收回大部分 BF16 差距，且中段 token 对照应无效。脚本 `research/dec25-guard/aop.py`，19:00 启动 aop16-0（起始 token 16 位）、aop8-0（起始 token 8 位）、aop16all-0（全部 prompt token 16 位）三个配置，均在 shard-0（input-0，base 64.8）。
+- 方向 B（onset 加权校准 CMC）：在 CMC 重建损失中对 onset token 加权（λ 16），检验“校准误差聚焦决策位置”是否带来增益；训练与评估计划在 `/homeB/wujiaheng/masquant-onsetcalib-a4-20261225-l16`，先等 CMC 构建完成。
+- 机理先验（shard-0 500 题）：base 64.8、guard 65.4；43 次交换中 base 独对 9、alt 独对 11、同对 23；仅对交换集合取 oracle 上限 66.84（+2.04）；全量 4995 题 margin 中位数 1.38，margin≤1 占 40.4%，510 次交换 113 好 68 差（62% 精度）。
+- AOP 结果（19:20，均 shard-0，n=500，base 64.80）：起始 token 8 位 66.22（+1.42，better 43/worse 34）；起始 token 16 位 64.28（−0.52，39/44）；全部 prompt token 16 位 67.84（+3.04，56/42）。解读：只给起始 token 更高精度没有稳定收益（8 与 16 位符号相反，单分片噪声内）；把全部 prompt 激活升到 16 位只收回 BF16 差距（12.99 分）的约 23%，说明 W4A4 的损伤分布在 prompt 各 token，起点是损伤显现和可局部修复的位置，不是损伤产生的唯一位置。方向 A 作为“起点精度分配”story 不成立。
+- 待收：onset 加权校准的 CMC 构建（pid 2977442）在 19:20 进行到第 23 层 low-rank decomposition，完成后 register arm `onset` 并在 input-0 评估，对照 base 64.8。
+
+## 12 月 25 日 19:54：两条机制假设的最终结果与收缩结论
+
+- onset 加权校准（λ=16，仅对答案起始位置 token 的重建损失加权；同 128 张图、同优化器、同评估协议，唯一变化是该权重）已评估三片：
+  - 分片 0：63.28 对基线 64.80（−1.52，58 好后 73 差）
+  - 分片 1：64.79 对 66.37（−1.58，59 好后 66 差）
+  - 分片 2：66.72 对 65.04（+1.68，61 好后 51 差）
+  - 三片平均 −0.47。没有证据支持该假设；与 AOP 一样，不能写成方法卖点。
+- 关于 bind：onset arm 第一次评估因 eval_budget 的哈希一致性断言（fit/widths.json 的 scale_sha256、mapping metadata 的 scale_sha256 与传入 scales 必须一致）失败；按 mean arm 的固定顺序绑定协议重新生成 `masquant-onset-full-20261225`（未重拟合任何通道顺序，仅把新 checkpoint 的 sha 与 cmc 路径写入 metadata / widths.json）后通过；rank.py 末尾的 diagnostic-summary 段在 eval_budget 改变工作目录后用了相对路径，三个 eval 的逐题分数都已落盘，只是汇总文件需由 `score_onsetg.py` 单独写。
+- 收缩：综合 12 月 25 日全部证据——OnsetGuard（拟合 5 系数 + 末层分差 ≤1 门限）全量 +0.79/OCRBench +0.8、六组校准抽样 6/6 正、但依赖拟合系数与门限；RangeGate 依赖经验候选比例网格和 0.9 误差门限；AOP 起点高精度无稳定收益；onset 加权校准三片平均 −0.47——当前没有达到“机制层面、可泛化、无凭空阈值/比例”的论文标准。论文草稿 `paper/main.pdf` 只能作为阶段记录，不作为可投稿版本。
+
 ## 论文
 
 文件在 `paper/`：`main.tex`、`refs.bib`、`make_fig.py`、`fig_results.pdf/png`、`main.pdf`（当前 9 页初稿）。
