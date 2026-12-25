@@ -1,6 +1,6 @@
 # MASQuant复现与W4A4性能研究
 
-**最新结果**　[W4A4 全量成绩与 24 组对照](docs/42-full-results.md) · [统一基线](docs/41-unified-baseline.md) · [新校准实验](research/decision24/README.md) ·　[30 组选择与生成复验](docs/39-real256.md) · [9 组单步纠正](docs/40-repair.md) · [实验清单](docs/36-experiment-ledger.md) · [Excel 总表](outputs/masquant-review-20261222/MASQuant实验总表.xlsx)
+**最新结果**　[论文初稿 OnsetGuard（训练无关答案起始门控）](paper/main.pdf) · [12 月 25 日记录](docs/43-dec25-paper.md) · [W4A4 全量成绩与 24 组对照](docs/42-full-results.md) · [统一基线](docs/41-unified-baseline.md) · [新校准实验](research/decision24/README.md) · [30 组选择与生成复验](docs/39-real256.md) · [9 组单步纠正](docs/40-repair.md) · [实验清单](docs/36-experiment-ledger.md)
 
 另 256 张真实照片中，提前知道首次出错的位置并改用浮点选择后，两批 MASQuant 分别恢复 35/42、34/42 道错题。这是原因分析，实际推理尚不能自动定位。
 

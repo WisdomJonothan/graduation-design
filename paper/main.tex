@@ -176,7 +176,7 @@ Table~\ref{tab:six} re-runs the same protocols on one fixed 1000-question subset
 \subsection{Ablations}
 \label{sec:ablations}
 
-Table~\ref{tab:ablation} reports the shard-0 ($500$-question) ablation of the repair scope and of the vote; all rows share the same base model, data, and W4A4 settings. The onset-only guard gives $65.4$ ($+0.6$; $11$ better, $9$ worse). Allowing the same rule on the first three positions gives $65.24$ ($111$ swaps, $15$ better, $15$ worse). Allowing it at the first qualifying position in the whole answer gives $64.02$ ($-0.78$; $152$ swaps, $16$ better, $23$ worse); $75$ of those swaps replace an end-of-sequence token by a content token. A blind top-two swap at the onset conditioned only on $m_L \le 1$ gives $62.88$ ($-1.92$; $207$ swaps, $39$ better, $48$ worse). For comparison, \rgate\ alone on this shard gives $65.58$ ($46$ better, $42$ worse), and an independent run of \rgate\ + \method\ on the same shard gives $67.96$ ($50$ swaps; $18$ questions better and $4$ worse than \rgate\ alone; the remaining $28$ swaps leave the score unchanged). This last shard-level number is noisy (standard error $\approx2$ points at $n=500$) and should not be read as a full-set estimate.
+Table~\ref{tab:ablation} reports the shard-0 ($500$-question) ablation of the repair scope and of the vote; all rows share the same base model, data, and W4A4 settings. The onset-only guard gives $65.4$ ($+0.6$; $11$ better, $9$ worse). Allowing the same rule on the first three positions gives $65.24$ ($111$ swaps, $15$ better, $15$ worse). Allowing it at the first qualifying position in the whole answer gives $64.02$ ($-0.78$; $152$ swaps, $16$ better, $23$ worse); $75$ of those swaps replace an end-of-sequence token by a content token. A blind top-two swap at the onset conditioned only on $m_L \le 1$ gives $62.88$ ($-1.92$; $207$ swaps, $39$ better, $48$ worse). Letting the guard choose among the top-3 or top-4 candidates at the onset also does not help ($63.76$ each; $203$/$207$ swaps, $15$ better, $25$ worse); these two rows were run after the initial ablation and are exploratory. For comparison, \rgate\ alone on this shard gives $65.58$ ($46$ better, $42$ worse), and an independent run of \rgate\ + \method\ on the same shard gives $67.96$ ($50$ swaps; $18$ questions better and $4$ worse than \rgate\ alone; the remaining $28$ swaps leave the score unchanged). This last shard-level number is noisy (standard error $\approx2$ points at $n=500$) and should not be read as a full-set estimate. On a second shard (input-1, $n=499$; base $66.37$, \rgate\ alone $64.69$), the combined run gives $66.19$ ($+1.50$ over \rgate\; $47$ swaps, $13$ better, $4$ worse; no score change outside swapped questions), still slightly below the baseline. On the two shards where the combination was run separately, the guard improves on \rgate\ by $+2.38$ and $+1.50$ (single shards, noisy).
 
 \begin{table}[t]
 \centering
@@ -192,11 +192,13 @@ Base (B0) & 64.8 & -- & -- & -- \\
 First 3 pos.\ (vote) & 65.24 & +0.44 & 111 & 15 / 15 \\
 Any pos.\ (vote) & 64.02 & $-$0.78 & 152 & 16 / 23 \\
 Blind swap (onset, no vote) & 62.88 & $-$1.92 & 207 & 39 / 48 \\
+Top-3 candidates at onset$^{\ast}$ & 63.76 & $-$1.04 & 203 & 15 / 25 \\
+Top-4 candidates at onset$^{\ast}$ & 63.76 & $-$1.04 & 207 & 15 / 25 \\
 \midrule
 \rgate\ alone & 65.58 & +0.78 & -- & 46 / 42 \\
 \rgate\ + \method\ (separate run) & 67.96 & +3.16 & 50 & 18 / 4$^{\dagger}$ \\
 \bottomrule
-\multicolumn{5}{l}{\footnotesize $^{\dagger}$Compared with \rgate\ alone on the same shard; $28$ further swaps left the score unchanged.}
+\multicolumn{5}{p{0.98\columnwidth}}{\footnotesize $^{\dagger}$Compared with \rgate\ alone on the same shard; $28$ further swaps left the score unchanged. $^{\ast}$Run after the initial ablation (exploratory): the guard may choose among the top-$k$ candidates at the onset.}
 \end{tabular}
 \end{table}
 
