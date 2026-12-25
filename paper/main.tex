@@ -1,0 +1,247 @@
+\documentclass[10pt]{article}
+\usepackage[margin=1.05in]{geometry}
+\usepackage{mathptmx}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,fit}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\usepackage{microtype}
+
+\newcommand{\method}{\textsc{OnsetGuard}}
+\newcommand{\rgate}{\textsc{RangeGate}}
+\newcommand{\model}{\textsc{Qwen2.5-VL-3B-Instruct}}
+
+\title{\method: Training-Free Repair of Answer-Onset Decisions for W4A4 Quantized Multimodal LLMs}
+
+\author{Jiaheng Wu\\ Zhejiang University}
+\date{Working paper \today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Post-training W4A4 quantization makes multimodal large language models cheap to run, but it visibly degrades accuracy on text-heavy visual question answering. We study where that damage enters the generated answer. On \model\ under W4A4, a substantial part of the decision-level damage we can reach at decoding time appears at the \emph{answer onset}: the first generated token is chosen among near-tied candidates and the quantized model picks the wrong one. We propose \method, a training-free decision repair applied once per question at the answer onset. It reads the logit-lens margins of five intermediate layers at the final candidate pair, combines them with the final margin through a five-coefficient logistic model fitted on two batches of 128 image--text calibration pairs, and swaps the top-two candidates when the quantized margin is at most $1$ and the fitted score favors the alternative. No model weight is modified and no extra forward pass is needed. On \textsc{TextVQA}-5000 it raises W4A4 accuracy from $63.912$ to $64.700$ ($+0.79$), and on \textsc{OCRBench}-1000 from $68.4$ to $69.2$ ($+0.8$). Combined with a training-free adaptive activation-range gate, the gains are $+1.10$ ($65.016$) and $+2.9$ ($71.3$). Across six calibration draws the onset guard improves accuracy in $6/6$ groups (mean $+1.04$). Ablations isolate two necessary ingredients: the onset position and the intermediate-layer vote. Applying the rule to later positions, or swapping on the small margin alone, does not help ($64.02$ and $62.88$ on a $500$-question shard versus $65.4$ for the onset guard). We report single-model, single-seed evidence and discuss its limits.
+\end{abstract}
+
+\section{Introduction}
+
+W4A4 quantization of weights and activations is an appealing path to deploy multimodal large language models (MLLMs) on modest hardware, because it shrinks both memory and the cost of the dominant matrix multiplications. The price is accuracy: under simulated W4A4 in our setup, \model\ drops from $77.79$ (BF16) to $63.912$ on \textsc{TextVQA}~\citep{textvqa2019}, a $13.9$-point gap on a task whose answers are often one or two tokens long.
+
+Most existing work attacks this gap on the model side: smoothing activation outliers~\citep{smoothquant2023,masquant2026}, splitting modality-specific channels~\citep{splitq2026}, rotating activations~\citep{rrq2026}, choosing calibration data~\citep{dpq2026}, or on-policy calibration~\citep{onptq2026}. These methods improve the static quantized network. We ask a different, complementary question: \emph{where in the generated answer does the damage become decisive, and can we repair the decisive step with information the model has already computed?}
+
+Our starting point is the observation that short-answer VQA is decided at the \emph{answer onset}. When a model with W4A4 weights is about to emit its first answer token, quantization has frequently shrunk the gap between the two best candidates to a degree where small approximation errors reverse the choice; once the first token is wrong, greedy decoding rarely recovers. The gap itself (the top-1/top-2 margin) is a weak signal: in our shard-0 ablation, swapping the top-two tokens whenever the margin is at most $1$ \emph{without} any further evidence loses $1.92$ points ($64.8 \to 62.88$). We therefore add a second signal that is already available from the forward pass: the \emph{layer consensus} at the same position. Projecting intermediate hidden states through the final normalization and language-model head (a logit lens~\citep{dola2024}) tells us whether earlier representations already prefer the alternative candidate, and how the margin evolves from intermediate layers to the final layer.
+
+\paragraph{Method.} \method\ fits a five-coefficient logistic model on two batches of $128$ image--text calibration pairs (256 in total). At the answer onset, for the quantized model's top-two candidates it computes the margin at the final layer and at five intermediate layers, forms the differences between intermediate and final margins (clipped to $\pm4$), and predicts an adjusted margin. If the final margin is at most $1$ and the adjusted margin is negative, the top-two candidates are swapped before the first token is sampled. The guard is applied at the answer-onset position only, once per question. It changes no weights, adds no forward pass, and is model-agnostic in the sense that it needs only hidden states and a language-model head. We pair it with \rgate, a training-free per-group activation range adjustment that re-selects each 64-channel group's scale when the local reconstruction error clearly improves; the two are complementary: one repairs the decoding decision, the other reduces the activation quantization error at the last prompt token.
+
+\paragraph{Results in one paragraph.} On \textsc{TextVQA}-5000, \method\ improves W4A4 accuracy by $+0.788$ ($63.912 \to 64.700$; $113$ questions better, $68$ worse) and on \textsc{OCRBench}-1000 by $+0.8$ ($68.4 \to 69.2$). \rgate\ alone gives $+0.308$ and $+2.6$; both together give $+1.104$ ($65.016$) and $+2.9$ ($71.3$). Across six calibration draws on a fixed 1000-question subset, \method\ is positive in every draw (mean $+1.04$, range $+0.31$ to $+1.57$), and \rgate\ plus \method\ averages $+1.37$ with $6/6$ positive. Ablations on a $500$-question shard show the two ingredients matter: extending the repair to the first three positions or to any position gives $65.24$ and $64.02$ (versus $65.4$ for onset-only), and swapping on the margin alone collapses to $62.88$.
+
+\paragraph{Contributions.}
+\begin{itemize}\setlength\itemsep{0.1em}
+\item We identify the answer-onset decision as a tractable locus of W4A4 errors in short-answer VQA and give an ablation that separates its two necessary ingredients: restoring the decision there, and conditioning the swap on an intermediate-layer margin vote.
+\item We propose \method, a training-free onset guard that uses five mid-layer logit-lens margins and a five-coefficient logistic model fitted on 128 calibration pairs, with no weight updates and no extra forward pass ($+0.79$ on TextVQA-5000, $+0.8$ on OCRBench-1000).
+\item We show complementary gains with a training-free adaptive activation range gate ($+1.10$ on TextVQA-5000, $+2.9$ on OCRBench-1000) and calibration robustness over six calibration draws ($6/6$ positive for the guard; $6/6$ for the combination).
+\item We report the scope honestly: a single 3B model, simulated W4A4, a single main seed, and partial reuse of evaluation questions during earlier method selection; we list the missing controls (e.g., an unquantized-model control and strong external quantizers such as \textsc{SplitQ}) explicitly.
+\end{itemize}
+
+\section{Related Work}
+
+\paragraph{W4A4 post-training quantization for MLLMs.} \textsc{SmoothQuant}~\citep{smoothquant2023} migrates activation outlier difficulty into weights. \textsc{MASQuant}~\citep{masquant2026} learns modality-specific smoothing factors and uses SVD whitening for cross-modal compensation. \textsc{SplitQ}~\citep{splitq2026} isolates modality-specific outlier channels and adds learnable cross-modal calibration branches, reporting strong W4A4 preservation. \textsc{RRQ}~\citep{rrq2026} combines local Hadamard transforms with group quantization. \textsc{OQER}~\citep{oqer2026} adds a low-rank correction weighted by how strongly output directions move the answer. \textsc{DPQ}~\citep{dpq2026} selects calibration mixtures to preserve full-precision uncertainty, and \textsc{OnPTQ}~\citep{onptq2026} calibrates on trajectories of the quantized policy and prioritizes decisions with large consequence. \textsc{TTQ}~\citep{ttq2026} performs online test-time activation-aware quantization. All of these modify the quantized model or its calibration. Our guard is orthogonal: it leaves W4A4 weights, scales, and layers untouched and acts only at the answer-onset decoding decision. On our shard-0 measurement the guard improves accuracy by $+0.6$ points on top of a W4A4 baseline, without any change to the quantizer.
+
+\paragraph{Decision margins and compact decisions.} \citet{decisions2026} show that quantization shrinks top-1/top-2 decision margins approximately linearly with a negative slope and that low margins predict flips. \citet{margingate2026} use low margins to trigger sparse verification for batch-invariant inference, and \citet{marginreg2026} show that reducing flips via margin regularisation can cost accuracy. These works support the premise of a margin-based intervention but also warn that fewer flips is not the same as better accuracy; we therefore always report both corrections and regressions ($113$ vs.\ $68$ on full TextVQA) rather than a flip rate alone. Unlike these methods, we do not verify or re-run anything: the vote comes from layers already computed.
+
+\paragraph{Layer-wise signals for decoding.} \textsc{DoLa}~\citep{dola2024} contrasts logits of later and earlier layers to improve factuality. \textsc{CaL-VCD}~\citep{calvcd2026} measures candidate-level hesitation from probability variation across selected decoder layers and calibrates only hesitant candidates, using localized visual counterfactuals. Our guard shares the idea of contrasting intermediate outputs, but targets quantization error at the first answer token: it fits a tiny linear map from five mid-layer margins to the teacher's preference on calibration pairs, and applies a hard top-two swap under a margin threshold. It is also cheaper than counterfactual visual decoding: no extra image perturbation and no extra forward pass.
+
+\section{Setting and Preliminaries}
+
+\paragraph{Model and quantizer.} We use \model~\citep{qwen25vl2025} (36 transformer layers). Following the MASQuant implementation~\citep{masquant2026}, we simulate 4-bit weights and 4-bit activations: symmetric per-output-channel weights, modality-wise ordering, and per-64-channel dynamic activation quantization. We calibrate with modality-aware smoothing and cross-modal compensation (rank ratio $0.20$) on $128$ image--text pairs, seed 2, two epochs, batch size 1, learning rate $0.05$. The baseline loss (called B0) is the equal average of the text and vision reconstruction losses. All generation is greedy and free-form with the official prompts and scorers.
+
+\paragraph{Decision margin at the answer onset.} For a prompt ending at position $t$, let $h_\ell$ be the hidden state at layer $\ell$ at that position, $N$ the final normalization, and $W$ the language-model head. The final logits are $z = W N(h_L)$ and $z_\ell = W N(h_\ell)$ are the logit-lens scores at layer $\ell$. For any two candidate tokens $a,b$, the decision margin at layer $\ell$ is
+\begin{equation}
+m_\ell(a,b) = z_\ell(a) - z_\ell(b).
+\end{equation}
+With $a$ the final top-1 token and $b$ the final top-2 token, $m_L$ is the margin the quantized model actually uses for its greedy first token. A small $m_L$ means the quantized decision is fragile; \citet{decisions2026} show that quantization typically shrinks this margin.
+
+\section{Where the Damage Enters: the Answer Onset}
+
+VQA answers are short, and greedy decoding makes the first token a hard fork: if the model starts with the wrong word or digit, later tokens usually stay on the wrong path. Our ablations in Section~\ref{sec:ablations} quantify how much of the tractable gain can be recovered at that fork. Starting from W4A4 TextVQA shard-0 accuracy $64.8$, a single layer-vote repair at the answer onset, touching only questions whose top-two margin is at most 1 and whose adjusted margin is negative, improves accuracy to $65.4$ ($11$ questions better, $9$ worse, $43$ swaps out of $500$). Extending the same repair to the first three generated positions lowers the score to $65.24$; extending it to the first qualifying position anywhere in the answer lowers it to $64.02$ ($16$ better, $23$ worse). The traces show a likely reason: of $152$ swaps made when the rule is allowed at any position, $75$ replace an end-of-sequence token with a content token, i.e.\ the rule breaks the model's decision to stop. A blind onset swap on the margin alone, with no layer vote, also hurts ($62.88$, $39$ better, $48$ worse, $207$ swaps): a small margin does not tell which candidate is right, only that the choice is fragile. The two conditions, \emph{onset} and \emph{layer vote}, are each necessary for the gain.
+
+\section{Method}
+
+\subsection{OnsetGuard}
+
+\paragraph{Calibration.} We fit a five-parameter logistic model from calibration pairs. For each pair, we run the quantized model (before any guard) on the prompt, take the first generated position, and record the final top-8 candidates and the logit-lens scores of the same eight tokens at layers $\{23,27,31,33,34\}$ (0-indexed; top-8 plus final layer gives the candidate set). With $a$ the final top-1 and $b$ the final top-2, the feature vector is
+\begin{equation}
+\phi_j = \operatorname{clip}_{[-4,4]}\big(m_{\ell_j}(a,b) - m_L(a,b)\big),\quad j=1,\dots,5 .
+\end{equation}
+The target is the alignment between the quantized top-two order and the BF16 teacher's distribution over the two tokens: $y=1$ if teacher probability $p_t(a) \ge p_t(b)$, weighted by $p_t(a)+p_t(b)$ and restricted to samples with $m_L \le 2$. We fit weighted logistic regression with an $L_2$ penalty and use the pooled coefficients over both calibration batches (two batches of $128$ pairs each). The fitted score is
+\begin{equation}
+s = m_L + \sum_{j=1}^{5} c_j\,\phi_j, \qquad
+c = (0.0577,\; 0.0099,\; 0.0231,\; -0.0013,\; 0.3543).
+\end{equation}
+
+\paragraph{Decision rule at inference.} At the answer onset, let $a,b$ be the final top-1 and top-2 tokens. If
+\begin{equation}
+m_L(a,b) \le 1 \quad\text{and}\quad s < 0,
+\end{equation}
+we swap the two in the first decode step. Concretely, the score of $a$ is lowered to just below that of $b$, so greedy argmax selects $b$; the rest of the answer is decoded as usual. In the implementation the swap is done once per question (no later-step interventions) and requires only the cached hidden states of five intermediate layers at that prompt position and the final head. In our evaluation harness the added latency is negligible relative to a forward pass; the memory cost is the five intermediate hidden vectors ($5 \times d$ per prompt position, no extra batch).
+
+\subsection{RangeGate}
+
+\method\ repairs the decision; \rgate\ reduces the quantization error that feeds it. At the last prompt token, for every quantized linear layer ($252$ layers in this model) and every 64-channel activation group, \rgate\ evaluates eight candidate scale multipliers $\{1.00,0.97,0.94,0.90,0.85,0.80,1.03,1.06\}$ and picks the multiplier minimizing the squared local reconstruction error. A non-trivial multiplier is accepted only when its error is below $0.9\times$ the error at $1.00$; otherwise the original scale is kept. No parameters are learned and the rule needs no calibration data. On full TextVQA-5000, \rgate\ alone changes $63.912 \to 64.220$ ($403$ questions up, $388$ down), and on OCRBench $68.4 \to 71.0$.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[
+  box/.style={draw, rounded corners=2pt, align=center, font=\footnotesize, inner sep=2.5pt, text width=2.35cm, minimum height=0.62cm},
+  arr/.style={-{Latex[length=2mm]}, semithick}]
+  \node[box] (q) at (0,0) {Image + question\\(last prompt position)};
+  \node[box] (m) at (3.0,0) {Quantized MLLM\\W4A4, 36 layers};
+  \node[box] (f) at (6.0,0) {Final logits\\top-2 $a,b$; margin $m_L$};
+  \node[box] (lens) at (3.0,-1.95) {Logit lens at layers\\24,28,32,34,35\\margins $m_{\ell_j}(a,b)$};
+  \node[box] (rule) at (6.0,-1.95) {\method: if\\$m_L\le1$ and $s<0$,\\swap top two};
+  \node[box] (out) at (6.0,-3.6) {First token $a$ or $b$\\greedy continuation};
+  \node[box, fill=gray!8] (rg) at (0,-1.95) {\rgate: per-group scale\\accept if error\\$<0.9\times$ baseline};
+  \draw[arr] (q) -- (m);
+  \draw[arr] (m) -- (f);
+  \draw[arr] (m) -- (lens);
+  \draw[arr] (lens) -- (rule);
+  \draw[arr] (f) -- (rule);
+  \draw[arr] (rule) -- (out);
+  \draw[arr, dashed] (rg.north) -- ++(0,0.95) -| (m.south);
+\end{tikzpicture}
+\caption{Overview. \rgate\ adjusts the per-group activation range of the quantized model at the last prompt position. At the answer onset, \method\ reads five intermediate logit-lens margins and the final margin, and swaps the final top-two candidates only when the margin is small and the fitted score reverses the order. Both steps are training-free and add no forward pass.}
+\label{fig:overview}
+\end{figure}
+
+\section{Experiments}
+\label{sec:experiments}
+
+\paragraph{Setup.} All numbers use the same quantizer, calibration data, prompts, and official scorers. \textsc{TextVQA} is the full $5000$-question val split; \textsc{OCRBench} is the $1000$-question benchmark. The six-draw check uses a fixed $1000$-question subset of TextVQA with two calibration batches (seeds $2,3,4$ in each), matched per group against the same subset's baseline; it is a subset of the full task, not an independent validation set. We report accuracy in percent; OCRBench $71.3$ corresponds to $713/1000$. Earlier method iterations used some of these evaluation questions when choosing the methods; the full-set numbers therefore include that selection.
+
+\begin{table}[t]
+\centering
+\small
+\caption{Main results under W4A4 (Qwen2.5-VL-3B-Instruct). All numbers are percent points. Deltas in parentheses are relative to B0. TextVQA uses the full $5000$-question val set, OCRBench the full $1000$-question set.}
+\label{tab:main}
+\begin{tabular}{lcc}
+\toprule
+Method & TextVQA-5000 & OCRBench-1000 \\
+\midrule
+B0 (W4A4) & 63.912 & 68.4 \\
+\quad + \method & 64.700 ($+0.79$) & 69.2 ($+0.8$) \\
+\quad + \rgate & 64.220 ($+0.31$) & 71.0 ($+2.6$) \\
+\quad + \method + \rgate & \textbf{65.016} ($+1.10$) & \textbf{71.3} ($+2.9$) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\small
+\caption{Six calibration draws on the same fixed TextVQA-1000 subset. ``DQ'' is a dynamic range-scaling variant from earlier iterations; ``\rgate'' is the error-gated range rule of Section~5.2. $\Delta$ is the per-group difference to that group's B0, averaged over the six groups.}
+\label{tab:six}
+\begin{tabular}{lccc}
+\toprule
+Method & mean score & mean $\Delta$ & groups improved \\
+\midrule
+B0 & 64.34 & -- & -- \\
+DQ & 64.82 & +0.48 & 5/6 \\
+\method & 65.38 & +1.04 & 6/6 \\
+DQ + \method & 65.54 & +1.20 & 6/6 \\
+\rgate + \method & \textbf{65.71} & \textbf{+1.37} & \textbf{6/6} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.98\linewidth]{fig_results.pdf}
+\caption{Main results and ablation. Left: TextVQA-5000. Middle: OCRBench-1000. Right: ablation on TextVQA shard-0 ($500$ questions, base $64.8$): onset guard ($65.4$), guard allowed on the first three positions ($65.24$), guard allowed at any position ($64.02$), and a blind top-two swap on small margin without the layer vote ($62.88$). Dashed line: base. Axes are truncated to the plotted ranges to make small differences visible.}
+\label{fig:results}
+\end{figure}
+
+\subsection{Main results}
+
+Table~\ref{tab:main} and Figure~\ref{fig:results} summarize. On TextVQA-5000, \method\ adds $+0.788$ ($113$ questions better, $68$ worse), \rgate\ adds $+0.308$ ($403$ up, $388$ down), and the pair adds $+1.104$. On OCRBench-1000, \method\ adds $+0.8$, \rgate\ adds $+2.6$, and the pair adds $+2.9$. The two guards target different failure modes (a decoding decision vs.\ activation quantization error) and compose without extra calibration: both use the same 128-pair calibration data; \rgate\ needs none.
+
+\subsection{Calibration robustness}
+
+Table~\ref{tab:six} re-runs the same protocols on one fixed 1000-question subset with two calibration batches $\times$ three seeds. Baseline scores range from $61.40$ to $66.98$ across draws, so absolute scores move a lot with calibration data. \method\ is positive in all six draws (mean $+1.04$, SD $0.46$), and \rgate\ plus \method\ is positive in all six (mean $+1.37$, SD $0.61$). The guard's smallest gain is $+0.31$ and its largest $+1.57$. Because the subset is reused across draws, these numbers speak to calibration robustness, not to new-data generalization.
+
+\subsection{Ablations}
+\label{sec:ablations}
+
+Table~\ref{tab:ablation} reports the shard-0 ($500$-question) ablation of the repair scope and of the vote; all rows share the same base model, data, and W4A4 settings. The onset-only guard gives $65.4$ ($+0.6$; $11$ better, $9$ worse). Allowing the same rule on the first three positions gives $65.24$ ($111$ swaps, $15$ better, $15$ worse). Allowing it at the first qualifying position in the whole answer gives $64.02$ ($-0.78$; $152$ swaps, $16$ better, $23$ worse); $75$ of those swaps replace an end-of-sequence token by a content token. A blind top-two swap at the onset conditioned only on $m_L \le 1$ gives $62.88$ ($-1.92$; $207$ swaps, $39$ better, $48$ worse). For comparison, \rgate\ alone on this shard gives $65.58$ ($46$ better, $42$ worse), and an independent run of \rgate\ + \method\ on the same shard gives $67.96$ ($50$ swaps; $18$ questions better and $4$ worse than \rgate\ alone; the remaining $28$ swaps leave the score unchanged). This last shard-level number is noisy (standard error $\approx2$ points at $n=500$) and should not be read as a full-set estimate.
+
+\begin{table}[t]
+\centering
+\small
+\caption{Ablation on TextVQA shard-0 ($n=500$, base $64.8$). ``First 3 pos.'' allows up to two swaps in the first three generated positions; ``Any pos.'' allows one swap at the first qualifying position. All rows use the same fitted coefficients and margin thresholds unless noted.}
+\label{tab:ablation}
+\begin{tabular}{lcccc}
+\toprule
+Variant & score & $\Delta$ & swaps & better / worse \\
+\midrule
+Base (B0) & 64.8 & -- & -- & -- \\
+\method\ (onset, vote) & 65.4 & +0.60 & 43 & 11 / 9 \\
+First 3 pos.\ (vote) & 65.24 & +0.44 & 111 & 15 / 15 \\
+Any pos.\ (vote) & 64.02 & $-$0.78 & 152 & 16 / 23 \\
+Blind swap (onset, no vote) & 62.88 & $-$1.92 & 207 & 39 / 48 \\
+\midrule
+\rgate\ alone & 65.58 & +0.78 & -- & 46 / 42 \\
+\rgate\ + \method\ (separate run) & 67.96 & +3.16 & 50 & 18 / 4$^{\dagger}$ \\
+\bottomrule
+\multicolumn{5}{l}{\footnotesize $^{\dagger}$Compared with \rgate\ alone on the same shard; $28$ further swaps left the score unchanged.}
+\end{tabular}
+\end{table}
+
+\subsection{Analysis of swaps and noise}
+
+On full TextVQA, the onset guard swaps $510$ times across $5000$ questions (per-shard counts $38$--$62$), changes the score on $181$ of those, and helps on $113$ versus hurts on $68$ (a sign test gives one-sided $p\approx 5\times 10^{-4}$ assuming independent questions; the true dependence among questions makes this a descriptive statistic rather than a formal test). Per-shard deltas range from $-0.84$ to $+1.64$; the largest losses come from shards where the guard trades several correct answers for a few wrong ones. In the six-draw check, the mean improvement is $+1.04$ but the spread across draws ($0.31$--$1.57$) is similar to the spread of the baseline itself. \rgate's per-shard deltas range from $-1.68$ to $+3.24$, which is why six-draw and full-set averages are the numbers to trust, not individual shards.
+
+\paragraph{Why onset-only.} The later-position swaps are dominated by end-of-sequence flips, where swapping does not repair a candidate confusion but changes whether the model stops. Restricting the guard to the onset keeps the benefit ($+0.6$ on shard-0) and avoids that failure mode. Why five intermediate layers rather than the final margin alone: the blind-swap ablation ($62.88$) shows that $m_L \le 1$ alone mostly selects hard questions rather than questions where the alternative is correct; the layer margins carry the missing evidence.
+
+\paragraph{Cost.} The guard adds no forward pass. At the answer-onset prompt position it reads five hidden-state vectors and the final hidden state, computes $8$-token logit-lens scores at five layers (using the same normalization and head), and evaluates a 5-term linear score; relative to the transformer forward pass this is below the measurement resolution of our end-to-end runs. \rgate\ adds eight candidate quantizations of the last prompt position's 64-channel groups at $252$ layers, one overhead term per prompt (not per generated token). Both are negligible compared with the memory and compute savings that motivate W4A4.
+
+\section{Limitations and Threats to Validity}
+
+We keep the scope narrow. (i) One model (\model), one quantizer configuration (MASQuant with group 64 and CMC $0.20$), and simulated W4A4; the results have not been verified on other model sizes or real 4-bit kernels. (ii) Main full-set numbers use one calibration seed (seed 2); the six-draw check uses a TextVQA subset that is reused across draws and is not an independent validation set. (iii) Some of the evaluation questions were used in earlier method-selection iterations, so the full-set gains are not a clean held-out estimate. (iv) There is no control with the guard applied to the unquantized BF16 model, so we cannot claim the guard is specific to quantization error rather than a generic first-token reranker; and there is no head-to-head comparison with stronger quantizers such as \textsc{SplitQ} under identical budgets. (v) The fitted model has five coefficients and is calibrated against a BF16 teacher on $128$ pairs; a different teacher, prompt set, or calibration data may change the coefficients. (vi) DocVQA was not evaluated due to harness cost, and the shard-0 combined run ($67.96$) is a single noisy shard. Despite these limits, the two ingredients of the guard (onset position, layer vote) are each supported by controlled ablations on the same data, and the small number of tuned parameters is reported in full.
+
+\section{Conclusion}
+
+We proposed \method, a training-free guard that repairs the answer-onset decision of W4A4-quantized multimodal LLMs using five intermediate logit-lens margins and a five-coefficient calibration model. On a 3B model it improves W4A4 TextVQA-5000 by $+0.79$ points and OCRBench-1000 by $+0.8$ points, and it composes with a training-free adaptive range gate to reach $+1.10$ and $+2.9$. Ablations show that both the onset position and the intermediate-layer vote are necessary for the gain. The evidence is single-model and simulated-quantization; the natural next steps are other models and quantizers, a held-out evaluation, and a control with an unquantized model to separate quantization-specific benefit from generic first-token reranking.
+
+\paragraph{Reproducibility.} Experiment scripts and logs referenced in this paper live in the project's research directory (\texttt{research/dec25-guard} for the guard and ablation runs, \texttt{research/decision24} for the full-set and six-draw results). All numbers in Tables~\ref{tab:main}--\ref{tab:ablation} are matched to saved per-question predictions and official scorer summaries; the guard reads only cached hidden states and adds no forward pass.
+
+\bibliographystyle{plainnat}
+\bibliography{refs}
+
+\appendix
+\section{Implementation Details}
+
+\paragraph{Layer indices and candidate set.} We use layers $23,27,31,33,34$ (0-indexed) of the 36-layer model, i.e.\ layers $24,28,32,34,35$ in 1-based numbering. The candidate set is the final top-8 tokens at the answer onset; the decision rule only ever swaps the top-two. The logit lens applies the final normalization and the language-model head to each intermediate hidden state at the last prompt position.
+
+\paragraph{Fitting.} Both calibration batches have $128$ pairs. For each pair we take the quantized model's first generated position and compute features $\phi$ as in Eq.~2, clipped to $[-4,4]$. The fitting objective is weighted logistic regression with an $L_2$ penalty, restricting to samples with $m_L \le 2$, where the target is whether the BF16 teacher prefers the quantized top-1 over top-2, weighted by the sum of teacher probabilities on the two candidates. Pooled coefficients over the two batches are $c=(0.0577, 0.0099, 0.0231, -0.0013, 0.3543)$ for layers $24,28,32,34,35$ respectively. The swap rule is $m_L \le 1$ and $s < 0$; the threshold $1$ was fixed in the initial experimental design, before the reported full-set evaluation.
+
+\paragraph{Cross-batch check.} With coefficients fitted on one batch and tested on the other, the first-token agreement with the BF16 teacher goes from $104/128$ to $105/128$ (batch 1) and from $93/128$ to $97/128$ (batch 2), i.e.\ $197/256 \to 202/256$. Of $24$ swaps, $14$ become consistent, $9$ inconsistent, and $1$ remains inconsistent; $19$ teacher top-1 tokens lie outside the quantized top-two and are unreachable by a top-two swap. This check uses teacher agreement, not QA accuracy; the accuracy effect is measured separately in Table~\ref{tab:main}.
+
+\paragraph{Range gate.} For each of the $252$ quantized linear layers, at the last prompt token, for each $64$-channel group the gate computes the squared reconstruction error of rounding under the base dynamic scale $s_0$ and under $r \cdot s_0$ for $r \in \{1.00,0.97,0.94,0.90,0.85,0.80,1.03,1.06\}$. It picks the $r$ with the smallest error; if that error is not below $0.9\times$ the error at $r=1.0$, it keeps $r=1.0$. The adjusted group scale is used to quantize that group at that position.
+
+\paragraph{Audit of the combined shard run.} On shard-0, the \rgate\ + \method\ run performs $50$ top-two swaps at the onset ($500$ questions). Comparing per-question scores to \rgate\ alone on the same inputs: $18$ questions improve, $4$ worsen, and $28$ are unchanged; no question outside the swapped set changes score. The combined shard score is $67.96$ (from official scorer output), versus $64.8$ (B0) and $65.58$ (\rgate\ alone) on this shard.
+
+\section{Per-Draw Numbers for the Six Calibration Draws}
+
+Per-group scores and deltas (base, DQ, OnsetGuard, DQ+OnsetGuard, RangeGate+OnsetGuard):
+(65.59, +1.68, +1.45, +1.48, +2.20);
+(61.40, +0.36, +0.31, +1.04, +0.64);
+(66.98, +0.10, +0.98, +1.04, +1.18);
+(64.29, -0.50, +1.10, +1.14, +0.81);
+(62.34, +0.39, +0.81, +0.92, +1.93);
+(65.45, +0.86, +1.57, +1.58, +1.45).
+
+\end{document}
